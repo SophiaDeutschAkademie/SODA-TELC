@@ -155,10 +155,13 @@
     });
     return L.join('\n');
   }
-  var nameIn = $('#subName');
+  /* 학습 포탈 로그인(../assets/portal-login.js): 제출은 로그인한 학생만, 이름은 포탈 아이디. 이름 칸 자리에 안내 줄을 둡니다 */
+  function portalName() { var u = window.SODAPortal ? window.SODAPortal.user() : null; return u ? u.id : ''; }
+  var nameIn = $('#subName'), nameLab = nameIn && nameIn.closest('label');
+  if (nameLab) { var plt = document.createElement('div'); plt.innerHTML = window.SODAPortal ? window.SODAPortal.lineHtml(true) : '<p class="pl-line pl-need">학습 포탈에 로그인해야 제출할 수 있습니다.</p>'; nameLab.parentNode.replaceChild(plt.firstChild, nameLab); }
+  nameIn = null;
   var saved = lsGet('name');
-  if (nameIn && typeof saved === 'string') nameIn.value = saved;
-  function curName() { return nameIn ? clean(nameIn.value) : ''; }
+  function curName() { return portalName() || (typeof saved === 'string' ? clean(saved) : ''); }
   function fileName() { var n = curName(); return D.title + (n ? ' ' + n : '') + '.txt'; }
   function anyFilled() { return D.aufg.some(function (a) { return filled(a) > 0; }); }
   var cpall = $('#cpall'), dl = $('#dl'), reset = $('#reset');
@@ -177,11 +180,12 @@
 
   /* 선생님께 제출하기 (소피아 독일어학원 수강생 전용) */
   var sb = $('#sb'), stEl = $('#subSt');
+  if (sb) { sb.setAttribute('data-portal-gate', ''); sb.disabled = !portalName(); }
   var sent = lsGet(KEY + '.sent');
   if (sent && sent.at && sb) { sb.textContent = '다시 제출하기'; stEl.className = 'st ok'; stEl.textContent = sent.at + ' 제출했습니다.'; }
   if (sb) sb.addEventListener('click', function () {
-    var nm = curName();
-    if (!nm) { toast('이름을 입력하십시오.', true); if (nameIn) nameIn.focus(); return; }
+    var nm = portalName();
+    if (!nm) { toast('학습 포탈에 로그인해야 제출할 수 있습니다.', true); return; }
     if (!anyFilled()) { toast('아직 쓴 문장이 없습니다.', true); return; }
     if (!SUBMIT_URL || SUBMIT_URL.indexOf('https://') !== 0) { stEl.className = 'st no'; stEl.textContent = '제출 주소가 아직 설정되지 않았습니다. 선생님께 문의하십시오.'; return; }
     if (saveTimer) saveNow();

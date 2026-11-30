@@ -24,6 +24,7 @@ APPS = {  # 폴더: (시험 이름, 말하기 연습 앱의 시험 id 앞부분,
     'telc-c1-hs': ('telc C1 Hochschule', ''),
 }
 MARK = 'soda-psub'
+PORTAL_TAG = '<script id="soda-portal-login" src="../assets/portal-login.js?v=20261130a"></script>'
 
 CSS = """.psub{margin:34px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;max-width:700px}
 .psub h3{margin:0 0 4px;font-size:17px;line-height:1.4}
@@ -47,7 +48,7 @@ def box(n, label, base):
     exam_id = base if n == 1 else '%s-%d' % (base, n) if base else ''
     h = ('<div class="psub" id="m%d-psub" data-exam="%s" data-mt="%d" data-sp="%s">\n'
          '<h3>풀이 PDF 제출하기<em>소피아 독일어학원 수강생 전용</em></h3>\n'
-         '<p>이 제출하기는 <b>소피아 독일어학원 수강생 전용</b>입니다. 수강생이 아니라면 제출하지 마십시오.</p>\n'
+         '<p>이 제출하기는 <b>소피아 독일어학원 수강생 전용</b>입니다. 학습 포탈에 로그인해야 제출할 수 있고, 이름은 학습 포탈 아이디로 갑니다.</p>\n'
          '<p>종이 시험지에 푼 답안을 스캔하거나 사진으로 찍어 PDF로 만든 뒤 올리면 선생님 메일로 전송됩니다. PDF만 올릴 수 있고(최대 5개, 합계 15MB 이하), 점수는 자동으로 계산되지 않습니다. 선생님이 확인한 뒤 알려 드립니다.</p>\n') % (n, label, n, exam_id)
     if base:
         h += ('<p class="psp">말하기 기록: 확인 중</p>\n'
@@ -95,12 +96,11 @@ JS = r"""<script id="soda-psub">
     });
   }
   function send(box) {
-    var nm = ($('.pname', box).value || '').replace(/\s+/g, ' ').trim(), c = check(box), btn = $('.pbtn', box);
-    if (!nm) { status(box, 'no', '이름을 입력하십시오.'); $('.pname', box).focus(); return; }
+    var pu = window.SODAPortal ? window.SODAPortal.user() : null, nm = pu ? pu.id : '', c = check(box), btn = $('.pbtn', box);
+    if (!nm) { status(box, 'no', '학습 포탈에 로그인해야 제출할 수 있습니다.'); return; }
     if (!c.files.length) { status(box, 'no', 'PDF 파일을 선택하십시오.'); return; }
     if (!c.ok) return;
     if (!URL) { status(box, 'no', '제출 주소가 아직 설정되지 않았습니다. 선생님께 문의하십시오.'); return; }
-    try { window.localStorage.setItem('soda-psub-name', nm); } catch (e) { }
     btn.disabled = true; status(box, '', '파일을 읽고 있습니다…');
     var done = false, timer = setTimeout(function () { fail('응답이 없습니다. 인터넷 연결을 확인하고 다시 눌러 주십시오.'); }, 180000);
     function fail(msg) { if (done) return; done = true; clearTimeout(timer); btn.disabled = false; status(box, 'no', msg); }
@@ -128,9 +128,14 @@ JS = r"""<script id="soda-psub">
     var btn = t.closest && t.closest('.psub .pbtn'); if (btn) send(btn.closest('.psub'));
   });
   document.addEventListener('change', function (e) { var t = e.target; if (t.classList && t.classList.contains('pfile')) check(t.closest('.psub')); });
-  var boxes = document.querySelectorAll('.psub'), nm = '';
-  try { nm = window.localStorage.getItem('soda-psub-name') || ''; } catch (e) { }
-  for (var i = 0; i < boxes.length; i++) { showSp(boxes[i]); if (nm) $('.pname', boxes[i]).value = nm; }
+  /* 학습 포탈 로그인(../assets/portal-login.js): 이름 칸 대신 안내 줄, 제출 버튼은 로그인했을 때만 */
+  function gate(box) {
+    var inp = $('.pname', box), lab = inp && inp.closest('label'), b = $('.pbtn', box), pu = window.SODAPortal ? window.SODAPortal.user() : null;
+    if (lab) { var t = document.createElement('div'); t.innerHTML = window.SODAPortal ? window.SODAPortal.lineHtml(true) : '<p class="pl-line pl-need">학습 포탈에 로그인해야 제출할 수 있습니다.</p>'; lab.parentNode.replaceChild(t.firstChild, lab); }
+    if (b) { b.setAttribute('data-portal-gate', ''); b.disabled = !pu; }
+  }
+  var boxes = document.querySelectorAll('.psub');
+  for (var i = 0; i < boxes.length; i++) { showSp(boxes[i]); gate(boxes[i]); }
   window.addEventListener('hashchange', function () { var b = document.querySelectorAll('.psub'); for (var i = 0; i < b.length; i++) showSp(b[i]); });
 })();
 </script>
@@ -153,6 +158,9 @@ def patch(folder, label, base):
     a = '<style id="soda-dark">'
     assert s.count(a) == 1, (p, 'soda-dark')
     s = s.replace(a, '<style id="soda-psub-css">\n' + CSS + '</style>\n' + a)
+    # 학습 포탈 로그인 확인(제출 버튼은 로그인했을 때만, 이름은 포탈 아이디)
+    if 'id="soda-portal-login"' not in s:
+        s = s.replace('</head>', PORTAL_TAG + '\n</head>', 1)
     # 페이퍼 구역마다 상자와 바로가기
     count = 0
     for m in list(re.finditer(r'<section class="page mdt" id="m(\d+)"', s))[::-1]:

@@ -408,6 +408,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
 }
 @media print{.top,.tabs,.foot,.abar{display:none}}
 </style>
+<script id="soda-portal-login" src="../assets/portal-login.js?v=20261130a"></script>
 </head>
 <body>
 <div id="app"></div>
@@ -723,7 +724,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
       '<p class="sl">Übungsprüfung im digitalen Format — wie am Computer im Prüfungszentrum.</p>' +
       '<div class="facts">' + facts.map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + '</div>' +
       '<div class="rules"><h2>Hinweise</h2><ul>' + rules.map(function (r) { return '<li>' + esc(r[0]) + '<small>' + esc(r[1]) + '</small></li>'; }).join('') + '</ul></div>' +
-      '<div class="namef"><label for="nm">Name (für das Ergebnis) · 이름</label><input id="nm" autocomplete="name" maxlength="40" value="' + esc(lsGet('name') || '') + '"></div>';
+      '<div class="namef"><label for="nm">Name (für das Ergebnis) · 이름</label><input id="nm" autocomplete="name" maxlength="40" value="' + esc(portalName() || lsGet('name') || '') + '"' + (portalName() ? ' readonly title="학습 포탈 아이디"' : '') + '></div>';
     if (R.mod === 'hoeren') {
       h += '<div class="rules" style="margin-top:-6px"><h2>Tonprobe</h2><div class="acts"><div class="vol">' + ICON.vol +
         '<input type="range" min="0" max="100" step="1" id="volr0" aria-label="Lautstärke"></div><button class="btn sm" id="probe" type="button">Tonprobe abspielen</button></div>' +
@@ -1259,7 +1260,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
   function finish(byTime) {
     if (R.mod === 'lesen') saveMarks();
     stopAll();
-    var res = { v: 1, build: D.build, mt: R.mt, mod: R.mod, name: lsGet('name') || '', finished: nowStr(), byTime: !!byTime,
+    var res = { v: 1, build: D.build, mt: R.mt, mod: R.mod, name: portalName() || lsGet('name') || '', finished: nowStr(), byTime: !!byTime,
       used: Math.round(MOD[R.mod].minutes * 60 - Math.max(0, S.remaining)) };
     if (M.writing) res.texts = { 1: S.texts[1] || '', 2: S.texts[2] || '' };
     else { res.answers = S.answers; res.self = {}; res.score = score(S.answers, res.self); }
@@ -1277,7 +1278,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
       '<p class="ey">Modelltest ' + esc(T.roman) + ' · Modul ' + MOD[R.mod].name + '</p>' +
       '<h1>' + (res.byTime ? 'Die Prüfungszeit ist abgelaufen.' : 'Das Modul ' + MOD[R.mod].name + ' ist beendet.') + '</h1>' +
       '<p class="sl">' + esc(ans) + '. Ihre Antworten wurden gespeichert.</p>' +
-      '<p class="sl" style="margin-top:4px">' + (res.byTime ? '시험 시간이 끝났습니다. ' : '') + '결과는 선생님께 자동으로 제출됩니다. 결과 화면에서 ' + (M.writing ? '답안을 확인할 수 있습니다.' : '점수와 정답을 확인하세요.') + '</p>' +
+      '<p class="sl" style="margin-top:4px">' + (res.byTime ? '시험 시간이 끝났습니다. ' : '') + (portalName() ? '결과는 선생님께 자동으로 제출됩니다. ' : '학습 포탈에 로그인하지 않아 선생님께 제출되지 않습니다. ') + '결과 화면에서 ' + (M.writing ? '답안을 확인할 수 있습니다.' : '점수와 정답을 확인하세요.') + '</p>' +
       '<p class="st" id="autoSt" role="status" style="margin:6px 0 0"></p>' +
       '<div class="acts" style="margin-top:22px"><button class="btn pri" id="toRes" type="button">' + (M.writing ? 'Meine Texte ansehen · 답안 보기' : 'Ergebnis ansehen · 결과 보기') + '</button>' +
       '<a class="btn" href="' + BACK + '">Zur Modulübersicht</a></div></section></main></div>';
@@ -1352,6 +1353,9 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
     } catch (e) { toast('파일을 저장하지 못했습니다.', true); }
   }
 
+  /* 학습 포탈 로그인(../assets/portal-login.js): 제출은 로그인한 학생만, 이름은 포탈 아이디 */
+  function portalName() { var u = window.SODAPortal ? window.SODAPortal.user() : null; return u ? u.id : ''; }
+  function portalLine() { return window.SODAPortal ? window.SODAPortal.lineHtml(true) : '<p class="pl-line pl-need">학습 포탈에 로그인해야 제출할 수 있습니다.</p>'; }
   /* ---------- SODA-SUBMIT: 선생님께 제출하기 (소피아 독일어학원 수강생 전용) ---------- */
   function speakingRec() {
     if (!SPRECHEN_ID) return null;
@@ -1388,8 +1392,9 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
   /* 시험이 끝나면(제출하기를 눌렀거나 시간이 다 되었을 때) 결과를 자동으로 선생님께 보냅니다. 실패하면 4초 뒤 한 번 더 보냅니다. */
   function autoSubmit(res) {
     if (!SUBMIT_URL) return;
-    var nm = (res.name || '').replace(/\s+/g, ' ').trim() || NO_NAME, tries = 0;
+    var nm = portalName(), tries = 0;
     function show(cls, msg) { var el = $('#autoSt'); if (el) { el.className = 'st ' + cls; el.textContent = msg; } }
+    if (!nm) { show('no', '자동 제출하지 않았습니다. 학습 포탈에 로그인한 뒤 결과 화면의 「선생님께 제출하기」를 눌러 주십시오.'); return; }
     show('', '선생님께 자동 제출하고 있습니다…');
     (function go() {
       tries++;
@@ -1406,22 +1411,22 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
     var done = sent && sent.finished === res.finished;
     var h = '<div class="sub" id="subbox"><h3>선생님께 제출하기<em>소피아 독일어학원 수강생 전용</em></h3>' +
       '<p>이 제출하기는 <b>소피아 독일어학원 수강생 전용</b>입니다. 수강생이 아니라면 제출하지 말고 위의 복사·txt 저장으로 결과를 보관하십시오.</p>' +
-      '<p>제출하면 ' + (M.writing ? '작성한 글' : '점수와 답안') + '이 선생님 메일로 전송됩니다. 시험이 끝나면 자동으로 제출되며, 이름을 고치거나 ✓/✗를 바꾼 뒤에는 다시 제출하십시오.</p>';
+      '<p>제출하면 ' + (M.writing ? '작성한 글' : '점수와 답안') + '이 선생님 메일로 전송됩니다. 학습 포탈에 로그인한 상태에서 시험이 끝나면 자동으로 제출되며, ✓/✗를 바꾼 뒤에는 다시 제출하십시오. 이름은 학습 포탈 아이디로 갑니다.</p>';
     if (SPRECHEN_ID) {
       h += '<p class="mem">' + (sp ? '말하기 기록 포함: Teil ' + sp.teile.join(', ') + ' (' + esc(sp.user || '') + ' · ' + esc(String(sp.updated || '').slice(0, 10)) + ')' : '말하기 기록: 이 브라우저에는 이 Modelltest의 말하기 연습 기록이 없습니다.') + '</p>' +
         '<p>말하기는 <a href="' + SPRECHEN + '#' + (String(R.mt) === '1' ? SPRECHEN_ID : SPRECHEN_ID + '-' + R.mt) + '" target="_blank" rel="noopener">말하기 실전 연습</a>(수강생 로그인)에서 연습합니다. 같은 브라우저에서 연습한 기록은 제출할 때 자동으로 함께 전송됩니다.</p>';
     }
-    h += '<label class="nm">이름 <input id="subName" type="text" maxlength="60" autocomplete="name" value="' + esc(res.name || '') + '"></label>' +
-      '<div class="acts" style="margin-top:8px"><button class="btn pri" id="sb" type="button">' + (done ? '다시 제출하기' : '선생님께 제출하기') + '</button>' +
+    h += portalLine() +
+      '<div class="acts" style="margin-top:8px"><button class="btn pri" id="sb" type="button" data-portal-gate' + (portalName() ? '' : ' disabled') + '>' + (done ? '다시 제출하기' : '선생님께 제출하기') + '</button>' +
       '<span class="st' + (done ? ' ok' : '') + '" id="subSt" role="status">' + (done ? esc(sent.at) + ' 제출했습니다.' : '') + '</span></div></div>';
     return h;
   }
   function bindSubmit(res, txt) {
-    var btn = $('#sb'), st = $('#subSt'), name = $('#subName');
+    var btn = $('#sb'), st = $('#subSt');
     if (!btn) return;
     btn.addEventListener('click', function () {
-      var nm = (name.value || '').replace(/\s+/g, ' ').trim();
-      if (!nm) { toast('이름을 입력하십시오.', true); name.focus(); return; }
+      var nm = portalName();
+      if (!nm) { toast('학습 포탈에 로그인해야 제출할 수 있습니다.', true); return; }
       if (!SUBMIT_URL) { st.className = 'st no'; st.textContent = '제출 주소가 아직 설정되지 않았습니다. 선생님께 문의하십시오.'; return; }
       btn.disabled = true; st.className = 'st'; st.textContent = '제출하고 있습니다…';
       postSubmission(res, nm, function (at, sp) {

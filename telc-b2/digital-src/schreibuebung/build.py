@@ -402,6 +402,7 @@ def page(font64):
 <title>{TITLE}</title>
 <style>{CSS.replace("__FONT__", font64)}</style>
 {EXTRA_HEAD}<style id="soda-dark">{st.BUTTON_CSS}</style>
+<script id="soda-portal-login" src="../assets/portal-login.js?v=20261130a"></script>
 </head>
 <body>
 <header class="cover">
