@@ -1034,5 +1034,253 @@
     }
    ]
   }
+ },
+ "hoertexte": {
+  "t1": {
+   "title": "Wohnen im Studium",
+   "turns": [
+    {
+     "who": "Sprecherin 1",
+     "text": "Ich wohne seit Oktober in einer Fünfer-WG, und ehrlich gesagt hatte ich davor ziemlich Angst. Zu Hause hatte ich immer mein eigenes Zimmer und meine eigene Ordnung. Jetzt teile ich mir Küche und Bad mit vier Leuten, die ich vorher nicht kannte und die ganz andere Vorstellungen davon haben, was ‚sauber‘ bedeutet. Am Anfang gab es oft Streit, vor allem um den Abwasch. Inzwischen haben wir einen Putzplan, und ich habe gelernt, dass man nicht jede Diskussion gewinnen muss. Mal gebe ich nach, mal geben die anderen nach. Das klingt banal, aber genau das brauche ich später bestimmt auch im Beruf. Und abends sitzen wir oft zusammen in der Küche – das ist mir mehr wert als jedes Einzelapartment."
+    },
+    {
+     "who": "Sprecher 2",
+     "text": "Ich wohne noch bei meinen Eltern, gut eine Stunde mit der Regionalbahn von der Uni entfernt. Finanziell ist das natürlich ein Riesenvorteil: Ich zahle keine Miete und kann das Geld aus meinem Nebenjob zurücklegen. Aber man bezahlt eben auf andere Weise. Wenn nach dem Seminar alle noch etwas trinken gehen, muss ich los, weil der letzte Zug kurz nach elf fährt. Bei Lerngruppen am Wochenende bin ich selten dabei, und die meisten Leute aus meinem Studiengang kenne ich nur vom Sehen aus den Vorlesungen. Meine Freunde von früher wohnen alle noch im Dorf, an der Uni habe ich bisher kaum Anschluss gefunden. Und die Zeit im Zug fehlt mir zum Lernen. Im nächsten Semester will ich mir deshalb ein Zimmer suchen, auch wenn es teuer wird."
+    },
+    {
+     "who": "Sprecherin 3",
+     "text": "Ich arbeite in der Wohnraumverwaltung unseres Studierendenwerks, und zu Semesterbeginn stehen bei uns jedes Mal mehrere Tausend Namen auf der Warteliste. Manche fragen schon im Frühjahr, ob sie für das Wintersemester überhaupt eine Chance haben. Wir haben einen Platz für ungefähr jeden zehnten Studierenden in der Stadt, und unsere Mieten liegen deutlich unter dem, was private Vermieter verlangen. Das Problem ist: Viele unserer Gebäude stammen aus den Siebzigerjahren und müssen dringend saniert werden, und gleichzeitig fehlen Neubauten. Mit unseren eigenen Einnahmen schaffen wir das nicht, die Mieten sollen ja bezahlbar bleiben. Wenn Bund und Länder wirklich wollen, dass jeder studieren kann, unabhängig vom Geldbeutel der Eltern, dann müssen sie in den Wohnheimbau investieren – und zwar nicht mit einmaligen Programmen, sondern dauerhaft und verlässlich."
+    },
+    {
+     "who": "Sprecher 4",
+     "text": "Ich komme aus Indien und habe vor meiner Ankunft fast zweihundert Vermieter angeschrieben. Geantwortet haben vielleicht zehn, und meistens kam dieselbe Frage: ob ich eine Bürgschaft von Eltern mit Wohnsitz in Deutschland habe oder einen Arbeitsvertrag. Beides konnte ich natürlich nicht vorweisen. Zweimal bin ich beinahe auf Betrüger hereingefallen, die eine Kaution im Voraus wollten, für eine Wohnung, die es gar nicht gab. Das war ziemlich zermürbend. Mein Name auf der Bewerbung hat sicher auch nicht geholfen, das haben mir deutsche Kommilitonen selbst gesagt. Die ersten sechs Wochen habe ich in einem Hostel gewohnt, und meine Sachen lagen so lange in einem Schließfach. Jetzt habe ich ein Zimmer zur Untermiete, aber ich kenne viele, die es noch schwerer hatten als ich."
+    },
+    {
+     "who": "Sprecherin 5",
+     "text": "Mein Mann ist vor drei Jahren gestorben, und seitdem war mir unser Haus eigentlich zu groß und abends zu still. Über das Projekt ‚Wohnen für Hilfe‘ wohnt jetzt eine Studentin bei mir. Sie zahlt nur die Nebenkosten, dafür hilft sie mir im Garten, trägt die schweren Einkäufe und erklärt mir, wie mein Tablet funktioniert. Die Faustregel lautet: eine Stunde Hilfe im Monat pro Quadratmeter. Natürlich mussten wir uns erst aneinander gewöhnen – sie kommt manchmal spät nach Hause, und ich höre leider jede Tür. Kennengelernt haben wir uns übrigens bei einem Treffen, das die Stadt organisiert hat. Inzwischen kochen wir jeden Sonntag zusammen. Sie hat ein günstiges Zimmer, und ich habe jemanden im Haus. Ich verstehe nicht, warum nicht mehr Menschen in meinem Alter das machen."
+    },
+    {
+     "who": "Sprecher 6",
+     "text": "Eigentlich wollte ich in München studieren, die Uni hat in meinem Fach einen sehr guten Ruf. Dann habe ich mir die Wohnungsanzeigen angeschaut: Für ein WG-Zimmer wurden dort leicht siebenhundert Euro und mehr verlangt. Das hätte ich mir nur leisten können, wenn ich neben dem Studium fast Vollzeit gearbeitet hätte. Also bin ich nach Chemnitz gegangen, wo ich für mein Zimmer weniger als die Hälfte zahle. Meine Eltern hätten mich gern unterstützt, aber das war für sie nicht drin. Bereut habe ich die Entscheidung nicht – die Seminare sind kleiner, und die Professoren kennen einen mit Namen. Trotzdem finde ich es merkwürdig, dass die Miete inzwischen mehr über den Studienort entscheidet als die Qualität des Studiengangs. Bei mir war es jedenfalls so."
+    },
+    {
+     "who": "Sprecherin 7",
+     "text": "Ich lehre Stadtplanung, und mich ärgert, wie einseitig über studentisches Wohnen gesprochen wird. Im Moment entstehen vor allem sogenannte Mikroapartments: achtzehn Quadratmeter, möbliert, oft für sechshundert Euro und mehr. Für Investoren ist das ein gutes Geschäft, für die Studierenden weniger, und Gemeinschaft entsteht darin kaum, weil jeder hinter seiner Tür bleibt. Gleichzeitig stehen in vielen Innenstädten Büroflächen leer, seit mehr Menschen von zu Hause aus arbeiten. Diese Gebäude bringen oft genau das mit, was man für Wohngemeinschaften braucht: lange Flure, viele mittelgroße Räume, eine gute Verkehrsanbindung. Natürlich ist ein solcher Umbau nicht trivial, Leitungen und Brandschutz müssen angepasst werden. Aber er wäre schneller und umweltfreundlicher als jeder Neubau. In meinen Seminaren lassen wir Studierende solche Umbauten inzwischen selbst planen, und die Entwürfe sind erstaunlich gut."
+    },
+    {
+     "who": "Sprecher 8",
+     "text": "Ich bin Tutor in einem Wohnheim mit gut dreihundert Plätzen. Viele denken, im Wohnheim findet man automatisch Freunde, aber das stimmt nicht. Ich habe Bewohner erlebt, die wochenlang kaum ihr Zimmer verlassen haben, gerade internationale Studierende, die zum ersten Mal in Deutschland sind. Wer neu einzieht, bekommt deshalb gleich zu Beginn eine kleine Führung durchs Haus und durchs Viertel. Außerdem organisieren wir jeden Monat etwas: einen Kochabend, bei dem jede Etage ein Gericht aus einem anderen Land zubereitet, Spieleabende oder im Sommer ein Grillfest im Hof. Am Anfang kommen nur wenige, aber es spricht sich herum, und inzwischen ist die Küche bei den Kochabenden immer voll. Das kostet Zeit und ein bisschen Geld aus der Wohnheimkasse. Ohne solche Angebote wohnen dreihundert Menschen aber bloß nebeneinander statt miteinander."
+    }
+   ]
+  },
+  "t2": {
+   "title": "Radiosendung „Campus Wissen“",
+   "cast": "Felix Arnold, Moderator · Dr. Paula Wendt, Raumfahrtingenieurin",
+   "turns": [
+    {
+     "who": "Moderator",
+     "text": "Guten Tag und willkommen bei „Campus Wissen“. Um die Erde kreisen heute Tausende Satelliten – aber nicht nur sie, sondern auch unzählige Trümmerteile. Was viele nicht wissen: Bei den meisten Objekten in der Erdumlaufbahn handelt es sich schlicht um Müll. Über dieses Problem spreche ich heute mit Dr. Paula Wendt. Sie ist Raumfahrtingenieurin und beschäftigt sich an unserer Hochschule mit Weltraumschrott. Herzlich willkommen!"
+    },
+    {
+     "who": "Dr. Wendt",
+     "text": "Danke für die Einladung."
+    },
+    {
+     "who": "Moderator",
+     "text": "Frau Wendt, bevor wir über die Gefahren sprechen: Was genau muss man sich unter Weltraumschrott vorstellen? Ich denke da an alte Satelliten, die irgendwo im All treiben."
+    },
+    {
+     "who": "Dr. Wendt",
+     "text": "Die gehören auch dazu, aber das ist nur ein kleiner Teil. Im Grunde zählt alles zum Weltraumschrott, was um die Erde kreist und keine Funktion mehr hat. Das sind ausgediente Satelliten, ausgebrannte Raketenstufen und vor allem Bruchstücke von Explosionen und Zusammenstößen. Es gibt aber auch kuriose Fälle: Eine Astronautin hat bei einem Außeneinsatz einmal eine ganze Werkzeugtasche verloren, und auch ein Handschuh ist schon davongeschwebt. Die meisten Teile sind allerdings winzig. Objekte, die größer als zehn Zentimeter sind und die man vom Boden aus verfolgen kann, gibt es etwa 36 000. Teile zwischen einem und zehn Zentimetern schätzt man auf rund eine Million, und noch kleinere Partikel gehen in die Hunderte Millionen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Das klingt nach sehr viel. Aber ehrlich gesagt kann ich mir das schwer vorstellen: Der Weltraum ist doch riesig. Müssten sich ein paar Millionen Teilchen da nicht einfach verlieren?"
+    },
+    {
+     "who": "Dr. Wendt",
+     "text": "Das wäre schön, aber so ist es leider nicht. Der Schrott verteilt sich nicht gleichmäßig, sondern konzentriert sich genau dort, wo wir unsere Satelliten brauchen, vor allem in Höhen zwischen etwa fünfhundert und tausend Kilometern. Und dort bewegt sich alles mit ungefähr achtundzwanzigtausend Kilometern pro Stunde. Bei dieser Geschwindigkeit kann selbst ein Splitter von einem Zentimeter einen Satelliten zerstören. Die Größe allein sagt also wenig über die Gefahr."
+    },
+    {
+     "who": "Moderator",
+     "text": "Ist denn schon einmal etwas Ernstes passiert, oder reden wir über ein theoretisches Risiko?"
+    },
+    {
+     "who": "Dr. Wendt",
+     "text": "Leider ist schon einiges passiert. 2009 sind zum ersten Mal zwei Satelliten zusammengestoßen, ein amerikanischer Kommunikationssatellit und ein ausgedienter russischer. Dabei sind Tausende neue Bruchstücke entstanden. Auch die Internationale Raumstation ist betroffen: Gegen sehr kleine Partikel ist sie durch eine Art Panzerung geschützt, größeren Teilen muss sie dagegen ausweichen, und das kommt inzwischen mehrmals im Jahr vor. Ein paarmal mussten sich die Astronauten sogar vorsorglich in ihre Rückkehrkapseln setzen, weil ein Teil zu spät entdeckt wurde. Große Satellitenbetreiber wiederum müssen ihre Geräte ständig umlenken – zusammen kommen sie auf Tausende Ausweichmanöver im Jahr."
+    },
+    {
+     "who": "Moderator",
+     "text": "Das klingt beunruhigend. Was würde denn passieren, wenn solche Zusammenstöße häufiger werden?"
+    },
+    {
+     "who": "Dr. Wendt",
+     "text": "Davor warnen Fachleute seit den Siebzigerjahren. Man spricht vom Kessler-Syndrom, benannt nach einem Wissenschaftler der NASA. Gemeint ist eine Kettenreaktion: Jeder Zusammenstoß erzeugt neue Bruchstücke, die wiederum andere Objekte treffen können, und so weiter. Im schlimmsten Fall wären bestimmte Umlaufbahnen dann für Generationen nicht mehr nutzbar, und das würde uns alle betreffen – denken Sie an Navigation, Wettervorhersagen oder die Kommunikation in abgelegenen Regionen. Wie schnell sich Trümmer vermehren können, hat ein Test im Jahr 2007 gezeigt: Damals zerstörte ein Staat absichtlich einen eigenen Satelliten mit einer Rakete, und allein dabei entstanden mehr als dreitausend erfassbare Bruchstücke."
+    },
+    {
+     "who": "Moderator",
+     "text": "Aber irgendwann fallen die Teile doch herunter und verglühen in der Atmosphäre, oder? So habe ich das jedenfalls in der Schule gelernt."
+    },
+    {
+     "who": "Dr. Wendt",
+     "text": "Manche schon, aber das kann sehr lange dauern. Entscheidend ist vor allem, wie hoch ein Teil fliegt. In vierhundert Kilometern Höhe gibt es noch einen Rest von Atmosphäre, der die Teile abbremst; dort stürzen sie meist innerhalb weniger Jahre ab. In achthundert Kilometern Höhe kann es dagegen Jahrzehnte oder sogar mehr als ein Jahrhundert dauern. Ob ein Teil beim Wiedereintritt vollständig verglüht, hängt dann vom Material ab: Bauteile aus Titan oder Stahl überstehen ihn eher. Für Menschen am Boden ist das Risiko aber sehr gering; mir ist bisher kein Fall bekannt, in dem jemand von einem herabfallenden Trümmerteil verletzt wurde."
+    },
+    {
+     "who": "Moderator",
+     "text": "Wer kümmert sich denn um das Problem? Im Straßenverkehr gibt es Regeln und Bußgelder – gibt es so etwas auch im All?"
+    },
+    {
+     "who": "Dr. Wendt",
+     "text": "Es gibt Richtlinien, etwa die Empfehlung, Satelliten spätestens 25 Jahre nach dem Ende ihrer Mission aus der Umlaufbahn zu bringen. Einzelne Staaten haben solche Vorgaben für ihre eigenen Betreiber verschärft, und die Europäische Weltraumorganisation will ab 2030 keinen zusätzlichen Schrott mehr hinterlassen. Verbindliche internationale Regeln mit Strafen bei Verstößen gibt es aber bis heute nicht. Gleichzeitig starten private Firmen inzwischen Tausende Satelliten für das Internet aus dem All. Der Verkehr in der Umlaufbahn wird also dichter, während die Regeln vor allem auf freiwilliger Basis funktionieren."
+    },
+    {
+     "who": "Moderator",
+     "text": "Kann man den Schrott denn nicht einfach einsammeln? Ich stelle mir eine Art Staubsauger fürs All vor."
+    },
+    {
+     "who": "Dr. Wendt",
+     "text": "Diese Frage höre ich oft. Es gibt tatsächlich Missionen, die gerade vorbereitet werden: Ein Satellit soll ein großes Trümmerteil mit Greifarmen oder einem Netz einfangen und mit ihm zusammen in der Atmosphäre verglühen. Das ist technisch sehr anspruchsvoll und teuer, und jede Mission entfernt nur ein einziges Objekt. Außerdem ist es rechtlich heikel: Jedes Trümmerteil gehört weiterhin dem Staat oder dem Unternehmen, das es ins All gebracht hat, und fremden Schrott darf man nicht einfach einsammeln. Für die Millionen kleiner Splitter gibt es bisher überhaupt keine Lösung. Aufräumen allein reicht also nicht."
+    },
+    {
+     "who": "Moderator",
+     "text": "Wenn Aufräumen allein nicht reicht – was wäre dann aus Ihrer Sicht das Wichtigste?"
+    },
+    {
+     "who": "Dr. Wendt",
+     "text": "Vorbeugen. Jeder neue Satellit sollte so gebaut sein, dass er am Ende seiner Mission die Umlaufbahn verlässt, etwa indem er Treibstoff für ein letztes Bremsmanöver übrig behält. Außerdem müssen Tanks entleert und Batterien entladen werden, damit ausgediente Satelliten nicht explodieren. Auf Satelliten verzichten will ja niemand. Und eine dickere Panzerung macht sie nur schwerer und teurer, gegen größere Teile hilft sie ohnehin nicht."
+    },
+    {
+     "who": "Moderator",
+     "text": "Sie arbeiten mit Studierenden selbst an diesem Thema. Was machen Sie da konkret – und können Sie den Schrott von hier aus überhaupt beobachten?"
+    },
+    {
+     "who": "Dr. Wendt",
+     "text": "Unsere Studierenden haben einen Kleinsatelliten entwickelt, etwa so groß wie ein Schuhkarton, und erproben damit ein Bremssegel. Am Ende der Mission entfaltet sich eine dünne Folie, die den Luftwiderstand erhöht, sodass der Satellit schneller sinkt und verglüht. Ein eigenes Radar, um Schrott zu beobachten, können wir uns natürlich nicht leisten; dafür nutzen wir Daten aus internationalen Netzwerken. Aber gerade beim Bremssegel lernen die Studierenden, dass ein Satellit erst dann gut konstruiert ist, wenn auch sein Ende mitgedacht ist."
+    },
+    {
+     "who": "Moderator",
+     "text": "Zum Schluss die Frage, die sich wohl viele unserer Hörerinnen und Hörer stellen: Sind Sie eher optimistisch oder eher pessimistisch?"
+    },
+    {
+     "who": "Dr. Wendt",
+     "text": "Vorsichtig optimistisch. Das Bewusstsein für das Problem ist in den letzten Jahren enorm gewachsen. Und die Betreiber haben ein eigenes Interesse daran, dass die Umlaufbahnen sauber bleiben – schließlich sind es ihre Satelliten, die beschädigt werden könnten. Außerdem wächst eine Generation von Ingenieurinnen und Ingenieuren heran, für die es selbstverständlich ist, auch im All nachhaltig zu planen. Wunder sollte man von der Technik allerdings nicht erwarten. Auf der Erde haben wir gelernt, dass man Müll nicht einfach liegen lassen kann. Im All müssen wir das schneller lernen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Ein gutes Schlusswort. Frau Dr. Wendt, vielen Dank für das Gespräch – und Ihnen, liebe Hörerinnen und Hörer, vielen Dank fürs Zuhören."
+    }
+   ]
+  },
+  "t3": {
+   "title": "Vortrag „Von der Ortszeit zur Weltzeit“",
+   "cast": "Prof. Dr. Martin Albers, Moderator der Ringvorlesung · Referentin: Dr. Katharina Vogel",
+   "turns": [
+    {
+     "who": "Moderator",
+     "paragraphs": [
+      "Meine Damen und Herren, liebe Studierende, herzlich willkommen zur sechsten Sitzung unserer Ringvorlesung „Technik und Gesellschaft“. Wir alle schauen täglich Dutzende Male auf die Uhr, ohne uns zu fragen, woher die Zeit eigentlich kommt, die sie anzeigt. Genau darum geht es heute. Ich freue mich, dass Frau Dr. Katharina Vogel vom Lehrstuhl für Technikgeschichte zu uns gekommen ist. Sie forscht seit Jahren zur Geschichte der Zeitmessung und wird uns zeigen, wie aus vielen Ortszeiten eine Weltzeit wurde. Frau Vogel, bitte."
+     ],
+     "text": "Meine Damen und Herren, liebe Studierende, herzlich willkommen zur sechsten Sitzung unserer Ringvorlesung „Technik und Gesellschaft“. Wir alle schauen täglich Dutzende Male auf die Uhr, ohne uns zu fragen, woher die Zeit eigentlich kommt, die sie anzeigt. Genau darum geht es heute. Ich freue mich, dass Frau Dr. Katharina Vogel vom Lehrstuhl für Technikgeschichte zu uns gekommen ist. Sie forscht seit Jahren zur Geschichte der Zeitmessung und wird uns zeigen, wie aus vielen Ortszeiten eine Weltzeit wurde. Frau Vogel, bitte."
+    },
+    {
+     "who": "Dr. Vogel",
+     "paragraphs": [
+      "Vielen Dank, Herr Albers, und guten Abend. Wenn Sie auf Ihr Smartphone schauen, zeigt es Ihnen die Uhrzeit auf die Sekunde genau an – und zwar dieselbe wie bei Ihrer Sitznachbarin. Das erscheint uns selbstverständlich. Vor gut hundertfünfzig Jahren war es das ganz und gar nicht. Ich möchte Ihnen heute erzählen, wie die Zeit in Deutschland und in der Welt vereinheitlicht wurde – und warum dabei weniger die Astronomie als die Eisenbahn und das Militär die entscheidende Rolle spielten. Beginnen wir mit einer einfachen Frage: Wann ist eigentlich Mittag?",
+      "Bis weit ins 19. Jahrhundert richtete sich jede Stadt nach ihrer eigenen Ortszeit. Zwölf Uhr war es, wenn die Sonne am höchsten stand, und das geschieht eben nicht überall gleichzeitig. Weil sich die Erde in vierundzwanzig Stunden einmal um sich selbst dreht, verschiebt sich der Mittag mit jedem Längengrad, den man nach Westen reist, um vier Minuten. In Köln zeigten die Uhren deshalb eine andere Zeit als in Dresden. Zwischen Berlin und Aachen machte das fast eine halbe Stunde aus. Solange man mit der Postkutsche reiste, störte das niemanden: Man stellte am Ziel einfach seine Taschenuhr nach. Die Kirchturmuhr gab den Takt vor, und mehr Genauigkeit brauchte im Alltag kaum jemand.",
+      "Das änderte sich mit der Eisenbahn. Plötzlich legten Menschen in wenigen Stunden Strecken zurück, für die sie vorher Tage gebraucht hatten – und sie mussten Anschlusszüge erreichen. Jede Bahngesellschaft fuhr aber nach der Zeit ihres Hauptsitzes. Auf einem einzigen Bahnhof konnten mehrere Uhren hängen, die verschiedene Zeiten anzeigten, und wer umsteigen wollte, musste rechnen, um seinen Zug nicht zu verpassen. Verspätungen und geplatzte Anschlüsse waren an der Tagesordnung. Großbritannien fand als erstes Land eine Lösung: In den 1840er-Jahren gingen die britischen Bahngesellschaften dazu über, auf allen Strecken die Londoner Zeit zu verwenden, also die Zeit der Sternwarte von Greenwich. Man sprach bald einfach von der Eisenbahnzeit. Wie groß der Unterschied sein konnte, zeigt bis heute eine Uhr am Getreidemarkt im englischen Bristol: Sie hat zwei Minutenzeiger, einen für die Bristoler Ortszeit und einen für die Londoner Zeit, die rund zehn Minuten voraus ist. In den Vereinigten Staaten, die sich über mehrere Tausend Kilometer erstrecken, war eine einzige Zeit für alle Strecken unmöglich. Dort führten die Eisenbahngesellschaften im November 1883 auf eigene Faust Zeitzonen ein, ohne dass ein Gesetz sie dazu verpflichtet hätte.",
+      "Damit stellte sich die Frage, wo die Zählung der Längengrade überhaupt beginnen sollte. Im Oktober 1884 trafen sich deshalb in Washington Vertreter von 25 Staaten zur sogenannten Internationalen Meridiankonferenz. Nach mehrwöchigen Beratungen beschlossen sie, den Nullmeridian durch die Sternwarte von Greenwich zu legen.",
+      "Das lag nahe, denn die meisten damals verwendeten Seekarten bezogen sich ohnehin auf diesen Meridian. Einstimmig fiel die Entscheidung allerdings nicht. Frankreich enthielt sich der Stimme und rechnete noch bis 1911 nach der Pariser Zeit. Aus dem Nullmeridian ergab sich später das System der Zeitzonen: Sie sind jeweils fünfzehn Längengrade breit und unterscheiden sich um eine Stunde, denn fünfzehn Grad mal vier Minuten ergeben genau sechzig Minuten.",
+      "Und Deutschland? Im jungen Kaiserreich gab es um 1890 noch fünf verschiedene Bahnzeiten: In Norddeutschland galt die Berliner Zeit, in Bayern die Münchner, in Württemberg die Stuttgarter, dazu kamen Baden und die Pfalz mit eigenen Zeiten. Den entscheidenden Anstoß gab ausgerechnet ein Offizier. Im März 1891 hielt der greise Generalfeldmarschall Helmuth von Moltke im Reichstag eine vielbeachtete Rede für eine einheitliche Zeit. Seine Begründung war weniger wissenschaftlich als strategisch: Im Kriegsfall müssten Hunderttausende Soldaten innerhalb weniger Tage mit der Bahn an die Grenzen gebracht werden, und dafür brauche man einen einheitlichen Fahrplan. Moltke starb wenige Wochen später und erlebte die Umsetzung nicht mehr. Am 1. April 1893 trat schließlich ein Gesetz in Kraft, das die Mitteleuropäische Zeit im ganzen Reich verbindlich machte – nicht nur für die Bahn, sondern für alle Lebensbereiche. Maßgeblich war der fünfzehnte Längengrad östlich von Greenwich, der etwa durch Görlitz verläuft. Für Berlin bedeutete das eine Umstellung um gut sechs Minuten, für Aachen dagegen um mehr als eine halbe Stunde.",
+      "Heute ist für die gesetzliche Zeit in Deutschland die Physikalisch-Technische Bundesanstalt in Braunschweig zuständig. Die Sonne spielt dabei keine Rolle mehr. Selbst die Sekunde ist längst nicht mehr über die Drehung der Erde definiert, sondern über die Schwingungen von Cäsiumatomen. Die Zeit wird von Atomuhren bestimmt, die so genau gehen, dass sie in einer Million Jahren nicht einmal um eine Sekunde abweichen. Damit diese Zeit auch bei Ihnen ankommt, sendet ein Langwellensender bei Frankfurt am Main rund um die Uhr ein Zeitsignal aus. Funkuhren in weiten Teilen Europas empfangen es und stellen sich danach automatisch, auch beim Wechsel zur Sommerzeit. Weil sich die Erde nicht ganz gleichmäßig dreht, wurde die gesetzliche Zeit bisher gelegentlich durch eine Schaltsekunde korrigiert. Zum Schluss möchte ich zeigen, dass die Uhrzeit bis heute auch eine politische Frage ist. China erstreckt sich über fast fünf Zeitzonen, hat aber seit 1949 eine einzige Landeszeit; im äußersten Westen des Landes geht die Sonne im Winter deshalb erst gegen zehn Uhr auf. Und Spanien? Geografisch liegt das Land größtenteils westlich von Greenwich und müsste eigentlich die Zeit Großbritanniens haben. 1940 stellte es seine Uhren jedoch auf die Mitteleuropäische Zeit um, also auf die Zeit Deutschlands – eine politische Entscheidung, die bis heute gilt. Wer im Sommer nach Galicien reist, kann darum noch spätabends im Hellen am Strand sitzen. Manche Fachleute erklären damit auch, warum man in Spanien so spät zu Abend isst. Innerhalb der Europäischen Union wird zudem seit Jahren darüber gestritten, ob die Zeitumstellung im Frühjahr und im Herbst abgeschafft werden soll.",
+      "Lassen Sie mich zusammenfassen: Die einheitliche Zeit ist keine Naturgegebenheit, sondern eine Vereinbarung, entstanden aus den Bedürfnissen von Eisenbahn, Handel und Militär. Wenn Sie also das nächste Mal auf die Uhr schauen, sehen Sie nicht die Zeit der Sonne, sondern die Zeit, auf die sich Menschen geeinigt haben. Kaum eine internationale Vereinbarung wird so selbstverständlich befolgt. Und vielleicht schüttelt man in hundert Jahren über unsere Zeitumstellung genauso den Kopf wie wir heute über die fünf Bahnzeiten im Kaiserreich. Vielen Dank für Ihre Aufmerksamkeit."
+     ],
+     "text": "Vielen Dank, Herr Albers, und guten Abend. Wenn Sie auf Ihr Smartphone schauen, zeigt es Ihnen die Uhrzeit auf die Sekunde genau an – und zwar dieselbe wie bei Ihrer Sitznachbarin. Das erscheint uns selbstverständlich. Vor gut hundertfünfzig Jahren war es das ganz und gar nicht. Ich möchte Ihnen heute erzählen, wie die Zeit in Deutschland und in der Welt vereinheitlicht wurde – und warum dabei weniger die Astronomie als die Eisenbahn und das Militär die entscheidende Rolle spielten. Beginnen wir mit einer einfachen Frage: Wann ist eigentlich Mittag? Bis weit ins 19. Jahrhundert richtete sich jede Stadt nach ihrer eigenen Ortszeit. Zwölf Uhr war es, wenn die Sonne am höchsten stand, und das geschieht eben nicht überall gleichzeitig. Weil sich die Erde in vierundzwanzig Stunden einmal um sich selbst dreht, verschiebt sich der Mittag mit jedem Längengrad, den man nach Westen reist, um vier Minuten. In Köln zeigten die Uhren deshalb eine andere Zeit als in Dresden. Zwischen Berlin und Aachen machte das fast eine halbe Stunde aus. Solange man mit der Postkutsche reiste, störte das niemanden: Man stellte am Ziel einfach seine Taschenuhr nach. Die Kirchturmuhr gab den Takt vor, und mehr Genauigkeit brauchte im Alltag kaum jemand. Das änderte sich mit der Eisenbahn. Plötzlich legten Menschen in wenigen Stunden Strecken zurück, für die sie vorher Tage gebraucht hatten – und sie mussten Anschlusszüge erreichen. Jede Bahngesellschaft fuhr aber nach der Zeit ihres Hauptsitzes. Auf einem einzigen Bahnhof konnten mehrere Uhren hängen, die verschiedene Zeiten anzeigten, und wer umsteigen wollte, musste rechnen, um seinen Zug nicht zu verpassen. Verspätungen und geplatzte Anschlüsse waren an der Tagesordnung. Großbritannien fand als erstes Land eine Lösung: In den 1840er-Jahren gingen die britischen Bahngesellschaften dazu über, auf allen Strecken die Londoner Zeit zu verwenden, also die Zeit der Sternwarte von Greenwich. Man sprach bald einfach von der Eisenbahnzeit. Wie groß der Unterschied sein konnte, zeigt bis heute eine Uhr am Getreidemarkt im englischen Bristol: Sie hat zwei Minutenzeiger, einen für die Bristoler Ortszeit und einen für die Londoner Zeit, die rund zehn Minuten voraus ist. In den Vereinigten Staaten, die sich über mehrere Tausend Kilometer erstrecken, war eine einzige Zeit für alle Strecken unmöglich. Dort führten die Eisenbahngesellschaften im November 1883 auf eigene Faust Zeitzonen ein, ohne dass ein Gesetz sie dazu verpflichtet hätte. Damit stellte sich die Frage, wo die Zählung der Längengrade überhaupt beginnen sollte. Im Oktober 1884 trafen sich deshalb in Washington Vertreter von 25 Staaten zur sogenannten Internationalen Meridiankonferenz. Nach mehrwöchigen Beratungen beschlossen sie, den Nullmeridian durch die Sternwarte von Greenwich zu legen. Das lag nahe, denn die meisten damals verwendeten Seekarten bezogen sich ohnehin auf diesen Meridian. Einstimmig fiel die Entscheidung allerdings nicht. Frankreich enthielt sich der Stimme und rechnete noch bis 1911 nach der Pariser Zeit. Aus dem Nullmeridian ergab sich später das System der Zeitzonen: Sie sind jeweils fünfzehn Längengrade breit und unterscheiden sich um eine Stunde, denn fünfzehn Grad mal vier Minuten ergeben genau sechzig Minuten. Und Deutschland? Im jungen Kaiserreich gab es um 1890 noch fünf verschiedene Bahnzeiten: In Norddeutschland galt die Berliner Zeit, in Bayern die Münchner, in Württemberg die Stuttgarter, dazu kamen Baden und die Pfalz mit eigenen Zeiten. Den entscheidenden Anstoß gab ausgerechnet ein Offizier. Im März 1891 hielt der greise Generalfeldmarschall Helmuth von Moltke im Reichstag eine vielbeachtete Rede für eine einheitliche Zeit. Seine Begründung war weniger wissenschaftlich als strategisch: Im Kriegsfall müssten Hunderttausende Soldaten innerhalb weniger Tage mit der Bahn an die Grenzen gebracht werden, und dafür brauche man einen einheitlichen Fahrplan. Moltke starb wenige Wochen später und erlebte die Umsetzung nicht mehr. Am 1. April 1893 trat schließlich ein Gesetz in Kraft, das die Mitteleuropäische Zeit im ganzen Reich verbindlich machte – nicht nur für die Bahn, sondern für alle Lebensbereiche. Maßgeblich war der fünfzehnte Längengrad östlich von Greenwich, der etwa durch Görlitz verläuft. Für Berlin bedeutete das eine Umstellung um gut sechs Minuten, für Aachen dagegen um mehr als eine halbe Stunde. Heute ist für die gesetzliche Zeit in Deutschland die Physikalisch-Technische Bundesanstalt in Braunschweig zuständig. Die Sonne spielt dabei keine Rolle mehr. Selbst die Sekunde ist längst nicht mehr über die Drehung der Erde definiert, sondern über die Schwingungen von Cäsiumatomen. Die Zeit wird von Atomuhren bestimmt, die so genau gehen, dass sie in einer Million Jahren nicht einmal um eine Sekunde abweichen. Damit diese Zeit auch bei Ihnen ankommt, sendet ein Langwellensender bei Frankfurt am Main rund um die Uhr ein Zeitsignal aus. Funkuhren in weiten Teilen Europas empfangen es und stellen sich danach automatisch, auch beim Wechsel zur Sommerzeit. Weil sich die Erde nicht ganz gleichmäßig dreht, wurde die gesetzliche Zeit bisher gelegentlich durch eine Schaltsekunde korrigiert. Zum Schluss möchte ich zeigen, dass die Uhrzeit bis heute auch eine politische Frage ist. China erstreckt sich über fast fünf Zeitzonen, hat aber seit 1949 eine einzige Landeszeit; im äußersten Westen des Landes geht die Sonne im Winter deshalb erst gegen zehn Uhr auf. Und Spanien? Geografisch liegt das Land größtenteils westlich von Greenwich und müsste eigentlich die Zeit Großbritanniens haben. 1940 stellte es seine Uhren jedoch auf die Mitteleuropäische Zeit um, also auf die Zeit Deutschlands – eine politische Entscheidung, die bis heute gilt. Wer im Sommer nach Galicien reist, kann darum noch spätabends im Hellen am Strand sitzen. Manche Fachleute erklären damit auch, warum man in Spanien so spät zu Abend isst. Innerhalb der Europäischen Union wird zudem seit Jahren darüber gestritten, ob die Zeitumstellung im Frühjahr und im Herbst abgeschafft werden soll. Lassen Sie mich zusammenfassen: Die einheitliche Zeit ist keine Naturgegebenheit, sondern eine Vereinbarung, entstanden aus den Bedürfnissen von Eisenbahn, Handel und Militär. Wenn Sie also das nächste Mal auf die Uhr schauen, sehen Sie nicht die Zeit der Sonne, sondern die Zeit, auf die sich Menschen geeinigt haben. Kaum eine internationale Vereinbarung wird so selbstverständlich befolgt. Und vielleicht schüttelt man in hundert Jahren über unsere Zeitumstellung genauso den Kopf wie wir heute über die fünf Bahnzeiten im Kaiserreich. Vielen Dank für Ihre Aufmerksamkeit."
+    },
+    {
+     "who": "Moderator",
+     "paragraphs": [
+      "Vielen Dank, Frau Vogel, für diese spannende Zeitreise. Wir haben noch Zeit für einige Fragen – ja, bitte, Sie in der dritten Reihe? …"
+     ],
+     "text": "Vielen Dank, Frau Vogel, für diese spannende Zeitreise. Wir haben noch Zeit für einige Fragen – ja, bitte, Sie in der dritten Reihe? …"
+    }
+   ]
+  }
+ },
+ "muster": {
+  "praes": {
+   "name": "Präsentation",
+   "head": "Teilnehmer/in A, Thema 2: Auslandssemester als Pflicht (343 Wörter, ca. 3 Minuten)",
+   "paragraphs": [
+    "Ich möchte heute über die Frage sprechen, ob ein Auslandssemester für alle Studierenden verpflichtend sein sollte. Ich habe selbst ein Semester in Lyon verbracht, und als ich zurückkam, hätte ich spontan gesagt: Das sollte jeder machen. Ich war so begeistert, dass ich allen davon erzählt habe. Inzwischen sehe ich das etwas differenzierter.",
+    "Ich gehe in drei Schritten vor: Zuerst spreche ich über die Vorteile einer solchen Pflicht, dann über die Nachteile, und zum Schluss ziehe ich ein Fazit.",
+    "Zunächst zu den Vorteilen. Ein Semester im Ausland verbessert nicht nur die Sprachkenntnisse. Man lernt, sich in einem fremden Hochschulsystem zurechtzufinden, Formulare in einer anderen Sprache auszufüllen und Freundschaften mit Menschen aus ganz anderen Ländern zu schließen. Ich selbst habe in Lyon zum Beispiel gelernt, bei der Wohnungssuche hartnäckig zu bleiben, auch wenn die Antwort zuerst „Nein“ lautet. Viele Arbeitgeber schätzen genau diese Selbstständigkeit. Eine Pflicht hätte außerdem einen sozialen Effekt: Heute gehen vor allem Studierende ins Ausland, deren Eltern das mitfinanzieren können. Wäre das Semester verpflichtend, müssten Hochschulen und Staat dafür sorgen, dass es sich alle leisten können.",
+    "Nun zu den Nachteilen. Nicht jeder kann einfach für ein halbes Jahr weggehen. Wer ein Kind betreut, Angehörige pflegt oder neben dem Studium arbeiten muss, würde durch eine Pflicht benachteiligt. Auch organisatorisch wäre das schwierig: Schon heute gibt es in beliebten Ländern zu wenige Plätze, und die Anerkennung der Studienleistungen klappt längst nicht immer. In manchen Fächern, etwa in der Medizin, ist der Stundenplan so dicht, dass ein Auslandssemester das Studium fast zwangsläufig verlängern würde. Und schließlich: Wer gezwungen wird, ins Ausland zu gehen, lässt sich vielleicht gar nicht so offen auf die Erfahrung ein wie jemand, der sich freiwillig dafür entschieden hat.",
+    "Mein Fazit: Ich halte eine Pflicht für den falschen Weg. Ich finde aber, dass Hochschulen es allen so leicht wie möglich machen sollten, ins Ausland zu gehen – mit festen Plätzen an Partnerhochschulen, einer verlässlichen Anerkennung und einer ausreichenden Finanzierung. Wer nicht weggehen kann, sollte Alternativen bekommen, zum Beispiel internationale Projekte an der eigenen Hochschule. Vielen Dank fürs Zuhören – ich freue mich auf Fragen."
+   ]
+  },
+  "zus": {
+   "name": "Zusammenfassung und Anschlussfragen",
+   "head": "",
+   "turns": [
+    {
+     "who": "B",
+     "text": "Du hast darüber gesprochen, ob ein Auslandssemester Pflicht sein sollte. Besonders interessant fand ich dein Argument, dass eine Pflicht den Staat zwingen würde, das Auslandssemester für alle bezahlbar zu machen – so hatte ich das noch nicht gesehen. Dein Fazit war, dass du gegen eine Pflicht bist, die Hochschulen das Studium im Ausland aber stärker fördern sollten."
+    },
+    {
+     "who": "B",
+     "text": "Dazu habe ich eine Frage: Du hast erzählt, dass dir dein Semester in Lyon viel gebracht hat. Was war für dich persönlich die größte Herausforderung?"
+    },
+    {
+     "who": "A",
+     "text": "Ehrlich gesagt die Bürokratie. Ich habe fast drei Wochen gebraucht, bis ich ein Bankkonto und eine Wohnung hatte. Im Nachhinein habe ich aber gerade dabei am meisten gelernt."
+    },
+    {
+     "who": "B",
+     "text": "Und was hältst du von virtuellen Austauschprogrammen, also Online-Seminaren mit Studierenden aus anderen Ländern? Könnten die ein Auslandssemester ersetzen?"
+    },
+    {
+     "who": "A",
+     "text": "Ersetzen sicher nicht, denn den Alltag in einem anderen Land kann man online nicht erleben. Als Ergänzung finde ich sie aber gut, vor allem für alle, die nicht wegziehen können."
+    }
+   ]
+  },
+  "disk": {
+   "name": "Diskussion",
+   "head": "Zitat 2: „Ich kann freilich nicht sagen, ob es besser werden wird, wenn es anders wird; aber so viel kann ich sagen: Es muss anders werden, wenn es gut werden soll.“ (Ausschnitt, ca. 3 Minuten)",
+   "turns": [
+    {
+     "who": "A",
+     "text": "Ich verstehe das Zitat so: Eine Veränderung ist noch keine Garantie dafür, dass etwas besser wird. Aber ohne Veränderung wird sicher nichts besser. Lichtenberg verteidigt also nicht jede Neuerung, er sagt nur, dass Stillstand keine Lösung ist."
+    },
+    {
+     "who": "B",
+     "text": "Das sehe ich ähnlich. Allerdings finde ich, man muss auch fragen, wer von einer Veränderung profitiert. Oft wird etwas als Reform verkauft, und am Ende ist es für die meisten schlechter als vorher."
+    },
+    {
+     "who": "A",
+     "text": "Das kommt vor. Hast du ein Beispiel dafür?"
+    },
+    {
+     "who": "B",
+     "text": "Unser Studiengang wurde vor zwei Jahren umgestellt, angeblich, um ihn moderner zu machen. In Wirklichkeit gibt es jetzt mehr Prüfungen und weniger Wahlmöglichkeiten. Da hätte ich mir gewünscht, dass alles beim Alten bleibt."
+    },
+    {
+     "who": "A",
+     "text": "Aber genau das meint Lichtenberg doch, oder? Er behauptet nicht, dass jede Änderung gut ist, sondern nur, dass man um Veränderungen nicht herumkommt, wenn man etwas verbessern will. Euer neuer Studiengang ist dann ein Beispiel für eine misslungene Reform, aber kein Argument gegen Reformen überhaupt."
+    },
+    {
+     "who": "B",
+     "text": "So betrachtet hast du recht. Trotzdem glaube ich, dass viele Menschen Veränderungen vor allem deshalb ablehnen, weil sie schlechte Erfahrungen gemacht haben. Man müsste die Betroffenen also früher beteiligen."
+    },
+    {
+     "who": "A",
+     "text": "Da stimme ich dir völlig zu. Wenn die Betroffenen mitreden können, steigt auch die Chance, dass es tatsächlich besser wird."
+    },
+    {
+     "who": "B",
+     "text": "Dann können wir uns vielleicht auf Folgendes einigen: Veränderung ist notwendig, aber sie muss gut begründet und gemeinsam geplant werden."
+    }
+   ]
+  }
  }
 }

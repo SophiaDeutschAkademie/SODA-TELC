@@ -1044,5 +1044,253 @@
     }
    ]
   }
+ },
+ "hoertexte": {
+  "t1": {
+   "title": "KI-Werkzeuge im Studium",
+   "turns": [
+    {
+     "who": "Sprecherin 1",
+     "text": "Am Anfang war ich ehrlich gesagt begeistert. Für meine Seminararbeit habe ich mir eine Literaturliste erstellen lassen, und die sah auf den ersten Blick perfekt aus – mit Autorennamen, Jahreszahlen, sogar Seitenangaben. Als ich dann zwei der Aufsätze in der Bibliothek suchte, stellte sich heraus, dass es sie gar nicht gibt. Seitdem nutze ich solche Programme höchstens, um mir einen ersten Überblick über ein Thema zu verschaffen oder um zu sehen, ob meine Gliederung logisch ist. Jede Quelle und jede Zahl schlage ich selbst nach, bevor ich sie verwende. Das kostet natürlich Zeit, und manchmal frage ich mich, ob ich unterm Strich überhaupt etwas spare. Aber mich im Seminar mit erfundenen Quellen zu blamieren, das möchte ich wirklich nicht riskieren."
+    },
+    {
+     "who": "Sprecher 2",
+     "text": "Ich verstehe die ganze Aufregung nicht. An meiner Uni wird gerade ernsthaft diskutiert, KI-Programme bei Hausarbeiten komplett zu verbieten – als ob man das kontrollieren könnte! Es gibt bis heute keine Software, die zuverlässig erkennt, ob ein Text maschinell entstanden ist. Ein solches Verbot würde also vor allem die Ehrlichen treffen. Viel sinnvoller wäre es, die Prüfungen so zu gestalten, dass man mit einem fertigen Text allein nicht weiterkommt: mündliche Prüfungen zum Beispiel oder Hausarbeiten, die man anschließend in einem Gespräch verteidigen muss. Dann ist es am Ende zweitrangig, welche Hilfsmittel jemand benutzt hat – entscheidend ist, ob er sein Thema wirklich durchdrungen hat. Dass manche immer noch so tun, als ließe sich die Entwicklung aufhalten, finde ich ziemlich weltfremd."
+    },
+    {
+     "who": "Sprecherin 3",
+     "text": "Ich korrigiere seit über fünfzehn Jahren studentische Texte, und in den letzten beiden Semestern ist mir etwas aufgefallen: Die Arbeiten sind sprachlich glatter geworden, beinahe fehlerfrei – aber sie klingen alle gleich. Dieselben Formulierungen, dieselben ausgewogenen Schlussfolgerungen, kaum noch ein eigener Gedanke, an dem man sich reiben könnte. Ich bin keine Gegnerin der Technik, im Gegenteil, ich nutze sie selbst, etwa um Übungsaufgaben zu entwerfen. Aber beim Schreiben passiert ja mehr, als dass Wörter aufs Papier kommen: Man merkt beim Formulieren, wo die eigene Argumentation noch hakt. Wer diesen mühsamen Teil abgibt, verzichtet auf genau den Moment, in dem man etwas lernt. Das versuche ich meinen Studierenden zu vermitteln – mit wechselndem Erfolg, wie ich zugeben muss."
+    },
+    {
+     "who": "Sprecher 4",
+     "text": "Ich komme aus Kolumbien und studiere seit einem Semester Maschinenbau. Fachlich komme ich gut mit, aber für meine Laborberichte auf Deutsch habe ich anfangs Stunden gebraucht. Jetzt schreibe ich sie zuerst selbst und lasse sie danach von einem Programm sprachlich überprüfen. Die Inhalte sind meine, nur die Endungen und die Kommas stimmen dann eben. Ich finde, das ist nur fair: Meine deutschen Kommilitonen müssen sich über so etwas ja gar keine Gedanken machen. Was mich allerdings verunsichert: Niemand konnte mir bisher sagen, ob ich das in der Erklärung am Ende der Arbeit angeben muss. Mein Tutor meinte, das sei nichts anderes als eine Rechtschreibprüfung; eine Kommilitonin dagegen sagt, das müsse man unbedingt erwähnen. Ich hätte gern klare Regeln."
+    },
+    {
+     "who": "Sprecherin 5",
+     "text": "Bei uns im Prüfungsamt landen fast jede Woche Anfragen zu diesem Thema. Das Problem ist: Eine einheitliche Regelung für die ganze Hochschule gibt es noch nicht. Der Senat hat zwar Leitlinien verabschiedet, aber die überlassen die Entscheidung den Lehrenden. Das heißt, in einem Seminar darf man sich beim Gliedern helfen lassen, im nächsten ist schon das Korrekturlesen durch ein Programm tabu. Für die Studierenden ist das natürlich verwirrend, das verstehe ich gut. Mein Rat ist deshalb immer derselbe: Fragen Sie zu Beginn des Semesters nach und lassen Sie sich die Antwort schriftlich geben. Und geben Sie in der Eigenständigkeitserklärung lieber zu viel an als zu wenig – eine Rückfrage ist allemal harmloser als ein Täuschungsverdacht. Ich hoffe sehr, dass wir bis zum nächsten Wintersemester eine Regelung haben, die für alle Fächer gilt."
+    },
+    {
+     "who": "Sprecher 6",
+     "text": "Ich habe das am Anfang auch ausprobiert, zum Lernen für die Physiologie-Klausur. Ich habe mir Zusammenhänge erklären lassen, und die Antworten waren beeindruckend – flüssig formuliert, gut gegliedert, voller Fachbegriffe. Erst als ich sie mit meinem Lehrbuch verglichen habe, ist mir aufgefallen, dass in zwei Erklärungen ein Detail schlicht nicht stimmte. Nicht grob falsch, sondern so, dass man es nur merkt, wenn man es eigentlich schon weiß. Und genau da liegt für mich das Problem: Je souveräner ein Text klingt, desto weniger hinterfragt man ihn. In der Medizin kann so ein Fehler später gefährlich werden. Seitdem lerne ich wieder mit Büchern und in meiner Lerngruppe. Das ist langsamer, aber ich weiß wenigstens, woran ich bin."
+    },
+    {
+     "who": "Sprecherin 7",
+     "text": "Ich studiere Soziale Arbeit, bin zwanzig Stunden die Woche in einer Kita angestellt und habe eine dreijährige Tochter. Zeit ist bei mir das knappste Gut. Ich nutze KI vor allem für Dinge, die mit dem eigentlichen Lernen wenig zu tun haben: E-Mails an die Verwaltung, die Zusammenfassung eines langen Protokolls, die Formatierung meines Literaturverzeichnisses. Die Bezahlversion leiste ich mir, auch wenn das Geld knapp ist. Das spart mir pro Woche bestimmt zwei, drei Stunden, und die stecke ich dann in die Lektüre oder, ganz ehrlich, in Schlaf. Ein schlechtes Gewissen habe ich dabei nicht. Wer behauptet, man müsse jede lästige Kleinigkeit selbst erledigen, um etwas zu lernen, hat vermutlich noch nie kurz vor einer Abgabefrist mit einem kranken Kind zu Hause gesessen."
+    },
+    {
+     "who": "Sprecher 8",
+     "text": "Ich bin seit meiner Pensionierung Gasthörer im Fach Geschichte, und diese Debatte kommt mir merkwürdig bekannt vor. Als ich jung war, hieß es, der Taschenrechner werde dafür sorgen, dass niemand mehr im Kopf rechnen kann. Später fürchtete man, das Internet werde das Lesen von Büchern verdrängen. Beides ist so nicht eingetreten. Die Menschen haben gelernt, mit den neuen Möglichkeiten umzugehen, und die Schulen haben sich angepasst – langsam, aber immerhin. Ich vermute, mit der künstlichen Intelligenz wird es ähnlich laufen. Natürlich verändert sie das Studium, das will ich gar nicht kleinreden. Aber den Untergang der Bildung sehe ich darin nicht. In ein paar Jahren redet darüber wahrscheinlich niemand mehr so aufgeregt – so wie heute niemand mehr über den Taschenrechner diskutiert."
+    }
+   ]
+  },
+  "t2": {
+   "title": "Radiosendung „Forschung im Gespräch“",
+   "cast": "Daniel Kroll, Moderator · Dr. Miriam Ostendorf, Klimageografin",
+   "turns": [
+    {
+     "who": "Moderator",
+     "text": "Guten Abend und willkommen bei „Forschung im Gespräch“ im Campusradio. Wenn Sie in diesem Sommer an einem Balkon oder einem Gartenzaun in der Nordstadt ein kleines weißes Kästchen entdeckt haben, dann sind Sie Zeugin oder Zeuge eines ungewöhnlichen Experiments geworden: Mehrere Hundert Freiwillige haben dort Tag und Nacht die Temperatur gemessen – für die Wissenschaft. Organisiert hat das Projekt „Hitzewache“ die Klimageografin Dr. Miriam Ostendorf, die heute bei mir im Studio ist. Herzlich willkommen!"
+    },
+    {
+     "who": "Dr. Ostendorf",
+     "text": "Vielen Dank für die Einladung, ich freue mich."
+    },
+    {
+     "who": "Moderator",
+     "text": "Frau Ostendorf, ich muss gestehen: Als ich zum ersten Mal von der „Hitzewache“ gehört habe, dachte ich an eine Art Nachbarschaftshilfe, bei der man älteren Leuten an heißen Tagen Wasser vorbeibringt. Tatsächlich geht es aber um Forschung. Bürgerinnen und Bürger, die Daten für die Wissenschaft sammeln – war das Ihre Idee, oder haben Sie sich das irgendwo abgeschaut?"
+    },
+    {
+     "who": "Dr. Ostendorf",
+     "text": "Erfunden habe ich das sicher nicht. Bürgerwissenschaft, oder Citizen Science, wie man heute sagt, gibt es seit Langem – denken Sie nur an die Vogelzählungen, die Naturschutzverbände seit Jahrzehnten organisieren. Bei mir persönlich war es eher eine Notlösung. Ich wollte für meine Forschung wissen, wie stark sich einzelne Straßenzüge im Sommer aufheizen. Die offiziellen Messstationen der Stadt stehen aber nur an drei Orten, und zwar auf Freiflächen, wo es ohnehin luftiger ist. Für ein dichtes Messnetz hätte ich Hunderte Geräte aufstellen und warten müssen, und dafür fehlten mir schlicht Geld und Personal. Also habe ich mich gefragt: Wer ist eigentlich ohnehin vor Ort? Die Menschen, die dort wohnen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Und dann haben Sie einfach einen Aufruf gestartet, und die Leute haben sich die Geräte an den Balkon gehängt?"
+    },
+    {
+     "who": "Dr. Ostendorf",
+     "text": "Ganz so einfach war es nicht. Wir haben zunächst ein Jahr lang mit einem kleinen Kreis von Freiwilligen getestet, ob das überhaupt funktioniert. Die Sensoren sind preiswert, sie kosten ungefähr so viel wie ein Abendessen, aber sie messen nur dann zuverlässig, wenn sie im Schatten hängen und Luft an sie herankommt. In der Testphase hatten wir zum Beispiel einen Teilnehmer, der sein Kästchen auf die Fensterbank in die pralle Sonne gestellt hat – der hat uns dann ganz stolz achtundvierzig Grad gemeldet. Daraus haben wir gelernt. Heute bekommt jede und jeder eine Einweisung, und ein Gerät wird erst dann in die Auswertung aufgenommen, wenn wir ein Foto vom Standort geprüft haben."
+    },
+    {
+     "who": "Moderator",
+     "text": "Ich nehme an, da machen vor allem Rentnerinnen und Rentner mit, die tagsüber Zeit haben, oder?"
+    },
+    {
+     "who": "Dr. Ostendorf",
+     "text": "Das hätte ich ehrlich gesagt auch vermutet. Tatsächlich ist die größte Gruppe zwischen dreißig und fünfzig, viele davon mit kleinen Kindern. Ich glaube, das hängt damit zusammen, dass Hitze für Familien ein sehr konkretes Thema ist: Wer nachts mit einem Baby in einer Dachwohnung bei neunundzwanzig Grad liegt, möchte wissen, ob das nur gefühlt so schlimm ist. Was mir allerdings Sorgen macht, ist etwas anderes. In den Vierteln mit hohen Mieten und vielen Eigentumswohnungen haben wir weit mehr Freiwillige als in den dicht bebauten Straßen mit vielen Sozialwohnungen. Ausgerechnet dort, wo es am heißesten ist, haben wir also die wenigsten Messpunkte."
+    },
+    {
+     "who": "Moderator",
+     "text": "Woran liegt das? Ist das eine Frage des Interesses – oder fehlt es in diesen Straßen schlicht an Balkonen, an denen man so ein Kästchen aufhängen könnte?"
+    },
+    {
+     "who": "Dr. Ostendorf",
+     "text": "Da kommt einiges zusammen. Manche haben keinen Balkon, andere arbeiten im Schichtdienst und haben einfach keine Zeit für so etwas. Und ich glaube, wir haben auch selbst Fehler gemacht: Unsere ersten Aufrufe liefen über die Website der Universität und über Pressemitteilungen. Die erreichen eben ein bestimmtes Publikum. Seit diesem Jahr arbeiten wir mit Stadtteilzentren, Sportvereinen und mehreren Religionsgemeinden zusammen, und wir haben die Anleitung in vier Sprachen übersetzt. Das hat geholfen, aber die Lücke ist noch längst nicht geschlossen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Ich möchte noch einmal auf die Qualität der Daten zurückkommen. Ein Laie mit einem Sensor, der so viel kostet wie ein Abendessen – kann das wirklich mit einer professionellen Station mithalten?"
+    },
+    {
+     "who": "Dr. Ostendorf",
+     "text": "Für sich genommen: nein. Ein einzelnes Gerät kann um ein, zwei Grad danebenliegen, und das ist für unsere Fragestellung schon eine Menge. Aber wir arbeiten ja nicht mit einem einzelnen Wert, sondern mit Hunderten. Wir vergleichen die Messungen benachbarter Geräte miteinander, und wenn ein Sensor dauerhaft aus der Reihe tanzt, fliegt er aus dem Datensatz. Außerdem haben wir einige Geräte direkt neben den offiziellen Stationen aufgehängt, um ihre Messwerte mit den amtlichen abzugleichen. Unterm Strich sind unsere Karten in der Fläche aussagekräftiger als alles, was wir mit drei Profistationen hätten erreichen können."
+    },
+    {
+     "who": "Moderator",
+     "text": "Dann könnte sich die Stadt die teuren Messstationen ja eigentlich sparen."
+    },
+    {
+     "who": "Dr. Ostendorf",
+     "text": "Bloß nicht! Ohne die professionellen Stationen hätten wir gar keinen Maßstab, an dem wir unsere Daten ausrichten könnten. Die beiden Systeme ergänzen sich: Die Stationen liefern über Jahrzehnte vergleichbare, sehr genaue Werte, wir liefern die räumliche Auflösung. Wer beides gegeneinander ausspielt, hat nicht verstanden, wie Messnetze funktionieren."
+    },
+    {
+     "who": "Moderator",
+     "text": "Sie sammeln jetzt seit zwei Sommern Daten. Was haben Sie denn bisher herausgefunden – und gab es dabei etwas, das Sie selbst überrascht hat?"
+    },
+    {
+     "who": "Dr. Ostendorf",
+     "text": "Das Auffälligste ist, wie groß die Unterschiede auf engstem Raum sind. Zwischen einem Innenhof mit zwei alten Linden und einer asphaltierten Kreuzung, die keine dreihundert Meter entfernt liegt, haben wir in heißen Nächten bis zu fünf Grad Unterschied gemessen. Und gerade auf die Nächte kommt es an: Tagsüber ist es fast überall heiß, aber nachts entscheidet sich, ob sich der Körper erholen kann. Das Grünflächenamt hat unsere Karten bereits genutzt, um festzulegen, wo im nächsten Jahr zuerst Bäume gepflanzt werden."
+    },
+    {
+     "who": "Moderator",
+     "text": "Fünf Grad – das ist ja der Unterschied zwischen einem angenehmen Sommerabend und einer Nacht, in der man kein Auge zutut. Wissen die Menschen in der Nordstadt eigentlich, wie unterschiedlich ihre Straßen betroffen sind?"
+    },
+    {
+     "who": "Dr. Ostendorf",
+     "text": "Zum Teil ja. Viele spüren es natürlich, aber sie können es jetzt zum ersten Mal mit Zahlen belegen. Ein Teilnehmer hat uns erzählt, er habe mit unserer Karte bei seiner Hausverwaltung durchgesetzt, dass der Innenhof begrünt wird. Das war nicht unser eigentliches Ziel, aber es zeigt, was Daten bewirken können."
+    },
+    {
+     "who": "Moderator",
+     "text": "Es gibt aber auch Kritik an solchen Projekten. Manche sagen, die Wissenschaft lasse sich hier ihre Arbeit von Freiwilligen gratis erledigen."
+    },
+    {
+     "who": "Dr. Ostendorf",
+     "text": "Diesen Vorwurf nehme ich ernst. Wenn man Bürgerinnen und Bürger nur als billige Messgeräte betrachten würde, wäre das tatsächlich problematisch. Deshalb versuchen wir, die Teilnehmenden nicht bloß Daten liefern zu lassen. Sie bekommen jeden Monat eine Auswertung für ihre Straße, wir laden zu offenen Abenden ein, an denen wir die Ergebnisse mit ihnen diskutieren, und einige Freiwillige haben eigene Fragen eingebracht, denen wir jetzt gemeinsam nachgehen – etwa, ob begrünte Fassaden nachts wirklich kühlen. Eine Aufwandsentschädigung zahlen wir übrigens nicht, und die meisten wollen auch keine. Sie sagen, sie machen mit, weil sie etwas für ihr Viertel tun möchten."
+    },
+    {
+     "who": "Moderator",
+     "text": "Und wie geht es weiter mit der Hitzewache? Bleibt es bei der Nordstadt?"
+    },
+    {
+     "who": "Dr. Ostendorf",
+     "text": "Wir möchten das Projekt auf zwei weitere Städte ausweiten; dafür haben wir gerade einen Förderantrag gestellt. Vor allem aber wünsche ich mir, dass die Daten nicht in einer Schublade verschwinden. Alles, was wir messen, steht nach einer kurzen Prüfung frei im Netz. Jeder kann damit arbeiten – Schulen, Journalistinnen, die Stadtverwaltung. Wenn ich ehrlich bin, ist das für mich der eigentliche Gewinn: dass Wissen über die eigene Stadt nicht mehr nur in Fachzeitschriften steht, sondern allen gehört."
+    },
+    {
+     "who": "Moderator",
+     "text": "Ein schönes Schlusswort. Frau Dr. Ostendorf, vielen Dank für das Gespräch."
+    }
+   ]
+  },
+  "t3": {
+   "title": "Vortrag „Placebo und Nocebo“",
+   "cast": "Prof. Dr. Ulrike Seitz, Moderatorin der Ringvorlesung · Referent: Dr. Jakob Wenninger",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "paragraphs": [
+      "Meine Damen und Herren, liebe Studierende, ich begrüße Sie herzlich zur fünften Sitzung unserer Ringvorlesung „Medizin im Gespräch“. Unser heutiges Thema kennen viele von Ihnen vermutlich aus eigener Erfahrung, auch wenn Sie es vielleicht nicht so nennen würden. Ich freue mich sehr, dass Herr Dr. Jakob Wenninger vom Institut für Medizinische Psychologie zu uns gekommen ist. Er erforscht seit vielen Jahren, wie Erwartungen den Verlauf von Krankheiten beeinflussen, und wird heute über Placebo und Nocebo sprechen. Herr Wenninger, Sie haben das Wort."
+     ],
+     "text": "Meine Damen und Herren, liebe Studierende, ich begrüße Sie herzlich zur fünften Sitzung unserer Ringvorlesung „Medizin im Gespräch“. Unser heutiges Thema kennen viele von Ihnen vermutlich aus eigener Erfahrung, auch wenn Sie es vielleicht nicht so nennen würden. Ich freue mich sehr, dass Herr Dr. Jakob Wenninger vom Institut für Medizinische Psychologie zu uns gekommen ist. Er erforscht seit vielen Jahren, wie Erwartungen den Verlauf von Krankheiten beeinflussen, und wird heute über Placebo und Nocebo sprechen. Herr Wenninger, Sie haben das Wort."
+    },
+    {
+     "who": "Dr. Wenninger",
+     "paragraphs": [
+      "Vielen Dank, Frau Seitz, und guten Abend allerseits. Ich möchte mit einem Wort beginnen, das Sie alle schon gehört haben, dessen ursprüngliche Bedeutung aber kaum jemand kennt. „Placebo“ ist lateinisch und heißt übersetzt „ich werde gefallen“. Im 18. Jahrhundert bezeichneten Ärzte damit Mittel, die sie eher verordneten, um ihre Patienten zufriedenzustellen, als um sie zu heilen – Zuckerkügelchen, gefärbtes Wasser und dergleichen. Ein englisches medizinisches Wörterbuch von 1811 definiert das Placebo entsprechend als ein Mittel, das eher dazu bestimmt sei, dem Patienten zu gefallen, als ihm zu nützen. Der Begriff war also von Anfang an ein wenig abwertend gemeint, und dieser Beigeschmack hat sich bis heute gehalten: Wer sagt, etwas sei „nur ein Placebo“, meint damit meist, dass es nichts bewirkt. Ich möchte Ihnen heute zeigen, dass das so nicht stimmt.",
+      "Eine ganz neue Rolle bekam das Placebo im 20. Jahrhundert, genauer gesagt in den 1950er-Jahren. Seitdem dient es als Vergleichsmittel in klinischen Studien: Eine Gruppe erhält das neue Medikament, eine andere ein äußerlich identisches Präparat ohne Wirkstoff, und keiner der Beteiligten weiß, wer was bekommt. Nur wenn das Medikament deutlich besser abschneidet als das Scheinpräparat, gilt seine Wirkung als belegt. Dabei fiel den Forschenden etwas auf, das zunächst eher als Störfaktor galt: Auch in den Placebogruppen ging es vielen Menschen besser – oft erstaunlich viel besser. Der amerikanische Anästhesist Henry Beecher wertete 1955 fünfzehn solcher Studien aus und kam zu dem Schluss, dass sich im Schnitt etwa ein Drittel der Patienten unter einem Scheinmedikament besserte. Diese Zahl ist später relativiert worden, denn Beecher hatte nicht berücksichtigt, dass viele Beschwerden auch ganz ohne Behandlung vergehen. Trotzdem war damit eine Frage in der Welt, die uns bis heute beschäftigt. Wie lässt sich das erklären? Heute unterscheiden wir im Wesentlichen zwei Mechanismen. Der erste ist die Erwartung: Wer davon überzeugt ist, ein wirksames Schmerzmittel zu bekommen, aktiviert tatsächlich die körpereigene Schmerzhemmung. Das lässt sich messen; im Gehirn werden dann unter anderem Endorphine ausgeschüttet, also Stoffe, die ähnlich wirken wie Opiate. Gibt man den Patienten zusätzlich eine Substanz, die die Wirkung der Endorphine blockiert, verschwindet der Placeboeffekt bei Schmerzen weitgehend – ein recht eindeutiger Beleg dafür, dass hier wirklich etwas im Körper passiert. Der zweite Mechanismus ist das Lernen, und zwar in Form der Konditionierung. Wenn ein Körper mehrfach erlebt hat, dass auf eine bestimmte Tablette eine bestimmte Wirkung folgt, reagiert er irgendwann schon auf die Tablette selbst – auch wenn kein Wirkstoff mehr darin ist. Das Prinzip kennen Sie vom pawlowschen Hund.",
+      "Besonders spannend finde ich, wie sehr Äußerlichkeiten den Placeboeffekt beeinflussen. In Studien wirkten zwei Tabletten besser als eine, und große häufig besser als kleine. Auch die Farbe spielt eine Rolle: Blaue Tabletten werden eher als beruhigend erlebt, rote als anregend. Selbst der Preis wirkt mit. In einem amerikanischen Experiment bekamen Probanden leichte Stromreize am Handgelenk, nachdem sie ein angebliches Schmerzmittel geschluckt hatten. Der einen Gruppe wurde gesagt, die Tablette koste zweieinhalb Dollar, der anderen, sie sei auf zehn Cent heruntergesetzt worden.",
+      "In der ersten Gruppe berichteten weit mehr Teilnehmende von einer Schmerzlinderung als in der zweiten – obwohl es sich in beiden Fällen um wirkungslose Tabletten handelte. Und schließlich die Darreichungsform: Eine Spritze erzielt in der Regel einen stärkeren Placeboeffekt als eine Tablette. Nun könnte man einwenden: Das alles funktioniert nur, solange die Menschen getäuscht werden. Genau das stimmt aber offenbar nicht. Eine Forschergruppe in Boston hat Patientinnen und Patienten mit Reizdarm ausdrücklich gesagt, dass sie Tabletten ohne Wirkstoff bekommen; die Dosen trugen sogar die Aufschrift „Placebo“. Man spricht hier von offenen Placebos. Die Teilnehmenden wurden lediglich darüber aufgeklärt, dass solche Tabletten in Studien messbare Wirkungen gezeigt haben, und gebeten, sie drei Wochen lang zweimal täglich einzunehmen. Das Ergebnis hat viele überrascht: Die Beschwerden gingen in dieser Gruppe trotzdem deutlich stärker zurück als in einer Vergleichsgruppe, die gar nichts bekam. Inzwischen gibt es ähnliche Befunde etwa bei chronischen Rückenschmerzen. Wir vermuten, dass hier das Ritual der Behandlung selbst wirkt – die regelmäßige Einnahme, die Zuwendung, das Gefühl, aktiv etwas für sich zu tun.",
+      "Damit komme ich zur Kehrseite der Medaille, dem Nocebo. Das Wort bedeutet „ich werde schaden“, und gemeint ist das Gegenstück zum Placebo: Negative Erwartungen können Beschwerden auslösen oder verstärken. Ein Beispiel kennen Sie bestimmt: Wer den Beipackzettel eines Medikaments gründlich studiert, berichtet häufiger von genau den Nebenwirkungen, die dort aufgeführt sind. Für die Forschung ist das ein ernsthaftes Problem. In vielen klinischen Studien klagen auch Teilnehmende der Placebogruppe über Nebenwirkungen, und manche brechen die Studie deshalb sogar ab – obwohl sie nie einen Wirkstoff erhalten haben. Wie stark die Erwartung dabei wirkt, zeigt eine britische Untersuchung zu Cholesterinsenkern. Solange die Teilnehmenden nicht wussten, ob sie das Medikament oder ein Placebo bekamen, berichteten beide Gruppen gleich häufig über Muskelschmerzen. Als die Studie später offen weitergeführt wurde und alle wussten, was sie einnahmen, klagten diejenigen mit dem echten Medikament auf einmal deutlich häufiger darüber. Das Mittel war dasselbe geblieben; verändert hatte sich nur das Wissen der Patienten.",
+      "Was folgt daraus für die Praxis? Erstens: Worte wirken. Es macht einen Unterschied, ob eine Ärztin sagt: „Bei zehn Prozent der Patienten treten Kopfschmerzen auf“, oder: „Neun von zehn Patienten vertragen das Mittel gut.“ Die Information ist dieselbe, die Wirkung auf die Erwartung ist es nicht. Wir sprechen hier von Framing, und wir versuchen, angehende Ärztinnen und Ärzte gezielt darin zu schulen. Natürlich darf man Risiken nicht verschweigen; es geht nicht um Beschönigung, sondern um die Art der Darstellung. Zweitens: Die Beziehung zwischen Behandelnden und Patienten ist selbst ein Wirkfaktor. Wer sich ernst genommen fühlt, profitiert messbar mehr von derselben Therapie.",
+      "Und drittens – das ist mir besonders wichtig – gibt es eine klare Grenze: Placebos dürfen nicht heimlich verabreicht werden. Wer Patienten täuscht, beschädigt das Vertrauen, auf dem jede Behandlung beruht. Ein Placebo kann eine Therapie ergänzen; eine wirksame Behandlung bei ernsthaften Erkrankungen ersetzen darf es nicht.",
+      "Lassen Sie mich zusammenfassen: Der Placeboeffekt ist weder Einbildung noch bloßer Messfehler, sondern Ausdruck der Tatsache, dass Körper und Erwartung eng zusammenhängen. Wenn wir das ernst nehmen, können wir Behandlungen wirksamer machen – vorausgesetzt, wir bleiben dabei ehrlich. Vielen Dank für Ihre Aufmerksamkeit."
+     ],
+     "text": "Vielen Dank, Frau Seitz, und guten Abend allerseits. Ich möchte mit einem Wort beginnen, das Sie alle schon gehört haben, dessen ursprüngliche Bedeutung aber kaum jemand kennt. „Placebo“ ist lateinisch und heißt übersetzt „ich werde gefallen“. Im 18. Jahrhundert bezeichneten Ärzte damit Mittel, die sie eher verordneten, um ihre Patienten zufriedenzustellen, als um sie zu heilen – Zuckerkügelchen, gefärbtes Wasser und dergleichen. Ein englisches medizinisches Wörterbuch von 1811 definiert das Placebo entsprechend als ein Mittel, das eher dazu bestimmt sei, dem Patienten zu gefallen, als ihm zu nützen. Der Begriff war also von Anfang an ein wenig abwertend gemeint, und dieser Beigeschmack hat sich bis heute gehalten: Wer sagt, etwas sei „nur ein Placebo“, meint damit meist, dass es nichts bewirkt. Ich möchte Ihnen heute zeigen, dass das so nicht stimmt. Eine ganz neue Rolle bekam das Placebo im 20. Jahrhundert, genauer gesagt in den 1950er-Jahren. Seitdem dient es als Vergleichsmittel in klinischen Studien: Eine Gruppe erhält das neue Medikament, eine andere ein äußerlich identisches Präparat ohne Wirkstoff, und keiner der Beteiligten weiß, wer was bekommt. Nur wenn das Medikament deutlich besser abschneidet als das Scheinpräparat, gilt seine Wirkung als belegt. Dabei fiel den Forschenden etwas auf, das zunächst eher als Störfaktor galt: Auch in den Placebogruppen ging es vielen Menschen besser – oft erstaunlich viel besser. Der amerikanische Anästhesist Henry Beecher wertete 1955 fünfzehn solcher Studien aus und kam zu dem Schluss, dass sich im Schnitt etwa ein Drittel der Patienten unter einem Scheinmedikament besserte. Diese Zahl ist später relativiert worden, denn Beecher hatte nicht berücksichtigt, dass viele Beschwerden auch ganz ohne Behandlung vergehen. Trotzdem war damit eine Frage in der Welt, die uns bis heute beschäftigt. Wie lässt sich das erklären? Heute unterscheiden wir im Wesentlichen zwei Mechanismen. Der erste ist die Erwartung: Wer davon überzeugt ist, ein wirksames Schmerzmittel zu bekommen, aktiviert tatsächlich die körpereigene Schmerzhemmung. Das lässt sich messen; im Gehirn werden dann unter anderem Endorphine ausgeschüttet, also Stoffe, die ähnlich wirken wie Opiate. Gibt man den Patienten zusätzlich eine Substanz, die die Wirkung der Endorphine blockiert, verschwindet der Placeboeffekt bei Schmerzen weitgehend – ein recht eindeutiger Beleg dafür, dass hier wirklich etwas im Körper passiert. Der zweite Mechanismus ist das Lernen, und zwar in Form der Konditionierung. Wenn ein Körper mehrfach erlebt hat, dass auf eine bestimmte Tablette eine bestimmte Wirkung folgt, reagiert er irgendwann schon auf die Tablette selbst – auch wenn kein Wirkstoff mehr darin ist. Das Prinzip kennen Sie vom pawlowschen Hund. Besonders spannend finde ich, wie sehr Äußerlichkeiten den Placeboeffekt beeinflussen. In Studien wirkten zwei Tabletten besser als eine, und große häufig besser als kleine. Auch die Farbe spielt eine Rolle: Blaue Tabletten werden eher als beruhigend erlebt, rote als anregend. Selbst der Preis wirkt mit. In einem amerikanischen Experiment bekamen Probanden leichte Stromreize am Handgelenk, nachdem sie ein angebliches Schmerzmittel geschluckt hatten. Der einen Gruppe wurde gesagt, die Tablette koste zweieinhalb Dollar, der anderen, sie sei auf zehn Cent heruntergesetzt worden. In der ersten Gruppe berichteten weit mehr Teilnehmende von einer Schmerzlinderung als in der zweiten – obwohl es sich in beiden Fällen um wirkungslose Tabletten handelte. Und schließlich die Darreichungsform: Eine Spritze erzielt in der Regel einen stärkeren Placeboeffekt als eine Tablette. Nun könnte man einwenden: Das alles funktioniert nur, solange die Menschen getäuscht werden. Genau das stimmt aber offenbar nicht. Eine Forschergruppe in Boston hat Patientinnen und Patienten mit Reizdarm ausdrücklich gesagt, dass sie Tabletten ohne Wirkstoff bekommen; die Dosen trugen sogar die Aufschrift „Placebo“. Man spricht hier von offenen Placebos. Die Teilnehmenden wurden lediglich darüber aufgeklärt, dass solche Tabletten in Studien messbare Wirkungen gezeigt haben, und gebeten, sie drei Wochen lang zweimal täglich einzunehmen. Das Ergebnis hat viele überrascht: Die Beschwerden gingen in dieser Gruppe trotzdem deutlich stärker zurück als in einer Vergleichsgruppe, die gar nichts bekam. Inzwischen gibt es ähnliche Befunde etwa bei chronischen Rückenschmerzen. Wir vermuten, dass hier das Ritual der Behandlung selbst wirkt – die regelmäßige Einnahme, die Zuwendung, das Gefühl, aktiv etwas für sich zu tun. Damit komme ich zur Kehrseite der Medaille, dem Nocebo. Das Wort bedeutet „ich werde schaden“, und gemeint ist das Gegenstück zum Placebo: Negative Erwartungen können Beschwerden auslösen oder verstärken. Ein Beispiel kennen Sie bestimmt: Wer den Beipackzettel eines Medikaments gründlich studiert, berichtet häufiger von genau den Nebenwirkungen, die dort aufgeführt sind. Für die Forschung ist das ein ernsthaftes Problem. In vielen klinischen Studien klagen auch Teilnehmende der Placebogruppe über Nebenwirkungen, und manche brechen die Studie deshalb sogar ab – obwohl sie nie einen Wirkstoff erhalten haben. Wie stark die Erwartung dabei wirkt, zeigt eine britische Untersuchung zu Cholesterinsenkern. Solange die Teilnehmenden nicht wussten, ob sie das Medikament oder ein Placebo bekamen, berichteten beide Gruppen gleich häufig über Muskelschmerzen. Als die Studie später offen weitergeführt wurde und alle wussten, was sie einnahmen, klagten diejenigen mit dem echten Medikament auf einmal deutlich häufiger darüber. Das Mittel war dasselbe geblieben; verändert hatte sich nur das Wissen der Patienten. Was folgt daraus für die Praxis? Erstens: Worte wirken. Es macht einen Unterschied, ob eine Ärztin sagt: „Bei zehn Prozent der Patienten treten Kopfschmerzen auf“, oder: „Neun von zehn Patienten vertragen das Mittel gut.“ Die Information ist dieselbe, die Wirkung auf die Erwartung ist es nicht. Wir sprechen hier von Framing, und wir versuchen, angehende Ärztinnen und Ärzte gezielt darin zu schulen. Natürlich darf man Risiken nicht verschweigen; es geht nicht um Beschönigung, sondern um die Art der Darstellung. Zweitens: Die Beziehung zwischen Behandelnden und Patienten ist selbst ein Wirkfaktor. Wer sich ernst genommen fühlt, profitiert messbar mehr von derselben Therapie. Und drittens – das ist mir besonders wichtig – gibt es eine klare Grenze: Placebos dürfen nicht heimlich verabreicht werden. Wer Patienten täuscht, beschädigt das Vertrauen, auf dem jede Behandlung beruht. Ein Placebo kann eine Therapie ergänzen; eine wirksame Behandlung bei ernsthaften Erkrankungen ersetzen darf es nicht. Lassen Sie mich zusammenfassen: Der Placeboeffekt ist weder Einbildung noch bloßer Messfehler, sondern Ausdruck der Tatsache, dass Körper und Erwartung eng zusammenhängen. Wenn wir das ernst nehmen, können wir Behandlungen wirksamer machen – vorausgesetzt, wir bleiben dabei ehrlich. Vielen Dank für Ihre Aufmerksamkeit."
+    },
+    {
+     "who": "Moderatorin",
+     "paragraphs": [
+      "Vielen Dank, Herr Wenninger, für diesen spannenden Einblick. Ich sehe schon die ersten Wortmeldungen – bitte, Sie hatten eine Frage? …"
+     ],
+     "text": "Vielen Dank, Herr Wenninger, für diesen spannenden Einblick. Ich sehe schon die ersten Wortmeldungen – bitte, Sie hatten eine Frage? …"
+    }
+   ]
+  }
+ },
+ "muster": {
+  "praes": {
+   "name": "Präsentation",
+   "head": "Teilnehmer/in A, Thema 2: Arbeiten neben dem Studium (351 Wörter, ca. 3 Minuten)",
+   "paragraphs": [
+    "Ich möchte heute über die Frage sprechen, ob Studierende neben dem Studium arbeiten sollten. Das Thema habe ich gewählt, weil ich selbst seit zwei Jahren an drei Abenden in der Woche in einem Café arbeite – und weil ich beide Seiten kenne: Ich habe in dieser Zeit viel gelernt, aber ich habe auch mehr als eine Prüfung mit zu wenig Schlaf geschrieben.",
+    "Mein Vortrag hat drei Teile: Zuerst nenne ich die Vorteile eines Nebenjobs, dann die Nachteile, und am Ende ziehe ich ein Fazit.",
+    "Zunächst zu den Vorteilen. Der offensichtlichste ist das Geld. In vielen Städten reicht die Unterstützung durch die Eltern oder das BAföG kaum für die Miete, sodass viele gar keine Wahl haben. Ein Nebenjob ist aber nicht nur eine Notlösung. Wer arbeitet, lernt, mit Zeit und Verantwortung umzugehen: Man muss pünktlich sein, mit Kollegen und Kunden zurechtkommen und auch dann freundlich bleiben, wenn man müde ist. Das sind Fähigkeiten, die kein Seminar vermittelt. Hinzu kommt der Kontakt zur Berufswelt. Eine Freundin von mir hat als studentische Hilfskraft an einem Institut gearbeitet und dort das Thema für ihre Abschlussarbeit gefunden – und später auch ihre erste Stelle.",
+    "Nun zu den Nachteilen. Der wichtigste ist der Zeitmangel. Ein Studium ist in der Regel als Vollzeitbeschäftigung angelegt; wer zusätzlich fünfzehn oder zwanzig Stunden pro Woche arbeitet, muss irgendwo kürzen – meist bei der Vorbereitung der Seminare oder beim Schlaf. Untersuchungen zeigen, dass Studierende mit umfangreichen Nebenjobs häufiger die Regelstudienzeit überschreiten. Außerdem besteht die Gefahr, dass der Job den Blick auf das Studium verändert: Wer im Café gutes Geld verdient, fragt sich an schlechten Tagen schon einmal, wozu er überhaupt noch studiert. Und schließlich sind nicht alle Jobs gleich wertvoll. Regale einzuräumen bringt Geld, aber keine Erfahrung, die man später nutzen könnte.",
+    "Mein Fazit: Ein Nebenjob ist dann ein Gewinn, wenn er im Umfang begrenzt bleibt und möglichst etwas mit dem Studium oder dem späteren Beruf zu tun hat. Zehn Stunden in der Woche halte ich für eine sinnvolle Obergrenze. Wer mehr arbeiten muss, sollte sich nach Stipendien oder Beratungsangeboten erkundigen, statt das Studium zu verlängern. Vielen Dank fürs Zuhören – ich freue mich auf Fragen."
+   ]
+  },
+  "zus": {
+   "name": "Zusammenfassung und Anschlussfragen",
+   "head": "",
+   "turns": [
+    {
+     "who": "B",
+     "text": "Du hast über Nebenjobs im Studium gesprochen und beide Seiten dargestellt. Besonders interessant fand ich den Punkt, dass ein Job den Blick auf das Studium verändern kann – daran hatte ich noch nicht gedacht. Dein Fazit war, dass etwa zehn Stunden pro Woche eine sinnvolle Grenze sind und dass der Job möglichst etwas mit dem Fach zu tun haben sollte."
+    },
+    {
+     "who": "B",
+     "text": "Dazu habe ich eine Frage: Du arbeitest selbst im Café, also nicht im eigenen Fachgebiet. Würdest du den Job rückblickend trotzdem noch einmal annehmen?"
+    },
+    {
+     "who": "A",
+     "text": "Für den Anfang ja, weil ich schlicht das Geld gebraucht habe. Heute würde ich mich aber eher um eine Stelle als Hilfskraft bemühen, auch wenn sie schlechter bezahlt ist."
+    },
+    {
+     "who": "B",
+     "text": "Und was hältst du von der Idee, dass Hochschulen selbst mehr bezahlte Stellen für Studierende schaffen sollten?"
+    },
+    {
+     "who": "A",
+     "text": "Das wäre ideal, weil die Arbeitszeiten dann zum Stundenplan passen würden. Solche Stellen sind allerdings knapp, und meist bekommen sie die Studierenden mit den besten Noten – also nicht unbedingt die, die das Geld am dringendsten brauchen."
+    }
+   ]
+  },
+  "disk": {
+   "name": "Diskussion",
+   "head": "Zitat 2: „Phantasie ist wichtiger als Wissen, denn Wissen ist begrenzt.“ (Ausschnitt, ca. 3 Minuten)",
+   "turns": [
+    {
+     "who": "A",
+     "text": "Ich verstehe das Zitat so, dass Wissen immer nur das umfasst, was schon bekannt ist. Um etwas Neues zu entdecken, braucht man die Fähigkeit, sich etwas vorzustellen, das es noch nicht gibt. Einstein spricht ja aus eigener Erfahrung – seine Theorien hat er zuerst in Gedankenexperimenten entwickelt."
+    },
+    {
+     "who": "B",
+     "text": "Da stimme ich dir zu, was die Bedeutung der Vorstellungskraft angeht. Trotzdem finde ich den Satz etwas einseitig. Ohne Wissen bleibt Phantasie doch bloßes Träumen. Einstein konnte nur deshalb Neues denken, weil er die Physik seiner Zeit gründlich kannte."
+    },
+    {
+     "who": "A",
+     "text": "Das ist ein berechtigter Einwand. Vielleicht meint er aber gar nicht, dass Wissen unwichtig wäre, sondern dass es allein nicht ausreicht. Ich sehe das an meinem eigenen Studium: In den Klausuren wird fast nur abgefragt, was wir auswendig gelernt haben. Eigene Ideen zu entwickeln, wird kaum verlangt."
+    },
+    {
+     "who": "B",
+     "text": "Da würde ich widersprechen. In meinem Fach, Architektur, ist es genau umgekehrt: Im Entwurf zählt die Idee, und manche Kommilitonen scheitern dann an der Statik, weil sie das Grundwissen unterschätzt haben. Deshalb glaube ich, dass sich Phantasie und Wissen gar nicht gegeneinander ausspielen lassen – das eine ist ohne das andere nicht viel wert."
+    },
+    {
+     "who": "A",
+     "text": "Gut, darauf können wir uns wahrscheinlich einigen. Mich interessiert aber noch ein anderer Aspekt: Lässt sich Phantasie überhaupt lernen – oder gilt: Entweder man hat sie, oder man hat sie nicht?"
+    },
+    {
+     "who": "B",
+     "text": "Ich glaube schon, dass man sie fördern kann, zum Beispiel durch Aufgaben ohne eindeutige Lösung. Bei uns gibt es ein Seminar, in dem man zuerst zehn schlechte Ideen sammeln muss, bevor man die gute ausarbeitet. Das klingt verrückt, aber es nimmt die Angst vor Fehlern."
+    },
+    {
+     "who": "A",
+     "text": "Das ist ein schönes Beispiel. Dann würde ich den Satz am Ende so umformulieren: Wissen ist die Voraussetzung, Phantasie ist das, was man daraus macht – und beides muss eine Hochschule ernst nehmen."
+    },
+    {
+     "who": "B",
+     "text": "Damit kann ich leben. Ich glaube, auch Einstein wäre damit einverstanden gewesen."
+    }
+   ]
+  }
  }
 }

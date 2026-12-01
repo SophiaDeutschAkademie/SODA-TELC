@@ -1030,5 +1030,269 @@
     }
    ]
   }
+ },
+ "hoertexte": {
+  "t1": {
+   "title": "Studienabbruch und Fachwechsel",
+   "turns": [
+    {
+     "who": "Sprecherin 1",
+     "text": "Ich habe drei Semester Jura studiert, weil alle in meiner Familie meinten, damit stünden mir sämtliche Türen offen. Ehrlich gesagt habe ich mich durch jede Vorlesung gequält. Lange dachte ich, ich müsse da einfach durch, und wer abbricht, sei schwach. Erst als ich bei einer Hausarbeit zum zweiten Mal durchgefallen war, habe ich mir eingestanden, dass das nicht meins ist. Jetzt studiere ich Soziale Arbeit, und es ist, als hätte jemand einen Schalter umgelegt: Ich lese freiwillig Fachliteratur, meine Noten sind gut, und im Praktikum habe ich gemerkt, wofür ich das alles mache. Die drei Semester waren trotzdem nicht verloren – ich weiß jetzt sehr genau, was ich nicht will. Meine Eltern haben das inzwischen übrigens auch akzeptiert. Nur hätte ich den Schritt früher wagen sollen."
+    },
+    {
+     "who": "Sprecher 2",
+     "text": "Als unser Sohn uns erzählt hat, dass er sein Maschinenbaustudium nach vier Semestern hinwirft, bin ich ehrlich gesagt laut geworden. Ich hatte selbst nie die Möglichkeit zu studieren, und für mich war das ein Lebenstraum, den er da einfach aufgab. Wir haben wochenlang kaum miteinander gesprochen. Meine Frau hat mich dann gefragt, ob ich wirklich will, dass er dreißig Jahre lang einen Beruf ausübt, der ihn unglücklich macht – nur damit ich stolz sein kann. Das hat gesessen. Heute absolviert er eine Ausbildung zum Tischler, und wenn ich sehe, mit welcher Begeisterung er von seiner Arbeit erzählt, schäme ich mich ein bisschen für meine Reaktion. Dass er seinen eigenen Weg gehen darf, musste ich als Vater erst lernen. Inzwischen reden wir wieder viel miteinander, sogar mehr als früher."
+    },
+    {
+     "who": "Sprecherin 3",
+     "text": "Ich arbeite in der Zentralen Studienberatung, und das Muster ist fast immer dasselbe: Die meisten kommen zu uns, wenn sie eigentlich schon seit Monaten wissen, dass etwas nicht stimmt. Sie haben Prüfungen verschoben, Fristen verpasst, manchmal schon ein ganzes Semester nicht mehr studiert. Dann ist der Druck enorm, und die Möglichkeiten sind kleiner geworden – etwa weil die Finanzierung ausläuft. Wer dagegen schon beim ersten Zweifel vorbeischaut, hat viel mehr Spielraum: Man kann einen Fachwechsel vorbereiten, Leistungen anrechnen lassen oder in Ruhe herausfinden, ob es nur eine vorübergehende Krise ist. Viele glauben, sie müssten erst alles allein lösen, bevor sie sich Hilfe holen dürfen. Ein Gespräch bei uns ist vertraulich und verpflichtet zu nichts. Ich wünschte, das wüssten mehr Studierende."
+    },
+    {
+     "who": "Sprecher 4",
+     "text": "Ich habe einen Elektrobetrieb mit fünfzehn Mitarbeitern, und seit einigen Jahren stelle ich gezielt junge Leute ein, die ihr Studium abgebrochen haben. Viele Kollegen sind da skeptisch und halten das für eine Notlösung. Ich sehe das anders. Die meisten bringen mathematisches Grundwissen mit, sind ein paar Jahre älter als die üblichen Azubis und wissen inzwischen genau, warum sie hier sind. Über die Handwerkskammer können sie ihre Ausbildung oft verkürzen, manche machen nach wenigen Jahren den Meister. Zwei meiner besten Leute haben vorher Elektrotechnik studiert. Für uns ist das ein echter Gewinn, gerade weil wir händeringend Fachkräfte suchen. Natürlich passt nicht jeder zu uns, aber das gilt für Schulabgänger genauso. Wer behauptet, ein Abbruch sei das Ende jeder Karriere, kennt das Handwerk nicht."
+    },
+    {
+     "who": "Sprecher 5",
+     "text": "Ich lehre seit über zwanzig Jahren Mathematik an einer technischen Universität. In den Ingenieurfächern bricht bei uns gut ein Drittel ab, und das liegt selten an mangelnder Begabung. Das Problem ist der Bruch zwischen Schule und Hochschule: In der Schule wird gerechnet, bei uns wird ab der ersten Woche bewiesen und abstrahiert, und das in einem Tempo, das viele völlig überfordert. Manche Kollegen fordern deshalb Eingangstests, um nur noch die Besten zuzulassen. Davon halte ich wenig, denn solche Tests sagen kaum etwas darüber aus, wer später erfolgreich studiert. Einige unserer besten Absolventen hatten im ersten Semester große Schwierigkeiten. Sinnvoller sind Vorkurse in Mathematik und ein erstes Studienjahr, das die Lücke bewusst überbrückt. Sonst verlieren wir Talente, die wir dringend bräuchten."
+    },
+    {
+     "who": "Sprecherin 6",
+     "text": "Im ersten Semester war ich kurz davor, alles hinzuschmeißen. Ich kannte niemanden, die Vorlesungen klangen für mich wie eine fremde Sprache, und nach der ersten Klausur hatte ich das Gefühl, alle anderen hätten das Fach längst verstanden. Ich habe sogar schon nach Ausbildungsplätzen gesucht. Zu Hause habe ich niemandem davon erzählt, weil ich mich geschämt habe. Dann hat mir eine Kommilitonin aus dem dritten Semester anvertraut, dass es ihr genauso ergangen sei, und mich in ihre Lerngruppe mitgenommen. Ab dem zweiten Semester wurde es Schritt für Schritt besser. Heute schreibe ich meine Bachelorarbeit, betreue selbst eine Lerngruppe für Erstsemester und bin froh, dass ich geblieben bin. Ich glaube, viele geben zu früh auf, weil sie denken, sie seien die Einzigen, die sich schwertun."
+    },
+    {
+     "who": "Sprecherin 7",
+     "text": "Ich bin Bildungsforscherin und beschäftige mich seit Jahren mit Studienverläufen. Ein Befund ist erstaunlich stabil: Studierende, deren Eltern nicht studiert haben, brechen deutlich häufiger ab als Kinder aus Akademikerfamilien – auch dann, wenn ihre Schulnoten genauso gut waren. Das hat viel mit ungeschriebenen Regeln zu tun. Wer zu Hause erlebt hat, wie ein Studium funktioniert, weiß, dass man eine Professorin einfach ansprechen darf oder dass eine schlechte Note im ersten Semester keine Katastrophe ist. Anderen fehlt dieses Wissen, und sie ziehen schneller den Schluss, sie gehörten nicht an die Hochschule. Und das betrifft keine kleine Gruppe, sondern einen erheblichen Teil der Erstsemester. Mentoringprogramme, in denen erfahrene Studierende Neulinge begleiten, können hier viel bewirken. Begabung allein entscheidet eben selten darüber, wer durchhält."
+    },
+    {
+     "who": "Sprecher 8",
+     "text": "Bei mir war es am Ende ein einfaches Rechenexempel. Ich habe neben dem Studium zwanzig Stunden pro Woche in einem Callcenter gearbeitet, weil das Geld sonst nicht für Miete und Essen gereicht hätte. Für Lerngruppen oder Tutorien blieb kaum Zeit, und vor den Prüfungen habe ich nachts gelernt. Irgendwann bin ich durch zwei wichtige Klausuren gefallen, und damit war die Förderung weg. In der Statistik stehe ich jetzt wahrscheinlich unter ‚Leistungsprobleme‘. Aber das stimmt nur zur Hälfte – mir fehlte schlicht die Zeit zum Lernen. Ich finde, man spricht viel zu wenig darüber, wie viele aus Geldgründen aufgeben. Mein älterer Bruder dagegen, dem meine Eltern damals noch ein Zimmer bezahlen konnten, hat sein Studium ohne Probleme abgeschlossen. Ich will meinen Abschluss irgendwann nachholen, wenn ich genug gespart habe."
+    }
+   ]
+  },
+  "t2": {
+   "title": "Radiosendung „Wissen kompakt“",
+   "cast": "Lena Hofmann, Moderatorin · Prof. Dr. Martin Seifert, Bioniker",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "text": "Herzlich willkommen bei „Wissen kompakt“. Ob Klettverschluss, schmutzabweisende Fassadenfarbe oder ein besonders leiser Schnellzug – viele Erfindungen haben ein Vorbild in der Natur. Damit beschäftigt sich die Bionik, und mein Gast ist Prof. Dr. Martin Seifert, der dieses Fach an unserer Hochschule lehrt. Herr Seifert, ganz einfach gefragt: Kopiert man in der Bionik die Natur?"
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "Das ist das häufigste Missverständnis. Würden wir die Natur einfach kopieren, hätten die ersten Flugzeuge mit den Flügeln geschlagen. Otto Lilienthal hat zwar jahrelang Störche beobachtet, aber erfolgreich war er erst, als er verstanden hatte, wie ein gewölbter Flügel Auftrieb erzeugt – das Flattern hat er weggelassen. Genau darum geht es: Wir fragen, warum etwas in der Natur funktioniert, lösen das zugrunde liegende Prinzip aus seinem biologischen Zusammenhang und übertragen es in die Technik. Das Ergebnis sieht seinem Vorbild oft überhaupt nicht ähnlich."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Bionik – der Name setzt sich ja aus Biologie und Technik zusammen und klingt ziemlich modern. Ist das tatsächlich ein so junges Fach, oder gibt es die Idee schon länger?"
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "Die Idee ist uralt. Schon Leonardo da Vinci hat Vögel beobachtet und Flugmaschinen entworfen. Der Begriff selbst ist dagegen vergleichsweise jung: Er stammt von einer Fachtagung in den USA im Jahr 1960, auf der Ingenieure und Biologen zum ersten Mal systematisch darüber berieten, was die Technik von Lebewesen lernen kann. In Deutschland gibt es eigene Studiengänge seit gut zwanzig Jahren."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Gut zwanzig Jahre – das ist für ein Studienfach nicht viel. Kommen wir zum Alltag: Nennen Sie uns doch ein Beispiel, das wirklich jeder kennt."
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "Den Klettverschluss. Der Schweizer Ingenieur Georges de Mestral kam 1941 von einem Spaziergang mit seinem Hund zurück, und im Fell des Tieres hingen unzählige Kletten. Er hat gar nicht nach einem neuen Verschluss gesucht – er war einfach neugierig und hat sich die Früchte unter dem Mikroskop angesehen. Dabei entdeckte er winzige Häkchen, die sich in Schlaufen verfangen. Bis daraus ein Produkt wurde, vergingen Jahre; erst Anfang der Fünfzigerjahre meldete er ein Patent an. Heute schließen Klettverschlüsse Kinderschuhe und halten in Raumkapseln die Ausrüstung an ihrem Platz."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Eine erstaunliche Karriere für eine kleine Klette! Ein anderes bekanntes Beispiel ist der Lotuseffekt. Da stelle ich mir vor, dass die Blätter einfach besonders glatt sind, sodass nichts an ihnen haften bleibt. Stimmt das?"
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "Genau das Gegenteil ist der Fall. Der Bonner Botaniker Wilhelm Barthlott hat in den Siebzigerjahren unter dem Elektronenmikroskop gesehen, dass die Oberfläche des Lotusblatts mit winzigen Noppen übersät ist, die zusätzlich mit Wachs überzogen sind. Ein Wassertropfen liegt deshalb nur auf den Spitzen auf, perlt ab und nimmt den Schmutz einfach mit. Das Blatt reinigt sich also selbst, und zwar gerade weil es rau ist."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Ein Blatt, das sich selbst reinigt – lässt sich das auch technisch nutzen?"
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "Ja, längst. Nach diesem Prinzip gibt es Fassadenfarben, von denen der Regen Staub und Ruß abwäscht, und Textilien, an denen Flecken kaum haften."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Das ist wirklich verblüffend. Zu Beginn der Sendung habe ich den leisen Schnellzug erwähnt. Was hat denn ein Zug mit der Natur zu tun?"
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "Eine ganze Menge, zumindest in Japan. Als die Züge immer höhere Geschwindigkeiten erreichten, schoben sie bei der Einfahrt in einen Tunnel die Luft vor sich her, und am anderen Ende entstand ein lauter Knall. Ein Ingenieur der Bahngesellschaft, der in seiner Freizeit Vögel beobachtete, dachte an den Eisvogel, der fast ohne Spritzer ins Wasser taucht. Nach dem Vorbild seines Schnabels wurde die Front des Zuges umgestaltet. Der Knall verschwand – und als angenehme Nebenwirkung braucht der Zug weniger Strom und fährt sogar schneller."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Darauf muss man erst einmal kommen. Gibt es so etwas auch in der Luftfahrt, wo es ja ebenfalls darum geht, den Luftwiderstand zu verringern?"
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "Ja, auch dort. Eine große Fluggesellschaft beklebt ihre Frachtflugzeuge mit einer Folie, deren feine Rillen der Haut von Haien nachempfunden sind. Das spart rund ein Prozent Treibstoff."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Wenn man Ihnen so zuhört, bekommt man den Eindruck, die Natur habe für jedes technische Problem längst die perfekte Antwort parat. Ist das so?"
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "Nein, davor möchte ich ausdrücklich warnen. Die Natur ist kein Ingenieurbüro, das gezielt nach der besten Lösung sucht. Die Evolution kann nicht noch einmal von vorn anfangen, sie baut immer auf dem auf, was schon da ist. Deshalb sind Lebewesen voller Kompromisse: Ein Vogelflügel muss nicht nur tragen, er muss auch wärmen und sich zusammenfalten lassen. Das Rad etwa hat sie nie hervorgebracht, und trotzdem käme niemand auf die Idee, darauf zu verzichten. Wir prüfen also in jedem Einzelfall, ob sich ein Vorbild wirklich eignet."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Bisher ging es vor allem um praktische Erfindungen, die uns den Alltag erleichtern. Spielt die Bionik auch für den Umweltschutz eine Rolle?"
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "Eine sehr große sogar, vor allem beim Leichtbau. Knochen und Bäume lagern nur dort Material an, wo es tatsächlich gebraucht wird, und sparen es an allen anderen Stellen ein. Forscher in Karlsruhe haben dieses Prinzip in Computerprogramme übersetzt, mit denen sich Bauteile für Autos oder Maschinen berechnen lassen. Solche Teile sind oft deutlich leichter und dennoch genauso belastbar wie herkömmliche. Und jedes Kilo, das ein Fahrzeug weniger wiegt, spart über seine gesamte Lebensdauer Energie."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Daran denkt man nicht sofort. Sie lehren und forschen ja selbst. Wie muss man sich die Arbeit an Ihrem Institut vorstellen – sitzen dort Biologen und Ingenieure Seite an Seite?"
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "Bei uns sitzen Biologinnen und Ingenieure an einem Tisch, und das ist schwieriger, als es klingt. Geld ist dabei erstaunlicherweise selten das Problem, denn Fördermittel für solche Projekte gibt es inzwischen einige. Die eigentliche Hürde ist die Verständigung. Eine Biologin beschreibt, wie ein Organismus lebt; ein Ingenieur will wissen, welche Kraft in Newton wirkt. Dieselben Begriffe bedeuten in beiden Fächern oft etwas anderes. Deshalb lernen unsere Studierenden von Anfang an beide Fachsprachen, und jedes Projekt beginnt mit einer Phase, in der wir erst einmal klären, wovon wir eigentlich reden."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Sie bilden also gewissermaßen Übersetzer zwischen zwei Welten aus. Kommen wir noch zu Ihrer eigenen Forschung: Woran arbeiten Sie gerade?"
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "An einem Greifer nach dem Vorbild des Geckos. Geckos laufen kopfüber an Glasscheiben entlang, ohne Klebstoff und ohne Saugnäpfe. Ihre Füße tragen Millionen feinster Härchen, die so nah an die Oberfläche herankommen, dass winzige Anziehungskräfte zwischen den Molekülen wirken. Unser Greifer soll damit glatte, empfindliche Gegenstände halten, etwa Glasplatten oder Bauteile für die Elektronik."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Und wie weit sind Sie damit? Kann man so einen Greifer schon kaufen?"
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "Leider nein. Im Labor funktioniert das schon gut. Schwierig wird es, sobald eine Oberfläche staubig oder fettig ist; daran arbeiten wir noch. Bis so etwas in Fabriken zum Einsatz kommt, vergehen sicher noch einige Jahre."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Dann sind wir gespannt auf den ersten Einsatz in der Industrie. Zum Schluss: Was wünschen Sie sich für die Zukunft Ihres Fachs?"
+    },
+    {
+     "who": "Prof. Seifert",
+     "text": "Vor allem, dass uns die Vorbilder erhalten bleiben, von denen wir lernen. Jede Art, die ausstirbt, nimmt Lösungen mit, die wir noch gar nicht kennen. Bisher haben wir nur einen Bruchteil der Lebewesen auf der Erde überhaupt beschrieben, geschweige denn verstanden. Natürlich freue ich mich auch über alle Studierenden, die sich für unser Fach begeistern, und über Unternehmen, die mit uns zusammenarbeiten. Aber wenn wir die Artenvielfalt nicht schützen, verlieren wir eine Bibliothek, bevor wir sie gelesen haben."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Eine Bibliothek, bevor wir sie gelesen haben – ein eindrucksvolles Schlussbild. Herr Professor Seifert, vielen Dank für das Gespräch – und Ihnen, liebe Hörerinnen und Hörer, danke fürs Zuhören."
+    }
+   ]
+  },
+  "t3": {
+   "title": "Vortrag „Warum wir anders entscheiden, als wir denken“",
+   "cast": "Prof. Dr. Anna Brandt, Moderatorin der Ringvorlesung · Referent: Dr. Tobias Lindner",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "paragraphs": [
+      "Meine Damen und Herren, liebe Studierende, ich begrüße Sie herzlich zur siebten Sitzung unserer Ringvorlesung „Wirtschaft im Alltag“. Ob wir ein neues Smartphone kaufen, eine Wohnung mieten oder uns für eine Altersvorsorge entscheiden – wir halten uns gern für vernünftige Menschen. Inwieweit das stimmt, untersucht die Verhaltensökonomik. Ich freue mich sehr, dass Dr. Tobias Lindner heute zu uns spricht. Er forscht seit vielen Jahren dazu, wie Menschen Entscheidungen treffen, und berät auch Behörden. Herr Lindner, Sie haben das Wort."
+     ],
+     "text": "Meine Damen und Herren, liebe Studierende, ich begrüße Sie herzlich zur siebten Sitzung unserer Ringvorlesung „Wirtschaft im Alltag“. Ob wir ein neues Smartphone kaufen, eine Wohnung mieten oder uns für eine Altersvorsorge entscheiden – wir halten uns gern für vernünftige Menschen. Inwieweit das stimmt, untersucht die Verhaltensökonomik. Ich freue mich sehr, dass Dr. Tobias Lindner heute zu uns spricht. Er forscht seit vielen Jahren dazu, wie Menschen Entscheidungen treffen, und berät auch Behörden. Herr Lindner, Sie haben das Wort."
+    },
+    {
+     "who": "Dr. Lindner",
+     "paragraphs": [
+      "Vielen Dank, Frau Brandt, und guten Abend. Ich möchte mit einer kleinen Frage beginnen: Wer von Ihnen hat schon einmal etwas gekauft, nur weil es im Angebot war, und es danach kaum benutzt? Ich sehe einige Hände – und die übrigen sind vermutlich nur zu höflich. Keine Sorge, niemand muss hier seine Fehlkäufe beichten. Solche Entscheidungen passen schlecht zu dem Menschenbild, mit dem die Wirtschaftswissenschaft lange gearbeitet hat. Heute will ich Ihnen zeigen, wo dieses Bild an seine Grenzen stößt, welche typischen Muster die Forschung in unseren Entscheidungen gefunden hat und was Politik und Unternehmen daraus machen.",
+      "Beginnen wir mit dem klassischen Modell, dem sogenannten Homo oeconomicus. Die Annahme ist einfach: Menschen handeln rational. Sie sammeln alle verfügbaren Informationen, wägen Kosten und Nutzen sorgfältig ab und entscheiden sich dann für das, was ihnen selbst am meisten bringt. Für viele Berechnungen ist dieses Modell durchaus nützlich. Es behauptet übrigens nicht, dass jeder Mensch ständig rechnet; es ist eine Vereinfachung, mit der sich Märkte mathematisch beschreiben lassen. Seit den 1970er-Jahren haben jedoch vor allem zwei Psychologen, Daniel Kahneman und Amos Tversky, in zahlreichen Experimenten gezeigt, dass wir von diesem Ideal abweichen – und zwar nicht zufällig, sondern systematisch und damit vorhersagbar. Kahneman erhielt dafür 2002 den Wirtschaftsnobelpreis, was damals viele Ökonomen überraschte.",
+      "Eines der bekanntesten Experimente lief so ab: Die Teilnehmenden drehten an einem Glücksrad, das – ohne dass sie es wussten – entweder bei zehn oder bei fünfundsechzig stehen blieb. Anschließend sollten sie schätzen, wie hoch der Anteil afrikanischer Staaten an den Mitgliedern der Vereinten Nationen ist. Das Ergebnis: Wer die Fünfundsechzig gedreht hatte, gab im Durchschnitt eine deutlich höhere Schätzung ab als die anderen, obwohl die Zahl auf dem Glücksrad erkennbar nichts mit der Frage zu tun hatte. Wir sprechen vom Ankereffekt: Eine Zahl, die wir zuerst sehen, beeinflusst unser Urteil, selbst wenn sie völlig zufällig ist. Auch erfahrene Juristen sind davor nicht gefeit. In einer deutschen Studie würfelten Richterinnen und Richter, bevor sie in einem fiktiven Fall ein Urteil fällten – und wer eine hohe Zahl gewürfelt hatte, verhängte im Durchschnitt eine längere Strafe. Im Alltag begegnet Ihnen das ständig. Ein durchgestrichener ‚Statt‘-Preis auf dem Etikett lässt das Angebot günstig erscheinen, und wer in einer Gehaltsverhandlung die erste Zahl nennt, setzt damit den Rahmen für das ganze Gespräch. Ein zweites Muster betrifft Gewinne und Verluste. Stellen Sie sich eine Wette vor: Ich werfe eine Münze. Bei Zahl verlieren Sie hundert Euro, bei Kopf gewinnen Sie hundertfünfzig. Rein rechnerisch ist das ein gutes Geschäft – trotzdem lehnen die meisten Menschen ab. In Experimenten nehmen viele eine solche Wette erst an, wenn der mögliche Gewinn etwa doppelt so hoch ist wie der mögliche Verlust. Verluste schmerzen uns also ungefähr doppelt so stark, wie gleich große Gewinne uns freuen.",
+      "Diesen Effekt nennen wir Verlustaversion. Deshalb wirkt der Satz ‚Sie verlieren hundert Euro im Jahr, wenn Sie den Anbieter nicht wechseln‘ oft stärker als ‚Sie sparen hundert Euro‘. An der Börse hat die Verlustaversion eine bekannte Folge: Viele Anleger halten Aktien, die an Wert verloren haben, viel zu lange fest, weil ein Verkauf den Verlust endgültig machen würde. Gewinne dagegen nehmen sie oft zu früh mit. Das gilt übrigens nicht nur für Geld: Auch ein Privileg oder eine liebgewonnene Gewohnheit geben wir ungern wieder her.",
+      "Kommen wir zu einem Bereich, in dem es buchstäblich um Leben und Tod geht: der Organspende. In einer viel zitierten Untersuchung aus dem Jahr 2003 lag der Anteil möglicher Spender in Österreich bei fast hundert Prozent, in Deutschland dagegen bei nur rund zwölf Prozent. Dabei sind sich die beiden Länder kulturell sehr ähnlich. Der Unterschied liegt in der Regelung: In Österreich gilt jeder als Spender, der nicht ausdrücklich widersprochen hat. In Deutschland musste man einer Spende dagegen aktiv zustimmen. Für Patientinnen und Patienten auf den Wartelisten ist dieser Unterschied alles andere als eine Formalie. Die meisten Menschen bleiben einfach bei der Voreinstellung, ganz gleich, wie sie aussieht. Das liegt weniger an Gleichgültigkeit als daran, dass wir unangenehme Entscheidungen gern aufschieben – und die Voreinstellung wirkt zudem wie eine stille Empfehlung. Dasselbe Muster kennen Sie von Handyverträgen oder Abonnements, die sich automatisch verlängern: Viele kündigen nicht, obwohl sie das Angebot kaum nutzen.",
+      "Aus solchen Befunden haben der Ökonom Richard Thaler und der Jurist Cass Sunstein 2008 ein Konzept entwickelt, das sie ‚Nudging‘ nennen – auf Deutsch etwa ‚Anstupsen‘. Die Idee: Man gestaltet eine Entscheidungssituation so, dass Menschen leichter das tun, was in ihrem eigenen Interesse liegt, ohne ihnen etwas zu verbieten oder ihre Wahlfreiheit einzuschränken. Ein besonders erfolgreiches Beispiel stammt aus der Altersvorsorge. In einem amerikanischen Unternehmen wurden neue Beschäftigte automatisch in den betrieblichen Rentensparplan aufgenommen, konnten aber jederzeit wieder austreten. Geändert wurde nichts außer der Voreinstellung. Die Teilnahme stieg daraufhin von unter fünfzig auf über achtzig Prozent. Weitere Beispiele sind Stromrechnungen, die den eigenen Verbrauch mit dem der Nachbarn vergleichen, oder eine SMS, die an einen Arzttermin erinnert. Thaler erhielt 2017 ebenfalls den Nobelpreis, und Regierungen in Großbritannien, aber auch in Deutschland haben eigene Arbeitsgruppen eingerichtet, die solche Ansätze prüfen.",
+      "Nicht alle sind davon begeistert. Der wichtigste Einwand lautet: Wer Menschen anstupst, bevormundet sie. Denn wer entscheidet eigentlich, was gut für uns ist? Kritiker sprechen von Manipulation, gerade weil Nudges oft wirken, ohne dass wir sie bemerken. Und dieselben Mechanismen nutzen natürlich auch Unternehmen, etwa wenn im Online-Shop ein teures Zusatzpaket bereits vorausgewählt ist. Befürworter halten dagegen, dass es neutrale Entscheidungssituationen gar nicht gibt: Irgendeine Voreinstellung existiert immer – also sollte man sie wenigstens bewusst gestalten. Forschende am Max-Planck-Institut für Bildungsforschung in Berlin setzen dem Nudging ein anderes Konzept entgegen, das sie ‚Boosting‘ nennen. Statt Entscheidungen im Hintergrund zu lenken, wollen sie die Fähigkeiten der Menschen stärken, etwa indem diese lernen, Statistiken zu Gesundheitsrisiken richtig zu lesen.",
+      "Was folgt daraus für Sie? Ich würde sagen: Wir sind keine Rechenmaschinen, aber auch keine hilflosen Opfer unserer Denkfehler. Wer die typischen Muster kennt, kann sie durchschauen – beim nächsten Sonderangebot, bei der nächsten Gehaltsverhandlung oder wenn ein Häkchen schon gesetzt ist. Oft genügt ein kurzer Moment des Innehaltens, bevor man auf ‚Kaufen‘ klickt. Und manchmal ist die beste Entscheidung, eine Nacht darüber zu schlafen. Vielen Dank für Ihre Aufmerksamkeit."
+     ],
+     "text": "Vielen Dank, Frau Brandt, und guten Abend. Ich möchte mit einer kleinen Frage beginnen: Wer von Ihnen hat schon einmal etwas gekauft, nur weil es im Angebot war, und es danach kaum benutzt? Ich sehe einige Hände – und die übrigen sind vermutlich nur zu höflich. Keine Sorge, niemand muss hier seine Fehlkäufe beichten. Solche Entscheidungen passen schlecht zu dem Menschenbild, mit dem die Wirtschaftswissenschaft lange gearbeitet hat. Heute will ich Ihnen zeigen, wo dieses Bild an seine Grenzen stößt, welche typischen Muster die Forschung in unseren Entscheidungen gefunden hat und was Politik und Unternehmen daraus machen. Beginnen wir mit dem klassischen Modell, dem sogenannten Homo oeconomicus. Die Annahme ist einfach: Menschen handeln rational. Sie sammeln alle verfügbaren Informationen, wägen Kosten und Nutzen sorgfältig ab und entscheiden sich dann für das, was ihnen selbst am meisten bringt. Für viele Berechnungen ist dieses Modell durchaus nützlich. Es behauptet übrigens nicht, dass jeder Mensch ständig rechnet; es ist eine Vereinfachung, mit der sich Märkte mathematisch beschreiben lassen. Seit den 1970er-Jahren haben jedoch vor allem zwei Psychologen, Daniel Kahneman und Amos Tversky, in zahlreichen Experimenten gezeigt, dass wir von diesem Ideal abweichen – und zwar nicht zufällig, sondern systematisch und damit vorhersagbar. Kahneman erhielt dafür 2002 den Wirtschaftsnobelpreis, was damals viele Ökonomen überraschte. Eines der bekanntesten Experimente lief so ab: Die Teilnehmenden drehten an einem Glücksrad, das – ohne dass sie es wussten – entweder bei zehn oder bei fünfundsechzig stehen blieb. Anschließend sollten sie schätzen, wie hoch der Anteil afrikanischer Staaten an den Mitgliedern der Vereinten Nationen ist. Das Ergebnis: Wer die Fünfundsechzig gedreht hatte, gab im Durchschnitt eine deutlich höhere Schätzung ab als die anderen, obwohl die Zahl auf dem Glücksrad erkennbar nichts mit der Frage zu tun hatte. Wir sprechen vom Ankereffekt: Eine Zahl, die wir zuerst sehen, beeinflusst unser Urteil, selbst wenn sie völlig zufällig ist. Auch erfahrene Juristen sind davor nicht gefeit. In einer deutschen Studie würfelten Richterinnen und Richter, bevor sie in einem fiktiven Fall ein Urteil fällten – und wer eine hohe Zahl gewürfelt hatte, verhängte im Durchschnitt eine längere Strafe. Im Alltag begegnet Ihnen das ständig. Ein durchgestrichener ‚Statt‘-Preis auf dem Etikett lässt das Angebot günstig erscheinen, und wer in einer Gehaltsverhandlung die erste Zahl nennt, setzt damit den Rahmen für das ganze Gespräch. Ein zweites Muster betrifft Gewinne und Verluste. Stellen Sie sich eine Wette vor: Ich werfe eine Münze. Bei Zahl verlieren Sie hundert Euro, bei Kopf gewinnen Sie hundertfünfzig. Rein rechnerisch ist das ein gutes Geschäft – trotzdem lehnen die meisten Menschen ab. In Experimenten nehmen viele eine solche Wette erst an, wenn der mögliche Gewinn etwa doppelt so hoch ist wie der mögliche Verlust. Verluste schmerzen uns also ungefähr doppelt so stark, wie gleich große Gewinne uns freuen. Diesen Effekt nennen wir Verlustaversion. Deshalb wirkt der Satz ‚Sie verlieren hundert Euro im Jahr, wenn Sie den Anbieter nicht wechseln‘ oft stärker als ‚Sie sparen hundert Euro‘. An der Börse hat die Verlustaversion eine bekannte Folge: Viele Anleger halten Aktien, die an Wert verloren haben, viel zu lange fest, weil ein Verkauf den Verlust endgültig machen würde. Gewinne dagegen nehmen sie oft zu früh mit. Das gilt übrigens nicht nur für Geld: Auch ein Privileg oder eine liebgewonnene Gewohnheit geben wir ungern wieder her. Kommen wir zu einem Bereich, in dem es buchstäblich um Leben und Tod geht: der Organspende. In einer viel zitierten Untersuchung aus dem Jahr 2003 lag der Anteil möglicher Spender in Österreich bei fast hundert Prozent, in Deutschland dagegen bei nur rund zwölf Prozent. Dabei sind sich die beiden Länder kulturell sehr ähnlich. Der Unterschied liegt in der Regelung: In Österreich gilt jeder als Spender, der nicht ausdrücklich widersprochen hat. In Deutschland musste man einer Spende dagegen aktiv zustimmen. Für Patientinnen und Patienten auf den Wartelisten ist dieser Unterschied alles andere als eine Formalie. Die meisten Menschen bleiben einfach bei der Voreinstellung, ganz gleich, wie sie aussieht. Das liegt weniger an Gleichgültigkeit als daran, dass wir unangenehme Entscheidungen gern aufschieben – und die Voreinstellung wirkt zudem wie eine stille Empfehlung. Dasselbe Muster kennen Sie von Handyverträgen oder Abonnements, die sich automatisch verlängern: Viele kündigen nicht, obwohl sie das Angebot kaum nutzen. Aus solchen Befunden haben der Ökonom Richard Thaler und der Jurist Cass Sunstein 2008 ein Konzept entwickelt, das sie ‚Nudging‘ nennen – auf Deutsch etwa ‚Anstupsen‘. Die Idee: Man gestaltet eine Entscheidungssituation so, dass Menschen leichter das tun, was in ihrem eigenen Interesse liegt, ohne ihnen etwas zu verbieten oder ihre Wahlfreiheit einzuschränken. Ein besonders erfolgreiches Beispiel stammt aus der Altersvorsorge. In einem amerikanischen Unternehmen wurden neue Beschäftigte automatisch in den betrieblichen Rentensparplan aufgenommen, konnten aber jederzeit wieder austreten. Geändert wurde nichts außer der Voreinstellung. Die Teilnahme stieg daraufhin von unter fünfzig auf über achtzig Prozent. Weitere Beispiele sind Stromrechnungen, die den eigenen Verbrauch mit dem der Nachbarn vergleichen, oder eine SMS, die an einen Arzttermin erinnert. Thaler erhielt 2017 ebenfalls den Nobelpreis, und Regierungen in Großbritannien, aber auch in Deutschland haben eigene Arbeitsgruppen eingerichtet, die solche Ansätze prüfen. Nicht alle sind davon begeistert. Der wichtigste Einwand lautet: Wer Menschen anstupst, bevormundet sie. Denn wer entscheidet eigentlich, was gut für uns ist? Kritiker sprechen von Manipulation, gerade weil Nudges oft wirken, ohne dass wir sie bemerken. Und dieselben Mechanismen nutzen natürlich auch Unternehmen, etwa wenn im Online-Shop ein teures Zusatzpaket bereits vorausgewählt ist. Befürworter halten dagegen, dass es neutrale Entscheidungssituationen gar nicht gibt: Irgendeine Voreinstellung existiert immer – also sollte man sie wenigstens bewusst gestalten. Forschende am Max-Planck-Institut für Bildungsforschung in Berlin setzen dem Nudging ein anderes Konzept entgegen, das sie ‚Boosting‘ nennen. Statt Entscheidungen im Hintergrund zu lenken, wollen sie die Fähigkeiten der Menschen stärken, etwa indem diese lernen, Statistiken zu Gesundheitsrisiken richtig zu lesen. Was folgt daraus für Sie? Ich würde sagen: Wir sind keine Rechenmaschinen, aber auch keine hilflosen Opfer unserer Denkfehler. Wer die typischen Muster kennt, kann sie durchschauen – beim nächsten Sonderangebot, bei der nächsten Gehaltsverhandlung oder wenn ein Häkchen schon gesetzt ist. Oft genügt ein kurzer Moment des Innehaltens, bevor man auf ‚Kaufen‘ klickt. Und manchmal ist die beste Entscheidung, eine Nacht darüber zu schlafen. Vielen Dank für Ihre Aufmerksamkeit."
+    },
+    {
+     "who": "Moderatorin",
+     "paragraphs": [
+      "Vielen Dank, Herr Lindner, für diesen Blick hinter die Kulissen unserer Entscheidungen. Ich sehe schon die ersten Wortmeldungen – bitte schön, Sie dort hinten …"
+     ],
+     "text": "Vielen Dank, Herr Lindner, für diesen Blick hinter die Kulissen unserer Entscheidungen. Ich sehe schon die ersten Wortmeldungen – bitte schön, Sie dort hinten …"
+    }
+   ]
+  }
+ },
+ "muster": {
+  "praes": {
+   "name": "Präsentation",
+   "head": "Teilnehmer/in A, Thema 2: Ein verpflichtendes soziales Jahr (359 Wörter, ca. 3 Minuten)",
+   "paragraphs": [
+    "Ich möchte heute über die Frage sprechen, ob es für junge Erwachsene ein verpflichtendes soziales Jahr geben sollte. Diese Idee wird in Deutschland immer wieder diskutiert, etwa unter dem Stichwort ‚soziale Pflichtzeit‘. Ich selbst habe nach der Schule freiwillig ein Jahr in einem Kinderhospiz gearbeitet, und diese Erfahrung hat meine Sicht auf das Thema stark geprägt.",
+    "Mein Vortrag hat drei Teile: Zuerst erläutere ich, was für ein solches Pflichtjahr spricht, danach gehe ich auf die Einwände ein, und zum Schluss ziehe ich ein Fazit.",
+    "Beginnen wir mit den Argumenten dafür. Ein soziales Jahr bringt junge Menschen mit Lebenswelten in Kontakt, die sie sonst kaum kennenlernen würden – etwa mit dem Alltag von Pflegebedürftigen, von Menschen mit Behinderung oder von Kindern aus schwierigen Verhältnissen. Das stärkt nach meiner Erfahrung das Verständnis füreinander. Ich selbst habe in diesem Jahr gelernt, Verantwortung zu übernehmen und auch in schwierigen Situationen ruhig zu bleiben – Fähigkeiten, die mir heute im Studium zugutekommen. Außerdem fehlen in Pflege und Betreuung überall Arbeitskräfte, und viele, die ein solches Jahr absolvieren, entscheiden sich später sogar für einen Beruf in diesem Bereich. Und schließlich könnte eine Pflicht für mehr Gerechtigkeit sorgen: Heute entscheiden sich für einen Freiwilligendienst vor allem junge Leute, die es sich finanziell leisten können.",
+    "Es gibt allerdings gewichtige Einwände. Ein Pflichtdienst greift stark in die Freiheit junger Menschen ein, die ihre Ausbildung oder ihr Studium dadurch um ein Jahr verschieben müssten. Rechtlich wäre dafür vermutlich sogar eine Änderung des Grundgesetzes nötig. Außerdem stellt sich die Frage, ob die Einrichtungen überhaupt genug Plätze und eine gute Anleitung bieten könnten. Wer gegen seinen Willen in einem Pflegeheim arbeitet, ist für die Bewohnerinnen und Bewohner womöglich keine große Hilfe.",
+    "Mein Fazit: Ich halte eine allgemeine Pflicht für schwer umsetzbar und auch nicht für den besten Weg. Sinnvoller wäre es, Freiwilligendienste deutlich attraktiver zu machen – etwa durch ein höheres Taschengeld und durch Vorteile bei der Vergabe von Studienplätzen. Dann würden sich, da bin ich mir sicher, sehr viel mehr junge Menschen freiwillig engagieren. Und wer sich aus eigenem Antrieb meldet, bringt meist auch mehr Motivation mit als jemand, der verpflichtet wird. Vielen Dank für Ihre Aufmerksamkeit – ich bin gespannt auf Ihre Fragen."
+   ]
+  },
+  "zus": {
+   "name": "Zusammenfassung und Anschlussfragen",
+   "head": "",
+   "turns": [
+    {
+     "who": "B",
+     "text": "Du hast darüber gesprochen, ob ein soziales Pflichtjahr sinnvoll wäre. Besonders interessant fand ich deinen Hinweis, dass sich heute vor allem diejenigen für einen Freiwilligendienst entscheiden, die es sich leisten können – daran hatte ich nicht gedacht. Am Ende hast du dich gegen eine Pflicht ausgesprochen und vorgeschlagen, Freiwilligendienste attraktiver zu machen."
+    },
+    {
+     "who": "B",
+     "text": "Du hast selbst in einem Kinderhospiz gearbeitet. Wie bist du mit den belastenden Situationen dort umgegangen?"
+    },
+    {
+     "who": "A",
+     "text": "Am Anfang war das sehr schwer. Geholfen haben mir die regelmäßigen Gespräche im Team, in denen wir offen über unsere Gefühle sprechen konnten. Ohne diese Begleitung hätte ich das Jahr wahrscheinlich nicht durchgehalten."
+    },
+    {
+     "who": "B",
+     "text": "Und glaubst du, dass mehr Geld wirklich reichen würde, um mehr junge Leute zu gewinnen?"
+    },
+    {
+     "who": "A",
+     "text": "Geld allein sicher nicht. Aber viele scheitern schon daran, dass sie während des Dienstes ihre Miete nicht bezahlen können. Wenn diese Hürde wegfiele, wäre schon viel gewonnen."
+    }
+   ]
+  },
+  "disk": {
+   "name": "Diskussion",
+   "head": "Zitat 2: „Nicht die Wahrheit, in deren Besitz irgendein Mensch ist …, sondern die aufrichtige Mühe, die er angewandt hat, hinter die Wahrheit zu kommen, macht den Wert des Menschen.“ (Ausschnitt, ca. 3 Minuten)",
+   "turns": [
+    {
+     "who": "A",
+     "text": "Ich verstehe Lessing so: Niemand kann sicher sein, die Wahrheit zu besitzen. Was einen Menschen wertvoll macht, ist deshalb nicht, dass er recht hat, sondern dass er sich ehrlich bemüht, der Wahrheit näherzukommen."
+    },
+    {
+     "who": "B",
+     "text": "So sehe ich das auch. Für mich passt das Zitat gut zur Wissenschaft. Eine Forscherin, die ihre Hypothese prüft und dabei feststellt, dass diese falsch war, hat trotzdem gute Arbeit geleistet."
+    },
+    {
+     "who": "A",
+     "text": "Genau. Aber ist das nicht ein bisschen idealistisch? An der Uni zählt am Ende doch das Ergebnis. Für eine Klausur bekomme ich keine Punkte dafür, dass ich mich bemüht habe."
+    },
+    {
+     "who": "B",
+     "text": "Da hast du recht, bei Prüfungen ist das so. Trotzdem glaube ich, dass Lessing etwas anderes meint. Ihm geht es um die Haltung: Wer glaubt, die Wahrheit schon zu besitzen, hört auf zu fragen."
+    },
+    {
+     "who": "A",
+     "text": "Das ist ein guter Punkt. Man sieht das ja auch bei Diskussionen im Internet. Viele sind sich ihrer Meinung so sicher, dass sie gar nicht mehr zuhören."
+    },
+    {
+     "who": "B",
+     "text": "Und gerade dann wäre die ‚aufrichtige Mühe‘ wichtig, also die Bereitschaft, die eigene Position zu überprüfen."
+    },
+    {
+     "who": "A",
+     "text": "Ich würde allerdings ergänzen, dass Mühe allein nicht genügt. Wer sich zwar bemüht, aber ohne Methode vorgeht, kommt auch nicht weiter. Deshalb lernen wir ja im Studium, wie man sauber argumentiert und Quellen prüft."
+    },
+    {
+     "who": "B",
+     "text": "Einverstanden. Dann könnten wir uns darauf einigen: Die Wahrheit zu suchen ist wertvoller, als sie zu besitzen – vorausgesetzt, man sucht ehrlich und mit den richtigen Werkzeugen."
+    }
+   ]
+  }
  }
 }

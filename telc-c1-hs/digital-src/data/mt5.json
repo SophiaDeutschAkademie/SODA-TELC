@@ -1025,5 +1025,268 @@
     }
    ]
   }
+ },
+ "hoertexte": {
+  "t1": {
+   "title": "Meinungen zum Thema „Forschung in den sozialen Medien – Chance oder Risiko?“",
+   "turns": [
+    {
+     "who": "Sprecherin 1",
+     "text": "Ich promoviere in Biologie und erkläre seit zwei Jahren in kurzen Videos, was in meinem Labor passiert, zum Beispiel wie sich Bienen orientieren. Inzwischen folgen mir über dreißigtausend Menschen, und ich bekomme jeden Tag Fragen, manchmal sogar von ganzen Schulklassen. Das macht mir riesigen Spaß, und ich lerne dabei selbst sehr viel. In der Wissenschaft zählt das aber praktisch nichts. Bei Bewerbungen interessiert sich niemand für meine Videos, da geht es nur um Veröffentlichungen in Fachzeitschriften. Mein Betreuer hat mich neulich sogar gefragt, ob ich meine Zeit nicht lieber in die Dissertation stecken möchte. Also drehe ich abends und am Wochenende. Wenn sich daran nichts ändert, werden viele junge Forschende bald wieder damit aufhören, weil es sich für ihre Karriere einfach nicht auszahlt."
+    },
+    {
+     "who": "Sprecher 2",
+     "text": "Ich lehre seit über dreißig Jahren theoretische Physik und habe nichts dagegen, dass jüngere Kolleginnen und Kollegen ihre Arbeit im Netz vorstellen. Ich habe mir auch einige dieser Videos angesehen, teilweise sogar mit Vergnügen. Trotzdem bleibe ich, offen gesagt, skeptisch. In sechzig Sekunden kann man vielleicht zeigen, dass ein Experiment spannend aussieht. Man kann aber nicht erklären, unter welchen Bedingungen ein Ergebnis gilt und wo seine Grenzen liegen. In meinem Fach braucht man für eine einzige Idee oft eine ganze Vorlesung. Wenn alles auf einen griffigen Satz zusammenschrumpft, bleibt am Ende ein schiefes Bild hängen. Deshalb halte ich lieber öffentliche Vorträge, bei denen ich eine Stunde Zeit habe und die Leute hinterher nachfragen können. Das ist mühsamer, aber ehrlicher."
+    },
+    {
+     "who": "Sprecherin 3",
+     "text": "Ich bin seit fünfzehn Jahren Wissenschaftsjournalistin, und ich freue mich über alle Forschenden, die in Videos selbst von ihrer Arbeit erzählen. Man sollte aber eines nicht vergessen: Wer über die eigene Studie spricht, wird kaum ihre Schwächen in den Vordergrund stellen. Das ist nur menschlich, und ich mache niemandem daraus einen Vorwurf. Unsere Aufgabe ist es dagegen, kritisch nachzufragen, andere Fachleute um ihre Einschätzung zu bitten und auch über Ergebnisse zu berichten, die einer Hochschule nicht gefallen. Leider sparen viele Redaktionen gerade bei der Wissenschaft, und frei werdende Stellen werden oft nicht neu besetzt. Wenn am Ende nur noch die Forschenden selbst und die Pressestellen der Universitäten informieren, fehlt jede Kontrolle von außen. Die Videos sind eine schöne Ergänzung, mehr aber auch nicht."
+    },
+    {
+     "who": "Sprecherin 4",
+     "text": "Ich studiere im zweiten Semester Geologie, und wenn ich ehrlich bin, hatte ich nach dem Abitur keine Ahnung, was ich machen sollte. Dann hat mir eine Freundin das Video einer Vulkanforscherin geschickt, die auf Island Gesteinsproben sammelt und dabei erklärt, was man daraus über frühere Ausbrüche lernen kann. An dem Abend habe ich mir bestimmt zwanzig Videos von ihr angesehen, bis tief in die Nacht, und eine Woche später habe ich mich eingeschrieben. In der Schule fand ich Erdkunde eher langweilig, das war vor allem Auswendiglernen. Die Forscherin hat dagegen gezeigt, wie viele Rätsel noch ungelöst sind. Inzwischen weiß ich natürlich, dass zum Studium viel mehr Mathe und Chemie gehören, als die Videos ahnen lassen. Bereut habe ich es trotzdem keinen Tag."
+    },
+    {
+     "who": "Sprecher 5",
+     "text": "Während der Pandemie habe ich als Epidemiologe fast täglich im Netz erklärt, wie sich das Virus ausbreitet und was die Zahlen bedeuten. Anfangs bekam ich viel Zuspruch, aber nach einigen Monaten kippte die Stimmung. Ich wurde beschimpft, man unterstellte mir, ich sei von der Pharmaindustrie gekauft, und irgendwann kamen Drohungen, auch gegen meine Familie. Einmal stand sogar ein Fremder vor der Haustür, und unsere Kinder hatten Angst. Schließlich habe ich meine Profile gelöscht. Heute spreche ich höchstens noch mit Journalisten, die ich persönlich kenne. Das bedaure ich, denn eigentlich halte ich es für wichtig, dass sich Fachleute öffentlich äußern. Aber damals hat mir niemand beigestanden, auch die Plattformen nicht. Das möchte ich nicht noch einmal erleben."
+    },
+    {
+     "who": "Sprecherin 6",
+     "text": "Ich leite die Pressestelle einer großen Universität. Viele unserer Forscherinnen und Forscher würden gern in den sozialen Medien über ihre Arbeit sprechen, trauen sich aber nicht – aus Angst vor Fehlern oder vor Anfeindungen. Hier sehe ich die Hochschulen in der Pflicht, denn sie profitieren schließlich auch davon, wenn ihre Ergebnisse bekannt werden. Wir bieten inzwischen Kurse an, in denen man lernt, Forschung verständlich zu erklären und mit Hasskommentaren umzugehen. Und wer regelmäßig Videos produziert, sollte dafür einen Teil seiner Arbeitszeit nutzen dürfen, statt nachts daran zu sitzen. Zwingen möchte ich allerdings niemanden. Wer lieber im Labor bleibt, soll das tun; gute Kommunikation lebt davon, dass Menschen Freude daran haben. Wir wollen nur verhindern, dass die anderen dabei allein gelassen werden."
+    },
+    {
+     "who": "Sprecher 7",
+     "text": "Ich bin Informatiker und untersuche seit einigen Jahren, wie die Empfehlungssysteme großer Plattformen funktionieren. Ob etwas stimmt, ist diesen Systemen egal. Sie zeigen, was Menschen möglichst lange auf der Plattform hält, und das sind nun einmal Inhalte, die überraschen, empören oder Angst machen. Ein Video mit dem Titel „Dieses Lebensmittel zerstört Ihr Gehirn“ wird hunderttausendfach geklickt, die vorsichtige Erklärung einer Ernährungswissenschaftlerin dagegen kaum. Wer im Netz Erfolg haben will, steht also unter Druck, zu übertreiben. Viele Forschende widerstehen dieser Versuchung, manche tappen aber in die Falle, ohne es zu merken – etwa wenn sie im Titel mehr versprechen, als ihre Studie zeigt. Ich wünsche mir, dass die Plattformen offenlegen, nach welchen Regeln sie Inhalte verbreiten. Solange das nicht geschieht, bleiben seriöse Beiträge im Nachteil."
+    },
+    {
+     "who": "Sprecher 8",
+     "text": "Ich bin einundsiebzig und schaue mir fast jeden Abend Videos über Wissenschaft an, am liebsten über Astronomie und Medizin. Meine Enkel lachen darüber, aber ich habe in meinem Leben selten so viel gelernt wie in den letzten Jahren. Am meisten überzeugen mich Forscher, die offen sagen, was sie nicht wissen. Da gibt es zum Beispiel einen Arzt, der jedes Mal erklärt, wie sicher ein Ergebnis ist und welche Fragen noch unbeantwortet sind. Früher hätte ich gedacht, so jemand versteht sein Fach nicht richtig. Heute ist es umgekehrt: Wer immer alles ganz genau weiß, dem misstraue ich. Bei denen, die auch mal zugeben, dass etwas noch unklar ist, habe ich das Gefühl, dass sie mir nichts verkaufen wollen."
+    }
+   ]
+  },
+  "t2": {
+   "title": "Radiosendung „Wissen am Abend“",
+   "cast": "Nina Hartmann, Moderatorin · Dr. Lukas Gerber, Lawinenforscher",
+   "turns": [
+    {
+     "who": "Moderatorin",
+     "text": "Herzlich willkommen bei „Wissen am Abend“. In diesen Wochen zieht es wieder Tausende in die verschneiten Berge, und mit dem Winter häufen sich leider auch die Meldungen über Lawinenunglücke. Allein in der Schweiz kommen dabei im Durchschnitt gut zwanzig Menschen pro Jahr ums Leben. Mein Gast ist heute Dr. Lukas Gerber, der an einem Forschungsinstitut in den Schweizer Alpen Lawinen untersucht. Herr Gerber, im Film genügt oft ein lauter Schrei, und schon donnert eine Lawine ins Tal. Ist da etwas dran?"
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "Nein, das ist ein hartnäckiger Mythos. Die Schallwellen einer Stimme sind viel zu schwach, um eine Schneedecke aus dem Gleichgewicht zu bringen. Ausschlaggebend ist zusätzliches Gewicht, also ein Mensch auf Skiern oder sogar eine ganze Gruppe. Bei rund 95 Prozent der tödlichen Unfälle haben die Verunglückten oder ihre Begleiter die Lawine selbst ausgelöst. Wenn die Pistendienste am frühen Morgen sprengen, ist das übrigens etwas anderes. Dabei entsteht eine Druckwelle, die viel stärker ist als jeder Ruf."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Da hat uns Hollywood also etwas vorgemacht. Wo passieren solche Unfälle denn vor allem? Ich vermute, eher abseits der Pisten als auf den Abfahrten selbst."
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "Richtig. Auf den Pisten so gut wie nie. Sie werden jeden Morgen kontrolliert, und gefährliche Hänge werden gesprengt oder gesperrt. Die allermeisten Unfälle geschehen im freien Gelände: bei Skitouren, bei Schneeschuhwanderungen oder beim Fahren im Tiefschnee neben der Piste. Wer die markierte Abfahrt verlässt, ist auf sich allein gestellt, auch wenn er nur wenige Meter vom gesicherten Bereich entfernt ist."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Und welche Rolle spielt das Wetter? Nach starken Schneefällen hört man ja besonders oft Lawinenwarnungen."
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "Neuschnee spielt natürlich eine Rolle, aber entscheidend ist der Aufbau der Schneedecke. Sie besteht aus vielen Schichten, die sich im Lauf des Winters übereinander ablagern. Bei großer Kälte kann sich darin eine lockere, grobkörnige Schicht bilden, die kaum Halt bietet. Liegt darüber fester, zusammengepresster Schnee, entsteht eine Art Brett. Ein einzelner Skifahrer kann dann die schwache Schicht zum Einsturz bringen, und das ganze Brett rutscht ab. Fast alle tödlichen Lawinen sind solche Schneebrettlawinen."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Das erinnert mich ein bisschen an ein Kartenhaus. Sieht man so etwas einem Hang von außen an?"
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "Leider nein, und das macht diese Lawinen so tückisch. Von oben wirkt der Hang oft völlig harmlos, und eine schwache Schicht kann wochenlang erhalten bleiben, auch wenn es längst nicht mehr geschneit hat. Wir graben deshalb Schneeprofile und untersuchen jede Schicht einzeln; dazu kommen Daten von automatischen Messstationen. Daraus erstellen wir im Winter jeden Tag das Lawinenbulletin."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Dieses Bulletin teilt die Gefahr in fünf Stufen ein. Ich nehme an, die meisten Unfälle passieren bei Stufe fünf, also der höchsten?"
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "Das denken viele, aber es ist eher umgekehrt. Bei Stufe fünf ist die Gefahr so offensichtlich, dass kaum jemand unterwegs ist; oft sind sogar Straßen gesperrt. Rund sechzig Prozent der tödlichen Unfälle geschehen bei Stufe drei, die „erheblich“ heißt, und fast ein Drittel bei Stufe zwei. „Erheblich“ klingt für viele nicht besonders bedrohlich, und genau darin liegt das Problem."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Ehrlich gesagt hätte ich mich bei „erheblich“ auch noch sicher gefühlt. Stellen wir uns vor, man wird trotzdem verschüttet. Kann man sich dann nicht selbst wieder ausgraben?"
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "In aller Regel nicht. Wenn eine Lawine zum Stillstand kommt, verdichtet sich der Schnee innerhalb von Sekunden und wird fest wie Beton. Oft kann man nicht einmal die Hand vor dem Gesicht bewegen. Und die Zeit drängt, denn die meisten Todesopfer ersticken unter dem Schnee. Wer in der ersten Viertelstunde befreit wird, hat gute Chancen; danach sinken sie rasch."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Was für eine beklemmende Vorstellung. Dann kann man nur hoffen, dass die Bergrettung schnell genug da ist."
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "Darauf sollte man sich nicht verlassen. Bis ein Hubschrauber am Unglücksort ist, vergeht meist zu viel Zeit. Es kommt auf die Begleiter an. Unsere Auswertungen zeigen: Wer von der eigenen Gruppe gefunden wird, überlebt in fast acht von zehn Fällen; wer erst von der organisierten Rettung gefunden wird, nur in gut jedem vierten. Deshalb gehören ein Suchgerät für Verschüttete, eine Schaufel und eine Sonde in jeden Rucksack – und man muss regelmäßig üben, damit umzugehen."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Acht von zehn gegenüber einem von vier – das ist ein gewaltiger Unterschied. Inzwischen sieht man auch Rucksäcke mit eingebautem Airbag. Wer so einen trägt, ist doch auf der sicheren Seite, oder?"
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "Ein Airbag kann Leben retten, aber er ist keine Garantie. Er soll verhindern, dass man ganz verschüttet wird, indem er einen an der Oberfläche hält. Vor Verletzungen schützt er dagegen nicht, etwa wenn die Lawine einen über Felsen oder gegen Bäume reißt. Außerdem beobachten wir, dass manche mit Airbag mehr wagen als ohne. Die beste Ausrüstung nützt nichts, wenn man in einen Hang einfährt, den man besser gemieden hätte."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Wir haben jetzt viel darüber gesprochen, wie Lawinen entstehen, welche Fehler Menschen machen und wie man Verschüttete rettet. Das alles beruht auf jahrzehntelanger Forschung. Kommen wir nun zu Ihrer eigenen Arbeit: Wie untersucht man eigentlich etwas, das so plötzlich losbricht und so viel zerstört?"
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "Zum Beispiel auf einem Versuchsgelände, auf dem wir im Winter gezielt Lawinen auslösen. Entlang der Sturzbahn stehen Messgeräte, die Geschwindigkeit, Druck und Dichte des Schnees erfassen. Große Staublawinen erreichen dabei weit über hundert Kilometer pro Stunde. Mit diesen Daten verbessern wir Computermodelle, die berechnen, wie weit eine Lawine im Ernstfall vordringen kann. Gemeinden nutzen sie für Gefahrenkarten, auf denen festgelegt ist, wo gebaut werden darf und wo nicht."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Weit über hundert Kilometer pro Stunde – da kann man einer Lawine also nicht davonfahren?"
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "Einer Staublawine sicher nicht. Bei einem Schneebrett gelingt es manchmal, zur Seite auszuweichen, aber das ist eher Glückssache."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Sie haben eben die Gefahrenkarten erwähnt. Bedrohen Lawinen heute noch Dörfer? Ich dachte, das gehört längst der Vergangenheit an."
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "Viel seltener als früher, aber ganz gebannt ist die Gefahr nicht. Im Lawinenwinter 1951 kamen in den Alpen zahlreiche Menschen in ihren Häusern ums Leben. Danach hat man Verbauungen errichtet, Schutzwälder gepflegt und Gefahrenkarten eingeführt. Heute trifft es fast nur noch Menschen im freien Gelände. In extremen Wintern sind aber auch Siedlungen wieder bedroht."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Ein Blick in die Zukunft: Wie verändert der Klimawandel die Situation? Wenn es weniger schneit, müsste es doch auch weniger Lawinen geben."
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "In tieferen Lagen stimmt das zum Teil, weil dort häufiger Regen statt Schnee fällt. Insgesamt verschwinden die Lawinen aber nicht, sie verändern sich. Wir beobachten mehr Nassschneelawinen, die früher vor allem im Frühjahr abgingen und heute zunehmend auch mitten im Winter vorkommen. Für unsere Vorhersagen ist das eine Herausforderung, weil sich nasser Schnee ganz anders verhält als trockener."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "Das klingt, als würde Ihnen die Arbeit so schnell nicht ausgehen. Zum Schluss noch eine praktische Frage: Was sagen Sie Menschen, die in diesem Winter zum ersten Mal abseits der Pisten unterwegs sein wollen?"
+    },
+    {
+     "who": "Dr. Gerber",
+     "text": "Machen Sie vorher einen Lawinenkurs, und gehen Sie die ersten Touren mit einer Bergführerin oder einem Bergführer. Lesen Sie jeden Morgen das Lawinenbulletin, und zwar nicht nur die Gefahrenstufe, sondern auch den Text darunter, der beschreibt, welche Hänge besonders gefährdet sind. Und haben Sie den Mut umzukehren, auch wenn die anderen weitergehen wollen. Der Berg läuft nicht weg."
+    },
+    {
+     "who": "Moderatorin",
+     "text": "„Der Berg läuft nicht weg“ – das nehme ich mit. Herr Gerber, vielen Dank für das Gespräch. Und Ihnen, liebe Hörerinnen und Hörer, danke ich fürs Zuhören."
+    }
+   ]
+  },
+  "t3": {
+   "title": "Vortrag „Warum die Welt kurzsichtig wird“",
+   "cast": "Prof. Dr. Peter Kessler, Moderator der Ringvorlesung · Dr. Elena Roth, Referentin",
+   "turns": [
+    {
+     "who": "Moderator",
+     "paragraphs": [
+      "Meine Damen und Herren, liebe Studierende, herzlich willkommen zur sechsten Sitzung unserer Ringvorlesung „Mensch und Gesundheit“. Wer von Ihnen eine Brille trägt, ist heute Abend in guter Gesellschaft, denn es geht um die Frage, warum immer mehr Menschen kurzsichtig werden. Ich freue mich, dass Dr. Elena Roth zu uns gekommen ist. Sie ist Oberärztin an einer Universitätsaugenklinik und erforscht seit vielen Jahren, wie sich die Augen von Kindern entwickeln. Frau Roth, Sie haben das Wort."
+     ],
+     "text": "Meine Damen und Herren, liebe Studierende, herzlich willkommen zur sechsten Sitzung unserer Ringvorlesung „Mensch und Gesundheit“. Wer von Ihnen eine Brille trägt, ist heute Abend in guter Gesellschaft, denn es geht um die Frage, warum immer mehr Menschen kurzsichtig werden. Ich freue mich, dass Dr. Elena Roth zu uns gekommen ist. Sie ist Oberärztin an einer Universitätsaugenklinik und erforscht seit vielen Jahren, wie sich die Augen von Kindern entwickeln. Frau Roth, Sie haben das Wort."
+    },
+    {
+     "who": "Dr. Roth",
+     "paragraphs": [
+      "Vielen Dank, Herr Kessler, und guten Abend. Schauen Sie sich einmal im Saal um: Wie viele Ihrer Nachbarn tragen eine Brille? Vermutlich ein beachtlicher Teil. Kurzsichtigkeit ist die häufigste Sehschwäche überhaupt, und in manchen Regionen der Welt ist sie innerhalb weniger Jahrzehnte zum Normalfall geworden. Einige Fachleute sprechen deshalb von einer Epidemie, obwohl es sich natürlich nicht um eine ansteckende Krankheit handelt. Ich möchte Ihnen heute erklären, was im kurzsichtigen Auge geschieht, wie stark sich die Kurzsichtigkeit verbreitet hat, welche Ursachen wir kennen und was man dagegen tun kann.",
+      "Beginnen wir mit den Grundlagen. Wer kurzsichtig ist, sieht in der Nähe scharf, in der Ferne dagegen verschwommen. In einem normalsichtigen Auge bündeln Hornhaut und Linse das einfallende Licht so, dass genau auf der Netzhaut ein scharfes Bild entsteht. Bei den meisten Kurzsichtigen liegt das Problem jedoch nicht in der Linse, sondern in der Form des Auges: Der Augapfel ist zu lang gewachsen. Man kann sich das wie bei einem Fotoapparat vorstellen, bei dem der Abstand zwischen Linse und Film nicht stimmt. Das scharfe Bild entsteht dadurch schon vor der Netzhaut, und auf der Netzhaut selbst kommt nur ein verschwommenes an. Weil die Achse des Auges zu lang ist, sprechen Fachleute in diesem Fall von einer Achsenmyopie. Schon ein Millimeter zu viel macht etwa drei Dioptrien aus – das ist ungefähr der Unterschied zwischen klarer Sicht und einem Alltag mit Brille.",
+      "Wie stark sich die Kurzsichtigkeit ausgebreitet hat, zeigt sich besonders deutlich in Ostasien. Vor dem Zweiten Weltkrieg waren dort zwanzig bis vierzig Prozent der jungen Erwachsenen kurzsichtig. Heute sind es je nach Land sechzig bis neunzig Prozent; in manchen Großstädten trägt fast jeder Schulabgänger eine Brille. Auch weltweit steigen die Zahlen. Eine viel zitierte Hochrechnung aus dem Jahr 2016 geht davon aus, dass im Jahr 2050 etwa die Hälfte der Weltbevölkerung kurzsichtig sein wird, also knapp fünf Milliarden Menschen. Im Jahr 2000 war es noch nicht einmal ein Viertel.",
+      "Und wie sieht es bei uns aus? Hier habe ich eine gute Nachricht. Ein Team der Universitätsaugenklinik Freiburg hat vor Kurzem rund 1,25 Millionen Brillenverordnungen für Kinder und Jugendliche aus den Jahren 2001 bis 2025 ausgewertet. Das Ergebnis: Der Anteil der Kurzsichtigen ist in diesem Zeitraum nicht gestiegen, sondern weitgehend stabil geblieben. Zwar bekommen Kinder ihre erste Brille heute etwas früher als vor zwanzig Jahren, das liegt aber vermutlich daran, dass Eltern und Ärzte aufmerksamer geworden sind. Auch für Europa insgesamt zeigen Auswertungen, dass sich der Anteil seit dem Jahr 2000 kaum verändert hat. Von ostasiatischen Verhältnissen sind wir also weit entfernt – zumindest bisher.",
+      "Woran liegt dieser Unterschied? Die Gene spielen durchaus eine Rolle: Kinder kurzsichtiger Eltern werden häufiger selbst kurzsichtig. Aber Gene verändern sich nicht innerhalb von zwei oder drei Generationen. Der rasche Anstieg in Ostasien muss also vor allem mit der Umwelt zu tun haben. Lange hat man das viele Lesen und Lernen verantwortlich gemacht, und ganz falsch ist das nicht. Heute wissen wir aber, dass ein anderer Faktor mindestens ebenso wichtig ist: zu wenig Zeit im Freien. Draußen ist das Licht selbst an einem trüben Tag um ein Vielfaches heller als in einem gut beleuchteten Klassenzimmer. Dieses helle Licht führt dazu, dass in der Netzhaut vermehrt der Botenstoff Dopamin freigesetzt wird, und dieser Stoff bremst offenbar das Längenwachstum des Auges. Kinder, die viel draußen sind, werden deshalb seltener kurzsichtig – ganz gleich, ob sie dabei Fußball spielen oder auf einer Bank sitzen und lesen. Und die Bildschirme? Viele Eltern befürchten, dass Smartphones und Tablets die Augen ihrer Kinder verderben. Eine große Auswertung von 45 Studien mit mehr als 330 000 Teilnehmenden hat darauf im Jahr 2025 eine differenzierte Antwort gegeben. Bei bis zu etwa einer Stunde Bildschirmzeit am Tag fand sich kein nachweisbarer Zusammenhang. Oberhalb dieser Schwelle steigt das Risiko jedoch spürbar, und zwar mit jeder weiteren Stunde um rund ein Fünftel. Der Bildschirm schadet dabei wohl nicht nur, weil man lange in die Nähe schaut. Die Zeit vor dem Bildschirm ist meistens auch Zeit, die man drinnen verbringt. Für Eltern heißt das: Ein kurzes Video am Abend ist kein Grund zur Sorge, stundenlanges Spielen am Tablet dagegen schon.",
+      "Dass man gegensteuern kann, zeigt das Beispiel Taiwan. Dort war der Anteil der Grundschulkinder mit schlechter Sehschärfe zwischen 2001 und 2011 von etwa 35 auf 50 Prozent gestiegen. Schon 2010 hatte die Regierung deshalb ein Programm mit dem Namen „Tian-Tian 120“ gestartet. Der Name bedeutet so viel wie „jeden Tag 120“. Gemeint sind 120 Minuten: So viel Zeit sollten die Kinder täglich im Freien verbringen, zum Beispiel in den Pausen oder beim Unterricht auf dem Schulhof. Das Ergebnis war bemerkenswert. Zum ersten Mal seit vielen Jahren ging der Anteil wieder zurück, bis 2015 auf etwa 46 Prozent. Das klingt vielleicht nach wenig, aber es war die Umkehr eines Trends, den viele für unaufhaltsam gehalten hatten.",
+      "Was aber, wenn ein Kind bereits kurzsichtig ist? Eine Brille gleicht die Sehschwäche aus, aufhalten kann sie das Wachstum des Auges jedoch nicht. Übrigens stimmt es nicht, dass eine Brille die Augen schlechter macht; das ist ein verbreiteter Irrtum. Um das Fortschreiten zu bremsen, gibt es heute vor allem zwei Möglichkeiten: Augentropfen mit dem Wirkstoff Atropin in sehr niedriger Dosierung sowie spezielle Brillengläser und Kontaktlinsen. Beides kann das Wachstum verlangsamen, aber nicht ganz stoppen. Warum ist das so wichtig? Bei einer hohen Kurzsichtigkeit ist das Auge stark gedehnt, und dadurch steigt im späteren Leben deutlich das Risiko für ernste Erkrankungen wie eine Netzhautablösung. Kurzsichtigkeit ist also nicht nur eine Frage der richtigen Brille, sondern kann im Alter sogar das Sehvermögen gefährden.",
+      "Was folgt aus alldem? Mein wichtigster Rat an Eltern ist einfach und kostet nichts: Schicken Sie Ihre Kinder nach draußen, wenn möglich zwei Stunden am Tag, und achten Sie darauf, dass Bildschirmzeit nicht an die Stelle von Zeit im Freien tritt. Und Ihnen als Studierenden möchte ich Folgendes mitgeben: Auch bei jungen Erwachsenen kann eine Kurzsichtigkeit noch zunehmen, gerade in Phasen, in denen man viel liest und am Schreibtisch sitzt. Machen Sie deshalb beim Lernen regelmäßig Pausen, und verbringen Sie diese, wann immer es geht, draußen im Hellen. Ihre Augen werden davon profitieren. Vielen Dank für Ihre Aufmerksamkeit."
+     ],
+     "text": "Vielen Dank, Herr Kessler, und guten Abend. Schauen Sie sich einmal im Saal um: Wie viele Ihrer Nachbarn tragen eine Brille? Vermutlich ein beachtlicher Teil. Kurzsichtigkeit ist die häufigste Sehschwäche überhaupt, und in manchen Regionen der Welt ist sie innerhalb weniger Jahrzehnte zum Normalfall geworden. Einige Fachleute sprechen deshalb von einer Epidemie, obwohl es sich natürlich nicht um eine ansteckende Krankheit handelt. Ich möchte Ihnen heute erklären, was im kurzsichtigen Auge geschieht, wie stark sich die Kurzsichtigkeit verbreitet hat, welche Ursachen wir kennen und was man dagegen tun kann. Beginnen wir mit den Grundlagen. Wer kurzsichtig ist, sieht in der Nähe scharf, in der Ferne dagegen verschwommen. In einem normalsichtigen Auge bündeln Hornhaut und Linse das einfallende Licht so, dass genau auf der Netzhaut ein scharfes Bild entsteht. Bei den meisten Kurzsichtigen liegt das Problem jedoch nicht in der Linse, sondern in der Form des Auges: Der Augapfel ist zu lang gewachsen. Man kann sich das wie bei einem Fotoapparat vorstellen, bei dem der Abstand zwischen Linse und Film nicht stimmt. Das scharfe Bild entsteht dadurch schon vor der Netzhaut, und auf der Netzhaut selbst kommt nur ein verschwommenes an. Weil die Achse des Auges zu lang ist, sprechen Fachleute in diesem Fall von einer Achsenmyopie. Schon ein Millimeter zu viel macht etwa drei Dioptrien aus – das ist ungefähr der Unterschied zwischen klarer Sicht und einem Alltag mit Brille. Wie stark sich die Kurzsichtigkeit ausgebreitet hat, zeigt sich besonders deutlich in Ostasien. Vor dem Zweiten Weltkrieg waren dort zwanzig bis vierzig Prozent der jungen Erwachsenen kurzsichtig. Heute sind es je nach Land sechzig bis neunzig Prozent; in manchen Großstädten trägt fast jeder Schulabgänger eine Brille. Auch weltweit steigen die Zahlen. Eine viel zitierte Hochrechnung aus dem Jahr 2016 geht davon aus, dass im Jahr 2050 etwa die Hälfte der Weltbevölkerung kurzsichtig sein wird, also knapp fünf Milliarden Menschen. Im Jahr 2000 war es noch nicht einmal ein Viertel. Und wie sieht es bei uns aus? Hier habe ich eine gute Nachricht. Ein Team der Universitätsaugenklinik Freiburg hat vor Kurzem rund 1,25 Millionen Brillenverordnungen für Kinder und Jugendliche aus den Jahren 2001 bis 2025 ausgewertet. Das Ergebnis: Der Anteil der Kurzsichtigen ist in diesem Zeitraum nicht gestiegen, sondern weitgehend stabil geblieben. Zwar bekommen Kinder ihre erste Brille heute etwas früher als vor zwanzig Jahren, das liegt aber vermutlich daran, dass Eltern und Ärzte aufmerksamer geworden sind. Auch für Europa insgesamt zeigen Auswertungen, dass sich der Anteil seit dem Jahr 2000 kaum verändert hat. Von ostasiatischen Verhältnissen sind wir also weit entfernt – zumindest bisher. Woran liegt dieser Unterschied? Die Gene spielen durchaus eine Rolle: Kinder kurzsichtiger Eltern werden häufiger selbst kurzsichtig. Aber Gene verändern sich nicht innerhalb von zwei oder drei Generationen. Der rasche Anstieg in Ostasien muss also vor allem mit der Umwelt zu tun haben. Lange hat man das viele Lesen und Lernen verantwortlich gemacht, und ganz falsch ist das nicht. Heute wissen wir aber, dass ein anderer Faktor mindestens ebenso wichtig ist: zu wenig Zeit im Freien. Draußen ist das Licht selbst an einem trüben Tag um ein Vielfaches heller als in einem gut beleuchteten Klassenzimmer. Dieses helle Licht führt dazu, dass in der Netzhaut vermehrt der Botenstoff Dopamin freigesetzt wird, und dieser Stoff bremst offenbar das Längenwachstum des Auges. Kinder, die viel draußen sind, werden deshalb seltener kurzsichtig – ganz gleich, ob sie dabei Fußball spielen oder auf einer Bank sitzen und lesen. Und die Bildschirme? Viele Eltern befürchten, dass Smartphones und Tablets die Augen ihrer Kinder verderben. Eine große Auswertung von 45 Studien mit mehr als 330 000 Teilnehmenden hat darauf im Jahr 2025 eine differenzierte Antwort gegeben. Bei bis zu etwa einer Stunde Bildschirmzeit am Tag fand sich kein nachweisbarer Zusammenhang. Oberhalb dieser Schwelle steigt das Risiko jedoch spürbar, und zwar mit jeder weiteren Stunde um rund ein Fünftel. Der Bildschirm schadet dabei wohl nicht nur, weil man lange in die Nähe schaut. Die Zeit vor dem Bildschirm ist meistens auch Zeit, die man drinnen verbringt. Für Eltern heißt das: Ein kurzes Video am Abend ist kein Grund zur Sorge, stundenlanges Spielen am Tablet dagegen schon. Dass man gegensteuern kann, zeigt das Beispiel Taiwan. Dort war der Anteil der Grundschulkinder mit schlechter Sehschärfe zwischen 2001 und 2011 von etwa 35 auf 50 Prozent gestiegen. Schon 2010 hatte die Regierung deshalb ein Programm mit dem Namen „Tian-Tian 120“ gestartet. Der Name bedeutet so viel wie „jeden Tag 120“. Gemeint sind 120 Minuten: So viel Zeit sollten die Kinder täglich im Freien verbringen, zum Beispiel in den Pausen oder beim Unterricht auf dem Schulhof. Das Ergebnis war bemerkenswert. Zum ersten Mal seit vielen Jahren ging der Anteil wieder zurück, bis 2015 auf etwa 46 Prozent. Das klingt vielleicht nach wenig, aber es war die Umkehr eines Trends, den viele für unaufhaltsam gehalten hatten. Was aber, wenn ein Kind bereits kurzsichtig ist? Eine Brille gleicht die Sehschwäche aus, aufhalten kann sie das Wachstum des Auges jedoch nicht. Übrigens stimmt es nicht, dass eine Brille die Augen schlechter macht; das ist ein verbreiteter Irrtum. Um das Fortschreiten zu bremsen, gibt es heute vor allem zwei Möglichkeiten: Augentropfen mit dem Wirkstoff Atropin in sehr niedriger Dosierung sowie spezielle Brillengläser und Kontaktlinsen. Beides kann das Wachstum verlangsamen, aber nicht ganz stoppen. Warum ist das so wichtig? Bei einer hohen Kurzsichtigkeit ist das Auge stark gedehnt, und dadurch steigt im späteren Leben deutlich das Risiko für ernste Erkrankungen wie eine Netzhautablösung. Kurzsichtigkeit ist also nicht nur eine Frage der richtigen Brille, sondern kann im Alter sogar das Sehvermögen gefährden. Was folgt aus alldem? Mein wichtigster Rat an Eltern ist einfach und kostet nichts: Schicken Sie Ihre Kinder nach draußen, wenn möglich zwei Stunden am Tag, und achten Sie darauf, dass Bildschirmzeit nicht an die Stelle von Zeit im Freien tritt. Und Ihnen als Studierenden möchte ich Folgendes mitgeben: Auch bei jungen Erwachsenen kann eine Kurzsichtigkeit noch zunehmen, gerade in Phasen, in denen man viel liest und am Schreibtisch sitzt. Machen Sie deshalb beim Lernen regelmäßig Pausen, und verbringen Sie diese, wann immer es geht, draußen im Hellen. Ihre Augen werden davon profitieren. Vielen Dank für Ihre Aufmerksamkeit."
+    },
+    {
+     "who": "Moderator",
+     "paragraphs": [
+      "Vielen Dank, Frau Roth, für diesen im wahrsten Sinne des Wortes erhellenden Vortrag. Wir haben jetzt Zeit für Ihre Fragen."
+     ],
+     "text": "Vielen Dank, Frau Roth, für diesen im wahrsten Sinne des Wortes erhellenden Vortrag. Wir haben jetzt Zeit für Ihre Fragen."
+    }
+   ]
+  }
+ },
+ "muster": {
+  "praes": {
+   "name": "Präsentation",
+   "head": "Teilnehmer/in A, Thema 2: Einwegverpackungen verbieten? (356 Wörter, ca. 3 Minuten)",
+   "paragraphs": [
+    "Ich möchte heute über die Frage sprechen, ob Einwegverpackungen für Essen und Getränke zum Mitnehmen verboten werden sollten. Jeder von uns kennt das: Morgens holt man sich einen Kaffee im Pappbecher, mittags eine Nudelbox, und abends quellen in der Innenstadt die Mülleimer über. Ich habe einmal eine Woche lang gezählt, wie viele solcher Verpackungen ich selbst wegwerfe – es waren über zwanzig. Und dabei halte ich mich eigentlich für jemanden, der auf so etwas achtet. Ich gehe so vor: Zuerst nenne ich die Argumente für ein Verbot, dann die Einwände, und am Ende ziehe ich ein Fazit.",
+    "Für ein Verbot spricht zunächst die Müllmenge. Becher, Schalen und Deckel werden oft nur wenige Minuten benutzt und landen dann im Abfall oder sogar in der Natur. Außerdem verbrauchen sie Rohstoffe und Energie, obwohl es längst Alternativen gibt, nämlich Mehrwegbecher und -schalen, die man zurückgeben kann. Seit 2023 müssen größere Restaurants und Imbisse in Deutschland, die Essen zum Mitnehmen verkaufen, deshalb auch Mehrwegverpackungen anbieten. Und das Beispiel Tübingen zeigt, dass Druck wirkt: Dort zahlen die Betriebe seit 2022 für jede Einwegverpackung 50 Cent Steuer, und viele bieten inzwischen Mehrweg an.",
+    "Es gibt allerdings gewichtige Einwände. Mehrweg ist nur dann besser für die Umwelt, wenn die Behälter wirklich oft benutzt werden. Ein Becher, der nach zwei Einsätzen im Schrank verschwindet, schadet mehr als ein Pappbecher. Für kleine Imbisse bedeutet ein Verbot außerdem zusätzliche Kosten, etwa für Spülmaschinen und Personal. Und viele Menschen, die den ganzen Tag unterwegs sind, wollen nicht ständig Behälter mit sich herumtragen oder zurückbringen. Hinzu kommt die Hygiene: Nicht jeder verlässt sich gern darauf, dass ein Becher, den vorher jemand anderes benutzt hat, gründlich gespült wurde.",
+    "Mein Fazit: Ein vollständiges Verbot halte ich im Moment für verfrüht. Sinnvoller fände ich es, Einwegverpackungen spürbar teurer zu machen, so wie in Tübingen, und gleichzeitig ein einheitliches Pfandsystem zu schaffen, sodass man einen Becher in einem Café ausleihen und in einem anderen zurückgeben kann. Die Einnahmen aus einer solchen Abgabe könnten in Spülstationen und Rückgabeautomaten fließen. Dann wird Mehrweg zur bequemen Lösung – und genau das braucht es, damit sich wirklich etwas ändert. Danke fürs Zuhören, ich bin gespannt auf deine Fragen."
+   ]
+  },
+  "zus": {
+   "name": "Zusammenfassung und Anschlussfragen",
+   "head": "",
+   "turns": [
+    {
+     "who": "B",
+     "text": "Du hast darüber gesprochen, ob Einwegverpackungen verboten werden sollten. Für ein Verbot sprechen deiner Meinung nach vor allem die Müllmenge und der Verbrauch von Rohstoffen und Energie. Besonders interessant fand ich das Beispiel aus Tübingen, wo die Betriebe für jede Einwegverpackung 50 Cent Steuer zahlen müssen – das wusste ich nicht. Als Einwände hast du genannt, dass Mehrweg nur bei häufiger Nutzung besser ist, dass kleine Imbisse zusätzliche Kosten hätten und dass viele nicht ständig Behälter mit sich herumtragen wollen. Am Ende hast du dich gegen ein sofortiges Verbot ausgesprochen und stattdessen höhere Preise für Einweg und ein einheitliches Pfandsystem vorgeschlagen."
+    },
+    {
+     "who": "B",
+     "text": "Du meintest, dass ein Mehrwegbecher oft benutzt werden muss, damit er sich lohnt. Weißt du ungefähr, wie oft?"
+    },
+    {
+     "who": "A",
+     "text": "Genaue Zahlen habe ich nicht im Kopf, das hängt vom Material und vom Spülen ab. Aber es sind auf jeden Fall deutlich mehr als zwei oder drei Einsätze. Deshalb finde ich ein Pfand so wichtig: Dann kommen die Becher zurück und werden wirklich wiederverwendet."
+    },
+    {
+     "who": "B",
+     "text": "Und wer sollte so ein einheitliches Pfandsystem organisieren – die Städte oder die Betriebe selbst?"
+    },
+    {
+     "who": "A",
+     "text": "Am besten die Betriebe gemeinsam, aber nach verbindlichen Regeln vom Staat. Bei Pfandflaschen funktioniert das ja schon lange bundesweit. Etwas Ähnliches könnte ich mir für Becher und Essensboxen gut vorstellen."
+    }
+   ]
+  },
+  "disk": {
+   "name": "Diskussion",
+   "head": "Zitat 3: „Wer es einmal so weit gebracht hat, dass er nicht mehr irrt, der hat auch zu arbeiten aufgehört.“ (Ausschnitt)",
+   "turns": [
+    {
+     "who": "A",
+     "text": "Ich verstehe Planck so: Wer arbeitet und Neues ausprobiert, macht zwangsläufig Fehler. Nur wer gar nichts mehr versucht, kann sich auch nicht mehr irren."
+    },
+    {
+     "who": "B",
+     "text": "Das sehe ich ähnlich. Planck hat ja selbst die Quantentheorie mitbegründet, und dafür mussten viele alte Annahmen der Physik über Bord geworfen werden. Ohne Irrtümer gäbe es diesen Fortschritt nicht."
+    },
+    {
+     "who": "A",
+     "text": "Genau. Und das gilt auch fürs Studium. Viele haben Angst, im Seminar etwas Falsches zu sagen, und schweigen lieber. Aber gerade dann lernt man nichts."
+    },
+    {
+     "who": "B",
+     "text": "Da stimme ich dir zu. Ich glaube allerdings, dass es darauf ankommt, wo ein Fehler passiert. Bei einer Ärztin oder einem Piloten kann ein Irrtum schlimme Folgen haben. In solchen Berufen reicht es nicht, einfach zu sagen: Fehler gehören eben dazu."
+    },
+    {
+     "who": "A",
+     "text": "Das stimmt. Planck denkt dabei aber vor allem an die Forschung. Dort gehört der Irrtum zur Methode: Man stellt eine Hypothese auf, prüft sie, und oft erweist sie sich als falsch."
+    },
+    {
+     "who": "B",
+     "text": "Und selbst in der Medizin lernt man aus Fehlern, wenn man offen darüber spricht. In vielen Krankenhäusern gibt es zum Beispiel Systeme, in denen man Beinahe-Fehler anonym melden kann."
+    },
+    {
+     "who": "A",
+     "text": "Ich würde trotzdem ergänzen, dass man nicht jeden Fehler feiern sollte. Wer immer wieder denselben Fehler macht, arbeitet auch nicht besonders gut."
+    },
+    {
+     "who": "B",
+     "text": "Einverstanden. Dann könnten wir uns darauf einigen: Irrtümer sind der Preis für jede echte Arbeit – entscheidend ist, dass man aus ihnen lernt und sie nicht wiederholt."
+    }
+   ]
+  }
  }
 }

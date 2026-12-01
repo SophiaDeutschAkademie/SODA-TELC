@@ -39,9 +39,10 @@ def check_glyphs(font_path, text):
 
 
 def strip_notes(obj, top=True):
-    """Arbeitsnotizen (notes) und den index-Block (nur für index.html) entfernen; model.notes (Randnotizen der Musterlösung) bleiben."""
+    """Arbeitsnotizen (notes), den index-Block (nur für index.html) und die Texte für die Erklärungsseiten (hoertexte, muster)
+    entfernen; model.notes (Randnotizen der Musterlösung) bleiben."""
     if isinstance(obj, dict):
-        drop = {"notes", "index"} if top else set()
+        drop = {"notes", "index", "hoertexte", "muster"} if top else set()
         return {k: strip_notes(v, False) for k, v in obj.items() if k not in drop}
     if isinstance(obj, list):
         return [strip_notes(v, False) for v in obj]

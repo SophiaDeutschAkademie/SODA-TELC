@@ -1018,5 +1018,270 @@
         }
       ]
     }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Du oder Sie an der Hochschule?“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Ich komme aus Schweden und verbringe gerade ein Austauschjahr in Göttingen. Bei uns duzt man fast jeden, auch die Professorin oder den Chef; gesiezt wird eigentlich nur noch die königliche Familie. In meiner ersten Woche hier habe ich einem Professor eine Mail geschrieben, die mit „Hallo Thomas“ anfing. Seine Antwort war freundlich, aber sie begann mit „Sehr geehrte Frau Lindqvist“. Da wusste ich, dass ich etwas falsch gemacht hatte, und musste selbst darüber lachen. Am Anfang kam mir das Sie ziemlich kühl vor, so, als wollte man mich auf Abstand halten. Heute sehe ich das anders. Hier zeigt man damit eher, dass man den anderen ernst nimmt. Eine Freundin, die in Paris studiert, hat mir erzählt, dass man dort die Dozenten ebenfalls siezt."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Seit fast dreißig Jahren lehre ich Zivilrecht, und ich sieze meine Studierenden – und sie mich. Das hat nichts mit Eitelkeit zu tun. Ich korrigiere Hausarbeiten, ich nehme mündliche Prüfungen ab, und manchmal muss ich jemanden durchfallen lassen. Das ist schon unter normalen Umständen unangenehm genug. Würden wir uns duzen, entstünde eine Vertrautheit, die mir solche Entscheidungen erschweren würde, und den Studierenden vermutlich auch. Dabei halte ich mich durchaus für zugänglich: Meine Sprechstunde ist immer voll, und nach dem Examen gehe ich gern mit der Fachschaft etwas trinken. Aber ich bin nicht der Freund meiner Studierenden, sondern ihr Prüfer. Ein gewisser Abstand schützt beide Seiten, gerade dann, wenn es um Noten geht. Niemand soll das Gefühl haben, seine Note hänge davon ab, wie gut wir uns verstehen."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "Ich promoviere in Informatik, und bei uns am Lehrstuhl duzen sich alle, von der studentischen Hilfskraft bis zum Professor. In meinem Fach ist das völlig normal, und im Alltag ist es auch angenehm. Man spricht direkter, man fragt eher nach, niemand muss sich verstellen. Trotzdem bin ich inzwischen skeptisch geworden. Mein Vertrag läuft nächsten Sommer aus, und ob er verlängert wird, entscheidet derselbe Mensch, mit dem ich mittags in der Kaffeeküche über Fußball rede. Das Du erweckt den Eindruck, wir stünden auf einer Stufe. Das stimmt aber nicht. Gerade weil der Ton so locker ist, vergessen manche, wie sehr wir Doktoranden von unseren Betreuern abhängen. Man sollte sich das ab und zu bewusst machen. Ein Sie würde daran auch nichts ändern."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Ich studiere Maschinenbau im vierten Semester. In einem Projektseminar hat uns der Dozent gleich in der ersten Sitzung das Du angeboten. Ich fand das super, das wirkte modern und unkompliziert. Am Ende des Semesters gab es dann eine Klausur, die meiner Meinung nach viel zu schwer war, mit Aufgaben, die im Seminar nie vorgekommen waren. Eigentlich wollte ich ihm eine Mail schreiben und mich beschweren. Ich habe dreimal angefangen und es dann gelassen. Es hat sich angefühlt, als würde ich einem Kumpel Vorwürfe machen. Mit einem „Sehr geehrter Herr Dr. Albers“ wäre mir das wohl leichter gefallen. Vielleicht hätte die Beschwerde ohnehin nichts geändert, aber ich hätte sie wenigstens abgeschickt. Ich bin nicht grundsätzlich gegen das Du, aber in Zukunft überlege ich mir zweimal, ob ich es annehme."
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "Im Prüfungsamt arbeite ich seit zwölf Jahren, und jeden Tag bekomme ich Dutzende Mails von Studierenden. Ob mich jemand duzt oder siezt, ist mir ehrlich gesagt ziemlich egal. Viele junge Leute sind es vom Sportverein oder aus dem Nebenjob gewohnt, alle zu duzen, das nehme ich niemandem übel. Was mich ärgert, sind Nachrichten wie „Hey, wann kommen endlich die Ergebnisse?“ – ohne Namen, ohne Matrikelnummer, ohne Gruß. Dann muss ich erst einmal herausfinden, wer überhaupt schreibt. Ein „Liebe Frau Kraus, könnten Sie mir bitte sagen …“ kostet zehn Sekunden. Auch mit „Hallo, kannst du bitte einmal nachschauen“ habe ich kein Problem, wenn der Rest stimmt. Es kommt auf die Art an, nicht auf ein einzelnes Wort."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "Ich bin seit drei Jahren Professor für Experimentalphysik. In meinen Vorlesungen mit dreihundert Leuten bleibt es beim Sie, das ergibt sich von selbst. In den kleinen Seminaren biete ich dagegen gleich zu Beginn das Du an. Früher habe ich oft erlebt, dass die Leute stumm dasaßen, aus Angst, etwas Falsches zu sagen. Seit wir uns duzen, melden sich viel mehr zu Wort, und es entstehen richtige Diskussionen, auch mit mir. Natürlich muss niemand mitmachen. Wer lieber beim Sie bleiben möchte, sagt das, und dann sieze ich die Person eben. Das kommt ungefähr einmal pro Semester vor. Für mich ist das Du schlicht ein Mittel für bessere Seminare. Beim Prüfen merke ich keinen Unterschied: Eine schwache Arbeit bleibt eine schwache Arbeit."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "Als Sprachwissenschaftlerin beschäftige ich mich mit Anredeformen. Früher galt eine einfache Regel: Der Ältere oder Ranghöhere bietet das Du an, und dann trinkt man vielleicht sogar Brüderschaft. Heute ist das viel bunter. Es gibt das sogenannte Hamburger Sie, bei dem man jemanden mit dem Vornamen anspricht und trotzdem siezt, und umgekehrt das Münchner Du mit dem Nachnamen. An Hochschulen hängt vieles vom Fach ab: In der Informatik duzt man sich, in der Medizin oder in den Rechtswissenschaften eher nicht. Immer wieder höre ich die Forderung, die Universitäten sollten das endlich einheitlich regeln. Davon halte ich nichts. Sprache entwickelt sich aus dem Miteinander, nicht aus Verordnungen, und jedes Fach hat nun einmal seine eigene Kultur."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Mit zweiundsiebzig besuche ich als Gasthörer Seminare in Geschichte. Als mich eine Studentin in der ersten Sitzung fragte: „Du, kannst du mir mal deine Notizen leihen?“, war ich, ehrlich gesagt, empört. In meinem Berufsleben als Ingenieur hätte das niemand gewagt, nicht einmal nach Jahren. Dann habe ich mich aber gefragt, was mich daran eigentlich stört. Die jungen Leute meinen es ja nicht respektlos. Sie behandeln mich einfach wie einen von ihnen, und genau das wollte ich doch, als ich mich eingeschrieben habe. Inzwischen genieße ich es richtig. Ich bin nicht mehr der alte Herr in der letzten Reihe, sondern gehöre zur Gruppe. Manchmal gehen wir nach dem Seminar zusammen Kaffee trinken. Meine Frau behauptet sogar, ich sei dadurch zehn Jahre jünger geworden."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Natur und Forschung“",
+      "cast": "Florian Becker, Moderator · Dr. Anna Lindner, Ornithologin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Guten Abend und herzlich willkommen bei „Natur und Forschung“. Wer in diesen Wochen nach oben schaut, sieht sie vielleicht: Kraniche in langen Keilen, Gänse, riesige Schwärme von Staren. Der Herbstzug ist in vollem Gang. Mein Gast ist Dr. Anna Lindner, Ornithologin an einer Vogelwarte in Süddeutschland. Frau Lindner, die naheliegende Erklärung lautet ja: Den Vögeln wird es bei uns im Winter einfach zu kalt. Stimmt das?"
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Nur bedingt. Viele Vögel halten Kälte erstaunlich gut aus, solange sie genug zu fressen finden. Entscheidend ist das Futter: Wer sich von Insekten ernährt, wie die Schwalbe oder der Mauersegler, findet im Winter schlicht nichts mehr. Die kürzer werdenden Tage spielen zwar eine Rolle, aber nur als Signal. Sie zeigen dem Vogel an, wann es Zeit ist aufzubrechen. Der Grund für die Reise ist der Hunger."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das hätte ich nicht gedacht. Früher wusste man ja überhaupt nicht, wohin die Vögel im Herbst verschwinden, oder? Ich erinnere mich an alte Geschichten, nach denen sie den Winter irgendwo versteckt verbringen."
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Das stimmt. Lange gab es dazu die abenteuerlichsten Vorstellungen. Manche glaubten, Schwalben verbrächten den Winter am Grund von Teichen, und es hieß sogar, Vögel würden sich in andere Arten verwandeln. Den Beweis, dass Störche bis nach Afrika fliegen, lieferte 1822 ein Storch, der in Mecklenburg erlegt wurde. In seinem Hals steckte ein rund 75 Zentimeter langer Pfeil aus Zentralafrika. Er ist heute in Rostock ausgestellt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Was für eine Geschichte! Aber woher wissen eigentlich die jungen Vögel, wohin die Reise geht? Ich vermute, sie fliegen mit ihren Eltern mit."
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Bei Störchen und Kranichen ist das tatsächlich so: Die Jungen lernen die Route von den Alten. Die meisten Singvögel fliegen aber allein und nachts. Das beste Beispiel ist der Kuckuck. Er legt seine Eier in fremde Nester, und die Jungen bekommen ihre Eltern nie zu Gesicht. Trotzdem findet der junge Kuckuck im Herbst allein nach Afrika, oft Wochen, nachdem die Altvögel schon fort sind. Richtung und Dauer der Reise sind bei ihm offenbar im Erbgut festgelegt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Erstaunlich. Und wie orientieren sich die Vögel unterwegs? Am Tag wird es wohl die Sonne sein und nachts der Mond?"
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Die Sonne spielt eine Rolle, der Mond dagegen kaum. Zugvögel verfügen über mehrere Kompasse, die sie miteinander kombinieren. Wer nachts fliegt, orientiert sich an den Sternen. Außerdem können Vögel das Magnetfeld der Erde wahrnehmen. Das hat ein Frankfurter Forscherteam schon in den Sechzigerjahren an Rotkehlchen gezeigt: Drehte man das Magnetfeld künstlich, wollten die Vögel in die falsche Richtung losfliegen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Sie sagten eben, dass viele Singvögel nachts unterwegs sind. Ist das nicht viel gefährlicher, wenn man kaum etwas sieht?"
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Im Gegenteil. Nachts ist die Luft kühler, die Vögel verlieren beim Fliegen weniger Wasser, und vor allem sind sie dann vor Greifvögeln sicher, die am Tag jagen. Den Tag brauchen sie zum Fressen, denn eine solche Reise kostet enorm viel Energie. Manche kleinen Singvögel verdoppeln vor dem Zug fast ihr Körpergewicht – das Fett ist ihr Treibstoff."
+        },
+        {
+          "who": "Moderator",
+          "text": "Wir haben jetzt viel darüber erfahren, warum Vögel ziehen, wie sie den Weg finden und weshalb viele von ihnen nachts fliegen. All das verdanken wir jahrzehntelanger Forschung. Kommen wir zu Ihrer eigenen Arbeit: Wie verfolgt man eigentlich ein Tier, das nur ein paar Gramm wiegt und Tausende Kilometer zurücklegt?"
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Lange ging das nur mit Ringen. Ein dänischer Lehrer namens Mortensen begann 1899 damit, Staren Ringe aus Aluminium mit einer Adresse und einer Nummer anzulegen. Wird ein beringter Vogel irgendwo gefunden, erfahren wir, wo er gewesen ist. Das Problem ist nur, dass man von den meisten Ringen nie wieder etwas hört."
+        },
+        {
+          "who": "Moderator",
+          "text": "Heute klebt man den Vögeln dann wohl einen GPS-Sender auf den Rücken, und die Sache ist erledigt? So stelle ich mir das als Laie jedenfalls vor."
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Ganz so einfach ist es nicht. Ein Sender darf nur einen kleinen Bruchteil des Körpergewichts ausmachen, sonst behindert er den Vogel. Bei einer Grasmücke, die keine zwanzig Gramm wiegt, bleibt dafür kaum etwas übrig. Für kleine Singvögel waren die Geräte deshalb lange schlicht zu schwer. Erst seit einigen Jahren gibt es Sender, die nur noch etwa ein Gramm wiegen. Die Daten werden über Antennen oder Satelliten empfangen, und seitdem sehen wir Routen, die wir vorher nur vermuten konnten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Welche Routen sind das? Ich nehme an, auch die besten Langstreckenflieger legen unterwegs Pausen ein, um zu fressen."
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Die meisten schon, aber nicht alle. Den Rekord hält eine Pfuhlschnepfe. Ein junges Tier, gerade einmal fünf Monate alt, ist 2022 ohne einen einzigen Zwischenstopp von Alaska bis nach Tasmanien geflogen. Das sind mehr als 13 000 Kilometer in elf Tagen, ohne zu fressen und fast ohne zu schlafen. Vor dem Abflug hatte es sich einen großen Fettvorrat angefressen. Am Ziel hat so ein Vogel oft die Hälfte seines Gewichts verloren."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das ist kaum vorstellbar. Kommen wir zum Klima. Wenn die Winter milder werden, müssen die Vögel doch nicht mehr so weit fliegen. Ist der Klimawandel für sie nicht eher ein Vorteil?"
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Für manche Arten durchaus. Ein Teil der Mönchsgrasmücken aus Mitteleuropa überwintert seit Jahrzehnten in Großbritannien statt in Spanien. Ihr Weg ist kürzer, sie sind im Frühjahr eher zurück und sichern sich die besten Reviere. Für Langstreckenzieher wie den Trauerschnäpper sieht es dagegen schlecht aus. In Westafrika merkt er nicht, dass bei uns der Frühling immer früher beginnt. Kommt er zurück, ist die Zeit, in der es die meisten Raupen für seine Jungen gibt, oft schon vorbei."
+        },
+        {
+          "who": "Moderator",
+          "text": "Ich habe neulich gelesen, dass viele Störche gar nicht mehr bis nach Afrika fliegen. Stimmt das?"
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Ja, das beobachten wir schon seit Längerem. Viele Weißstörche aus Westeuropa bleiben inzwischen auf der Iberischen Halbinsel. Sie finden dort auch im Winter genug Nahrung, unter anderem auf offenen Mülldeponien. Für die Störche ist das bequem, und ihre Bestände haben sich bei uns deutlich erholt. Allerdings sollen solche Deponien nach und nach geschlossen werden. Wie die Störche darauf reagieren, untersuchen wir gerade."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das klingt nicht gerade romantisch. Welche Gefahren lauern denn sonst auf dem Zug?"
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Leider viele. Im Mittelmeerraum werden noch immer Millionen Singvögel illegal gefangen oder abgeschossen. Eine Gefahr unterschätzen die meisten aber völlig: Glas. Vögel erkennen spiegelnde oder durchsichtige Scheiben nicht als Hindernis. Nach Schätzungen der Vogelschutzwarten sterben allein in Deutschland jedes Jahr mehr als hundert Millionen Vögel an Glasflächen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Viele kleben deshalb diese schwarzen Vogelsilhouetten an ihre Fenster. Damit ist man doch auf der sicheren Seite, oder?"
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Leider bringen diese Aufkleber kaum etwas. Die Vögel nehmen sie als einzelne Hindernisse wahr und fliegen daneben gegen die Scheibe. Wirksam sind Muster, die die ganze Fläche bedecken, zum Beispiel senkrechte Streifen im Abstand von etwa zehn Zentimetern oder dichte Punktraster, am besten außen angebracht. Markierungen, die nur im UV-Licht sichtbar sind, helfen nach heutigem Wissen dagegen wenig."
+        },
+        {
+          "who": "Moderator",
+          "text": "Ein sehr praktischer Rat. Zum Schluss noch eine persönliche Frage: Was fasziniert Sie nach all den Jahren noch am Vogelzug?"
+        },
+        {
+          "who": "Dr. Lindner",
+          "text": "Jedes Frühjahr der Moment, in dem die ersten Mauersegler über der Stadt schreien. Diese Vögel waren bis zu zehn Monate ohne Pause in der Luft und finden trotzdem genau zu dem Dachziegel zurück, unter dem sie im Vorjahr gebrütet haben. Da bekomme ich jedes Mal Gänsehaut."
+        },
+        {
+          "who": "Moderator",
+          "text": "Gänsehaut beim Blick in den Himmel – vielleicht geht es unseren Hörerinnen und Hörern in den nächsten Wochen ähnlich. Frau Lindner, vielen Dank für das Gespräch. Und Ihnen zu Hause danke ich fürs Zuhören."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Stau aus dem Nichts“",
+      "cast": "Prof. Dr. Sabine Wolter, Moderatorin der Ringvorlesung · Dr. Tobias Brandt, Referent",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "paragraphs": [
+            "Liebe Studierende, meine Damen und Herren, ich begrüße Sie herzlich zur fünften Sitzung unserer Ringvorlesung „Physik im Alltag“. Viele von Ihnen sind heute vermutlich mit dem Auto oder dem Bus gekommen und haben unterwegs im Stau gestanden. Darum geht es heute. Ich freue mich, dass Dr. Tobias Brandt bei uns ist. Er erforscht an einem Institut für Verkehrswissenschaft, wie Staus entstehen und wie man sie vermeiden kann. Herr Brandt, Sie haben das Wort."
+          ],
+          "text": "Liebe Studierende, meine Damen und Herren, ich begrüße Sie herzlich zur fünften Sitzung unserer Ringvorlesung „Physik im Alltag“. Viele von Ihnen sind heute vermutlich mit dem Auto oder dem Bus gekommen und haben unterwegs im Stau gestanden. Darum geht es heute. Ich freue mich, dass Dr. Tobias Brandt bei uns ist. Er erforscht an einem Institut für Verkehrswissenschaft, wie Staus entstehen und wie man sie vermeiden kann. Herr Brandt, Sie haben das Wort."
+        },
+        {
+          "who": "Dr. Brandt",
+          "paragraphs": [
+            "Vielen Dank, Frau Wolter, und guten Abend. Sie kennen das sicher: Auf der Autobahn geht plötzlich nichts mehr, man steht zwanzig Minuten, kriecht weiter, und dann ist die Straße wieder frei – ohne Unfall, ohne Baustelle, ohne irgendeinen erkennbaren Grund. Wir sprechen dann vom Stau aus dem Nichts. Ich bin Physiker, und für uns ist der Verkehr ein faszinierendes System aus vielen Teilchen, die aufeinander reagieren. Vielleicht haben Sie sich auch schon gefragt, wer daran eigentlich schuld ist. Ich möchte Ihnen heute zeigen, wie solche Staus entstehen, warum mehr Straßen das Problem oft nicht lösen und was tatsächlich hilft. Eines verrate ich Ihnen schon jetzt: Einen Schuldigen gibt es meistens nicht.",
+            "Beginnen wir mit der Entstehung. Solange auf einer Straße wenig los ist, spielen kleine Unregelmäßigkeiten keine Rolle. Wird der Verkehr dichter, ändert sich das. Stellen Sie sich vor, ein Fahrer bremst etwas stärker als nötig, vielleicht weil er kurz abgelenkt war. Der Fahrer hinter ihm reagiert mit einer Verzögerung von etwa einer Sekunde und muss deshalb noch etwas kräftiger bremsen, der nächste noch kräftiger. Die Störung schaukelt sich auf, bis irgendwann jemand ganz anhalten muss. Ab wann das passieren kann, lässt sich recht genau angeben: Bei 1500 bis 1800 Fahrzeugen pro Stunde und Fahrstreifen wird der Verkehr instabil. Unterhalb dieser Grenze verschwinden kleine Störungen von selbst, oberhalb davon können sie zu einem Stau anwachsen.",
+            "Das Merkwürdige an einem solchen Stau ist, dass er sich bewegt, und zwar rückwärts. Vorne fahren die Autos aus dem Stau heraus, hinten kommen neue hinzu. Die Stauwelle wandert deshalb mit rund 15 Kilometern pro Stunde entgegen der Fahrtrichtung, und das oft über eine Stunde lang. Man kann sich das vorstellen wie die Welle, die bei einem Fußballspiel durchs Stadion läuft: Die Welle wandert, während die Menschen auf ihren Plätzen bleiben. Wer an das Ende eines solchen Staus kommt, hat das Gefühl, irgendwo vorne müsse etwas passiert sein. In Wirklichkeit ist der Auslöser längst weitergefahren und sitzt vielleicht schon zu Hause beim Abendessen. Dass es dafür weder einen Unfall noch eine Engstelle braucht, haben japanische Physiker 2008 eindrucksvoll gezeigt. Sie schickten 22 Autos auf eine Kreisbahn mit einem Umfang von 230 Metern. Die Fahrerinnen und Fahrer hatten nur eine einzige Anweisung: möglichst gleichmäßig mit 30 Kilometern pro Stunde zu fahren. Es gab keine Ampel, keine Auffahrt und keine Stelle, an der die Bahn enger wurde. Trotzdem dauerte es nur wenige Minuten, bis sich die ersten Fahrzeuge zusammenschoben. Bald musste immer wieder jemand anhalten, und eine Stauwelle lief gegen die Fahrtrichtung um den Kreis. Für uns ist dieses Experiment so wichtig, weil es belegt: Der Stau ist eine Eigenschaft des dichten Verkehrs selbst. Um ihn zu erklären, braucht man keinen schlechten Fahrer.",
+            "Nun könnte man sagen: Dann bauen wir eben mehr Straßen. Leider geht diese Rechnung nicht auf. Der Mathematiker Dietrich Braess hat schon 1968 vorgerechnet, dass eine zusätzliche Straße den Verkehr in einem Netz sogar verlangsamen kann. Das klingt widersinnig, und genau deshalb heißt der Effekt auch so: Braess-Paradoxon. Der Grund liegt darin, dass jeder die Route wählt, die für ihn selbst am schnellsten ist. Wenn alle die neue Abkürzung nehmen, ist sie bald verstopft, und am Ende brauchen alle länger als vorher. Ein bekanntes Beispiel stammt aus Seoul. Dort wurde 2003 eine Stadtautobahn abgerissen, um einen Bach wieder freizulegen, der unter Beton verschwunden war.",
+            "Viele rechneten mit einem Verkehrschaos. Stattdessen floss der Verkehr in der Umgebung danach eher schneller als langsamer. Wo früher täglich weit über hunderttausend Fahrzeuge unterwegs waren, liegt heute ein Park am Wasser.",
+            "Hinzu kommt ein zweiter Effekt: Neue Fahrspuren locken neuen Verkehr an. In der Fachsprache heißt das induzierter Verkehr. Wer weiß, dass die Strecke jetzt frei ist, fährt öfter mit dem Auto, nimmt einen längeren Arbeitsweg in Kauf oder steigt vom Zug aufs Auto um. Eine große Studie aus den USA kam 2011 zu einem bemerkenswert klaren Ergebnis: Wird das Autobahnnetz einer Stadt um zehn Prozent erweitert, steigt die Zahl der gefahrenen Kilometer ebenfalls um etwa zehn Prozent. Nach einigen Jahren ist die Straße also wieder so voll wie zuvor. Für die Verkehrsplanung ist das eine unbequeme Nachricht.",
+            "Was hilft also wirklich? Ein wichtiges Mittel sind variable Tempolimits, die Sie von den großen elektronischen Anzeigetafeln über der Autobahn kennen. Viele ärgern sich, wenn bei scheinbar freier Strecke plötzlich Tempo 100 aufleuchtet. Diese Anlagen sind aber keine Schikane: Mit ihnen werden die Geschwindigkeiten aneinander angeglichen, und wenn alle ähnlich schnell fahren, wird seltener gebremst und überholt. Kleine Störungen schaukeln sich dann nicht mehr so leicht auf, und der Stau bildet sich später oder gar nicht. Ein zweites Mittel sind Ampeln an Auffahrten, die bei dichtem Verkehr immer nur ein Fahrzeug pro Grünphase auf die Autobahn lassen. Das wirkt umständlich, verhindert aber, dass ganze Pulks auf einmal einfädeln und den fließenden Verkehr zum Bremsen zwingen. Und schließlich das Reißverschlussverfahren: Wenn eine Spur wegfällt, nutzt man sie bis zum Ende und fädelt erst dort abwechselnd ein. Und was ist mit dem Spurwechsel? Wer im Stau ständig die Spur wechselt, gewinnt nach unseren Simulationen kaum Zeit, verursacht aber zusätzliche Bremsmanöver hinter sich. Dass die Nachbarspur immer schneller zu sein scheint, ist eine Täuschung. Fährt man langsam, wird man von vielen Autos überholt, und das bleibt im Gedächtnis. Die Momente, in denen man selbst schneller ist, vergehen dagegen rasch und werden kaum wahrgenommen. Am Ende kommen Spurwechsler und Spurtreue meist fast gleichzeitig an.",
+            "Was können Sie selbst tun? Mein wichtigster Rat ist ganz einfach: Halten Sie großen Abstand und fahren Sie vorausschauend, sodass Sie nur sanft bremsen müssen. Mit genügend Abstand können Sie eine Störung abfedern, statt sie nach hinten weiterzugeben. Sie bremsen dann nicht nur für sich, sondern für alle hinter Ihnen. Spätere Versuche auf einer Kreisbahn haben zudem ergeben, dass schon ein einziges Auto, das gleichmäßig und mit Abstand fährt, die Stauwellen deutlich dämpfen kann. Und wer in einer Stadt mit guten Bus- und Bahnverbindungen studiert, entgeht dem Stau natürlich am elegantesten, indem er das Auto stehen lässt. Vielen Dank für Ihre Aufmerksamkeit."
+          ],
+          "text": "Vielen Dank, Frau Wolter, und guten Abend. Sie kennen das sicher: Auf der Autobahn geht plötzlich nichts mehr, man steht zwanzig Minuten, kriecht weiter, und dann ist die Straße wieder frei – ohne Unfall, ohne Baustelle, ohne irgendeinen erkennbaren Grund. Wir sprechen dann vom Stau aus dem Nichts. Ich bin Physiker, und für uns ist der Verkehr ein faszinierendes System aus vielen Teilchen, die aufeinander reagieren. Vielleicht haben Sie sich auch schon gefragt, wer daran eigentlich schuld ist. Ich möchte Ihnen heute zeigen, wie solche Staus entstehen, warum mehr Straßen das Problem oft nicht lösen und was tatsächlich hilft. Eines verrate ich Ihnen schon jetzt: Einen Schuldigen gibt es meistens nicht. Beginnen wir mit der Entstehung. Solange auf einer Straße wenig los ist, spielen kleine Unregelmäßigkeiten keine Rolle. Wird der Verkehr dichter, ändert sich das. Stellen Sie sich vor, ein Fahrer bremst etwas stärker als nötig, vielleicht weil er kurz abgelenkt war. Der Fahrer hinter ihm reagiert mit einer Verzögerung von etwa einer Sekunde und muss deshalb noch etwas kräftiger bremsen, der nächste noch kräftiger. Die Störung schaukelt sich auf, bis irgendwann jemand ganz anhalten muss. Ab wann das passieren kann, lässt sich recht genau angeben: Bei 1500 bis 1800 Fahrzeugen pro Stunde und Fahrstreifen wird der Verkehr instabil. Unterhalb dieser Grenze verschwinden kleine Störungen von selbst, oberhalb davon können sie zu einem Stau anwachsen. Das Merkwürdige an einem solchen Stau ist, dass er sich bewegt, und zwar rückwärts. Vorne fahren die Autos aus dem Stau heraus, hinten kommen neue hinzu. Die Stauwelle wandert deshalb mit rund 15 Kilometern pro Stunde entgegen der Fahrtrichtung, und das oft über eine Stunde lang. Man kann sich das vorstellen wie die Welle, die bei einem Fußballspiel durchs Stadion läuft: Die Welle wandert, während die Menschen auf ihren Plätzen bleiben. Wer an das Ende eines solchen Staus kommt, hat das Gefühl, irgendwo vorne müsse etwas passiert sein. In Wirklichkeit ist der Auslöser längst weitergefahren und sitzt vielleicht schon zu Hause beim Abendessen. Dass es dafür weder einen Unfall noch eine Engstelle braucht, haben japanische Physiker 2008 eindrucksvoll gezeigt. Sie schickten 22 Autos auf eine Kreisbahn mit einem Umfang von 230 Metern. Die Fahrerinnen und Fahrer hatten nur eine einzige Anweisung: möglichst gleichmäßig mit 30 Kilometern pro Stunde zu fahren. Es gab keine Ampel, keine Auffahrt und keine Stelle, an der die Bahn enger wurde. Trotzdem dauerte es nur wenige Minuten, bis sich die ersten Fahrzeuge zusammenschoben. Bald musste immer wieder jemand anhalten, und eine Stauwelle lief gegen die Fahrtrichtung um den Kreis. Für uns ist dieses Experiment so wichtig, weil es belegt: Der Stau ist eine Eigenschaft des dichten Verkehrs selbst. Um ihn zu erklären, braucht man keinen schlechten Fahrer. Nun könnte man sagen: Dann bauen wir eben mehr Straßen. Leider geht diese Rechnung nicht auf. Der Mathematiker Dietrich Braess hat schon 1968 vorgerechnet, dass eine zusätzliche Straße den Verkehr in einem Netz sogar verlangsamen kann. Das klingt widersinnig, und genau deshalb heißt der Effekt auch so: Braess-Paradoxon. Der Grund liegt darin, dass jeder die Route wählt, die für ihn selbst am schnellsten ist. Wenn alle die neue Abkürzung nehmen, ist sie bald verstopft, und am Ende brauchen alle länger als vorher. Ein bekanntes Beispiel stammt aus Seoul. Dort wurde 2003 eine Stadtautobahn abgerissen, um einen Bach wieder freizulegen, der unter Beton verschwunden war. Viele rechneten mit einem Verkehrschaos. Stattdessen floss der Verkehr in der Umgebung danach eher schneller als langsamer. Wo früher täglich weit über hunderttausend Fahrzeuge unterwegs waren, liegt heute ein Park am Wasser. Hinzu kommt ein zweiter Effekt: Neue Fahrspuren locken neuen Verkehr an. In der Fachsprache heißt das induzierter Verkehr. Wer weiß, dass die Strecke jetzt frei ist, fährt öfter mit dem Auto, nimmt einen längeren Arbeitsweg in Kauf oder steigt vom Zug aufs Auto um. Eine große Studie aus den USA kam 2011 zu einem bemerkenswert klaren Ergebnis: Wird das Autobahnnetz einer Stadt um zehn Prozent erweitert, steigt die Zahl der gefahrenen Kilometer ebenfalls um etwa zehn Prozent. Nach einigen Jahren ist die Straße also wieder so voll wie zuvor. Für die Verkehrsplanung ist das eine unbequeme Nachricht. Was hilft also wirklich? Ein wichtiges Mittel sind variable Tempolimits, die Sie von den großen elektronischen Anzeigetafeln über der Autobahn kennen. Viele ärgern sich, wenn bei scheinbar freier Strecke plötzlich Tempo 100 aufleuchtet. Diese Anlagen sind aber keine Schikane: Mit ihnen werden die Geschwindigkeiten aneinander angeglichen, und wenn alle ähnlich schnell fahren, wird seltener gebremst und überholt. Kleine Störungen schaukeln sich dann nicht mehr so leicht auf, und der Stau bildet sich später oder gar nicht. Ein zweites Mittel sind Ampeln an Auffahrten, die bei dichtem Verkehr immer nur ein Fahrzeug pro Grünphase auf die Autobahn lassen. Das wirkt umständlich, verhindert aber, dass ganze Pulks auf einmal einfädeln und den fließenden Verkehr zum Bremsen zwingen. Und schließlich das Reißverschlussverfahren: Wenn eine Spur wegfällt, nutzt man sie bis zum Ende und fädelt erst dort abwechselnd ein. Und was ist mit dem Spurwechsel? Wer im Stau ständig die Spur wechselt, gewinnt nach unseren Simulationen kaum Zeit, verursacht aber zusätzliche Bremsmanöver hinter sich. Dass die Nachbarspur immer schneller zu sein scheint, ist eine Täuschung. Fährt man langsam, wird man von vielen Autos überholt, und das bleibt im Gedächtnis. Die Momente, in denen man selbst schneller ist, vergehen dagegen rasch und werden kaum wahrgenommen. Am Ende kommen Spurwechsler und Spurtreue meist fast gleichzeitig an. Was können Sie selbst tun? Mein wichtigster Rat ist ganz einfach: Halten Sie großen Abstand und fahren Sie vorausschauend, sodass Sie nur sanft bremsen müssen. Mit genügend Abstand können Sie eine Störung abfedern, statt sie nach hinten weiterzugeben. Sie bremsen dann nicht nur für sich, sondern für alle hinter Ihnen. Spätere Versuche auf einer Kreisbahn haben zudem ergeben, dass schon ein einziges Auto, das gleichmäßig und mit Abstand fährt, die Stauwellen deutlich dämpfen kann. Und wer in einer Stadt mit guten Bus- und Bahnverbindungen studiert, entgeht dem Stau natürlich am elegantesten, indem er das Auto stehen lässt. Vielen Dank für Ihre Aufmerksamkeit."
+        },
+        {
+          "who": "Moderatorin",
+          "paragraphs": [
+            "Herzlichen Dank, Herr Brandt. Viele von uns werden auf dem Heimweg sicher anders auf den Verkehr schauen. Wir haben jetzt Zeit für Ihre Fragen."
+          ],
+          "text": "Herzlichen Dank, Herr Brandt. Viele von uns werden auf dem Heimweg sicher anders auf den Verkehr schauen. Wir haben jetzt Zeit für Ihre Fragen."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in A, Thema 2: Vier-Tage-Woche bei gleichem Lohn? (348 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Ich möchte heute über die Frage sprechen, ob die Vier-Tage-Woche bei gleichem Lohn eingeführt werden sollte. Meine Schwester ist seit einem Jahr bei einer Softwarefirma angestellt, die genau das ausprobiert: Von Montag bis Donnerstag wird gearbeitet, der Freitag ist frei, und das Gehalt ist gleich geblieben.",
+        "Sie sagt, sie sei noch nie so ausgeruht gewesen – und trotzdem schaffe sie ihre Arbeit. Ich habe mich daraufhin gefragt, ob das auch in anderen Berufen funktionieren würde.",
+        "Ich gehe so vor: Zuerst stelle ich die Erfahrungen aus Modellversuchen vor, dann die Einwände, und am Ende ziehe ich ein Fazit.",
+        "In Großbritannien haben 2022 rund sechzig Unternehmen mit fast dreitausend Beschäftigten ein halbes Jahr lang die Vier-Tage-Woche getestet. Danach wollten 56 der Unternehmen dabeibleiben. Die Umsätze veränderten sich kaum, und es gab deutlich weniger Krankheitstage. Auch in Deutschland lief 2024 ein solcher Versuch mit 45 Firmen, den die Universität Münster wissenschaftlich begleitet hat. Die Beschäftigten waren messbar weniger gestresst und schliefen im Schnitt 38 Minuten pro Woche länger, und über 70 Prozent der Unternehmen wollten weitermachen. Für die Vier-Tage-Woche spricht außerdem, dass sie Arbeitgeber für Fachkräfte attraktiver macht, die heute in vielen Branchen dringend gesucht werden.",
+        "Es gibt allerdings gewichtige Einwände. An den Versuchen haben vor allem Büro- und Dienstleistungsfirmen teilgenommen, die sich freiwillig gemeldet hatten. In einem Krankenhaus, im Einzelhandel oder in einer Kita lässt sich die Arbeit nicht einfach auf vier Tage verdichten. Dort würde eine kürzere Woche bedeuten, dass zusätzliches Personal nötig ist – und genau das fehlt schon heute. Außerdem befürchten manche, dass die verbleibenden Arbeitstage so voll werden, dass sich der Stress nur verschiebt. Und schließlich muss jemand die Kosten tragen, wenn die Produktivität nicht im gleichen Maß steigt.",
+        "Mein Fazit: Eine Vier-Tage-Woche für alle per Gesetz halte ich für unrealistisch. Sinnvoll fände ich es aber, wenn Betriebe sie leichter ausprobieren könnten und Beschäftigte das Recht hätten, darüber zu verhandeln. Wo das Modell funktioniert, profitieren beide Seiten, und wo es nicht passt, sollte niemand dazu gezwungen werden. Ein guter nächster Schritt wären weitere Versuche, auch in Krankenhäusern und Schulen. Danke fürs Zuhören, ich bin gespannt auf deine Fragen."
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "B",
+          "text": "Du hast darüber gesprochen, ob die Vier-Tage-Woche bei gleichem Lohn eingeführt werden sollte. Dafür spricht deiner Meinung nach vor allem, dass die Modellversuche gute Ergebnisse hatten: In Großbritannien wollten fast alle Firmen weitermachen, und in Deutschland waren die Beschäftigten weniger gestresst. Besonders interessant fand ich das Beispiel deiner Schwester. Als Einwände hast du genannt, dass in Krankenhäusern oder Kitas zusätzliches Personal nötig wäre und dass die übrigen Arbeitstage zu voll werden könnten. Am Ende hast du dich gegen ein Gesetz für alle ausgesprochen und stattdessen mehr Spielraum für die Betriebe vorgeschlagen."
+        },
+        {
+          "who": "B",
+          "text": "Du hast erwähnt, dass sich die Firmen freiwillig gemeldet hatten. Glaubst du, dass die Ergebnisse deshalb zu positiv ausgefallen sind?"
+        },
+        {
+          "who": "A",
+          "text": "Ein bisschen schon. Wer freiwillig mitmacht, ist meistens von der Idee überzeugt und gibt sich besonders viel Mühe. Trotzdem finde ich die Ergebnisse aussagekräftig, weil sie über mehrere Monate gemessen wurden und nicht nur auf Umfragen beruhen."
+        },
+        {
+          "who": "B",
+          "text": "Und was würde deine Schwester tun, falls ihre Firma zur Fünf-Tage-Woche zurückkehrt?"
+        },
+        {
+          "who": "A",
+          "text": "Sie hat mir erzählt, dass sie sich dann vermutlich eine neue Stelle suchen würde. Das zeigt, wie wichtig so ein Modell für Arbeitgeber sein kann, die gute Leute halten wollen."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 2: „Man kann eine Sache auch zwanzig Jahre lang falsch machen.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Ich verstehe Tucholsky so: Erfahrung allein beweist noch nicht, dass jemand etwas gut macht. Man kann jahrelang dieselben Fehler wiederholen, ohne es zu merken."
+        },
+        {
+          "who": "B",
+          "text": "Das sehe ich auch so. Ich hatte in der Schule einen Lehrer, der seit Jahrzehnten unterrichtete und trotzdem immer nur seine alten Folien vorlas. Erfahrung hatte er genug, besser ist sein Unterricht dadurch aber nicht geworden."
+        },
+        {
+          "who": "A",
+          "text": "Genau. Entscheidend ist wohl, ob man Rückmeldungen bekommt und bereit ist, etwas zu ändern. Wer nie erfährt, wie seine Arbeit ankommt, lernt auch nichts dazu."
+        },
+        {
+          "who": "B",
+          "text": "Da stimme ich dir zu. Trotzdem möchte ich Erfahrung nicht kleinreden. Wenn ich operiert werde, wünsche ich mir eine Chirurgin, die diesen Eingriff schon hundertmal gemacht hat, und keine Anfängerin."
+        },
+        {
+          "who": "A",
+          "text": "Das stimmt. Aber auch bei Chirurgen zählt nicht nur die Zahl der Jahre, sondern auch, ob sie ihre Ergebnisse überprüfen und aus Komplikationen lernen. Tucholsky richtet sich ja gegen die Haltung „Das habe ich schon immer so gemacht“."
+        },
+        {
+          "who": "B",
+          "text": "Vielleicht passt das auch zu uns im Studium. Viele lernen seit der Schule auf dieselbe Weise, etwa indem sie Texte immer wieder lesen, obwohl andere Methoden besser wirken würden."
+        },
+        {
+          "who": "A",
+          "text": "Das kenne ich von mir selbst. Erst seit eine Kommilitonin und ich uns gegenseitig abfragen, behalte ich den Stoff wirklich."
+        },
+        {
+          "who": "B",
+          "text": "Dann könnten wir uns darauf einigen: Erfahrung ist wertvoll, aber nur, wenn man aus ihr lernt. Wer sie nie überprüft, hat im schlimmsten Fall zwanzig Jahre lang nur Erfahrung im Fehlermachen gesammelt."
+        }
+      ]
+    }
   }
 }

@@ -8,7 +8,8 @@ python3 digital-src/validate.py 1 --no-pdf    # ohne PDF-Vergleich
 2. Loesungsschluessel: liest Seite 20 der PDF (pdftotext -raw) und vergleicht alle 64 Antworten (Lesen 1-46, Hoeren 47-64).
 3. Textabdeckung: jede Zeichenkette der JSON-Datei (ohne Leerzeichen und Bindestriche verglichen) muss in den
    Seiten 2-22 der PDF vorkommen (Aufgaben, Loesungen der Notizen 65-74, Musterloesungen, muendliche Aufgaben).
-   index und notes werden nicht verglichen (eigene Kurzbezeichnungen fuer index.html).
+   index und notes werden nicht verglichen (eigene Kurzbezeichnungen fuer index.html), ebenso hoertexte und muster
+   (liest erklaerung/pdf-texte.py selbst aus den Seiten 22-30; nur fuer die Erklaerungsseiten).
 Exit-Code 1 bei Strukturfehlern oder falschen Antworten. Abweichungen der Textabdeckung werden ausgegeben und
 muessen von Hand geprueft werden (Zeilenumbruch-Trennstriche, Spaltenreihenfolge, einzelne Ziffern).
 """
@@ -258,6 +259,8 @@ def units(o, path=""):
     elif isinstance(o, dict):
         for k, v in o.items():
             if k in ("answer", "no", "letter", "id", "roman", "who", "minWords", "minutes", "bullet", "dash", "index", "notes"):
+                continue
+            if path == "" and k in ("hoertexte", "muster"):
                 continue
             yield from units(v, f"{path}.{k}")
 

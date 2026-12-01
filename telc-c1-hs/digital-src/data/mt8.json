@@ -920,7 +920,7 @@
         "model": {
           "title": "Zehn Minuten, die ich nicht vergesse",
           "paragraphs": [
-            "Im vergangenen Winter brach in unserer Bibliothek ein älterer Mann zusammen. Mehrere Studierende standen um ihn herum, doch niemand wusste, was zu tun war. Erst eine Medizinstudentin begann mit der Herzdruckmassage und hielt durch, bis nach etwa zehn Minuten der Rettungsdienst eintraf. Seitdem frage ich mich, ob ich hätte helfen können. Deshalb begrüße ich grundsätzlich den Vorschlag unserer Studierendenvertretung, alle Erstsemester zu einem Erste-Hilfe- Kurs zu verpflichten.",
+            "Im vergangenen Winter brach in unserer Bibliothek ein älterer Mann zusammen. Mehrere Studierende standen um ihn herum, doch niemand wusste, was zu tun war. Erst eine Medizinstudentin begann mit der Herzdruckmassage und hielt durch, bis nach etwa zehn Minuten der Rettungsdienst eintraf. Seitdem frage ich mich, ob ich hätte helfen können. Deshalb begrüße ich grundsätzlich den Vorschlag unserer Studierendenvertretung, alle Erstsemester zu einem Erste-Hilfe-Kurs zu verpflichten.",
             "Für eine solche Pflicht spricht vor allem, dass im Notfall jede Minute zählt. Dem ersten Zitat kann ich deshalb nur zustimmen: Wer die Handgriffe geübt hat, zögert weniger. Viele von uns haben ihren letzten Kurs vor der Führerscheinprüfung besucht, und das liegt oft Jahre zurück. Ein Kurs zu Beginn des Studiums würde dieses Wissen auffrischen. Außerdem verbringen wir viel Zeit in Hörsälen, Laboren und Sporthallen, wo jederzeit etwas passieren kann. Je mehr Menschen dort helfen können, desto sicherer wird der Campus für alle.",
             "Gleichzeitig verstehe ich alle, die wie im zweiten Zitat Bedenken gegen eine Pflicht haben. Studierende sind erwachsen und sollten selbst entscheiden, welche Kurse sie besuchen. Gerade im ersten Semester ist der Stundenplan ohnehin voll, und wer neben dem Studium arbeitet, hat wenig Zeit. Manche haben im Rahmen einer Ausbildung oder eines Ehrenamts längst einen Kurs absolviert. Zudem stellt sich die Frage, wer die Kurse bezahlt und wie man kontrollieren will, ob alle teilnehmen. Eine Pflicht, die nur auf dem Papier steht, nützt niemandem.",
             "Ich bin trotzdem für einen verbindlichen Kurs, allerdings in einer praktischen Form. Die Hochschule könnte ihn gemeinsam mit Hilfsorganisationen kostenlos anbieten, an mehreren Terminen und auch am Wochenende. Statt eines ganzen Tages würden vier Stunden genügen, in denen vor allem die Wiederbelebung geübt wird. Für internationale Studierende könnte es Termine auf Englisch geben. Ein aktueller Nachweis sollte von der Pflicht befreien. So bliebe der Aufwand gering, und dennoch wären im Ernstfall deutlich mehr Menschen vorbereitet.",
@@ -1027,6 +1027,273 @@
         {
           "no": "3",
           "author": "Robert Bosch"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Hunde auf dem Campus – Bereicherung oder Belastung?“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Ich studiere Lehramt, und letzten Winter war ich kurz vor meinen Examensprüfungen völlig am Ende. Ich habe kaum geschlafen und bei jeder Kleinigkeit geweint. Eine Freundin hat mich dann zu einer Veranstaltung mitgenommen, bei der zwei ausgebildete Besuchshunde mit ihren Halterinnen in einem Seminarraum unserer Fakultät saßen. Ehrlich gesagt fand ich die Idee zuerst ziemlich albern. Aber nach zwanzig Minuten auf dem Teppich, mit einem riesigen Labrador im Arm, war ich so ruhig wie seit Wochen nicht mehr. Ich bin danach noch dreimal hingegangen, jedes Mal nur für eine halbe Stunde. Die Prüfungen habe ich bestanden – ob wegen der Hunde, kann ich natürlich nicht sagen. Aber diese kleinen Auszeiten haben mich durch die schlimmsten Wochen getragen."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Ich bin seit zwölf Jahren Hausmeister auf unserem Campus, und Hunde sehe ich hier jeden Tag. In der Mensa und in der Bibliothek haben sie nichts zu suchen, in die übrigen Gebäude dürfen sie an der Leine mit. Mit den Tieren selbst habe ich so gut wie nie Ärger. Den bekomme ich mit manchen Besitzern. Die binden ihren Hund vor dem Hörsaal an und verschwinden für neunzig Minuten, oder sie lassen ihn auf dem Rasen sein Geschäft erledigen und schauen weg. Letzte Woche hat ein Hund drei Stunden lang im Flur gebellt, bis ich seine Besitzerin ausrufen lassen musste. Viele merken gar nicht, dass sie damit anderen das Leben schwer machen. Ein gut erzogener Hund stört niemanden. Aber erziehen muss ihn nun mal der Mensch."
+        },
+        {
+          "who": "Sprecher 3",
+          "text": "Meine Hündin Frieda begleitet mich seit sechs Jahren ins Institut. Sie liegt unter meinem Schreibtisch, schläft die meiste Zeit und zwingt mich zweimal am Tag zu einem Spaziergang, was meinem Rücken sehr guttut. Kolleginnen kommen gern auf einen Kaffee vorbei, angeblich wegen mir, in Wahrheit natürlich wegen ihr. In meine Vorlesungen nehme ich sie aber grundsätzlich nicht mit, auch nicht in die kleinen Seminare. Im Hörsaal sitzen zweihundert Menschen, und ich kann nicht wissen, ob jemand Angst hat oder allergisch reagiert. Mein Büro ist mein Raum, der Hörsaal dagegen gehört allen. Diese Unterscheidung finde ich wichtig, und bisher hat sich bei mir auch noch niemand über Frieda beschwert."
+        },
+        {
+          "who": "Sprecherin 4",
+          "text": "Ich habe eine ziemlich starke Tierhaarallergie. Wenn in einem Seminarraum ein Hund war, merke ich das nach zehn Minuten: Meine Augen tränen, und ich muss ständig niesen. Das Tückische ist, dass die Haare auch dann noch da sind, wenn der Hund längst wieder weg ist. Letztes Semester saß in meinem Methodenseminar jede Woche ein Golden Retriever. Ich habe die Dozentin darauf angesprochen, aber sie meinte nur, ich könne mich ja ans Fenster setzen. Am Ende habe ich das Seminar gewechselt, obwohl ich es für mein Studium eigentlich gebraucht hätte. Ich habe nichts gegen Hunde. Aber ich finde, dass bei diesem Thema fast immer nur über die Wünsche der Hundebesitzer gesprochen wird und kaum über Leute wie mich."
+        },
+        {
+          "who": "Sprecher 5",
+          "text": "Als Kind bin ich von einem Hund gebissen worden, und seitdem bekomme ich Herzklopfen, wenn mir einer entgegenkommt, selbst ein ganz kleiner. Auf dem Campus begegnen mir jeden Tag Hunde, meistens angeleint und völlig friedlich. Trotzdem gehe ich auf die andere Seite oder warte, bis sie vorbei sind. Ein Hund, der neugierig auf mich zuläuft, bedeutet für mich echten Stress. Ich habe mich noch nie getraut, jemanden zu bitten, seinen Hund kurz festzuhalten. Ich will nicht als hysterisch gelten, und eigentlich ist mir das Ganze auch peinlich. Vor ein paar Wochen habe ich zufällig erfahren, dass es zwei Leuten aus meinem Semester ganz genauso geht. Gesprochen hatte darüber vorher keiner von uns. Ich glaube, es gibt viel mehr Menschen wie uns, als man denkt."
+        },
+        {
+          "who": "Sprecherin 6",
+          "text": "Ich arbeite beim Studierendenwerk und habe vor zwei Jahren eine offene Sprechstunde mit meiner Hündin Lotta eingeführt. Viele Studierende, denen es psychisch nicht gut geht, scheuen den Weg in eine Beratung, weil sie fürchten, als schwach zu gelten. Seit Lotta dabei ist, kommen deutlich mehr. Manche setzen sich zuerst nur auf den Boden und streicheln sie, ohne ein Wort zu sagen. Nach ein paar Minuten fangen sie dann von selbst an, von ihren Sorgen zu erzählen, vom Druck im Studium, von Streit in der Familie oder von Einsamkeit. Das Angebot ist freiwillig, und wer Lotta lieber nicht dabeihaben möchte, bekommt selbstverständlich einen Termin ohne sie. Viele sagen mir hinterher, ohne die Hündin wären sie gar nicht gekommen. Als Türöffnerin ist sie wirklich unschlagbar."
+        },
+        {
+          "who": "Sprecher 7",
+          "text": "Ich bin von Geburt an blind und studiere Jura im fünften Semester. Ohne meine Führhündin Ella käme ich gar nicht zur Uni. Sie bringt mich von der Straßenbahn bis zu meinem Platz im Hörsaal, führt mich um Baustellen herum und findet jede Treppe. Führhunde dürfen fast überall mit hinein, auch in die Mensa; das ist sogar gesetzlich geregelt. Trotzdem werde ich manchmal gefragt, ob ein Hund im Hörsaal wirklich sein muss. Dann erkläre ich, dass Ella kein Haustier ist, das ich zum Vergnügen mitbringe. Für mich bedeutet sie Selbstständigkeit. Ich verstehe, dass manche Leute Angst haben, aber Ella liegt neunzig Minuten lang mucksmäuschenstill unter dem Tisch und rührt sich erst, wenn ich aufstehe."
+        },
+        {
+          "who": "Sprecherin 8",
+          "text": "In meiner Doktorarbeit in Psychologie geht es um Begegnungen zwischen Menschen und Tieren. In Zeitungsartikeln liest man oft, Hunde würden den Stress messbar senken und sogar die Noten verbessern. So einfach ist es leider nicht. Viele Studien sind sehr klein, und meistens fragt man die Teilnehmenden direkt nach dem Treffen, ob sie sich besser fühlen. Das tun sie natürlich. Ob der Effekt eine Woche später noch da ist, weiß man oft gar nicht. Außerdem fehlt meist eine Vergleichsgruppe, die sich stattdessen zum Beispiel mit netten Menschen unterhält. Gerade bei einem so sympathischen Thema prüft man Studien oft weniger kritisch. Ich habe selbst zwei Hunde und finde solche Angebote gut. Man sollte aber nicht mehr versprechen, als die Forschung derzeit hergibt."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Studio Wissen“",
+      "cast": "Felix Brandt, Moderator · Prof. Dr. Anna Lorenz, Sprachwissenschaftlerin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Guten Tag und herzlich willkommen bei „Studio Wissen“. Wenn eine Tierart ausstirbt, berichten die Zeitungen darüber. Dass auch Sprachen verschwinden, erfährt man dagegen kaum. Mein Gast ist heute Prof. Dr. Anna Lorenz, Sprachwissenschaftlerin an einer Universität in Sachsen. Seit über zwanzig Jahren erforscht sie bedrohte Sprachen. Frau Lorenz, so viele Sprachen gibt es auf der Welt doch gar nicht mehr – ein paar Hundert vielleicht?"
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Es sind sehr viel mehr. Wir gehen heute von rund 7000 Sprachen aus. Eine genaue Zahl kann allerdings niemand nennen, weil sich oft nicht klar sagen lässt, wo eine Sprache aufhört und ein Dialekt beginnt. Erstaunlich ist die Verteilung: Etwa die Hälfte der Menschheit spricht eine von nur zwei Dutzend großen Sprachen. Die übrigen Tausende teilen sich die andere Hälfte, und viele davon haben nur einige Hundert Sprecher."
+        },
+        {
+          "who": "Moderator",
+          "text": "Siebentausend – das hätte ich nicht gedacht. In Zeitungen liest man immer wieder, dass alle zwei Wochen eine dieser Sprachen ausstirbt. Ist das realistisch?"
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Diese Zahl geistert seit Jahren durch die Medien, sie beruht aber eher auf groben Hochrechnungen als auf Messungen. Oft weiß man gar nicht, wann eine Sprache wirklich verschwunden ist. Aus der Luft gegriffen ist die Zahl trotzdem nicht: Rund vierzig Prozent aller Sprachen gelten heute als gefährdet."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das ist erschreckend viel. Aber warum verschwinden Sprachen überhaupt? Ich stelle mir vor, dass irgendwann einfach die letzten Sprecher sterben, etwa durch Krankheiten oder Naturkatastrophen."
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Das kommt vor, ist aber nicht der Regelfall. Meistens stirbt eine Sprache viel leiser. Eltern sprechen mit ihren Kindern nicht mehr die eigene Sprache, sondern die der Mehrheit, weil sie hoffen, dass die Kinder es damit in der Schule und im Beruf leichter haben. Früher kam Druck von außen hinzu: In manchen Schulen in Wales mussten Kinder im 19. Jahrhundert ein Holzschild um den Hals tragen, wenn sie Walisisch sprachen. Solche Verbote sind heute in Europa selten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Ab wann gilt eine Sprache denn als bedroht? Gibt es dafür eine bestimmte Grenze?"
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Viele denken, es komme auf die Zahl der Sprecher an. Aber eine Sprache mit hunderttausend Sprechern kann gefährdet sein, während eine mit nur fünfhundert stabil ist. Entscheidend ist, ob Kinder sie noch als Erstsprache lernen. Sprechen nur noch Erwachsene die Sprache, ist sie in Gefahr, selbst wenn es Wörterbücher und Grammatiken gibt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das klingt alles sehr weit weg, nach Regenwald und abgelegenen Inseln. Bei uns in Deutschland gibt es so etwas ja nicht."
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Doch, auch bei uns. Im Saterland in Niedersachsen wird Saterfriesisch gesprochen, nur noch von etwa zweitausend Menschen. In der Lausitz steht es um das Niedersorbische noch schlechter. Deutschland hat sich verpflichtet, solche Minderheitensprachen zu schützen, und es gibt Förderprogramme, zweisprachige Ortsschilder und sogar Kitas, in denen Sorbisch gesprochen wird."
+        },
+        {
+          "who": "Moderator",
+          "text": "Saterfriesisch – davon dürften viele unserer Hörerinnen und Hörer noch nie gehört haben. Manche fragen sich jetzt vielleicht: Wenn eine kleine Sprache verschwindet, ist das nicht vor allem ein Verlust für die Forschung, also für Leute wie Sie?"
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Für die Forschung natürlich auch, aber vor allem für die Menschen selbst. In jeder Sprache steckt Wissen, das sich über Jahrhunderte angesammelt hat. Oft verraten erst die Pflanzennamen einer Sprache, welche Gewächse essbar sind oder heilen. Außerdem ist die Sprache für ihre Sprecher ein Teil ihrer Identität. Und wer meint, mit weniger Sprachen würde man sich leichter verstehen, dem sage ich: Die meisten Menschen sprechen ohnehin mehr als eine."
+        },
+        {
+          "who": "Moderator",
+          "text": "Wir haben jetzt gehört, wie viele Sprachen es gibt, warum sie verschwinden und was dabei verloren geht. Ihre eigene Arbeit beginnt oft dort, wo eine Sprache nur noch von wenigen Menschen gesprochen wird. Sie reisen dann zu den letzten Sprechern und nehmen auf, was diese erzählen. Wie muss man sich eine solche Dokumentation vorstellen?"
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Vor allem braucht man viel Zeit und Vertrauen. Meist bleibe ich mehrere Monate und komme über Jahre immer wieder. Wir nehmen Gespräche, Lieder und Geschichten auf und schreiben sie gemeinsam mit den Sprechern auf. Und eines ist für mich unverzichtbar: Was mit den Aufnahmen geschieht, bestimmt die Gemeinschaft selbst. Manche Geschichten darf nach ihren Regeln nicht jeder hören, und die stellen wir dann auch nicht ins Internet."
+        },
+        {
+          "who": "Moderator",
+          "text": "Und wenn eine Sprache fast verschwunden ist – lässt sie sich dann überhaupt noch retten? Dann ist es doch meistens zu spät, oder?"
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Nicht unbedingt. Auf Hawaii sprachen in den Achtzigerjahren nur noch sehr wenige Kinder die Sprache ihrer Vorfahren. Lehrkräfte und Eltern gründeten damals Kindergärten, in denen ausschließlich Hawaiisch gesprochen wurde, sogenannte Sprachnester. Heute kann man dort die ganze Schulzeit in der Sprache verbringen und sie sogar studieren. Am wirksamsten sind solche Sprachnester, weil die Kinder die Sprache dort im Alltag erleben, beim Spielen, Singen und Essen. Kurse für Erwachsene oder Apps helfen auch, ersetzen das aber nicht."
+        },
+        {
+          "who": "Moderator",
+          "text": "Neben gesprochenen Sprachen gibt es auch ganz ungewöhnliche Formen. Auf der Kanareninsel La Gomera verständigen sich Menschen durch Pfeifen. Ich nehme an, das hat etwas mit der Landschaft dort zu tun?"
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Ganz genau. Die Insel ist von tiefen Schluchten durchzogen, und ein Pfiff ist noch zu hören, wo die Stimme längst verhallt ist. So konnten sich die Bewohner über die Täler hinweg verständigen. Streng genommen ist das Silbo keine eigene Sprache, sondern gepfiffenes Spanisch: Die Pfiffe bilden die Laute der Wörter in verschiedenen Tonhöhen nach. Weil es immer weniger Menschen beherrschten, ist es seit 1999 Pflichtfach an den Schulen der Insel."
+        },
+        {
+          "who": "Moderator",
+          "text": "Pfeifen statt Telefonieren – eine schöne Vorstellung. Damit sind wir beim Internet. Ich vermute, Smartphones und soziale Netzwerke beschleunigen das Sprachensterben noch, weil dort fast alles auf Englisch läuft?"
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Das war lange auch meine Sorge, und für viele Sprachen ist das Netz tatsächlich eine zusätzliche Konkurrenz. Inzwischen sehe ich aber auch Chancen, denn längst nicht alles läuft dort auf Englisch: Junge Leute schreiben sich Nachrichten auf Saterfriesisch oder Sorbisch und singen eigene Lieder in ihrer Sprache. Plötzlich wirkt die Sprache der Großeltern nicht mehr altmodisch, sondern wie etwas Besonderes. Und kleine Gemeinschaften können ohne großen Aufwand eigene Wörterbücher oder Lern-Apps veröffentlichen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Noch eine persönliche Frage: Wie sind Sie selbst zu diesem Forschungsgebiet gekommen?"
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Über meine Großmutter. Sie stammte aus der Lausitz und hatte als Kind Sorbisch gesprochen, es aber nicht an ihre Kinder weitergegeben. Als Studentin bat ich sie, mir ein paar alte Lieder vorzusingen, und plötzlich erzählte sie von ihrer Kindheit, als hätte sie jahrzehntelang darauf gewartet."
+        },
+        {
+          "who": "Moderator",
+          "text": "Gibt es eine Begegnung aus Ihrer Forschung, an die Sie besonders oft zurückdenken?"
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Ja, an eine alte Frau in einem Bergdorf im Kaukasus. Sie war eine der Letzten, die ihre Sprache noch fließend beherrschten, und hat mir in drei Sommern ihr halbes Leben erzählt. Als ich ihr die fertigen Aufnahmen vorspielte, hörte sie lange schweigend zu. Dann sagte sie: „Jetzt bin ich nicht mehr die Letzte.“"
+        },
+        {
+          "who": "Moderator",
+          "text": "Was können denn unsere Hörerinnen und Hörer tun, wenn ihnen kleine Sprachen am Herzen liegen?"
+        },
+        {
+          "who": "Prof. Lorenz",
+          "text": "Neugierig sein. Wer in einer Region mit einer Minderheitensprache lebt oder dort Urlaub macht, kann ein paar Wörter lernen oder ein Buch in dieser Sprache kaufen. Und Eltern, die selbst eine kleine Sprache sprechen, möchte ich ermutigen, sie an ihre Kinder weiterzugeben."
+        },
+        {
+          "who": "Moderator",
+          "text": "„Jetzt bin ich nicht mehr die Letzte“ – ein bewegender Satz zum Schluss. Frau Lorenz, vielen Dank für das Gespräch. Und Ihnen zu Hause danke ich fürs Zuhören."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Geheime Botschaften – eine kurze Geschichte der Verschlüsselung“",
+      "cast": "Prof. Dr. Ines Hartmann, Moderatorin der Ringvorlesung · Dr. Jonas Wendt, Referent",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "paragraphs": [
+            "Liebe Studierende, meine Damen und Herren, ich begrüße Sie herzlich zur fünften Sitzung unserer Ringvorlesung „Mensch und Technik“. Jeden Tag verschicken wir Nachrichten, bezahlen im Internet und melden uns bei Dutzenden Diensten an – und verlassen uns darauf, dass niemand mitliest. Wie diese Sicherheit entstanden ist, erklärt uns heute Dr. Jonas Wendt. Er ist Informatiker und forscht an einem Institut für IT-Sicherheit. Herr Wendt, wir sind gespannt."
+          ],
+          "text": "Liebe Studierende, meine Damen und Herren, ich begrüße Sie herzlich zur fünften Sitzung unserer Ringvorlesung „Mensch und Technik“. Jeden Tag verschicken wir Nachrichten, bezahlen im Internet und melden uns bei Dutzenden Diensten an – und verlassen uns darauf, dass niemand mitliest. Wie diese Sicherheit entstanden ist, erklärt uns heute Dr. Jonas Wendt. Er ist Informatiker und forscht an einem Institut für IT-Sicherheit. Herr Wendt, wir sind gespannt."
+        },
+        {
+          "who": "Dr. Wendt",
+          "paragraphs": [
+            "Vielen Dank, Frau Hartmann, und guten Abend. Das Bedürfnis, Botschaften vor fremden Augen zu schützen, ist uralt. Feldherren, Diplomaten und Verliebte haben sich schon vor Jahrtausenden Verfahren ausgedacht, und ebenso lange haben andere versucht, sie zu knacken. Ich möchte Ihnen heute einige Stationen dieses Wettlaufs zeigen: von der Antike über die Enigma bis zu der Frage, ob unsere heutigen Verfahren auch morgen noch sicher sind.",
+            "Beginnen wir mit Julius Caesar. Nach dem Bericht des römischen Geschichtsschreibers Sueton ersetzte Caesar in vertraulichen Briefen jeden Buchstaben durch den, der im Alphabet drei Stellen weiter steht. Aus A wurde D, aus B wurde E und so weiter. Gegen Feinde, die kaum lesen konnten, mochte das genügen. Einen geübten Gegner hätte es aber nicht lange aufgehalten: Bei einem Alphabet mit 26 Buchstaben gibt es nur 25 mögliche Verschiebungen. Wer einen solchen Text abfängt, kann also einfach alle Möglichkeiten nacheinander ausprobieren und hat die Lösung nach wenigen Minuten.",
+            "Doch auch Geheimschriften, bei denen man jeden Buchstaben durch einen beliebigen anderen ersetzt, sind nicht sicher. Das zeigte bereits im 9. Jahrhundert der arabische Gelehrte al-Kindi in Bagdad. Er beobachtete, dass in jeder Sprache manche Buchstaben viel häufiger vorkommen als andere. Im Deutschen ist das E der mit Abstand häufigste Buchstabe, gefolgt von N und I. Zählt man in einem verschlüsselten Text, welches Zeichen am häufigsten auftaucht, weiß man mit großer Wahrscheinlichkeit, welches für das E steht. Dieses Vorgehen nennt man Häufigkeitsanalyse. Sie blieb über Jahrhunderte das wichtigste Werkzeug der Codeknacker.",
+            "Die Antwort der Verschlüssler kam in der Renaissance. Das neue Verfahren ist heute nach dem Franzosen Blaise de Vigenère benannt, obwohl ein Italiener es schon einige Jahrzehnte früher beschrieben hatte. Dabei verschiebt man nicht jeden Buchstaben um denselben Wert. Man verwendet ein Schlüsselwort, und jeder Buchstabe dieses Wortes gibt eine andere Verschiebung vor. Dasselbe E kann im Geheimtext also einmal als K, einmal als R erscheinen, und die Häufigkeitsanalyse läuft ins Leere. Fast dreihundert Jahre lang galt diese Methode als unknackbar. Der Engländer Charles Babbage fand um 1854 zwar einen Weg, behielt ihn aber für sich. Die erste Anleitung, die allen zugänglich war, stammt erst von 1863: Der preußische Offizier Friedrich Kasiski beschrieb sie in einem Buch über Geheimschriften.",
+            "Im 20. Jahrhundert übernahmen Maschinen die Arbeit. Die bekannteste ist die Enigma, mit der das deutsche Militär im Zweiten Weltkrieg seine Funksprüche verschlüsselte. Sie sah aus wie eine Schreibmaschine; in ihrem Inneren drehten sich nach jedem Tastendruck Walzen weiter, sodass derselbe Buchstabe jedes Mal anders verschlüsselt wurde. Es gab über 150 Trillionen mögliche Einstellungen, und sie wurden täglich geändert. Viele glauben, erst der britische Mathematiker Alan Turing habe die Enigma geknackt.",
+            "Den ersten Durchbruch erzielten aber schon Anfang der Dreißigerjahre polnische Mathematiker um Marian Rejewski. Die Polen gaben ihr Wissen kurz vor Kriegsbeginn an Briten und Franzosen weiter. In Bletchley Park nördlich von London entwickelte Turing dann mit seinem Team Maschinen, mit deren Hilfe bald ein großer Teil der deutschen Funksprüche mitgelesen wurde. Wie war das möglich? Zum einen hatte die Enigma einen eingebauten Fehler: Kein Buchstabe konnte jemals in sich selbst verschlüsselt werden. Ein A wurde also nie zu einem A. Damit ließen sich viele Einstellungen von vornherein ausschließen. Zum anderen halfen die Gewohnheiten der Funker. Viele Meldungen begannen mit denselben Formeln, etwa mit dem Wort „Wettervorhersage“. Wenn man weiß, welches Wort ungefähr an welcher Stelle steht, hat man einen wertvollen Ansatzpunkt.",
+            "All diese Verfahren hatten ein gemeinsames Problem. Sender und Empfänger mussten vorher denselben geheimen Schlüssel vereinbaren, und dieser musste irgendwie zu ihnen gelangen, per Bote, per Post oder bei einem Treffen. Fiel er in falsche Hände, war alles verloren. 1976 schlugen die Amerikaner Whitfield Diffie und Martin Hellman eine verblüffende Lösung vor: Man arbeitet mit zwei Schlüsseln. Der eine ist öffentlich; jeder darf ihn kennen und damit Nachrichten verschlüsseln. Öffnen lassen sich diese aber nur mit dem zweiten, privaten Schlüssel, den allein der Empfänger besitzt. Stellen Sie sich ein offenes Vorhängeschloss vor, das jeder zudrücken, aber nur einer aufschließen kann.",
+            "Ein Jahr später stellten drei Forscher am Massachusetts Institute of Technology ein Verfahren vor, das diese Idee praktisch umsetzte. Es ist nach ihren Anfangsbuchstaben benannt: RSA. RSA macht sich eine einfache Beobachtung zunutze. Zwei große Primzahlen miteinander zu multiplizieren, ist für einen Computer eine Kleinigkeit. Umgekehrt würde es selbst mit den schnellsten Rechnern unvorstellbar lange dauern, aus dem Ergebnis die beiden Primzahlen wieder herauszufinden, also eine riesige Zahl in ihre Primfaktoren zu zerlegen. Mathematiker des britischen Geheimdienstes hatten dieselbe Idee bereits einige Jahre früher, durften darüber aber erst 1997 sprechen.",
+            "Heute begegnet Ihnen diese Technik ständig, meist ohne dass Sie es bemerken. Und viele Messenger nutzen seit einigen Jahren die sogenannte Ende-zu-Ende-Verschlüsselung. Dabei liegen die Schlüssel nur auf den Geräten von Absender und Empfänger. Die Nachricht wandert zwar über die Server des Anbieters, doch dort kommt sie nur als unlesbarer Zeichensalat an. Nicht einmal das Unternehmen selbst kann also mitlesen.",
+            "Sind wir damit für alle Zeiten sicher? Leider nicht. Vor allem Quantencomputer könnten Verfahren wie RSA gefährlich werden. Schon 1994 hat der Mathematiker Peter Shor gezeigt, dass ein ausreichend großer Quantencomputer riesige Zahlen sehr schnell in Primfaktoren zerlegen könnte. Noch gibt es solche Geräte nicht, aber die Entwicklung schreitet voran. Die Fachwelt arbeitet deshalb an neuen Verfahren, die auch Quantencomputern standhalten sollen; die ersten Standards wurden 2024 in den USA veröffentlicht. Warum die Eile? Geheimdienste und Kriminelle können verschlüsselte Daten schon heute abfangen und speichern, um sie in einigen Jahren zu entschlüsseln. Für Gesundheitsdaten oder Staatsgeheimnisse, die jahrzehntelang vertraulich bleiben müssen, ist das eine reale Gefahr.",
+            "Was bedeutet das für Sie persönlich? Die Verschlüsselung selbst ist heute so stark, dass Angreifer meist einen anderen Weg wählen. Statt den Code zu knacken, täuschen die Täter Menschen, etwa mit gefälschten E-Mails, oder erraten schwache Passwörter. Die Enigma hat gezeigt, dass die größte Schwachstelle oft vor dem Gerät sitzt. Wählen Sie also lange, unterschiedliche Passwörter, und seien Sie misstrauisch, wenn jemand Ihre Zugangsdaten wissen will. Vielen Dank für Ihre Aufmerksamkeit."
+          ],
+          "text": "Vielen Dank, Frau Hartmann, und guten Abend. Das Bedürfnis, Botschaften vor fremden Augen zu schützen, ist uralt. Feldherren, Diplomaten und Verliebte haben sich schon vor Jahrtausenden Verfahren ausgedacht, und ebenso lange haben andere versucht, sie zu knacken. Ich möchte Ihnen heute einige Stationen dieses Wettlaufs zeigen: von der Antike über die Enigma bis zu der Frage, ob unsere heutigen Verfahren auch morgen noch sicher sind. Beginnen wir mit Julius Caesar. Nach dem Bericht des römischen Geschichtsschreibers Sueton ersetzte Caesar in vertraulichen Briefen jeden Buchstaben durch den, der im Alphabet drei Stellen weiter steht. Aus A wurde D, aus B wurde E und so weiter. Gegen Feinde, die kaum lesen konnten, mochte das genügen. Einen geübten Gegner hätte es aber nicht lange aufgehalten: Bei einem Alphabet mit 26 Buchstaben gibt es nur 25 mögliche Verschiebungen. Wer einen solchen Text abfängt, kann also einfach alle Möglichkeiten nacheinander ausprobieren und hat die Lösung nach wenigen Minuten. Doch auch Geheimschriften, bei denen man jeden Buchstaben durch einen beliebigen anderen ersetzt, sind nicht sicher. Das zeigte bereits im 9. Jahrhundert der arabische Gelehrte al-Kindi in Bagdad. Er beobachtete, dass in jeder Sprache manche Buchstaben viel häufiger vorkommen als andere. Im Deutschen ist das E der mit Abstand häufigste Buchstabe, gefolgt von N und I. Zählt man in einem verschlüsselten Text, welches Zeichen am häufigsten auftaucht, weiß man mit großer Wahrscheinlichkeit, welches für das E steht. Dieses Vorgehen nennt man Häufigkeitsanalyse. Sie blieb über Jahrhunderte das wichtigste Werkzeug der Codeknacker. Die Antwort der Verschlüssler kam in der Renaissance. Das neue Verfahren ist heute nach dem Franzosen Blaise de Vigenère benannt, obwohl ein Italiener es schon einige Jahrzehnte früher beschrieben hatte. Dabei verschiebt man nicht jeden Buchstaben um denselben Wert. Man verwendet ein Schlüsselwort, und jeder Buchstabe dieses Wortes gibt eine andere Verschiebung vor. Dasselbe E kann im Geheimtext also einmal als K, einmal als R erscheinen, und die Häufigkeitsanalyse läuft ins Leere. Fast dreihundert Jahre lang galt diese Methode als unknackbar. Der Engländer Charles Babbage fand um 1854 zwar einen Weg, behielt ihn aber für sich. Die erste Anleitung, die allen zugänglich war, stammt erst von 1863: Der preußische Offizier Friedrich Kasiski beschrieb sie in einem Buch über Geheimschriften. Im 20. Jahrhundert übernahmen Maschinen die Arbeit. Die bekannteste ist die Enigma, mit der das deutsche Militär im Zweiten Weltkrieg seine Funksprüche verschlüsselte. Sie sah aus wie eine Schreibmaschine; in ihrem Inneren drehten sich nach jedem Tastendruck Walzen weiter, sodass derselbe Buchstabe jedes Mal anders verschlüsselt wurde. Es gab über 150 Trillionen mögliche Einstellungen, und sie wurden täglich geändert. Viele glauben, erst der britische Mathematiker Alan Turing habe die Enigma geknackt. Den ersten Durchbruch erzielten aber schon Anfang der Dreißigerjahre polnische Mathematiker um Marian Rejewski. Die Polen gaben ihr Wissen kurz vor Kriegsbeginn an Briten und Franzosen weiter. In Bletchley Park nördlich von London entwickelte Turing dann mit seinem Team Maschinen, mit deren Hilfe bald ein großer Teil der deutschen Funksprüche mitgelesen wurde. Wie war das möglich? Zum einen hatte die Enigma einen eingebauten Fehler: Kein Buchstabe konnte jemals in sich selbst verschlüsselt werden. Ein A wurde also nie zu einem A. Damit ließen sich viele Einstellungen von vornherein ausschließen. Zum anderen halfen die Gewohnheiten der Funker. Viele Meldungen begannen mit denselben Formeln, etwa mit dem Wort „Wettervorhersage“. Wenn man weiß, welches Wort ungefähr an welcher Stelle steht, hat man einen wertvollen Ansatzpunkt. All diese Verfahren hatten ein gemeinsames Problem. Sender und Empfänger mussten vorher denselben geheimen Schlüssel vereinbaren, und dieser musste irgendwie zu ihnen gelangen, per Bote, per Post oder bei einem Treffen. Fiel er in falsche Hände, war alles verloren. 1976 schlugen die Amerikaner Whitfield Diffie und Martin Hellman eine verblüffende Lösung vor: Man arbeitet mit zwei Schlüsseln. Der eine ist öffentlich; jeder darf ihn kennen und damit Nachrichten verschlüsseln. Öffnen lassen sich diese aber nur mit dem zweiten, privaten Schlüssel, den allein der Empfänger besitzt. Stellen Sie sich ein offenes Vorhängeschloss vor, das jeder zudrücken, aber nur einer aufschließen kann. Ein Jahr später stellten drei Forscher am Massachusetts Institute of Technology ein Verfahren vor, das diese Idee praktisch umsetzte. Es ist nach ihren Anfangsbuchstaben benannt: RSA. RSA macht sich eine einfache Beobachtung zunutze. Zwei große Primzahlen miteinander zu multiplizieren, ist für einen Computer eine Kleinigkeit. Umgekehrt würde es selbst mit den schnellsten Rechnern unvorstellbar lange dauern, aus dem Ergebnis die beiden Primzahlen wieder herauszufinden, also eine riesige Zahl in ihre Primfaktoren zu zerlegen. Mathematiker des britischen Geheimdienstes hatten dieselbe Idee bereits einige Jahre früher, durften darüber aber erst 1997 sprechen. Heute begegnet Ihnen diese Technik ständig, meist ohne dass Sie es bemerken. Und viele Messenger nutzen seit einigen Jahren die sogenannte Ende-zu-Ende-Verschlüsselung. Dabei liegen die Schlüssel nur auf den Geräten von Absender und Empfänger. Die Nachricht wandert zwar über die Server des Anbieters, doch dort kommt sie nur als unlesbarer Zeichensalat an. Nicht einmal das Unternehmen selbst kann also mitlesen. Sind wir damit für alle Zeiten sicher? Leider nicht. Vor allem Quantencomputer könnten Verfahren wie RSA gefährlich werden. Schon 1994 hat der Mathematiker Peter Shor gezeigt, dass ein ausreichend großer Quantencomputer riesige Zahlen sehr schnell in Primfaktoren zerlegen könnte. Noch gibt es solche Geräte nicht, aber die Entwicklung schreitet voran. Die Fachwelt arbeitet deshalb an neuen Verfahren, die auch Quantencomputern standhalten sollen; die ersten Standards wurden 2024 in den USA veröffentlicht. Warum die Eile? Geheimdienste und Kriminelle können verschlüsselte Daten schon heute abfangen und speichern, um sie in einigen Jahren zu entschlüsseln. Für Gesundheitsdaten oder Staatsgeheimnisse, die jahrzehntelang vertraulich bleiben müssen, ist das eine reale Gefahr. Was bedeutet das für Sie persönlich? Die Verschlüsselung selbst ist heute so stark, dass Angreifer meist einen anderen Weg wählen. Statt den Code zu knacken, täuschen die Täter Menschen, etwa mit gefälschten E-Mails, oder erraten schwache Passwörter. Die Enigma hat gezeigt, dass die größte Schwachstelle oft vor dem Gerät sitzt. Wählen Sie also lange, unterschiedliche Passwörter, und seien Sie misstrauisch, wenn jemand Ihre Zugangsdaten wissen will. Vielen Dank für Ihre Aufmerksamkeit."
+        },
+        {
+          "who": "Moderatorin",
+          "paragraphs": [
+            "Vielen Dank, Herr Wendt, für diesen spannenden Überblick. Jetzt haben Sie Gelegenheit, Fragen zu stellen."
+          ],
+          "text": "Vielen Dank, Herr Wendt, für diesen spannenden Überblick. Jetzt haben Sie Gelegenheit, Fragen zu stellen."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in A, Thema 2: Helmpflicht für Radfahrer? (343 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Ich möchte heute über die Frage sprechen, ob das Tragen eines Fahrradhelms Pflicht werden sollte. Letzten Herbst bin ich auf dem Weg zur Uni auf nassem Laub ausgerutscht und mit dem Kopf auf den Bordstein geschlagen. Mein Helm war danach gebrochen, ich selbst hatte nur eine Beule. Die Ärztin sagte mir später, ohne Helm wäre der Sturz vermutlich nicht so glimpflich ausgegangen. Seitdem beschäftigt mich das Thema.",
+        "Ich gehe so vor: Zuerst stelle ich die Argumente für eine Helmpflicht vor, dann die Einwände, und am Ende ziehe ich ein Fazit.",
+        "In Deutschland gibt es bisher keine Helmpflicht für Radfahrer, obwohl jedes Jahr mehrere Hundert von ihnen im Straßenverkehr ums Leben kommen. Nach Zählungen der Bundesanstalt für Straßen- und Verkehrswesen trägt innerorts nur gut ein Drittel aller Radfahrer einen Helm. Bei Kindern sind es über siebzig Prozent, bei jungen Erwachsenen dagegen nur etwa zwanzig. Befürworter verweisen auf eine große Auswertung australischer Forscher, die vierzig Studien aus aller Welt zusammenfasst: Danach senkt ein Helm das Risiko schwerer Kopfverletzungen um rund zwei Drittel. Außerdem fahren viele Menschen inzwischen mit Pedelecs, also schneller als früher, und bei höherem Tempo sind Stürze besonders gefährlich.",
+        "Es gibt allerdings gewichtige Einwände. In Australien, wo der Helm seit Anfang der Neunzigerjahre vorgeschrieben ist, fuhren nach Angaben von Kritikern danach deutlich weniger Menschen Rad. Eine Pflicht könnte also auch bei uns viele abschrecken, und das hieße weniger Bewegung und mehr Autoverkehr. Gegen abbiegende Pkw und Lastwagen, die viele schwere Unfälle verursachen, richtet ein Helm ohnehin wenig aus. Die Niederlande zeigen außerdem, dass Radfahren auch ohne Helm sicher sein kann, wenn es gute, getrennte Radwege gibt. Und der Bundesgerichtshof hat 2014 entschieden, dass Radfahrer, die im Alltag ohne Helm unterwegs waren, bei einem Unfall deshalb keine Mitschuld trifft.",
+        "Mein Fazit: Eine allgemeine Helmpflicht halte ich im Moment nicht für die beste Lösung. Für Kinder fände ich sie aber sinnvoll. Noch wichtiger als jede Pflicht wären sichere Radwege, denn sie schützen alle, auch diejenigen, die keinen Helm tragen. Ich selbst fahre trotzdem nie mehr ohne. Danke fürs Zuhören, ich bin gespannt auf deine Fragen."
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "B",
+          "text": "Du hast darüber gesprochen, ob es eine Helmpflicht für Radfahrer geben sollte. Dafür spricht deiner Meinung nach vor allem, dass ein Helm schwere Kopfverletzungen deutlich seltener macht und dass viele Menschen mit Pedelecs schneller unterwegs sind. Besonders eindrucksvoll fand ich deinen eigenen Sturz. Als Einwände hast du genannt, dass in Australien nach der Einführung der Pflicht weniger Menschen Rad gefahren sein sollen und dass Radfahren in den Niederlanden auch ohne Helm sicher ist. Am Ende hast du dich gegen eine allgemeine Pflicht ausgesprochen, aber für eine Pflicht bei Kindern und vor allem für bessere Radwege."
+        },
+        {
+          "who": "B",
+          "text": "Du hast gesagt, dass eine Pflicht viele abschrecken würde. Die Gurtpflicht im Auto hat aber auch niemanden vom Autofahren abgehalten. Warum sollte das beim Helm anders sein?"
+        },
+        {
+          "who": "A",
+          "text": "Das ist ein interessanter Vergleich. Der Gurt ist aber im Auto eingebaut, man hat ihn immer dabei. Einen Helm muss man mitnehmen, und gerade bei kurzen Wegen oder bei Leihrädern verzichten viele dann lieber ganz aufs Rad."
+        },
+        {
+          "who": "B",
+          "text": "Und trägst du deinen neuen Helm wirklich jedes Mal?"
+        },
+        {
+          "who": "A",
+          "text": "Ja, ausnahmslos. Nach dem Sturz bin ich in diesem Punkt ganz konsequent geworden."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 3: „Lieber Geld verlieren als Vertrauen.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Ich verstehe Bosch so: Für einen Unternehmer ist das Vertrauen seiner Kunden wertvoller als ein schneller Gewinn. Wer seine Kunden einmal enttäuscht, verliert sie vielleicht für immer."
+        },
+        {
+          "who": "B",
+          "text": "Das sehe ich genauso. Geld kann man wieder verdienen, verlorenes Vertrauen zurückzugewinnen, dauert dagegen oft Jahre. Denk nur an Firmen, die Bilanzen gefälscht oder Produktangaben geschönt haben."
+        },
+        {
+          "who": "A",
+          "text": "Genau. Und das gilt nicht nur für Unternehmen. In meiner Lerngruppe hat einmal jemand eine Präsentation, an der wir alle gearbeitet hatten, als seine eigene ausgegeben. Seitdem arbeitet niemand mehr gern mit ihm zusammen."
+        },
+        {
+          "who": "B",
+          "text": "Trotzdem möchte ich etwas einwenden. Für ein kleines Unternehmen kann es um die Existenz gehen. Eine Firma kurz vor der Pleite kann sich solche Grundsätze vielleicht gar nicht leisten."
+        },
+        {
+          "who": "A",
+          "text": "Das ist ein guter Punkt. Aber gerade dann braucht man doch Kunden und Banken, die einem vertrauen. Ohne Vertrauen bekommt man ja nicht einmal einen Kredit."
+        },
+        {
+          "who": "B",
+          "text": "Da hast du recht. Vielleicht hängt es auch davon ab, wie man Erfolg misst. Ein Unternehmen, das nur auf das nächste Quartal schaut, entscheidet anders als eines, das an die nächsten zwanzig Jahre denkt."
+        },
+        {
+          "who": "A",
+          "text": "So ist es wohl. Bosch hat sein Unternehmen ja auch über Jahrzehnte aufgebaut und nicht für einen schnellen Verkauf."
+        },
+        {
+          "who": "B",
+          "text": "Dann können wir uns darauf einigen: Kurzfristig mag Ehrlichkeit Geld kosten, langfristig zahlt sie sich fast immer aus."
         }
       ]
     }

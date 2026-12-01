@@ -1018,5 +1018,269 @@
     }
    ]
   }
+ },
+ "hoertexte": {
+  "t1": {
+   "title": "Meinungen zum Thema „Promovieren – lohnt sich der Doktortitel?“",
+   "turns": [
+    {
+     "who": "Sprecher 1",
+     "text": "Ich bin im dritten Jahr meiner Promotion in organischer Chemie, und ehrlich gesagt habe ich nie ernsthaft überlegt, ob ich promovieren soll. In meinem Fach gilt erst der Doktor als richtiger Abschluss. Fast alle Stellenanzeigen großer Chemieunternehmen richten sich an Promovierte, und mit einem Master allein kommt man selten in die Forschung. Natürlich ist die Zeit hart: Manche Versuche klappen wochenlang nicht, und auch am Wochenende bin ich oft im Institut. Aber ich wusste, worauf ich mich einlasse, und die Forschung macht mir ja auch Spaß, sonst hätte ich längst aufgehört. Bei meinen Freunden aus der Germanistik ist das übrigens ganz anders – dort ist eine Promotion eher die Ausnahme, und die meisten arbeiten längst in Verlagen oder Agenturen."
+    },
+    {
+     "who": "Sprecher 2",
+     "text": "Ich leite die Personalabteilung eines mittelständischen Maschinenbauers. Wenn auf einer Bewerbung „Dr.“ steht, schaue ich genauer hin, das gebe ich zu. Entscheidend ist aber nicht der Titel, sondern das, was dahintersteht. Wer drei, vier Jahre lang an einem komplexen Projekt gearbeitet hat, kann meist selbstständig planen, mit Rückschlägen umgehen und Ergebnisse verständlich präsentieren. Genau das brauchen wir in der Praxis. Ein höheres Einstiegsgehalt zahlen wir übrigens nicht automatisch; das hängt von der Stelle ab, nicht von den zwei Buchstaben vor dem Namen. Und manche Promovierte tun sich anfangs schwer, wenn es im Betrieb schneller gehen muss als an der Uni. Da ist dann eine brauchbare Lösung gefragt und keine perfekte."
+    },
+    {
+     "who": "Sprecher 3",
+     "text": "Ich betreue seit fünfzehn Jahren Doktorandinnen und Doktoranden in der Geschichtswissenschaft. Wenn mich jemand fragt, ob er promovieren soll, stelle ich eine Gegenfrage: Gibt es ein Thema, das Sie nicht mehr loslässt? Wer nur weitermacht, weil ihm nach dem Master nichts Besseres einfällt oder weil die Familie es erwartet, hält die einsamen Phasen kaum durch. Eine Doktorarbeit bedeutet Jahre, in denen man allein am Schreibtisch sitzt und niemand einem sagt, ob man auf dem richtigen Weg ist. Das hält man nur aus echter Neugier durch. Deshalb führe ich vor jeder Zusage mehrere lange Gespräche, auch über Zweifel. Ich habe sehr begabte Leute aufgeben sehen – nicht, weil sie zu wenig konnten, sondern weil ihnen ihre eigene Frage irgendwann gleichgültig geworden war."
+    },
+    {
+     "who": "Sprecherin 4",
+     "text": "Ich habe meine Doktorarbeit in Soziologie nach zweieinhalb Jahren abgebrochen. Damals fühlte sich das wie eine Niederlage an, und auf Familienfeiern bin ich jeder Frage nach meiner Dissertation ausgewichen. Heute arbeite ich in einer Stiftung, organisiere Förderprogramme und habe zum ersten Mal einen unbefristeten Vertrag. Ich verdiene mehr als an der Uni, habe geregelte Arbeitszeiten und – das klingt vielleicht seltsam – sogar mehr mit Wissenschaft zu tun als vorher, nur eben von der anderen Seite. Die Jahre an der Hochschule waren trotzdem nicht umsonst; ich habe gelernt, große Projekte zu strukturieren. Meine Eltern waren anfangs enttäuscht; inzwischen sind sie froh, dass es mir so gut geht. Den Titel vermisse ich jedenfalls keinen Tag. Rückblickend war das Aufhören die beste Entscheidung, die ich treffen konnte."
+    },
+    {
+     "who": "Sprecher 5",
+     "text": "Ich bin promovierter Biologe und arbeite seit sechs Jahren als wissenschaftlicher Mitarbeiter, inzwischen mit dem fünften befristeten Vertrag. Der längste lief zwei Jahre, der kürzeste acht Monate. Planen kann man so kaum etwas: keine Wohnung kaufen, keine Familie gründen, ohne ständig zu bangen, ob die Stelle verlängert wird. Viele meiner Kolleginnen und Kollegen sind deshalb in die Industrie gewechselt, obwohl sie leidenschaftlich gern geforscht haben. Das Gesetz, das diese Befristungen regelt, sollte ursprünglich für frischen Wind sorgen. Tatsächlich treibt es gerade die Besten aus dem System, weil sie anderswo sichere Angebote bekommen. Erst neulich ist ein hervorragender Kollege in die Pharmaindustrie gegangen, nur wegen eines unbefristeten Vertrags. Ich liebe meine Arbeit, aber ich weiß nicht, wie lange ich mir diese Unsicherheit noch leisten kann."
+    },
+    {
+     "who": "Sprecherin 6",
+     "text": "Ich bin Hausärztin, und ja, ich habe einen Doktortitel – wie die meisten meiner Kolleginnen und Kollegen. In der Medizin schreibt man die Doktorarbeit oft schon während des Studiums, und meine hat mit meiner Arbeit in der Praxis ehrlich gesagt wenig zu tun. Trotzdem merke ich jeden Tag, was die zwei Buchstaben bewirken. Patientinnen und Patienten sprechen mich mit „Frau Doktor“ an und vertrauen mir, bevor ich überhaupt etwas gesagt habe. Manche glauben sogar, ohne Titel dürfe man gar nicht als Ärztin arbeiten, was nicht stimmt. Ein Kollege ohne Titel wird in unserer Praxis manchmal gefragt, ob er überhaupt ein richtiger Arzt sei. Für viele Patienten steht der Doktor einfach für Wissen und Verlässlichkeit. Manchmal finde ich diese Wirkung fast ein bisschen unheimlich."
+    },
+    {
+     "who": "Sprecherin 7",
+     "text": "Ich komme aus Brasilien und promoviere in Deutschland in Informatik. Bei der Wahl der Universität habe ich zuerst auf Ranglisten geschaut und mich für eine sehr bekannte entschieden. Dort hatte mein Professor allerdings zwanzig Doktoranden und kaum Zeit für Gespräche. Nach einem Jahr bin ich an eine kleinere Uni gewechselt, zu einer Betreuerin, die mich jede Woche trifft und mir ehrliche Rückmeldungen gibt. Am Anfang hatte ich Angst, dass der Wechsel meiner Karriere schadet, aber seitdem komme ich viel schneller voran. Meine Arbeit schreibe ich auf Englisch, das ist in meinem Fach üblich, aber das muss jeder für sich entscheiden. Mein Rat: Sprecht mit den Doktoranden einer Arbeitsgruppe, bevor ihr unterschreibt. Der Name einer Uni hilft euch wenig, wenn niemand Zeit für euch hat."
+    },
+    {
+     "who": "Sprecherin 8",
+     "text": "Ich bin Gleichstellungsbeauftragte an einer großen Universität. Bei den Promotionen sind Frauen inzwischen fast gleichauf mit den Männern, in manchen Fächern sogar in der Mehrheit. Schaut man weiter nach oben, sieht das Bild ganz anders aus: Nicht einmal jede dritte Professur ist mit einer Frau besetzt. Der Bruch passiert genau in den Jahren nach der Doktorarbeit, wenn Umzüge, Familienplanung und fehlende Vorbilder zusammenkommen. Viele Wissenschaftlerinnen entscheiden sich dann für einen Beruf außerhalb der Hochschule. Schon Studentinnen, die über eine Promotion nachdenken, fragen bei uns oft zuerst, ob sich Familie und Wissenschaft überhaupt vereinbaren lassen. Wir versuchen gegenzusteuern, etwa mit Mentoring und Programmen, die junge Forscherinnen gezielt fördern. Aber solange es so wenige Professorinnen gibt, an denen man sich orientieren kann, verlieren wir jedes Jahr hervorragende Talente."
+    }
+   ]
+  },
+  "t2": {
+   "title": "Radiosendung „Spurensuche“",
+   "cast": "Jan Krüger, Moderator · Dr. Svenja Maurer, Unterwasserarchäologin",
+   "turns": [
+    {
+     "who": "Moderator",
+     "text": "Herzlich willkommen bei „Spurensuche“, der Sendung über Forschung, die Geschichte lebendig macht. Auf dem Grund unserer Meere und Seen liegen Zeugnisse aus Jahrtausenden: Schiffswracks, versunkene Siedlungen, verlorene Ladungen. Allein die Zahl der Wracks wird weltweit auf rund drei Millionen geschätzt. Mit diesem Erbe beschäftigt sich die Unterwasserarchäologie, und meine Gesprächspartnerin ist heute Dr. Svenja Maurer, die an einer norddeutschen Universität lehrt und forscht. Frau Maurer, wenn ich an Ihr Fach denke, sehe ich Taucher vor mir, die nach Goldmünzen suchen. Liege ich damit ganz falsch?"
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "Ziemlich, ja. Schatzsuche ist das Gegenteil von dem, was wir tun. Schatzsucher holen einzelne wertvolle Stücke nach oben und zerstören dabei den Zusammenhang, in dem sie lagen. Für uns ist aber gerade dieser Zusammenhang entscheidend: Wo genau liegt ein Gegenstand, was liegt daneben, in welcher Schicht steckt er? Erst daraus können wir ablesen, wie die Menschen an Bord gelebt, gearbeitet und gekocht haben. Eine unscheinbare Holzschüssel mit Essensresten erzählt uns oft mehr als ein Goldring ohne Fundort."
+    },
+    {
+     "who": "Moderator",
+     "text": "Und wie findet man so eine Fundstelle überhaupt? Ich stelle mir vor, dass Sie tagelang mit dem Boot hin und her fahren und den Meeresgrund absuchen."
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "Früher kamen viele Hinweise von Fischern, deren Netze sich an Wracks verfingen. Heute arbeiten wir vor allem mit dem Sonar, das ein Wrack oft bis ins Detail abbildet. Gefunden werden die meisten Wracks allerdings gar nicht von uns, sondern bei Vermessungen für Windparks, Kabeltrassen oder Fahrrinnen. Bevor dort gebaut werden darf, muss der Meeresboden untersucht werden. Stößt man dabei auf ein Wrack, tauchen wir selbst hinunter oder schicken einen kleinen Roboter mit Kamera."
+    },
+    {
+     "who": "Moderator",
+     "text": "Bei Schiffen, die vor Jahrhunderten gesunken sind, hätte ich gedacht, dass vom Holz längst nichts mehr übrig ist. Wie kann ein Wrack so lange überdauern?"
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "Das hängt stark vom Gewässer ab. In der Ostsee sind die Bedingungen ausgesprochen günstig. Das Wasser ist kalt, am Grund oft arm an Sauerstoff und vor allem kaum salzig. Deshalb fehlt dort weitgehend ein kleines Tier, das in anderen Meeren Holz in kurzer Zeit zerfrisst: die Schiffsbohrmuschel. Im Mittelmeer bleibt von einem Holzschiff oft nur das übrig, was rasch im Sand versunken ist. In der Ostsee dagegen finden wir jahrhundertealte Wracks, an denen noch die Masten stehen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Eine Muschel, die Holz frisst? Ich dachte immer, dafür seien Würmer verantwortlich."
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "Viele sagen tatsächlich „Schiffsbohrwurm“, weil das Tier lang und dünn ist wie ein Wurm. Biologisch gehört es aber zu den Muscheln. Mit seinen winzigen Schalen raspelt es Gänge ins Holz, und ein starker Befall kann einen dicken Balken innerhalb weniger Jahre durchlöchern."
+    },
+    {
+     "who": "Moderator",
+     "text": "Ein Wurm, der eigentlich eine Muschel ist – das merke ich mir. Aber wenn dieses Tier in der Ostsee fehlt, sind die Wracks dort doch auf Dauer sicher, oder?"
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "Leider nicht unbedingt. Die Ostsee wird wärmer, und bei bestimmten Wetterlagen strömt salzreicheres Wasser aus der Nordsee ein. Dann kann sich die Bohrmuschel weiter nach Osten ausbreiten als bisher, und wo sie sich einmal angesiedelt hat, ist ein Wrack in wenigen Jahren verloren. Dazu kommen Fischer, die schwere Netze über den Grund ziehen, und Sporttaucher, die sich gern ein Andenken mitnehmen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Wäre es dann nicht am sichersten, die Wracks zu heben und ins Museum zu bringen? Dort wären sie doch geschützt."
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "Diesen Gedanken haben viele, aber meistens ist das die schlechtere Lösung. Holz, das jahrhundertelang im Wasser lag, ist vollgesogen wie ein Schwamm. Kommt es an die Luft, schrumpft es und bekommt Risse. Es muss deshalb über viele Jahre aufwendig behandelt werden. Die schwedische „Vasa“, die 1628 gleich auf ihrer ersten Fahrt sank, wurde 1961 gehoben und danach siebzehn Jahre lang mit einer wachsartigen Lösung besprüht. Das hat enorme Summen gekostet. Die UNESCO empfiehlt deshalb, Fundstellen nach Möglichkeit dort zu belassen, wo sie sind."
+    },
+    {
+     "who": "Moderator",
+     "text": "Aber wenn die Wracks unten bleiben – wie schützen Sie sie dann? Ein Zaun auf dem Meeresgrund dürfte ja wenig helfen."
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "Nein, aber man kann ein Wrack mit Sand oder speziellen Matten abdecken, damit Strömung und Schädlinge ihm nichts anhaben können. Noch wichtiger ist eine genaue Dokumentation. Wir fotografieren jedes Detail und setzen aus Tausenden Aufnahmen ein dreidimensionales Modell zusammen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Ein Modell am Bildschirm ist doch nur ein schwacher Ersatz für das echte Wrack, oder?"
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "Ein Ersatz soll es auch nicht sein; die Arbeit unter Wasser bleibt unverzichtbar. Aber Fachleute, die nie selbst tauchen, können damit am Wrack forschen, und Museen können es ihrem Publikum zeigen. Manchmal ist so ein Modell sogar aufschlussreicher als das Original, weil es sich am Bildschirm von allen Seiten betrachten lässt."
+    },
+    {
+     "who": "Moderator",
+     "text": "Bisher haben wir über das Meer gesprochen. Geforscht wird aber auch in Binnenseen, zum Beispiel am Bodensee, wo die berühmten Pfahlbauten gefunden wurden. Wenn ich dieses Wort höre, sehe ich Häuser auf Stelzen vor mir, die mitten im See standen. Hat man dort wirklich so gewohnt?"
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "So hat man sich das im 19. Jahrhundert vorgestellt. Heute geht man davon aus, dass die meisten Dörfer am Ufer lagen; die Häuser standen auf Pfählen, damit sie bei Hochwasser trocken blieben. Solche Siedlungen gab es rund um die Alpen schon vor sechstausend Jahren. Als der Wasserspiegel später stieg, wurden ihre Reste von Schlamm bedeckt und so von der Luft abgeschlossen."
+    },
+    {
+     "who": "Moderator",
+     "text": "Da muss ich mein Bild also korrigieren. Und was ist unter dem Schlamm übrig geblieben?"
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "Mehr, als man denkt. Neben Holz finden wir Stoffreste, Fischernetze und sogar verkohltes Brot – ein riesiges Archiv des Alltags."
+    },
+    {
+     "who": "Moderator",
+     "text": "Sogar Brot, und das nach Jahrtausenden! Wie finden Sie eigentlich heraus, wie alt solche Funde sind?"
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "Bei Stoffen oder Netzen ist das schwieriger, beim Holz dagegen gelingt es oft erstaunlich genau. Jeder Baum bildet jedes Jahr einen Ring, und weil das Wetter von Jahr zu Jahr schwankt, sind diese Ringe unterschiedlich breit. Wer das Muster mit einer langen Vergleichsreihe abgleicht, kann häufig sogar das Jahr bestimmen, in dem ein Baum gefällt wurde. So wissen wir bei manchen Häusern, in welchem Jahr sie gebaut wurden."
+    },
+    {
+     "who": "Moderator",
+     "text": "Das klingt nach sehr viel Detailarbeit. Muss man eigentlich vor allem ein hervorragender Taucher sein, wenn man in Ihrem Fach arbeiten will?"
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "Tauchen ist wichtig, aber es ist nur ein Werkzeug. Zuerst studiert man ganz normal Archäologie; die Ausbildung zur Forschungstaucherin oder zum Forschungstaucher macht man zusätzlich. Mindestens genauso wichtig ist Geduld. Unter Wasser sieht man oft keinen Meter weit, man arbeitet mit dicken Handschuhen und hat pro Tauchgang vielleicht eine Stunde Zeit. Und der größte Teil der Arbeit findet ohnehin am Schreibtisch statt: Wir werten Daten aus, lesen alte Schiffslisten und schreiben Berichte."
+    },
+    {
+     "who": "Moderator",
+     "text": "Geduld, dicke Handschuhe und viel Schreibtisch – das klingt weniger abenteuerlich, als ich dachte. Zum Schluss ein Blick nach vorn: Gibt es einen Fund, von dem Sie träumen?"
+    },
+    {
+     "who": "Dr. Maurer",
+     "text": "Ehrlich gesagt kein einzelnes Wrack. Mich reizen die Landschaften, die nach der letzten Eiszeit überflutet wurden. Wo heute die Nordsee liegt, lebten damals Menschen – auf einer Landfläche, die die Forschung Doggerland nennt. Fischer haben dort schon Werkzeuge aus Knochen und Feuerstein in ihren Netzen gefunden. Wenn wir verstehen, wie diese Menschen auf den steigenden Meeresspiegel reagiert haben, lernen wir vielleicht auch etwas für unsere eigene Zukunft."
+    },
+    {
+     "who": "Moderator",
+     "text": "Ein versunkenes Land, das uns etwas über unsere Zukunft verraten könnte – damit sind wir für heute am Ende. Frau Maurer, vielen Dank für das Gespräch. Und Ihnen, liebe Hörerinnen und Hörer, danke ich fürs Zuhören."
+    }
+   ]
+  },
+  "t3": {
+   "title": "Vortrag „Das Netz unter unseren Füßen“",
+   "cast": "Prof. Dr. Stefan Albrecht, Moderator der Ringvorlesung · Dr. Julia Neumann, Referentin",
+   "turns": [
+    {
+     "who": "Moderator",
+     "paragraphs": [
+      "Meine Damen und Herren, liebe Studierende, herzlich willkommen zur fünften Sitzung unserer Ringvorlesung „Natur verstehen“. Kaum ein Bild hat in den letzten Jahren so viele Menschen begeistert wie das vom Wald als Gemeinschaft, in der Bäume unterirdisch miteinander verbunden sind und einander helfen. Ich freue mich, dass Dr. Julia Neumann heute zu uns spricht. Sie erforscht seit vielen Jahren das Zusammenspiel von Bäumen und Bodenpilzen. Frau Neumann, Sie haben das Wort."
+     ],
+     "text": "Meine Damen und Herren, liebe Studierende, herzlich willkommen zur fünften Sitzung unserer Ringvorlesung „Natur verstehen“. Kaum ein Bild hat in den letzten Jahren so viele Menschen begeistert wie das vom Wald als Gemeinschaft, in der Bäume unterirdisch miteinander verbunden sind und einander helfen. Ich freue mich, dass Dr. Julia Neumann heute zu uns spricht. Sie erforscht seit vielen Jahren das Zusammenspiel von Bäumen und Bodenpilzen. Frau Neumann, Sie haben das Wort."
+    },
+    {
+     "who": "Dr. Neumann",
+     "paragraphs": [
+      "Vielen Dank, Herr Albrecht, und guten Abend. Wenn Sie das nächste Mal durch einen Wald gehen, schauen Sie nicht nur nach oben in die Kronen, sondern denken Sie auch an das, was unter Ihren Füßen geschieht. In einer Handvoll Waldboden stecken viele Meter feinster Pilzfäden. Über dieses Geflecht ist in den letzten Jahren viel geschrieben worden – manches davon stimmt, manches ist stark übertrieben. Ich gebe zu: Auch ich war anfangs begeistert von der Vorstellung, dass Bäume einander über ein unterirdisches Netz unterstützen. Ich möchte Ihnen heute zeigen, was wir tatsächlich wissen, wie aus einer faszinierenden Idee in kurzer Zeit eine scheinbare Gewissheit wurde und was die Wissenschaft daraus lernen kann.",
+      "Beginnen wir mit den Grundlagen. Die Pilze, die wir im Herbst sammeln, sind nur die Fruchtkörper. Der eigentliche Pilz lebt im Boden, als Geflecht aus haarfeinen Fäden. Viele dieser Pilze umhüllen die feinsten Wurzeln der Bäume oder dringen sogar in sie ein. Diese enge Lebensgemeinschaft nennen wir Mykorrhiza; das Wort stammt aus dem Griechischen und bedeutet so viel wie Pilzwurzel. Geprägt hat es übrigens 1885 der deutsche Botaniker Albert Bernhard Frank. Er sollte damals im Auftrag des preußischen Staates herausfinden, ob man Trüffeln anbauen kann, und stieß dabei auf die Pilzgeflechte an den Baumwurzeln. Schätzungen zufolge gehen achtzig bis neunzig Prozent aller Landpflanzen eine solche Verbindung ein. Es handelt sich um ein Tauschgeschäft: Der Baum gibt einen Teil des Zuckers ab, den er bei der Fotosynthese herstellt – manchmal bis zu einem Fünftel. Der Pilz wiederum erschließt mit seinen Fäden einen viel größeren Bodenraum, als es die Wurzeln allein könnten, und liefert dem Baum Wasser und Nährstoffe, vor allem Phosphor und Stickstoff.",
+      "So weit ist das unumstritten. Spannend wurde es 1997. Damals veröffentlichte die kanadische Forstwissenschaftlerin Suzanne Simard in der Fachzeitschrift „Nature“ eine Studie, die weit über die Fachwelt hinaus Aufsehen erregte und bis heute zu den meistzitierten Arbeiten des Fachs gehört. Sie hatte junge Birken und Douglasien, die nebeneinander wuchsen, mit unterschiedlich markiertem Kohlendioxid begast und anschließend gemessen, wo der Kohlenstoff landete. Das Ergebnis: Ein Teil davon war offenbar über die Pilzfäden von den Birken zu den Douglasien gelangt – und zwar besonders dann, wenn diese im Schatten standen. Für viele war das der Beweis, dass Bäume nicht nur nebeneinander wachsen, sondern miteinander teilen. Die Zeitschrift brachte die Studie auf ihre Titelseite und versah sie mit einem eingängigen Schlagwort, das seitdem um die Welt gegangen ist: dem „Wood Wide Web“.",
+      "In den folgenden Jahren wurde aus diesem Befund eine weitreichende Deutung. Große, alte Bäume, so hieß es nun, seien gewissermaßen Mutterbäume: Sie würden ihre eigenen Nachkommen erkennen und sie über das Pilznetz gezielt mit Nährstoffen versorgen, damit diese im dunklen Unterholz überleben könnten.",
+      "Eine schöne Vorstellung – aber zunächst eben nur eine Vorstellung. Die Bilder, die dabei entstanden, waren stark: Der Wald erschien plötzlich als Familie, in der die Älteren für die Jüngeren sorgen. Bücher über das geheime Leben der Bäume wurden zu Bestsellern, gerade in Deutschland. Und die Idee fand Eingang in die Forstwirtschaft. Daraus wurde nämlich eine konkrete Empfehlung abgeleitet: Beim Holzeinschlag solle man gezielt die alten Bäume stehen lassen, damit sie den Nachwuchs weiterhin versorgen könnten. In Kanada wird diese Empfehlung inzwischen auf Versuchsflächen erprobt.",
+      "Das Problem ist nur: Die Belege für dieses Bild sind erstaunlich dünn. 2023 hat ein Team um die kanadische Forscherin Justine Karst die verfügbaren Feldstudien zu diesem Thema systematisch ausgewertet. Das Ergebnis war ernüchternd. Dass Bäume über Pilzfäden tatsächlich dauerhaft miteinander verbunden sind, ließ sich nur in wenigen Fällen und nur für einzelne Baumarten nachweisen. Ob nennenswerte Mengen an Nährstoffen durch ein solches Netz wandern und dem Empfänger nützen, ist ebenfalls kaum belegt; viele Messungen lassen sich auch anders erklären, etwa dadurch, dass Stoffe einfach durch den Boden gelangt sind. Für die Idee der Mutterbäume fanden die Forschenden überhaupt keine belastbaren Belege. Das heißt nicht, dass es solche Verbindungen nie gibt. Es heißt nur, dass wir viel weniger wissen, als oft behauptet wird.",
+      "Besonders aufschlussreich ist, wie sich der Mythos verbreiten konnte. Die Gruppe hat nämlich auch untersucht, wie die Originalstudien in späteren Arbeiten zitiert wurden. Dabei zeigte sich: Studien mit positiven Ergebnissen wurden deutlich häufiger zitiert als solche, die keinen Effekt fanden, und ihre Aussagen wurden oft stärker dargestellt, als sie eigentlich waren. Aus einem vorsichtigen „Möglicherweise“ wurde in der dritten oder vierten Wiedergabe ein „Es ist bewiesen“. Das funktioniert ähnlich wie das Kinderspiel Stille Post: Mit jeder Weitergabe verändert sich die Botschaft ein wenig. Ein Lehrbuch übernahm die Aussage aus einem Übersichtsartikel, eine Zeitung aus dem Lehrbuch. Niemand hat dabei bewusst gelogen. Jeder hat sich einfach auf die Zusammenfassung des anderen verlassen.",
+      "Heißt das, das Ganze ist Unsinn? Keineswegs. Gesichert ist, dass die Mykorrhiza für die allermeisten Bäume lebenswichtig ist. Bäume mit gut entwickelten Pilzpartnern sind besser mit Wasser und Nährstoffen versorgt und überstehen Trockenperioden leichter – gerade im Klimawandel eine wichtige Erkenntnis. Wo solche Partner fehlen, wachsen junge Bäume oft nur kümmerlich; das weiß die Forstwirtschaft seit über hundert Jahren. In der Praxis hat das bereits Folgen: Bei Aufforstungen auf geschädigten Flächen bringt man inzwischen häufig gezielt geeignete Pilze mit in den Boden, damit die jungen Bäume schneller anwachsen. Wir wissen also viel über die Beziehung zwischen einem Baum und seinen Pilzen. Was wir nicht wissen, ist, ob daraus ein Netz entsteht, über das sich die Bäume ganzer Wälder gegenseitig helfen. Was folgt daraus für Sie als Studierende? Die Geschichte des „Wood Wide Web“ zeigt, wie eine faszinierende Idee ein Eigenleben entwickeln kann, wenn alle voneinander abschreiben. Mein Rat ist deshalb ganz praktisch: Wenn Sie in einer Hausarbeit oder einem Referat eine Studie zitieren, lesen Sie die Originalarbeit und verlassen Sie sich nicht auf Zusammenfassungen, Pressemitteilungen oder Bestseller. Schauen Sie nach, was tatsächlich gemessen wurde und unter welchen Bedingungen. Fragen Sie sich bei jeder Behauptung: Wer hat das untersucht, wie oft, und haben andere es bestätigt? Das kostet Zeit, aber es schützt vor Irrtümern, die sich sonst über Jahre fortpflanzen. Das gilt übrigens nicht nur für die Biologie, sondern für jedes Fach. Und vielleicht ist der echte Wald ja auch ohne geheimes Internet spannend genug. Vielen Dank für Ihre Aufmerksamkeit."
+     ],
+     "text": "Vielen Dank, Herr Albrecht, und guten Abend. Wenn Sie das nächste Mal durch einen Wald gehen, schauen Sie nicht nur nach oben in die Kronen, sondern denken Sie auch an das, was unter Ihren Füßen geschieht. In einer Handvoll Waldboden stecken viele Meter feinster Pilzfäden. Über dieses Geflecht ist in den letzten Jahren viel geschrieben worden – manches davon stimmt, manches ist stark übertrieben. Ich gebe zu: Auch ich war anfangs begeistert von der Vorstellung, dass Bäume einander über ein unterirdisches Netz unterstützen. Ich möchte Ihnen heute zeigen, was wir tatsächlich wissen, wie aus einer faszinierenden Idee in kurzer Zeit eine scheinbare Gewissheit wurde und was die Wissenschaft daraus lernen kann. Beginnen wir mit den Grundlagen. Die Pilze, die wir im Herbst sammeln, sind nur die Fruchtkörper. Der eigentliche Pilz lebt im Boden, als Geflecht aus haarfeinen Fäden. Viele dieser Pilze umhüllen die feinsten Wurzeln der Bäume oder dringen sogar in sie ein. Diese enge Lebensgemeinschaft nennen wir Mykorrhiza; das Wort stammt aus dem Griechischen und bedeutet so viel wie Pilzwurzel. Geprägt hat es übrigens 1885 der deutsche Botaniker Albert Bernhard Frank. Er sollte damals im Auftrag des preußischen Staates herausfinden, ob man Trüffeln anbauen kann, und stieß dabei auf die Pilzgeflechte an den Baumwurzeln. Schätzungen zufolge gehen achtzig bis neunzig Prozent aller Landpflanzen eine solche Verbindung ein. Es handelt sich um ein Tauschgeschäft: Der Baum gibt einen Teil des Zuckers ab, den er bei der Fotosynthese herstellt – manchmal bis zu einem Fünftel. Der Pilz wiederum erschließt mit seinen Fäden einen viel größeren Bodenraum, als es die Wurzeln allein könnten, und liefert dem Baum Wasser und Nährstoffe, vor allem Phosphor und Stickstoff. So weit ist das unumstritten. Spannend wurde es 1997. Damals veröffentlichte die kanadische Forstwissenschaftlerin Suzanne Simard in der Fachzeitschrift „Nature“ eine Studie, die weit über die Fachwelt hinaus Aufsehen erregte und bis heute zu den meistzitierten Arbeiten des Fachs gehört. Sie hatte junge Birken und Douglasien, die nebeneinander wuchsen, mit unterschiedlich markiertem Kohlendioxid begast und anschließend gemessen, wo der Kohlenstoff landete. Das Ergebnis: Ein Teil davon war offenbar über die Pilzfäden von den Birken zu den Douglasien gelangt – und zwar besonders dann, wenn diese im Schatten standen. Für viele war das der Beweis, dass Bäume nicht nur nebeneinander wachsen, sondern miteinander teilen. Die Zeitschrift brachte die Studie auf ihre Titelseite und versah sie mit einem eingängigen Schlagwort, das seitdem um die Welt gegangen ist: dem „Wood Wide Web“. In den folgenden Jahren wurde aus diesem Befund eine weitreichende Deutung. Große, alte Bäume, so hieß es nun, seien gewissermaßen Mutterbäume: Sie würden ihre eigenen Nachkommen erkennen und sie über das Pilznetz gezielt mit Nährstoffen versorgen, damit diese im dunklen Unterholz überleben könnten. Eine schöne Vorstellung – aber zunächst eben nur eine Vorstellung. Die Bilder, die dabei entstanden, waren stark: Der Wald erschien plötzlich als Familie, in der die Älteren für die Jüngeren sorgen. Bücher über das geheime Leben der Bäume wurden zu Bestsellern, gerade in Deutschland. Und die Idee fand Eingang in die Forstwirtschaft. Daraus wurde nämlich eine konkrete Empfehlung abgeleitet: Beim Holzeinschlag solle man gezielt die alten Bäume stehen lassen, damit sie den Nachwuchs weiterhin versorgen könnten. In Kanada wird diese Empfehlung inzwischen auf Versuchsflächen erprobt. Das Problem ist nur: Die Belege für dieses Bild sind erstaunlich dünn. 2023 hat ein Team um die kanadische Forscherin Justine Karst die verfügbaren Feldstudien zu diesem Thema systematisch ausgewertet. Das Ergebnis war ernüchternd. Dass Bäume über Pilzfäden tatsächlich dauerhaft miteinander verbunden sind, ließ sich nur in wenigen Fällen und nur für einzelne Baumarten nachweisen. Ob nennenswerte Mengen an Nährstoffen durch ein solches Netz wandern und dem Empfänger nützen, ist ebenfalls kaum belegt; viele Messungen lassen sich auch anders erklären, etwa dadurch, dass Stoffe einfach durch den Boden gelangt sind. Für die Idee der Mutterbäume fanden die Forschenden überhaupt keine belastbaren Belege. Das heißt nicht, dass es solche Verbindungen nie gibt. Es heißt nur, dass wir viel weniger wissen, als oft behauptet wird. Besonders aufschlussreich ist, wie sich der Mythos verbreiten konnte. Die Gruppe hat nämlich auch untersucht, wie die Originalstudien in späteren Arbeiten zitiert wurden. Dabei zeigte sich: Studien mit positiven Ergebnissen wurden deutlich häufiger zitiert als solche, die keinen Effekt fanden, und ihre Aussagen wurden oft stärker dargestellt, als sie eigentlich waren. Aus einem vorsichtigen „Möglicherweise“ wurde in der dritten oder vierten Wiedergabe ein „Es ist bewiesen“. Das funktioniert ähnlich wie das Kinderspiel Stille Post: Mit jeder Weitergabe verändert sich die Botschaft ein wenig. Ein Lehrbuch übernahm die Aussage aus einem Übersichtsartikel, eine Zeitung aus dem Lehrbuch. Niemand hat dabei bewusst gelogen. Jeder hat sich einfach auf die Zusammenfassung des anderen verlassen. Heißt das, das Ganze ist Unsinn? Keineswegs. Gesichert ist, dass die Mykorrhiza für die allermeisten Bäume lebenswichtig ist. Bäume mit gut entwickelten Pilzpartnern sind besser mit Wasser und Nährstoffen versorgt und überstehen Trockenperioden leichter – gerade im Klimawandel eine wichtige Erkenntnis. Wo solche Partner fehlen, wachsen junge Bäume oft nur kümmerlich; das weiß die Forstwirtschaft seit über hundert Jahren. In der Praxis hat das bereits Folgen: Bei Aufforstungen auf geschädigten Flächen bringt man inzwischen häufig gezielt geeignete Pilze mit in den Boden, damit die jungen Bäume schneller anwachsen. Wir wissen also viel über die Beziehung zwischen einem Baum und seinen Pilzen. Was wir nicht wissen, ist, ob daraus ein Netz entsteht, über das sich die Bäume ganzer Wälder gegenseitig helfen. Was folgt daraus für Sie als Studierende? Die Geschichte des „Wood Wide Web“ zeigt, wie eine faszinierende Idee ein Eigenleben entwickeln kann, wenn alle voneinander abschreiben. Mein Rat ist deshalb ganz praktisch: Wenn Sie in einer Hausarbeit oder einem Referat eine Studie zitieren, lesen Sie die Originalarbeit und verlassen Sie sich nicht auf Zusammenfassungen, Pressemitteilungen oder Bestseller. Schauen Sie nach, was tatsächlich gemessen wurde und unter welchen Bedingungen. Fragen Sie sich bei jeder Behauptung: Wer hat das untersucht, wie oft, und haben andere es bestätigt? Das kostet Zeit, aber es schützt vor Irrtümern, die sich sonst über Jahre fortpflanzen. Das gilt übrigens nicht nur für die Biologie, sondern für jedes Fach. Und vielleicht ist der echte Wald ja auch ohne geheimes Internet spannend genug. Vielen Dank für Ihre Aufmerksamkeit."
+    },
+    {
+     "who": "Moderator",
+     "paragraphs": [
+      "Vielen Dank, Frau Neumann, für diesen ebenso spannenden wie ernüchternden Blick unter die Erde. Wir haben jetzt Zeit für Ihre Fragen."
+     ],
+     "text": "Vielen Dank, Frau Neumann, für diesen ebenso spannenden wie ernüchternden Blick unter die Erde. Wir haben jetzt Zeit für Ihre Fragen."
+    }
+   ]
+  }
+ },
+ "muster": {
+  "praes": {
+   "name": "Präsentation",
+   "head": "Teilnehmer/in A, Thema 2: Kostenloser Nahverkehr? (368 Wörter, ca. 3 Minuten)",
+   "paragraphs": [
+    "Ich möchte heute über die Frage sprechen, ob Busse und Bahnen in unseren Städten kostenlos sein sollten.",
+    "Das Thema wird seit einigen Jahren immer wieder diskutiert, spätestens seit Luxemburg im Jahr 2020 als erstes Land der Welt den gesamten öffentlichen Nahverkehr kostenlos gemacht hat. Ich selbst fahre jeden Tag mit der Straßenbahn zur Uni und habe mich deshalb schon oft gefragt, was sich ändern würde, wenn ich kein Ticket mehr bräuchte.",
+    "Mein Vortrag hat drei Teile: Zuerst stelle ich die Argumente dafür vor, dann die Einwände, und zum Schluss ziehe ich ein Fazit.",
+    "Für einen kostenlosen Nahverkehr spricht zunächst der Umweltschutz. Wenn mehr Menschen das Auto stehen lassen, gehen Abgase und Lärm zurück, und in den Innenstädten wird Platz frei. Außerdem wäre ein solches Angebot sozial gerecht: Gerade Menschen mit wenig Geld sind auf Busse und Bahnen angewiesen, und für sie ist schon eine Monatskarte eine spürbare Belastung. Dass niedrige Preise wirken, zeigt Wien: Dort gab es viele Jahre lang ein Jahresticket für einen Euro pro Tag, und die Zahl der Stammkunden hat sich mehr als verdoppelt. Und schließlich würde vieles einfacher. Niemand müsste mehr komplizierte Tarifzonen verstehen oder an Automaten verzweifeln, und die Kontrollen könnten wegfallen. Es gibt allerdings gewichtige Einwände. Zunächst die Kosten: Wer soll für die fehlenden Einnahmen aufkommen? Am Ende wären es die Steuerzahler, also auch diejenigen, die nie mit dem Bus fahren. Hinzu kommt, dass Busse und Bahnen in vielen Städten schon heute zu den Stoßzeiten überfüllt sind. Erfahrungen aus Tallinn, wo Einheimische seit 2013 kostenlos fahren, deuten außerdem darauf hin, dass vor allem Menschen umsteigen, die vorher zu Fuß gegangen oder mit dem Rad gefahren sind – und nicht unbedingt Autofahrer. Und schließlich nützt das schönste Gratisticket nichts, wenn der Bus in den Außenbezirken nur einmal in der Stunde fährt.",
+    "Mein Fazit: Ich halte einen völlig kostenlosen Nahverkehr nicht für den besten Weg. Sinnvoller wäre es, das Geld zuerst in mehr Verbindungen und dichtere Takte zu stecken und die Preise für Menschen mit geringem Einkommen deutlich zu senken. Das Deutschlandticket, das 2023 eingeführt wurde, war ein guter Anfang, weil es den Nahverkehr viel einfacher gemacht hat. Entscheidend ist aber, dass der Bus überhaupt kommt. Danke fürs Zuhören – ich bin gespannt auf deine Fragen."
+   ]
+  },
+  "zus": {
+   "name": "Zusammenfassung und Anschlussfragen",
+   "head": "",
+   "turns": [
+    {
+     "who": "B",
+     "text": "Du hast darüber gesprochen, ob der Nahverkehr kostenlos sein sollte. Besonders interessant fand ich das Beispiel aus Tallinn, wo nach der Einführung der Gratistickets vor allem Fußgänger und Radfahrer umgestiegen sind – das hätte ich nicht erwartet. Am Ende hast du dich gegen einen völlig kostenlosen Nahverkehr ausgesprochen und vorgeschlagen, zuerst das Angebot zu verbessern."
+    },
+    {
+     "who": "B",
+     "text": "Du hast gesagt, dass vor allem Menschen mit wenig Geld profitieren würden. Wäre es dann nicht sinnvoller, nur für sie die Tickets kostenlos zu machen?"
+    },
+    {
+     "who": "A",
+     "text": "Darüber habe ich auch nachgedacht. Ganz kostenlos müssen die Tickets nicht sein, deshalb schlage ich deutlich günstigere vor. Wichtig wäre aber, dass man sein Einkommen einfach nachweisen kann. Wenn man dafür jedes Mal Formulare ausfüllen muss, verzichten viele lieber darauf."
+    },
+    {
+     "who": "B",
+     "text": "Und was würdest du in den Außenbezirken konkret verbessern?"
+    },
+    {
+     "who": "A",
+     "text": "Zum Beispiel Rufbusse, die man per App bestellen kann. Sie fahren nur, wenn jemand sie braucht, und sind deshalb viel günstiger als ein großer Bus, der fast leer durch die Wohngebiete fährt."
+    }
+   ]
+  },
+  "disk": {
+   "name": "Diskussion",
+   "head": "Zitat 2: „Das Wissen allein ist nicht Zweck des Menschen auf der Erde.“ (Ausschnitt)",
+   "turns": [
+    {
+     "who": "A",
+     "text": "Ich verstehe Helmholtz so: Es reicht nicht, viel zu wissen. Wissen wird erst wertvoll, wenn man etwas damit anfängt – wenn man es anwendet, weitergibt oder anderen damit hilft."
+    },
+    {
+     "who": "B",
+     "text": "Das sehe ich ähnlich. Helmholtz war ja selbst Naturwissenschaftler und hat zum Beispiel den Augenspiegel entwickelt, der Ärzten bis heute hilft. Er hat also nicht nur geforscht, um etwas zu wissen."
+    },
+    {
+     "who": "A",
+     "text": "Genau. Aber ist das nicht auch gefährlich? Wenn Forschung immer einen Nutzen haben muss, wer finanziert dann noch die Grundlagenforschung, bei der man am Anfang gar nicht weiß, wofür sie gut ist?"
+    },
+    {
+     "who": "B",
+     "text": "Da hast du recht. Viele wichtige Entdeckungen sind aus reiner Neugier entstanden. Ich glaube aber nicht, dass Helmholtz das ablehnen würde. Ihm geht es eher um die Haltung: Man soll nicht nur Wissen anhäufen, sondern sich fragen, was es für andere bedeutet."
+    },
+    {
+     "who": "A",
+     "text": "Das passt auch zum Studium. Viele lernen nur für die Prüfung und vergessen danach alles wieder. Das ist dann wirklich Wissen ohne Zweck."
+    },
+    {
+     "who": "B",
+     "text": "Stimmt. Deshalb finde ich Projekte gut, in denen man das Gelernte an echten Problemen ausprobiert. Erst da merkt man, ob man etwas wirklich verstanden hat."
+    },
+    {
+     "who": "A",
+     "text": "Ich würde allerdings ergänzen, dass Wissen auch einfach Freude machen darf. Wenn ich ein Gedicht verstehe oder eine schwierige Aufgabe löse, muss das nicht sofort einen praktischen Nutzen haben."
+    },
+    {
+     "who": "B",
+     "text": "Einverstanden. Dann könnten wir uns darauf einigen: Wissen ist wertvoll, aber seinen vollen Wert entfaltet es erst, wenn man es mit anderen teilt oder verantwortungsvoll einsetzt."
+    }
+   ]
+  }
  }
 }
