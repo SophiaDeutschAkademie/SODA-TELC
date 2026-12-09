@@ -8,8 +8,7 @@ PUNKTE = [
     ["Schreiben", "70분", "두 주제 가운데 하나, 350단어 이상", "48점"],
     ["Sprechen", "약 16분(준비 20분 따로)", "Teil 1A 발표, 1B 요약과 질문, Teil 2 Zitat 토론", "48점"],
 ]
-PUNKTE_NOTE = ("필기(Lesen·Sprachbausteine·Hören·Schreiben)는 166점 만점에 99점(60 %) 이상, 말하기는 48점 만점에 29점 이상이면 합격입니다. "
-               "합계는 214점 만점에 128점 이상이어야 합니다(시험지 20쪽).")
+PUNKTE_NOTE = ("필기(Lesen·Sprachbausteine·Hören·Schreiben)는 166점 만점에 99점(60%) 이상, 말하기는 48점 만점에 29점 이상이면 합격입니다. 합계는 214점 만점에 128점 이상이어야 합니다(시험지 20쪽).")
 
 # Sprachbausteine 문항의 ‘묻는 것’ (erkN_lesen.py의 topic은 이 가운데 하나, 정답표 아래 표의 순서)
 SB_TOPICS = ("관계대명사", "접속사·연결어", "동사 형태", "대명사·대명사적 부사", "격과 어미", "비교", "전치사", "부사", "어휘·연어", "맞춤법")
@@ -58,21 +57,21 @@ SPRECHEN = {
             "질문은 발표에서 들은 내용과 이어져야 합니다. 발표에서 덜 다룬 면이나 반대 입장을 묻는 질문이 좋습니다.",
         ],
         "redemittel": [
-            ["Ich möchte heute über die Frage sprechen, ob …", "오늘은 …인가 하는 물음에 대해 말씀드리겠습니다."],
-            ["Ich habe dieses Thema gewählt, weil …", "이 주제를 고른 까닭은 …이기 때문입니다."],
+            ["Ich möchte heute über die Frage sprechen, ob …", "오늘은 …인지에 대해 말씀드리겠습니다."],
+            ["Ich habe dieses Thema gewählt, weil …", "제가 이 주제를 고른 것은 … 때문입니다."],
             ["Mein Vortrag hat drei Teile: Zuerst …, dann …, und am Ende …", "제 발표는 세 부분입니다. 먼저 …, 그다음 …, 마지막으로 …"],
-            ["Zunächst zu …", "먼저 …에 대해서입니다."],
+            ["Zunächst zu …", "먼저 …부터 말씀드리겠습니다."],
             ["Ein weiterer wichtiger Punkt ist …", "또 하나 중요한 점은 …입니다."],
             ["Dagegen spricht allerdings, dass …", "하지만 …라는 점은 반대 근거가 됩니다."],
             ["Mein Fazit lautet: …", "제 결론은 이렇습니다. …"],
             ["Vielen Dank fürs Zuhören – ich freue mich auf Ihre Fragen.", "들어 주셔서 감사합니다. 질문을 기다리겠습니다."],
         ],
         "zus_redemittel": [
-            ["Du hast über … gesprochen und dabei …", "너는 …에 대해 이야기했고, 그러면서 …"],
-            ["Besonders interessant fand ich den Punkt, dass …", "…라는 점이 특히 흥미로웠어."],
-            ["Dein Fazit war, dass …", "네 결론은 …라는 것이었어."],
-            ["Dazu habe ich eine Frage: …", "그것에 대해 질문이 하나 있어. …"],
-            ["Wie siehst du das, wenn …?", "…라면 너는 어떻게 생각해?"],
+            ["Du hast über … gesprochen und dabei …", "…에 대해 이야기했고, 그러면서 …했어요."],
+            ["Besonders interessant fand ich den Punkt, dass …", "…라는 점이 특히 흥미로웠어요."],
+            ["Dein Fazit war, dass …", "결론은 …라는 것이었어요."],
+            ["Dazu habe ich eine Frage: …", "거기에 대해 질문이 하나 있어요. …"],
+            ["Wie siehst du das, wenn …?", "…라면 어떻게 생각해요?"],
         ],
     },
     "t2": {
@@ -92,12 +91,12 @@ SPRECHEN = {
         ],
         "redemittel": [
             ["Ich verstehe das Zitat so, dass …", "저는 이 말을 …라는 뜻으로 이해합니다."],
-            ["Da stimme ich dir zu, was … angeht. Trotzdem …", "…에 관해서는 동의해. 그래도 …"],
-            ["Das ist ein berechtigter Einwand. Vielleicht meint er aber …", "그건 타당한 반론이야. 하지만 그는 어쩌면 …라는 뜻일 수도 있어."],
-            ["Da würde ich widersprechen: …", "그 점에는 반대하고 싶어. …"],
-            ["Wie meinst du das genau?", "그게 정확히 무슨 뜻이야?"],
-            ["Gut, darauf können wir uns wahrscheinlich einigen.", "좋아, 그 점에는 아마 같은 생각일 거야."],
-            ["Dann würde ich den Satz so umformulieren: …", "그럼 그 문장을 이렇게 바꿔 말하고 싶어. …"],
+            ["Da stimme ich dir zu, was … angeht. Trotzdem …", "…에 관해서는 동의해요. 그래도 …"],
+            ["Das ist ein berechtigter Einwand. Vielleicht meint er aber …", "그건 타당한 반론이에요. 하지만 이 말을 한 사람은 어쩌면 …라는 뜻으로 말했을 수도 있어요."],
+            ["Da würde ich widersprechen: …", "그 점에는 동의할 수 없어요. …"],
+            ["Wie meinst du das genau?", "그게 정확히 무슨 뜻이에요?"],
+            ["Gut, darauf können wir uns wahrscheinlich einigen.", "좋아요, 그 점에는 아마 둘 다 동의할 수 있을 것 같아요."],
+            ["Dann würde ich den Satz so umformulieren: …", "그럼 그 말을 이렇게 바꿔 보고 싶어요. …"],
         ],
     },
     "kriterien": [

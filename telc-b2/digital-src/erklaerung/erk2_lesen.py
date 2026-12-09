@@ -24,7 +24,7 @@ LESEN1 = {
      "topic": "은퇴자가 직업훈련생을 돕는 동행 프로그램",
      "basis": [
        ["Als Jonas Berger im zweiten Lehrjahr erstmals ernsthaft erwog, seine Ausbildung abzubrechen", "Jonas Berger가 훈련 2년 차에 처음으로 진지하게 직업훈련을 그만둘까 생각했을 때"],
-       ["Der 69-Jährige, der vier Jahrzehnte als Ingenieur in der Automobilindustrie tätig war, begleitet seit seinem Ruhestand ehrenamtlich Auszubildende.", "40년 동안 자동차 산업에서 엔지니어로 일한 69세의 그는 은퇴한 뒤로 자원봉사로 직업훈련생들을 곁에서 돕고 있습니다."]],
+       ["Der 69-Jährige, der vier Jahrzehnte als Ingenieur in der Automobilindustrie tätig war, begleitet seit seinem Ruhestand ehrenamtlich Auszubildende.", "40년 동안 자동차 산업에서 엔지니어로 일한 69세의 Wiegand 씨는 은퇴한 뒤로 자원봉사로 직업훈련생들을 곁에서 돕고 있습니다."]],
      "why": "은퇴한 사람들이 훈련을 그만둘 위기에 있는 훈련생을 돕는다는 것이 중심 내용입니다. 제목 h의 Pensionäre(연금 생활자)는 Ruheständler, gefährdete Lehrlinge(위기에 처한 훈련생)는 훈련 중단(abbrechen)을 생각하는 Auszubildende, zur Seite stehen(곁에서 돕다)은 begleiten을 바꿔 말한 것입니다.",
      "trap": "c „Ehemalige Ingenieure ersetzen die Ausbilder im Betrieb“는 함정입니다. Wiegand 씨가 엔지니어 출신이라 그럴듯해 보이지만 본문은 „Die Ehrenamtlichen sind keine Ersatzausbilder. Für die fachliche Unterweisung bleibt allein der Betrieb zuständig.“라고 분명히 말합니다. 자원봉사자는 교육 담당자를 대신하지 않고 들어 주고, 격려하고, 공부를 도울 뿐입니다.",
      "vocab": [["erwägen (erwog, erwogen)", "고려하다"], ["abbrechen", "중단하다"], ["der Ruhestand", "은퇴"], ["jemandem zur Seite stehen", "~를 곁에서 돕다"]]},
@@ -48,7 +48,7 @@ LESEN1 = {
 
 LESEN2 = {
   "intro": "사람들이 빈 시간을 견디지 못하고 곧바로 휴대폰을 꺼낸다는 현상에서 시작해, 짧은 무료함은 창의성과 자립심을 키우지만 오래가는 무료함은 경고 신호라는 연구와 전문가 의견을 소개하는 기사입니다.",
-  "tip": "보기는 본문 단어를 그대로 쓰지 않고 바꿔 말합니다(동의어, 명사화, 관점 바꾸기). 오답 보기는 본문 단어를 가져오지만 한 가지 세부 사항에서 틀립니다. 문항 순서와 문단 순서가 같으므로, 질문 줄기의 사람 이름(Brandl, Lorenz)과 연구 이름(Virginia, britische Studie)으로 해당 문단을 찾고 보기를 한 줄씩 대조하십시오. 누가 한 말인지(본인의 의견인지, 그가 비판하는 다른 사람의 의견인지)도 확인하십시오.",
+  "tip": "보기는 본문 단어를 그대로 쓰지 않고 바꿔 말합니다(동의어, 명사화, 관점 바꾸기). 오답 보기는 본문 단어를 가져오지만 한 가지 세부 사항에서 틀립니다. 문항 순서와 문단 순서가 같으므로, 질문 줄기의 사람 이름(Brandl, Lorenz)과 연구 이름(Virginia, britische Studie)으로 해당 문단을 찾고 보기를 한 줄씩 대조하십시오. 누가 한 말인지(본인의 의견인지, 그 사람이 비판하는 다른 사람의 의견인지)도 확인하십시오.",
   "items": [
     {"no": "6", "ans": "b",
      "basis": [["„Das liegt nicht daran, dass unser Leben so aufregend geworden wäre, sondern daran, dass wir jede Lücke unverzüglich füllen.“", "„그것은 우리 삶이 그렇게 흥미진진해졌기 때문이 아니라, 우리가 모든 빈틈을 곧바로 채우기 때문입니다.“"]],
@@ -57,7 +57,7 @@ LESEN2 = {
                "c": "생각에 잠기는 것(die Gedanken schweifen lassen)은 예전(Früher) 이야기입니다. 지금은 „heute zieht fast jeder nach wenigen Sekunden das Handy hervor“ 거의 모두가 몇 초 만에 휴대폰을 꺼냅니다."},
      "vocab": [["die Lücke, -n", "빈틈"], ["unverzüglich", "지체 없이, 곧바로"], ["dulden", "참다, 허용하다"], ["konstatieren", "확인하다, 단언하다"]]},
     {"no": "7", "ans": "a",
-     "basis": [["Zuvor hatten etliche Teilnehmende versichert, sie würden sogar bezahlen, um diesen Schmerz nicht noch einmal ertragen zu müssen.", "그 전에 꽤 많은 참가자가 이 고통을 다시 겪지 않으려면 돈을 내기까지 하겠다고 장담했습니다."],
+     "basis": [["Zuvor hatten etliche Teilnehmende versichert, sie würden sogar bezahlen, um diesen Schmerz nicht noch einmal ertragen zu müssen.", "그 전에 꽤 많은 참가자가 이 고통을 다시 겪지 않아도 된다면 돈이라도 내겠다고 장담했습니다."],
                ["Dennoch drückten zwei Drittel der Männer und ein Viertel der Frauen mindestens einmal auf den Knopf.", "그런데도 남성의 3분의 2와 여성의 4분의 1이 적어도 한 번 버튼을 눌렀습니다."]],
      "why": "참가자들은 전기 충격이 싫다고 말했지만, 15분 동안 아무것도 하지 않고 생각만 하는 대신 버튼을 눌렀습니다. 보기 a의 einen unangenehmen Reiz(불쾌한 자극)는 Stromschlag, dem tatenlosen Nachdenken(아무것도 하지 않고 생각만 하는 것)은 ihren Gedanken nachhängen입니다. A(4격) B(3격) vorziehen은 ‘B보다 A를 택하다’라는 뜻입니다.",
      "wrong": {"b": "nahezu alle(거의 모두)가 아닙니다. 버튼을 누른 사람은 남성의 3분의 2, 여성의 4분의 1뿐입니다.",
@@ -65,7 +65,7 @@ LESEN2 = {
      "vocab": [["etliche", "꽤 많은"], ["versichern", "장담하다, 확언하다"], ["ertragen", "견디다"], ["A (Akk.) B (Dat.) vorziehen", "B보다 A를 더 좋아하다"]]},
     {"no": "8", "ans": "c",
      "basis": [["erwiesen sich die Gelangweilten als erheblich einfallsreicher als eine Vergleichsgruppe, die ohne die stumpfsinnige Vorarbeit unmittelbar begonnen hatte", "지루한 일을 한 사람들이, 그 단조로운 사전 작업 없이 바로 시작한 비교 그룹보다 훨씬 더 아이디어가 많은 것으로 드러났습니다."],
-               ["Die Wissenschaftlerinnen vermuten, dass sich das Gehirn in monotonen Phasen auf die Suche nach Anregung begibt und dabei auf ungewöhnliche Einfälle stößt.", "연구자들은 단조로운 시간에 뇌가 자극을 찾아 나서고 그러다가 특이한 아이디어를 만난다고 추측합니다."]],
+               ["Die Wissenschaftlerinnen vermuten, dass sich das Gehirn in monotonen Phasen auf die Suche nach Anregung begibt und dabei auf ungewöhnliche Einfälle stößt.", "연구자들은 단조로운 시간에 뇌가 자극을 찾아 나서고, 그 과정에서 기발한 아이디어를 떠올린다고 추측합니다."]],
      "why": "먼저 15분 동안 전화번호를 베낀 사람들이 바로 과제를 시작한 사람들보다 아이디어를 더 많이 냈습니다. 보기 c의 vorausgehende Eintönigkeit(앞선 단조로움)는 지루한 사전 작업, den Ideenreichtum steigern(아이디어를 늘리다)은 einfallsreicher sein입니다.",
      "wrong": {"a": "세 그룹 가운데 한 그룹만 번호를 베꼈습니다. 비교 그룹은 바로 시작했고(unmittelbar begonnen), 셋째 그룹은 번호를 읽기만(lediglich lesen) 했습니다.",
                "b": "피로(Ermüdung)는 본문에 나오지 않습니다. 연구자들은 단조로운 시간에 뇌가 자극(Anregung)을 찾는다고 추측합니다."},
@@ -77,10 +77,10 @@ LESEN2 = {
                "c": "반대입니다. „Wer ständig ein Unterhaltungsprogramm geboten bekomme, verlasse sich später auch als Erwachsener darauf, dass andere für Zerstreuung sorgen.“ 늘 프로그램을 받는 아이는 어른이 되어서도 남에게 의지합니다. bekomme, verlasse는 Lorenz 씨의 말을 전하는 접속법 1식입니다."},
      "vocab": [["etwas mit sich anfangen", "혼자서 할 거리를 찾다"], ["die Eigeninitiative", "자발성, 스스로 하는 힘"], ["die Zerstreuung", "기분 전환, 오락"], ["sich verlassen auf + Akk.", "~에 의지하다"]]},
     {"no": "10", "ans": "a",
-     "basis": [["Wer sich im Beruf monatelang nutzlos fühle, solle das keinesfalls als Chance zur Selbstfindung verklären, sondern etwas verändern.", "직장에서 몇 달씩 쓸모없다고 느끼는 사람은 그것을 결코 자기 발견의 기회라고 미화하지 말고 무언가를 바꿔야 한다고 합니다."]],
+     "basis": [["Wer sich im Beruf monatelang nutzlos fühle, solle das keinesfalls als Chance zur Selbstfindung verklären, sondern etwas verändern.", "직장에서 몇 달씩 쓸모없다고 느끼는 사람은 그것을 결코 자기 발견의 기회라고 미화하지 말고 무언가를 바꿔야 한다고 Brandl 씨는 말합니다."]],
      "why": "sich im Beruf monatelang nutzlos fühlen(직장에서 몇 달씩 쓸모없다고 느끼다)이 보기 a의 anhaltende Unterforderung im Job(직장에서 계속되는 능력 이하의 일)이고, etwas verändern이 mit Veränderungen reagieren입니다. fühle, solle는 Brandl 씨의 말을 전하는 접속법 1식입니다.",
      "wrong": {"b": "같은 문장에서 keinesfalls … als Chance zur Selbstfindung verklären(결코 자기 발견의 기회로 미화하지 말라)이라고 합니다. 보기 b는 Brandl 씨가 경고하는 생각입니다.",
-               "c": "본문: „Von Seminaren, in denen man das „richtige Nichtstun“ einüben soll, hält er wenig“. ‘올바르게 아무것도 하지 않기’를 연습하는 세미나를 그는 좋게 보지 않습니다."},
+               "c": "본문: „Von Seminaren, in denen man das „richtige Nichtstun“ einüben soll, hält er wenig“. ‘올바르게 아무것도 하지 않기’를 연습하는 세미나를 Brandl 씨는 좋게 보지 않습니다."},
      "vocab": [["die Unterforderung", "능력보다 쉬운 일만 주어지는 상태"], ["verklären", "미화하다"], ["wenig halten von + Dat.", "~를 별로 좋게 보지 않다"], ["chronisch", "만성적인"]]},
   ]}
 
@@ -114,7 +114,7 @@ LESEN3 = {
      "trap": "f(고양이 돌봄)와 l(개 호텔)도 동물에 관한 글이지만 동물을 가진 사람을 위한 서비스입니다. 동물이 없는 사람이 도울 수 있는 곳은 j뿐입니다."},
     {"no": "16", "ans": "c",
      "cond": "춤 배우기 + 함께 출 사람이 없음",
-     "basis": [["eine feste Tanzpartnerin oder einen Tanzpartner benötigen Sie also nicht", "그러므로 고정된 춤 파트너는 필요 없습니다."], ["Tänzerische Vorkenntnisse sind entbehrlich", "춤을 미리 알 필요가 없습니다."]],
+     "basis": [["eine feste Tanzpartnerin oder einen Tanzpartner benötigen Sie also nicht", "그러므로 고정된 춤 파트너는 필요 없습니다."], ["Tänzerische Vorkenntnisse sind entbehrlich", "춤을 춰 본 적이 없어도 됩니다."]],
      "why": "라인 댄스는 모두 줄을 지어 같은 동작을 하므로 짝이 필요 없습니다. 춤을 처음 배우는 사람도 되고 나이도 상관없습니다.",
      "trap": "g „Walzer, Tango, Discofox“도 춤 강좌이지만 „Bitte melden Sie sich ausschließlich gemeinsam mit Ihrer Tanzpartnerin oder Ihrem Tanzpartner an, denn Einzelpersonen können wir leider keine Partner vermitteln.“ 반드시 짝과 함께 신청해야 하고, 혼자 오는 사람에게 짝을 찾아 주지 않습니다."},
     {"no": "17", "ans": "x",

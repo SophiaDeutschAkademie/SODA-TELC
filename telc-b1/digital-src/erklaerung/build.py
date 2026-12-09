@@ -349,13 +349,13 @@ KEY = ('<section id="key"><h2><small>Lösungsschlüssel</small>정답표</h2><p 
        + krow("Hören Teil 3", "#h3", ks(H["t3"]), lambda a: "+" if a == "R" else "–")
        + """<table class="tbl pts"><thead><tr><th>모듈</th><th>배점</th><th>최대</th></tr></thead><tbody>
 <tr><td>Lesen Teil 1·2</td><td>문항당 5점</td><td rowspan="3">105점</td></tr>
-<tr><td>Lesen Teil 3</td><td>문항당 2,5점</td></tr>
-<tr><td>Sprachbausteine 1·2</td><td>문항당 1,5점</td></tr>
+<tr><td>Lesen Teil 3</td><td>문항당 2.5점</td></tr>
+<tr><td>Sprachbausteine 1·2</td><td>문항당 1.5점</td></tr>
 <tr><td>Hören Teil 1·3</td><td>문항당 5점</td><td rowspan="2">75점</td></tr>
-<tr><td>Hören Teil 2</td><td>문항당 2,5점</td></tr>
+<tr><td>Hören Teil 2</td><td>문항당 2.5점</td></tr>
 <tr><td>Schreiben</td><td>선생님 채점</td><td>45점</td></tr>
 <tr><td>Sprechen</td><td>선생님 채점</td><td>75점</td></tr>
-</tbody></table><p class="note">필기(Lesen·Sprachbausteine·Hören·Schreiben) 225점 중 135점(60 %), 말하기 75점 중 45점(60 %)을 각각 넘어야 합격입니다.</p></section>""")
+</tbody></table><p class="note">필기(Lesen·Sprachbausteine·Hören·Schreiben) 225점 중 135점(60%) 이상, 말하기 75점 중 45점(60%) 이상을 각각 받아야 합격입니다.</p></section>""")
 
 # ---------- 글꼴과 로고 ----------
 body_html = KEY + SEC_L1 + SEC_L2 + SEC_L3 + SEC_S1 + SEC_S2 + SEC_H1 + SEC_H2 + SEC_H3 + SEC_W + SEC_M
