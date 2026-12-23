@@ -71,7 +71,7 @@ HOEREN2 = {
      "st": "In seiner Kita arbeitet außer ihm noch ein Mann.",
      "stko": "Feld 씨의 어린이집에는 Feld 씨 말고도 남자가 한 명 더 일합니다.",
      "basis": [["Nicht mehr. Seit letztem Jahr arbeitet noch ein Kollege bei uns, ein Quereinsteiger, der vorher Koch war.", "이제는 아니에요. 작년부터 동료가 한 명 더 일해요. 전에 요리사였다가 직업을 바꾼 사람이에요."]],
-     "why": "Seit letztem Jahr arbeitet noch ein Kollege bei uns(작년부터 동료 한 명이 더 일한다)가 문장의 außer ihm noch ein Mann(그 말고도 남자 한 명)과 같습니다. 뒤에 나오는 „Davor war ich vier Jahre lang der einzige Mann im Haus“(그 전에는 4년 동안 내가 유일한 남자였다)는 과거의 일이므로 속지 마십시오."},
+     "why": "Seit letztem Jahr arbeitet noch ein Kollege bei uns(작년부터 동료 한 명이 더 일한다)가 문장의 außer ihm noch ein Mann(그 말고도 남자 한 명)과 같습니다. 뒤에 나오는 „Davor war ich der einzige Mann im Haus“(그 전에는 내가 유일한 남자였다)는 과거의 일이므로 속지 마십시오."},
     {"no": "52", "ans": "R",
      "st": "Kinder, die sich verletzt haben, wenden sich eher an die Kolleginnen als an ihn.",
      "stko": "아이들은 다치면 Feld 씨보다는 여자 동료들을 찾아갑니다.",
