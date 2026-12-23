@@ -11,7 +11,7 @@ Modelltest별 해설 페이지(`telc C1 HS Modelltest N 해설.html`)의 원본�
 | `pdf-texte.py` | 시험지 PDF의 Hörtexte(25–30쪽)와 말하기 Musterlösungen(22–24쪽)을 `../data/mtN.json`의 `hoertexte`, `muster`에 넣습니다 |
 | `build.py` | 위 데이터와 `../data/mtN.json`을 합쳐 HTML 한 파일을 만듭니다 |
 | `check.py` | 해설 글 속 인용, 어조, 인용 해석의 반말, 키와 개수, 쓰이지 않는 보기, 순서 설명을 살펴보는 점검 도구 |
-| `style.css` | 해설 페이지 스타일(라이트·다크) |
+| `style.css` | 해설 페이지 스타일(라이트·다크). 배점, 말하기 진행, 말하기 채점 기준 표는 핸드폰(640px 이하)에서 이름 아래로 쌓입니다. 표를 더하면 320px 폭에서도 화면보다 넓어지지 않는지 봅니다 |
 
 ## 다시 만들기
 

@@ -291,3 +291,26 @@ body.hide .kc3 a b{filter:blur(6px)}
   .card.memo .ans{grid-column:1/-1;grid-row:auto;order:3;margin-top:0}
   .tbl.topics th{width:auto;white-space:normal}
 }
+/* 핸드폰: 배점, 말하기 진행, 말하기 채점 기준 표는 칸을 옆으로 늘어놓지 않고 이름 아래에 쌓는다(표가 화면보다 넓어지지 않게) */
+@media (max-width:640px){
+  .tbl.pts,.tbl.abl,.tbl.crit.wide,.tbl.pts tbody,.tbl.abl tbody,.tbl.crit.wide thead,.tbl.crit.wide tbody{display:block}
+  .tbl.pts tr,.tbl.abl tr,.tbl.crit.wide tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;padding:11px 14px 12px;border-bottom:1px solid var(--line)}
+  .tbl.pts tr:last-child,.tbl.abl tr:last-child,.tbl.crit.wide tbody tr:last-child{border-bottom:0}
+  .tbl.pts td,.tbl.abl th,.tbl.crit.wide th,.tbl.crit.wide td{min-width:0;padding:0;border:0}
+  .tbl.abl th,.tbl.crit.wide th{text-align:left;white-space:normal}
+  .tbl.pts thead,.tbl.crit.wide thead th:nth-child(2),.tbl.abl br{display:none}
+  .tbl.pts td{grid-column:1/-1}
+  .tbl.pts td:first-child{font-weight:600;color:var(--ink-2)}
+  .tbl.pts td[data-l]{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:8px;align-items:baseline}
+  .tbl.pts td[data-l]::before{content:attr(data-l);font-size:13px;color:var(--ink-3)}
+  .tbl.pts td[data-l] span{grid-column:2}
+  .tbl.pts td[data-l] span span{white-space:nowrap}
+  .tbl.abl td{display:contents}
+  .tbl.abl td b{grid-area:1/2}
+  .tbl.abl td span,.tbl.crit.wide tbody td:nth-child(2){grid-area:2/1/3/3}
+  .tbl.crit.wide thead tr{background:var(--soft)}
+  .tbl.crit.wide .pt4{font-variant-numeric:tabular-nums}
+}
+@media (max-width:340px){
+  .tbl.pc th,.tbl.pc td{padding-left:6px;padding-right:6px}
+}

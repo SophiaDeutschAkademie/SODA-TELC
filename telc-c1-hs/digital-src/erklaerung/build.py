@@ -478,7 +478,7 @@ def muster_turns(turns):
 
 
 M = [f'<section id="m"><h2><small>Mündlicher Ausdruck</small>말하기 · {e(GS["head"])}</h2><p class="intro">{e(GS["intro"])}</p>']
-M.append('<table class="tbl abl"><tbody>' + "".join(f'<tr><th lang="de">{e(a)}</th><td><b>{e(b)}</b><br>{e(c)}</td></tr>' for a, b, c in GS["ablauf"])
+M.append('<table class="tbl abl"><tbody>' + "".join(f'<tr><th lang="de">{e(a)}</th><td><b>{e(b)}</b><br><span>{e(c)}</span></td></tr>' for a, b, c in GS["ablauf"])
          + "</tbody></table>")
 themen = ""
 for (who, k, prompt), th in zip(TH1, sp1["themen"]):
@@ -539,8 +539,14 @@ def ks(items):
 
 h3key = ('<div class="krow"><h4><a href="#h3">Hören Teil 3</a></h4><div class="kc kc3">'
          + "".join(f'<a href="#a{i["no"]}"><span>{i["no"]}</span><b lang="de">{e(i["solution"])}</b></a>' for i in h3["items"]) + "</div></div>")
+def teile(s):
+    """핸드폰에서 Teil마다 줄을 바꾸도록 span으로 나누고, 문항 번호(13–23과)는 중간에서 줄이 바뀌지 않게 묶는다."""
+    s = re.sub(r"\d+–\d+[가-힣]*", r"<span>\g<0></span>", e(s))
+    return "<span>" + s.replace(", Teil ", ",</span> <span>Teil ") + "</span>"
+
+
 pts = ('<table class="tbl pts"><thead><tr><th>영역</th><th>시간</th><th>구성</th><th>점수</th></tr></thead><tbody>'
-       + "".join(f'<tr><td lang="de">{e(a)}</td><td>{e(b)}</td><td>{e(c)}</td><td>{e(d)}</td></tr>' for a, b, c, d in G.PUNKTE) + "</tbody></table>")
+       + "".join(f'<tr><td lang="de">{e(a)}</td><td data-l="시간">{e(b)}</td><td data-l="구성">{teile(c)}</td><td data-l="점수">{teile(d)}</td></tr>' for a, b, c, d in G.PUNKTE) + "</tbody></table>")
 KEY = ('<section id="key"><h2><small>Lösungsschlüssel</small>정답표</h2><p class="intro">번호를 누르면 해설로 이동합니다. Hören Teil 3은 시험지 20쪽의 모범 답(sinngemäß, 뜻이 같으면 정답)입니다.</p>'
        + krow("Lesen Teil 1", "#l1", ks(t1["items"])) + krow("Lesen Teil 2", "#l2", ks(t2["items"]))
        + krow("Lesen Teil 3", "#l3", ks(t3["items"]) + [(hl["no"], hl["answer"])], lambda a: RFN[a][0] if a in RFN else a)
