@@ -271,7 +271,7 @@ if not B2:
     <h3>편지 구성</h3><table class="tbl"><tbody>{"".join(f'<tr><th lang="de">{e(a)}</th><td lang="de">{e(b)}</td></tr>' for a, b in SCHREIBEN["structure"])}</tbody></table>
     <h3>모범 답안 <small>약 {wc}단어 · LP = Leitpunkt</small></h3><div class="model">{model}</div>
     <h3>쓸 수 있는 표현</h3><table class="tbl"><tbody>{"".join(f'<tr><td lang="de">{e(a)}</td><td>{e(b)}</td></tr>' for a, b in SCHREIBEN["redemittel"])}</tbody></table>
-    <h3>채점 기준</h3><table class="tbl crit"><tbody>{"".join(f'<tr><th>{a}</th><td><span lang="de">{e(b)}</span><br>{e(c)}</td></tr>' for a, b, c in SCHREIBEN["criteria"])}</tbody></table>
+    <h3>채점 기준</h3><table class="tbl crit"><tbody>{"".join(f'<tr><th>{a}</th><td><span lang="de">{e(b)}</span><br>{e(c).replace("·", "·<wbr>")}</td></tr>' for a, b, c in SCHREIBEN["criteria"])}</tbody></table>
     <p class="note">각 기준은 A~D로 평가하고 합계에 3을 곱해 최대 45점입니다. I(내용) 또는 III(정확성)에서 D를 받으면 쓰기는 0점입니다.</p>
     </section>"""
 
@@ -298,7 +298,7 @@ else:
 <h4 class="sub3">편지 구성</h4><table class="tbl"><tbody>{"".join(f'<tr><th lang="de">{e(a)}</th><td lang="de">{e(b)}</td></tr>' for a, b in mine["structure"])}</tbody></table>
 <h4 class="sub3">모범 답안 <small lang="de">{e(t["model"].get("label", ""))} · {words}단어</small></h4><div class="model">{model}</div>
 <h4 class="sub3">쓸 수 있는 표현</h4>{_tbl(mine["redemittel"])}""")
-    blocks.append(f"""<h3>채점 기준</h3><table class="tbl crit"><tbody>{"".join(f'<tr><th>{a}</th><td><span lang="de">{e(b)}</span><br>{e(c)}</td></tr>' for a, b, c in SCHREIBEN["criteria"])}</tbody></table>
+    blocks.append(f"""<h3>채점 기준</h3><table class="tbl crit"><tbody>{"".join(f'<tr><th>{a}</th><td><span lang="de">{e(b)}</span><br>{e(c).replace("·", "·<wbr>")}</td></tr>' for a, b, c in SCHREIBEN["criteria"])}</tbody></table>
 <p class="note">{e(SCHREIBEN["criteria_note"])}</p></section>""")
     SEC_W = "".join(blocks)
 

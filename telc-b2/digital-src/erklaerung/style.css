@@ -163,3 +163,7 @@ h4.sub3 small{font-weight:500;color:var(--ink-3);font-size:13.5px;margin-left:6p
 .ad-header,.ad-title{font-weight:700}
 .ad-tag{font-size:13px;color:var(--ochre-ink);font-weight:700;letter-spacing:.04em}
 .ad-footer{color:var(--ink-3);font-size:15px}
+/* 핸드폰: 단어 상자는 낱말 길이에 맞춘 칸을 이어 놓는다(긴 낱말이 칸 밖으로 나오지 않게) */
+@media (max-width:640px){
+  .words ul{display:flex;flex-wrap:wrap}
+}

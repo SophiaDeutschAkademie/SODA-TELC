@@ -7,7 +7,7 @@ Modelltest별 해설 페이지(`telc B1 Modelltest N 해설.html`)의 원본입�
 | `erkN_lesen.py` | Modelltest N의 Lesen 1–20, Sprachbausteine 21–40 해설(근거 문장, 정답 이유, 함정, 어휘) |
 | `erkN_hoeren.py` | Modelltest N의 Hören 41–60 해설, Schreiben·Sprechen 해설 |
 | `FORMAT.md` | 해설 데이터 형식과 쓰는 규칙 |
-| `style.css` | 해설 페이지 스타일(라이트·다크) |
+| `style.css` | 해설 페이지 스타일(라이트·다크). 핸드폰(640px 이하)에서는 단어 상자를 낱말 길이에 맞춘 칸으로 이어 놓습니다 |
 | `build.py` | 위 데이터와 `../data/mtN.json`을 합쳐 HTML 한 파일을 만듭니다 |
 
 ## 다시 만들기
