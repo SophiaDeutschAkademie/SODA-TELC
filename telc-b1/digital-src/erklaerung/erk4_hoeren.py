@@ -108,7 +108,7 @@ HOEREN3 = {
     {"no": "57", "ans": "R",
      "st": "Ein gefundener Kinderrucksack kann im Erdgeschoss abgeholt werden.",
      "stko": "주운 어린이 배낭은 1층에서 찾아갈 수 있습니다.",
-     "basis": [["Ein Kinderrucksack, blau mit gelbem Bär, wurde an der Information abgegeben. Die Eltern melden sich bitte im Erdgeschoss neben den Kassen.", "노란 곰이 그려진 파란 어린이 배낭이 안내 데스크에 맡겨졌습니다. 부모님은 1층 계산대 옆으로 와 주십시오."]],
+     "basis": [["Ein Kinderrucksack, blau mit gelbem Bären, wurde an der Information abgegeben. Die Eltern melden sich bitte im Erdgeschoss neben den Kassen.", "노란 곰이 그려진 파란 어린이 배낭이 안내 데스크에 맡겨졌습니다. 부모님은 1층 계산대 옆으로 와 주십시오."]],
      "why": "부모가 Erdgeschoss(지상 1층)로 오면 배낭을 받을 수 있습니다. 방송 앞부분의 자동차 이야기(10분 뒤 견인)는 이 문장과 관계없습니다."},
     {"no": "58", "ans": "F",
      "st": "Der Kurs Spanisch A2 beginnt eine Woche später als geplant.",
@@ -193,9 +193,9 @@ SPRECHEN = {
   "t3": {
     "task": "독일어 수업에서 국제 요리의 밤(Internationaler Kochabend)을 엽니다. 모두 자기 나라 음식을 하나씩 가져옵니다. 두 사람이 행사를 준비합니다. 정할 것: Wann und wo? Wer kocht was? Einkaufen, Getränke, Kosten, Musik und Dekoration.",
     "points": [
-      "제안할 때는 이유를 함께 말하십시오: Ich schlage vor, dass wir den Kochabend an einem Freitag machen. Am Freitag müssen die meisten am nächsten Tag nicht früh aufstehen.",
+      "제안할 때는 이유를 함께 말하십시오: Ich schlage vor, dass wir den Kochabend an einem Freitag machen. Dann müssen die meisten von uns am nächsten Tag nicht früh aufstehen.",
       "짝의 말에 반응하고 그 말을 이어서 다음 제안을 하십시오: Das stimmt. Deshalb finde ich es besser, wenn jeder zu Hause kocht.",
-      "마지막에는 결론과 역할 분담을 정리하십시오: Also: Sie fragen nach dem Raum, machen die Kochliste und die Musik, ich übernehme Getränke und Dekoration.",
+      "마지막에는 결론과 역할 분담을 정리하십시오: Also: Sie fragen nach dem Raum und kümmern sich um Kochliste und Musik, ich um Getränke und Dekoration.",
       "목록의 점 하나하나를 다 다루지 못해도 됩니다. 함께 결정하는 과정이 중요합니다."],
     "redemittel": [["Ich schlage vor, dass …", "…하자고 제안합니다."], ["Was meinen Sie?", "어떻게 생각하세요?"], ["Das stimmt. Deshalb …", "맞습니다. 그래서 …"], ["Einverstanden. Dann …", "동의합니다. 그럼 …"], ["Gute Idee.", "좋은 생각입니다."], ["Um die Dekoration kümmere ich mich.", "장식은 제가 맡겠습니다."], ["Ich sammle das Geld ein und kaufe ein.", "제가 돈을 걷어서 장을 보겠습니다."], ["Also: Sie …, ich …", "정리하면, ○○ 씨는 …, 저는 …"]]},
 }

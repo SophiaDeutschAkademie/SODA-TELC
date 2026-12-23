@@ -97,7 +97,7 @@
     },
     {
      "letter": "d",
-     "text": "Genau diese Selbstbestimmung sehe ich in Gefahr. Die digitale Bezahlung setzt das zuverlässige Funktionieren von Strom, Netz und Rechenzentren voraus. Vor wenigen Jahren fielen in Deutschland tagelang Tausende Kartenlesegeräte aus, sodass in manchen Supermärkten nur noch die Bezahlung mit Bargeld möglich war. Bei einem großflächigen Stromausfall oder einem gezielten Cyberangriff wäre die Lage ungleich ernster, denn wer dann kein Bargeld im Haus hat, steht im schlimmsten Fall ohne Zahlungsmittel da. Hinzu kommt, dass ein Großteil aller Kartenzahlungen über einige wenige Konzerne abgewickelt wird, die meist nicht in Europa sitzen. Wer sich ausschließlich auf diese Konzerne verlässt, liefert sich ihren Preisen, ihren Regeln und ihrer Technik aus. Schließlich hinterlässt jede digitale Bezahlung Daten, aus denen sich ablesen lässt, wer wann wo was gekauft hat. Die Barzahlung beim Bäcker bleibt dagegen eine Angelegenheit zwischen Kundin und Verkäufer."
+     "text": "Genau diese Selbstbestimmung sehe ich in Gefahr. Die digitale Bezahlung setzt voraus, dass Stromversorgung, Netz und Rechenzentren zuverlässig funktionieren. Vor wenigen Jahren fielen in Deutschland tagelang Tausende Kartenlesegeräte aus, sodass in manchen Supermärkten nur noch die Bezahlung mit Bargeld möglich war. Bei einem großflächigen Stromausfall oder einem gezielten Cyberangriff wäre die Lage ungleich ernster, denn wer dann kein Bargeld im Haus hat, steht im schlimmsten Fall ohne Zahlungsmittel da. Hinzu kommt, dass ein Großteil aller Kartenzahlungen über einige wenige Konzerne abgewickelt wird, die meist nicht in Europa sitzen. Wer sich ausschließlich auf diese Konzerne verlässt, liefert sich ihren Preisen, ihren Regeln und ihrer Technik aus. Schließlich hinterlässt jede digitale Bezahlung Daten, aus denen sich ablesen lässt, wer wann wo was gekauft hat. Die Barzahlung beim Bäcker bleibt dagegen eine Angelegenheit zwischen Kundin und Verkäufer."
     },
     {
      "letter": "e",
@@ -569,7 +569,7 @@
    "items": [
     {
      "no": "55",
-     "stem": "Zum Weltraumschrott zählen nach Frau Wendt",
+     "stem": "Zum Weltraumschrott zählen laut Frau Wendt",
      "options": {
       "a": "ausschließlich Teile, die größer als zehn Zentimeter sind.",
       "b": "vor allem Satelliten, die noch funktionieren.",
@@ -579,7 +579,7 @@
     },
     {
      "no": "56",
-     "stem": "Das Problem ist nach Frau Wendt vor allem, dass",
+     "stem": "Das Problem ist laut Frau Wendt vor allem, dass",
      "options": {
       "a": "sich die Trümmer in stark genutzten Bahnen häufen.",
       "b": "sich die Teile gleichmäßig um die Erde verteilen.",
@@ -609,7 +609,7 @@
     },
     {
      "no": "59",
-     "stem": "Wie lange ein Teil im All bleibt, hängt nach Frau Wendt vor allem",
+     "stem": "Wie lange ein Teil im All bleibt, hängt laut Frau Wendt vor allem",
      "options": {
       "a": "davon ab, wie weit oben es kreist.",
       "b": "von seiner Geschwindigkeit ab.",
@@ -639,7 +639,7 @@
     },
     {
      "no": "62",
-     "stem": "Am wichtigsten ist nach Frau Wendt, dass",
+     "stem": "Am wichtigsten ist laut Frau Wendt, dass",
      "options": {
       "a": "Raumfahrzeuge nach getaner Arbeit ihre Umlaufbahn verlassen.",
       "b": "auf neue Satelliten ganz verzichtet wird.",
@@ -902,7 +902,7 @@
      "title": "Leistungspunkte für das Ehrenamt – Anerkennung oder Widerspruch?",
      "paragraphs": [
       "Ob in der Nachhilfe für Schulkinder, im Sportverein oder bei der Tafel: Viele Studierende engagieren sich neben ihrem Studium ehrenamtlich. Die Studierendenvertretung unserer Hochschule schlägt nun vor, dieses Engagement mit Leistungspunkten anzuerkennen. Was auf den ersten Blick wie eine selbstverständliche Würdigung aussieht, wirft bei näherem Hinsehen grundsätzliche Fragen auf.",
-      "Für den Vorschlag spricht zunächst, dass im Ehrenamt tatsächlich gelernt wird. Wer eine Hausaufgabenhilfe organisiert oder in einem Verein Verantwortung übernimmt, trainiert genau die Fähigkeiten, die in Stellenanzeigen gefordert werden: Organisationsgeschick, Teamfähigkeit und den Umgang mit Konflikten. Zudem lernen Studierende dabei Menschen kennen, denen sie im Hörsaal kaum begegnen würden. Insofern trifft das erste Zitat einen wahren Kern. Hinzu kommt ein Gerechtigkeitsargument. Wer sich engagiert, hat weniger Zeit für das Studium und braucht unter Umständen länger bis zum Abschluss. Leistungspunkte könnten diesen Nachteil ausgleichen und gerade diejenigen ermutigen, die glauben, sich ein Ehrenamt neben dem Studium nicht leisten zu können.",
+      "Für den Vorschlag spricht zunächst, dass im Ehrenamt tatsächlich gelernt wird. Wer eine Hausaufgabenhilfe organisiert oder in einem Verein Verantwortung übernimmt, trainiert genau die Fähigkeiten, die in Stellenanzeigen gefordert werden: Organisationsgeschick, Teamfähigkeit und den Umgang mit Konflikten. Zudem lernen Studierende dabei Menschen kennen, denen sie im Hörsaal kaum begegnen würden. Insofern hat das erste Zitat einen wahren Kern. Hinzu kommt ein Gerechtigkeitsargument. Wer sich engagiert, hat weniger Zeit für das Studium und braucht unter Umständen länger bis zum Abschluss. Leistungspunkte könnten diesen Nachteil ausgleichen und gerade diejenigen ermutigen, die glauben, sich ein Ehrenamt neben dem Studium nicht leisten zu können.",
       "Andererseits besteht die Gefahr, dass das Engagement seinen Charakter verändert. Ein Ehrenamt lebt davon, dass man es freiwillig und ohne Gegenleistung übernimmt. Würden Punkte vergeben, könnten manche nur noch dort helfen, wo es sich für den Lebenslauf lohnt; genau davor warnt das zweite Zitat. Offen ist außerdem die Frage der Bewertung: Wer soll prüfen, ob jemand in einem Verein tatsächlich etwas gelernt hat, und nach welchen Maßstäben? Ohne klare Kriterien würde die Vergabe der Punkte beliebig. Schließlich droht zusätzliche Bürokratie: Bescheinigungen, Stundenzettel und Nachweise würden ausgerechnet das belasten, was bisher ohne Formulare funktioniert.",
       "Ich selbst habe zwei Jahre lang ehrenamtlich Deutschkurse für Geflüchtete gegeben. Leistungspunkte habe ich dafür nie vermisst. Gewünscht hätte ich mir allerdings, dass meine Hochschule diese Erfahrung überhaupt zur Kenntnis nimmt, etwa in Form eines Zertifikats, das ich einer Bewerbung beilegen kann. Was ich dort gelernt habe – Geduld, verständliches Erklären und den Umgang mit sehr unterschiedlichen Erwartungen –, hilft mir heute in jedem Referat.",
       "Ich komme daher zu einem differenzierten Ergebnis. Eine pauschale Anrechnung jeder ehrenamtlichen Tätigkeit halte ich für falsch. Sinnvoll wäre es dagegen, das Engagement in einem begleitenden Modul anzuerkennen, in dem die Studierenden ihre Erfahrungen reflektieren und schriftlich auswerten. Ein solches Modul stünde allen offen, unabhängig davon, wo sie sich engagieren. Dann würden die Punkte nicht für das Helfen vergeben, sondern für das Lernen daraus, und das Ehrenamt bliebe, was es sein soll: freiwillig."

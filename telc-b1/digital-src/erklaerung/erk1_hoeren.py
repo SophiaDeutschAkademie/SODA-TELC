@@ -189,7 +189,7 @@ SPRECHEN = {
     "points": [
       "제안할 때는 이유를 함께 말하십시오: Ich schlage den letzten Samstag vor, weil am Wochenende alle Zeit haben.",
       "짝의 제안에 반응하십시오. 동의하거나, 부분적으로 동의하고 다른 안을 냅니다: Das klingt gut, aber …",
-      "마지막에는 결론과 역할 분담을 정리하십시오: Also: Sie organisieren den Bus, ich mache die Liste.",
+      "마지막에는 결론과 역할 분담을 정리하십시오: Also: Sie organisieren den Bus, ich kümmere mich um die Liste.",
       "목록의 점 하나하나를 다 다루지 못해도 됩니다. 함께 결정하는 과정이 중요합니다."],
     "redemittel": [["Ich schlage vor, dass …", "…하자고 제안합니다."], ["Was halten Sie davon?", "어떻게 생각하세요?"], ["Wie wäre es mit …?", "…는 어떨까요?"], ["Das klingt gut, aber …", "좋네요, 하지만 …"], ["Einverstanden.", "동의합니다."], ["Ich kümmere mich um …", "…는 제가 맡겠습니다."], ["Könnten Sie … übernehmen?", "…를 맡아 주시겠어요?"], ["Dann sind wir uns einig.", "그럼 의견이 일치했네요."]]},
 }

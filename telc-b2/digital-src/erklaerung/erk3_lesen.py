@@ -15,7 +15,7 @@ LESEN1 = {
     {"no": "2", "ans": "e",
      "topic": "아비투어 없이 대학에 가는 직업인",
      "basis": [
-       ["Sandra Kuhlmann hat nie ein Abitur abgelegt", "Sandra Kuhlmann은 아비투어를 본 적이 없습니다."],
+       ["Sandra Kuhlmann hat nie Abitur gemacht", "Sandra Kuhlmann은 아비투어를 본 적이 없습니다."],
        ["Wer eine Berufsausbildung abgeschlossen und danach einige Jahre im Beruf gearbeitet hat, darf auch ohne Abitur studieren, in der Regel allerdings nur ein verwandtes Fach.", "직업 교육을 마치고 그 뒤 몇 년 동안 그 직업으로 일한 사람은 아비투어 없이도 대학에서 공부할 수 있습니다. 다만 보통은 관련된 전공만 가능합니다."]],
      "why": "Reifezeugnis는 Abitur(독일 고교 졸업 자격)의 다른 이름이고, Hörsaal(대학 강의실)은 대학을 가리킵니다. 제목 e는 ‘고교 졸업 자격 대신 직업 경험을 가지고 대학에 간다’는 뜻으로, 본문 전체의 내용을 요약합니다.",
      "trap": "d „Meister bleiben im Studium auf ihr Fachgebiet beschränkt“는 본문과 반대입니다. 본문: „Meisterinnen und Meister sowie staatlich geprüfte Techniker dürfen sich dagegen für jeden Studiengang bewerben.“ 관련 전공으로 제한되는 것(nur ein verwandtes Fach)은 일반 직업인이고, 마이스터는 어떤 전공에도 지원할 수 있습니다.",

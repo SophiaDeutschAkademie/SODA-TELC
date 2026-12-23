@@ -199,7 +199,7 @@ SPRECHEN = {
       "제안할 때는 이유를 함께 말하십시오: Ich schlage vor, dass wir vor allem Kuchen verkaufen. Kuchen kann jeder backen.",
       "짝의 제안에 반응하십시오. 동의하거나, 다른 의견과 이유를 말합니다: Da bin ich anderer Meinung. Es ist für einen guten Zweck, da zahlen die Leute auch 2,50.",
       "시간과 금액을 구체적으로 정하십시오: Wir machen Schichten von zwei Stunden, immer zwei Leute. / Ein Stück Kuchen kostet 2 Euro.",
-      "마지막에는 결론과 역할 분담을 정리하십시오: Also: Sie machen die Liste und den Tisch, ich das Plakat und den Abbau.",
+      "마지막에는 결론과 역할 분담을 정리하십시오: Also: Sie kümmern sich um die Liste und den Tisch, ich um das Plakat und den Abbau.",
       "목록의 점 하나하나를 다 다루지 못해도 됩니다. 함께 결정하는 과정이 중요합니다."],
     "redemittel": [["Ich schlage vor, dass …", "…하자고 제안합니다."], ["Was meinen Sie?", "어떻게 생각하십니까?"], ["Gute Idee. Aber wir sollten …", "좋은 생각입니다. 하지만 …해야 할 것 같습니다."], ["Da bin ich anderer Meinung.", "그 점은 생각이 다릅니다."], ["Ich übernehme …, weil …", "…는 제가 맡겠습니다. …이니까요."], ["Einverstanden.", "동의합니다."], ["Wir könnten auch …", "…해도 좋겠습니다."], ["Also: Sie …, ich …", "그럼 정리하면, ○○ 씨는 …, 저는 …"]]},
 }

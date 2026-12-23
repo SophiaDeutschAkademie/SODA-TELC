@@ -572,7 +572,7 @@
    "items": [
     {
      "no": "55",
-     "stem": "Tödliche Lawinen werden nach Dr. Gerber meistens ausgelöst",
+     "stem": "Tödliche Lawinen werden laut Dr. Gerber meistens ausgelöst",
      "options": {
       "a": "durch laute Geräusche in der Nähe.",
       "b": "von den Betroffenen selbst.",
@@ -592,7 +592,7 @@
     },
     {
      "no": "57",
-     "stem": "Besonders gefährlich ist nach Dr. Gerber",
+     "stem": "Besonders gefährlich ist laut Dr. Gerber",
      "options": {
       "a": "viel Neuschnee in kurzer Zeit.",
       "b": "eine ungewöhnlich dicke Schneedecke.",

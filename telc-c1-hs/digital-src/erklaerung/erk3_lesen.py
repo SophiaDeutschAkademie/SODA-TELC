@@ -93,7 +93,7 @@ LESEN2 = {
          "vocab": [["zugegeben", "인정하건대, 사실"], ["missen", "(없이) 지내다(주로 부정문)"]]},
         {"no": "11", "ans": "e",
          "stko": "어느 단락에서 … 글쓴이는 관리자들이 퇴근 시간을 모범적으로 지키기를 기대합니까?",
-         "basis": [["Wer will, dass der Feierabend respektiert wird, muss ihn also zuerst selbst vorleben.", "퇴근 시간이 존중받기를 바라는 사람은 먼저 스스로 본을 보여야 합니다."]],
+         "basis": [["Wer will, dass der Feierabend respektiert wird, muss dies also zuerst selbst vorleben.", "퇴근 시간이 존중받기를 바라는 사람은 먼저 스스로 본을 보여야 합니다."]],
          "why": "„vorbildlich einhalten“(모범적으로 지킨다)은 „selbst vorleben“(스스로 본을 보이다)이고, 자정에 이메일을 보내는 상사(die Vorgesetzte)가 반대 예로 나옵니다.",
          "trap": "‘Feierabend’라는 낱말은 모든 단락에 나오므로 단서가 되지 않습니다. 상사에게 바라는 행동을 말하는 곳을 찾아야 합니다.",
          "vocab": [["vorleben", "몸소 보여 주다"], ["die Führungskraft, Führungskräfte", "관리자, 간부"]]},
