@@ -21,6 +21,6 @@ python3 ../tools/add-sprechen-links.py
 python3 ../tools/add-paper-submit.py telc-b1
 ```
 
-- 마지막 인자 `web`은 저장소용입니다. 오른쪽 위에 「Modelltest I」(시험 페이지로 돌아가기) 버튼과 접속 집계 태그를 넣습니다. 빼면 학생에게 파일로 주는 오프라인판이 됩니다.
+- 마지막 인자 `web`은 저장소용입니다. 오른쪽 위에 「Modelltest 1」(시험 페이지로 돌아가기) 버튼과 접속 집계 태그를 넣습니다. 빼면 학생에게 파일로 주는 오프라인판이 됩니다.
 - `build.py`는 만들기 전에 해설의 정답을 `mtN.json`의 정답과 대조하고, Lesen 근거 인용이 본문에 그대로 있는지, Hören 문장이 문제지와 같은지 확인합니다. 하나라도 다르면 멈춥니다.
 - `build-index.py`는 앱 폴더에 `telc B1 Modelltest N 해설.html`이 있으면 그 시험 페이지의 Lösungsschlüssel 버튼 앞에 「해설」 버튼을 넣습니다.

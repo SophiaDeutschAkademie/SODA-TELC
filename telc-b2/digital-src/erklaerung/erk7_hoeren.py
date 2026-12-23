@@ -1,4 +1,4 @@
-# telc B2 Modelltest VII — 해설 데이터 (Hören, Schreiben, Sprechen)
+# telc B2 Modelltest 7 — 해설 데이터 (Hören, Schreiben, Sprechen)
 # 근거 문장은 문제지 24–25쪽 Hörtexte를 그대로 옮긴 것입니다(줄 끝 하이픈은 이어 붙임).
 
 HOEREN1 = {

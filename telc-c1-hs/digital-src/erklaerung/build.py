@@ -29,7 +29,7 @@ sys.path.insert(0, HERE)
 APP, N, FONT, OUT = sys.argv[1], int(sys.argv[2]), sys.argv[3], sys.argv[4]
 WEB = len(sys.argv) > 5 and sys.argv[5] == "web"
 D = json.load(open(os.path.join(APP, "digital-src", "data", f"mt{N}.json"), encoding="utf-8"))
-ROMAN = D["roman"]
+NR = D["id"]
 G = importlib.import_module("gemeinsam")
 _l = importlib.import_module(f"erk{N}_lesen")
 _h = importlib.import_module(f"erk{N}_hoeren")
@@ -549,7 +549,7 @@ KEY = ('<section id="key"><h2><small>Lösungsschlüssel</small>정답표</h2><p 
        + pts + f'<p class="note">{e(G.PUNKTE_NOTE)}</p></section>')
 
 body_html = KEY + SEC_L1 + SEC_L2 + SEC_L3 + SEC_SB + SEC_H1 + SEC_H2 + SEC_H3 + SEC_W + SEC_M
-chars = set(body_html) | set(f"telc Deutsch C1 Hochschule Modelltest {ROMAN} 해설 SODA Lehrwerk Sophia Deutsch Akademie 정답 가리기 보기 목차 정답표 위로 다크 모드 켜기 끄기 켜짐 꺼짐 누르면 라이트로 바뀌어요 페이지로 돌아가기 근거와 함정 모범 답안 진행 요령 문항")
+chars = set(body_html) | set(f"telc Deutsch C1 Hochschule Modelltest {NR} 해설 SODA Lehrwerk Sophia Deutsch Akademie 정답 가리기 보기 목차 정답표 위로 다크 모드 켜기 끄기 켜짐 꺼짐 누르면 라이트로 바뀌어요 페이지로 돌아가기 근거와 함정 모범 답안 진행 요령 문항")
 from fontTools import subset  # noqa: E402
 from fontTools.ttLib import TTFont  # noqa: E402
 cps = set(range(0x20, 0x7F)) | {ord(c) for c in chars if ord(c) >= 0x20}
@@ -571,8 +571,8 @@ NAV = [("key", "정답표"), ("l1", "Lesen 1"), ("l2", "Lesen 2"), ("l3", "Lesen
        ("h1", "Hören 1"), ("h2", "Hören 2"), ("h3", "Hören 3"), ("w", "Schreiben"), ("m", "Sprechen")]
 nav = "".join(f'<a href="#{a}">{b}</a>' for a, b in NAV)
 if WEB:
-    back = (st.TOC_JS.replace("__HREF__", f"index.html#{N}").replace("목차로 돌아가기", f"Modelltest {ROMAN} 페이지로 돌아가기")
-            .replace("</svg>목차", f"</svg>Modelltest {ROMAN}"))
+    back = (st.TOC_JS.replace("__HREF__", f"index.html#{N}").replace("목차로 돌아가기", f"Modelltest {NR} 페이지로 돌아가기")
+            .replace("</svg>목차", f"</svg>Modelltest {NR}"))
     theme_js = st.THEME_JS.replace("__TOC__", back)
     EXTRA_HEAD = st.ANALYTICS_TAG
 else:
@@ -587,7 +587,7 @@ page = f"""<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#14181E">
-<title>telc C1 Hochschule Modelltest {ROMAN} 해설</title>
+<title>telc C1 Hochschule Modelltest {NR} 해설</title>
 <style>{CSS}</style>
 {EXTRA_HEAD}<style id="soda-dark">{st.BUTTON_CSS}</style>
 </head>
@@ -595,13 +595,13 @@ page = f"""<!doctype html>
 <header class="cover">
 <div class="brand"><img src="data:image/png;base64,{LOGO64}" alt=""><b>Sophia Deutsch Akademie</b></div>
 <p class="eyebrow">SODA Lehrwerk · telc Deutsch C1 Hochschule</p>
-<h1>Modelltest {ROMAN}</h1>
+<h1>Modelltest {NR}</h1>
 <p class="sub">해설</p>
 <p class="lead">Lesen · Sprachbausteine · Hören 74문항의 근거와 함정, Schreiben 모범 답안, Sprechen 진행 요령</p>
 </header>
 <nav class="nav" aria-label="목차"><div class="navin">{nav}<button type="button" id="hide" aria-pressed="false">정답 가리기</button></div></nav>
 <main>{body_html}</main>
-<footer class="foot"><span>© Sophia Deutsch Akademie · telc C1 Hochschule Modelltest {ROMAN} 해설</span><a href="#top" onclick="scrollTo(0,0);return false">위로</a></footer>
+<footer class="foot"><span>© Sophia Deutsch Akademie · telc C1 Hochschule Modelltest {NR} 해설</span><a href="#top" onclick="scrollTo(0,0);return false">위로</a></footer>
 <script>
 (function(){{
   var b=document.getElementById('hide'), d=document.body;

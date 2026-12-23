@@ -76,8 +76,8 @@ block("  var MOD = {", "  var FS = [16, 18, 20.5];", """  var MOD = {
   };
   var WORDS_MIN = 150;
 """)
-sub1("document.title = 'Modelltest ' + T.roman + ' · ' + MOD[R.mod].name + ' — Goethe B1 digital';",
-     "document.title = 'Modelltest ' + T.roman + ' · ' + MOD[R.mod].name + ' — telc B2 digital';")
+sub1("document.title = 'Modelltest ' + T.id + ' · ' + MOD[R.mod].name + ' — Goethe B1 digital';",
+     "document.title = 'Modelltest ' + T.id + ' · ' + MOD[R.mod].name + ' — telc B2 digital';")
 
 # ---------------------------------------------------------------- item + text renderers
 block("  /* ---------- item renderers ---------- */", "  /* ---------- Anzeigen (Lesen Teil 3): Layouts ---------- */", r"""  /* ---------- item renderers ---------- */
@@ -368,7 +368,7 @@ block("  function ansLabel(it, v) {", "  function copyText(txt) {", r"""  functi
     return s.stem || s.text || '';
   }
   function resultText(res) {
-    var lines = ['telc Deutsch B2 · Modelltest ' + T.roman + ' · ' + MOD[R.mod].name + ' (digital)', 'Name: ' + (res.name || '-'), 'Datum: ' + res.finished,
+    var lines = ['telc Deutsch B2 · Modelltest ' + T.id + ' · ' + MOD[R.mod].name + ' (digital)', 'Name: ' + (res.name || '-'), 'Datum: ' + res.finished,
       'Bearbeitungszeit: ' + fmt(res.used) + (res.byTime ? ' (Zeit abgelaufen)' : '')];
     if (res.score) {
       var sc = res.score;
@@ -395,7 +395,7 @@ block("  function ansLabel(it, v) {", "  function copyText(txt) {", r"""  functi
 block("  function showResult(res) {", "    h += '<div class=\"acts\" style=\"margin-top:22px\"><button class=\"btn pri\" id=\"cp\"", r"""  function showResult(res) {
     stopAll();
     var h = '<div class="page">' + topHTML(false).replace(/<div class="timer"[\s\S]*?<\/div><\/div>/, '') + '<main class="pgm"><section class="sheet" style="max-width:880px">' +
-      '<p class="ey">Modelltest ' + esc(T.roman) + ' · Modul ' + MOD[R.mod].name + ' · Ergebnis</p>' +
+      '<p class="ey">Modelltest ' + esc(T.id) + ' · Modul ' + MOD[R.mod].name + ' · Ergebnis</p>' +
       '<h1>' + (M.writing ? 'Ihr Text' : 'Ergebnis') + (res.name ? ' · ' + esc(res.name) : '') + '</h1>' +
       '<p class="sl">' + esc(res.finished) + ' · Bearbeitungszeit ' + fmt(res.used) + (res.byTime ? ' · Zeit abgelaufen' : '') + '</p>';
     var pdf = T.pdf, pg = T.pages || {};
@@ -436,8 +436,8 @@ block("  function showResult(res) {", "    h += '<div class=\"acts\" style=\"mar
       h += '<div class="links">' + (pg.muster ? '<a class="btn sm" href="' + pdf + '#page=' + pg.muster + '" target="_blank" rel="noopener">Musterlösungen (PDF S. ' + pg.muster + '–' + (pg.muster + 1) + ')</a>' : '') + '</div>';
     }
 """)
-sub1("var fname = 'Goethe B1 Modelltest ' + T.roman", "var fname = 'telc B2 Modelltest ' + T.roman")
-sub1("var subj = 'Goethe B1 Modelltest ' + T.roman", "var subj = 'telc B2 Modelltest ' + T.roman")
+sub1("var fname = 'Goethe B1 Modelltest ' + T.id", "var fname = 'telc B2 Modelltest ' + T.id")
+sub1("var subj = 'Goethe B1 Modelltest ' + T.id", "var subj = 'telc B2 Modelltest ' + T.id")
 sub1("""'<a class="back" href="index.html#digital">← 디지털 시험 목록</a></section></main></div>';""", """'<a class="back" href="index.html#digital">← 디지털 시험 목록</a></section></main></div>';""")
 
 # overview modal labels

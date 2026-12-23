@@ -43,7 +43,6 @@ Modelltest 1–4 have **no text layer** (the glyphs are vector outlines): `valid
 ```json
 {
   "id": 1,
-  "roman": "I",
   "lesen":     { "t1": {...}, "t2": {...}, "t3": {...}, "sb1": {...}, "sb2": {...} },
   "hoeren":    { "t1": {...}, "t2": {...}, "t3": {...} },
   "schreiben": { "intro": "", "task": {...} },
@@ -51,6 +50,8 @@ Modelltest 1–4 have **no text layer** (the glyphs are vector outlines): `valid
   "index": { ... }
 }
 ```
+
+`id` is the number of the Modelltest. Every page shows it as an Arabic numeral (`Modelltest 4`); there is no separate field for the label.
 
 `build-digital.py` removes the top-level `notes` and `index` from the data it embeds in `digital.html` (they are only for the repository and for `index.html`).
 

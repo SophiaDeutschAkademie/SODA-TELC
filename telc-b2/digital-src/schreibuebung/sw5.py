@@ -1,4 +1,4 @@
-# telc Deutsch B2 Modelltest V — 작문 연습 (B1 답안 → B2)
+# telc Deutsch B2 Modelltest 5 — 작문 연습 (B1 답안 → B2)
 # 형식: FORMAT.md. b2의 {…}는 주어진 표현이 들어간 자리(화면에서 강조), tip의 «…»는 독일어 조각입니다.
 
 AUFGABEN = [

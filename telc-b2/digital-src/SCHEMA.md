@@ -40,13 +40,14 @@ Run `python3 digital-src/validate.py N` until it prints `OK` and the coverage re
 ```json
 {
   "id": 1,
-  "roman": "I",
   "lesen":     { "t1": {...}, "t2": {...}, "t3": {...}, "sb1": {...}, "sb2": {...} },
   "hoeren":    { "t1": {...}, "t2": {...}, "t3": {...} },
   "schreiben": { "intro": "...", "tasks": [ {...A}, {...B} ] },
   "notes": "free text: anything uncertain, discrepancies you found and how you resolved them"
 }
 ```
+
+`id` is the number of the Modelltest. Every page shows it as an Arabic numeral (`Modelltest 4`); there is no separate field for the label.
 
 ## Lesen
 
@@ -74,7 +75,7 @@ Run `python3 digital-src/validate.py N` until it prints `OK` and the coverage re
   "items": [ { "no": "6", "stem": "Für Frau Behrens ist das Gespräch beim Bäcker", "options": { "a": "ein Ritual, …", "b": "…", "c": "…" }, "answer": "a" } ]
 }
 ```
-- `kind` is `"article"` or `"interview"`. For an interview, `paragraphs` entries are objects `{ "q": true, "text": "…?" }` for the interviewer's questions and `{ "text": "…" }` for the answers (as printed). If the answers carry a printed speaker label (Modelltest VII: `Brinkmann:`), add `"who": "Brinkmann"` (without the colon); it is rendered in bold before the text. For an article use plain strings; printed subheadings inside the article (e.g. `Ein Fenster in die Kindheit`) are objects `{ "h": "Ein Fenster in die Kindheit" }` placed between the paragraphs (used in Modelltest VI).
+- `kind` is `"article"` or `"interview"`. For an interview, `paragraphs` entries are objects `{ "q": true, "text": "…?" }` for the interviewer's questions and `{ "text": "…" }` for the answers (as printed). If the answers carry a printed speaker label (Modelltest 7: `Brinkmann:`), add `"who": "Brinkmann"` (without the colon); it is rendered in bold before the text. For an article use plain strings; printed subheadings inside the article (e.g. `Ein Fenster in die Kindheit`) are objects `{ "h": "Ein Fenster in die Kindheit" }` placed between the paragraphs (used in Modelltest 6).
 - `lead` = the printed lead/teaser line(s) below the title (`""` if none); `source` = printed source line (`""` if none).
 - The stem is printed without the item number. Keep a trailing `…` if one is printed.
 

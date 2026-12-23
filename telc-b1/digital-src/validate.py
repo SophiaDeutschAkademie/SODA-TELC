@@ -106,7 +106,6 @@ def gaps(paragraphs):
 def check_structure(d, n):
     if d.get("id") != n:
         err(f"id ist {d.get('id')!r}, erwartet {n}")
-    need(d, "roman", str, "Wurzel")
     L = need(d, "lesen", dict, "lesen") or {}
     # Teil 1
     t1 = need(L, "t1", dict, "lesen.t1") or {}
@@ -384,7 +383,7 @@ def chunks(strings, size=5):
 def check_coverage(d, pdf):
     """jedes Stueck (5 Woerter) des JSON-Textes muss im PDF-Text vorkommen (Leerzeichen und Satzzeichen egal)"""
     skip = ("kind", "answer", "no", "letter", "design", "deco", "label", "notes", "model", "marks", "index", "minutes")
-    strs = list(walk_strings({k: v for k, v in d.items() if k not in ("notes", "id", "roman")}, skip))
+    strs = list(walk_strings({k: v for k, v in d.items() if k not in ("notes", "id")}, skip))
     body = pdf_flat(pdf, 2, 14)
     miss = [c for c in chunks(strs) if despace(c) not in body]
     n = sum(1 for _ in chunks(strs))

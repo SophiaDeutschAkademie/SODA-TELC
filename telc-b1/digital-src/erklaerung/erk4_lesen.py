@@ -1,4 +1,4 @@
-# telc B1 Modelltest IV — 해설 데이터 (Lesen, Sprachbausteine)
+# telc B1 Modelltest 4 — 해설 데이터 (Lesen, Sprachbausteine)
 # 근거 문장은 문제지 본문을 그대로 옮긴 것입니다.
 
 LESEN1 = {

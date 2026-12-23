@@ -25,7 +25,7 @@ python3 digital-src/build-index.py
 (cd .. && python3 tools/add-sprechen-links.py && python3 tools/add-paper-submit.py telc-c1-hs)
 ```
 
-- 마지막 인자 `web`은 저장소용입니다. 오른쪽 위에 「Modelltest I」(시험 페이지로 돌아가기) 버튼과 접속 집계 태그를 넣습니다. 빼면 학생에게 파일로 주는 오프라인판이 됩니다.
+- 마지막 인자 `web`은 저장소용입니다. 오른쪽 위에 「Modelltest 1」(시험 페이지로 돌아가기) 버튼과 접속 집계 태그를 넣습니다. 빼면 학생에게 파일로 주는 오프라인판이 됩니다.
 - `build.py`는 만들기 전에 해설의 정답을 `mtN.json`과 대조하고, Lesen·Hören 인용이 본문과 대본(`hoertexte`)에 그대로 있는지, Lesen 2에 정답 단락에서 가져온 인용이 있는지, Hören 1 인용을 그 사람이 말했는지, 쓰기 과제·Zitat·모범 답안 문단 수, 말하기 주제와 Zitat 수가 맞는지 확인합니다. 하나라도 다르면 멈춥니다.
 - `check.py`는 멈추지 않고 의심스러운 곳만 알려 줍니다. 지금 1–8은 경고가 없습니다. 새 회차를 쓰면 경고가 없어질 때까지 고칩니다.
 - `pdf-texte.py`가 넣는 `hoertexte`, `muster`는 해설만 씁니다. `build-digital.py`는 디지털 시험 화면에 이 두 칸을 넣지 않고, `validate.py`는 이 두 칸을 PDF와 대조하지 않습니다(`pdf-texte.py`가 PDF에서 바로 옮기기 때문입니다).

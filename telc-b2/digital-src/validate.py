@@ -104,7 +104,6 @@ def gaps(paragraphs):
 def check_structure(d, n):
     if d.get("id") != n:
         err(f"id ist {d.get('id')!r}, erwartet {n}")
-    need(d, "roman", str, "Wurzel")
     L = need(d, "lesen", dict, "lesen") or {}
     # Teil 1
     t1 = need(L, "t1", dict, "lesen.t1") or {}
@@ -340,7 +339,7 @@ def json_tokens(strings):
 
 def check_coverage(d, pdf):
     skip = ("kind", "answer", "no", "letter", "design", "deco", "label", "notes", "model")
-    js = json_tokens(list(walk_strings({k: v for k, v in d.items() if k not in ("notes", "id", "roman")}, skip)))
+    js = json_tokens(list(walk_strings({k: v for k, v in d.items() if k not in ("notes", "id")}, skip)))
     # Seitenzahl-/Beschriftungsrauschen: einzelne Buchstaben und Zahlen 1-60 der Aufgabennummern ignorieren
     pt = pdf_tokens(pdf, 2, 16)
 

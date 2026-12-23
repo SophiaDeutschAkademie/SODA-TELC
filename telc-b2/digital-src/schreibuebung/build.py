@@ -28,7 +28,7 @@ sys.path.insert(0, HERE)
 APP, N, FONT, OUT = sys.argv[1], int(sys.argv[2]), sys.argv[3], sys.argv[4]
 WEB = len(sys.argv) > 5 and sys.argv[5] == "web"
 D = json.load(open(os.path.join(APP, "digital-src", "data", f"mt{N}.json"), encoding="utf-8"))
-ROMAN = D["roman"]
+NR = D["id"]
 S = D["schreiben"]["tasks"]
 G = importlib.import_module("gemeinsam")
 AUF = importlib.import_module(f"sw{N}").AUFGABEN
@@ -46,7 +46,7 @@ st = _load(os.path.join(APP, "..", "tools", "soda-theme.py"), "sodatheme")
 
 e = html.escape
 CIRC = "①②③④⑤⑥⑦⑧⑨⑩"
-TITLE = f"telc B2 Modelltest {ROMAN} 작문 연습"
+TITLE = f"telc B2 Modelltest {NR} 작문 연습"
 LO, HI = G.RANGE
 
 
@@ -370,15 +370,15 @@ SUBMIT_URL = m.group(1) if m else ""
 APPJS = open(os.path.join(HERE, "app.js"), encoding="utf-8").read().replace("var SUBMIT_URL = '__SUBMIT_URL__';", f"var SUBMIT_URL = '{SUBMIT_URL}';")
 if f"var SUBMIT_URL = '{SUBMIT_URL}';" not in APPJS:
     sys.exit("app.js에서 SUBMIT_URL 줄을 찾지 못했습니다")
-DATA = json.dumps({"mt": str(N), "roman": ROMAN, "title": TITLE, "aufg": data_aufg}, ensure_ascii=False).replace("</", "<\\/")
+DATA = json.dumps({"mt": str(N), "title": TITLE, "aufg": data_aufg}, ensure_ascii=False).replace("</", "<\\/")
 
 NAV = [("how", "사용법"), ("wA", "Aufgabe A"), ("wB", "Aufgabe B"), ("sub", "제출")]
 nav = "".join(f'<a href="#{x}">{y}</a>' for x, y in NAV)
 body_html = HOW + "".join(sections) + SUB
 
 if WEB:
-    back = (st.TOC_JS.replace("__HREF__", f"index.html#{N}").replace("목차로 돌아가기", f"Modelltest {ROMAN} 페이지로 돌아가기")
-            .replace("</svg>목차", f"</svg>Modelltest {ROMAN}"))
+    back = (st.TOC_JS.replace("__HREF__", f"index.html#{N}").replace("목차로 돌아가기", f"Modelltest {NR} 페이지로 돌아가기")
+            .replace("</svg>목차", f"</svg>Modelltest {NR}"))
     theme_js = st.SYNC_TAG + "\n" + st.THEME_JS.replace("__TOC__", back)
     EXTRA_HEAD = st.ANALYTICS_TAG
 else:
@@ -408,7 +408,7 @@ def page(font64):
 <header class="cover">
 <div class="brand"><img src="data:image/png;base64,{LOGO64}" alt=""><b>Sophia Deutsch Akademie</b></div>
 <p class="eyebrow">SODA Lehrwerk · telc Deutsch B2</p>
-<h1>Modelltest {ROMAN}</h1>
+<h1>Modelltest {NR}</h1>
 <p class="sub">작문 연습</p>
 <p class="lead">{e(G.LEAD)}</p>
 </header>

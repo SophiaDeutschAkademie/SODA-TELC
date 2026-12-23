@@ -56,7 +56,7 @@ def mmss(sec):
     return f"{s // 60}:{s % 60:02d}"
 
 
-def roman_no(n):
+def list_no(n):
     return f"{n:02d}"
 
 
@@ -64,7 +64,7 @@ class Test:
     def __init__(self, n, repo):
         self.n = n
         self.d = json.load(open(os.path.join(HERE, "data", f"mt{n}.json"), encoding="utf-8"))
-        self.roman = self.d["roman"]
+        self.nr = str(self.d["id"])
         self.pdf = quote(f"telc {FILE} Modelltest {n}.pdf")
         self.dur = []
         for k in range(1, 4):
@@ -112,7 +112,7 @@ def paper_page(t):
     out.append('<div class="brand"><img src="__LOGO__" alt=""><b>Sophia Deutsch Akademie</b></div>')
     out.append('<div class="main">')
     out.append(f'<p class="eyebrow">telc Deutsch {LEVEL}</p>')
-    out.append(f'<h2 id="m{n}-h" lang="de">Modelltest {e(t.roman)}</h2>')
+    out.append(f'<h2 id="m{n}-h" lang="de">Modelltest {e(t.nr)}</h2>')
     out.append(f'<p class="lead">Lesen · Sprachbausteine · Hören · Schreiben · Sprechen — {t.pages} Seiten, Hörtexte 3 Dateien</p>')
     out.append('<div class="actions">'
                f'<a class="btn" href="{t.pdf}" target="_blank" rel="noopener">PDF 열기</a>'
@@ -162,7 +162,7 @@ def paper_page(t):
     out.append(item("Hörtexte", "Transkripte", "Hören Teil 1–3 · Seite 25–30", link(t, PDF_PAGES["hoertexte"])))
     out.append(item("Lehrende", "Kommentar", f"Aufgabentypen und Lösungswege · Seite {PDF_PAGES['kommentar']}–{t.pages}", link(t, PDF_PAGES["kommentar"])))
     out.append('</div></div>')
-    out.append(f'<div class="foot"><a href="#list">← Modelltest</a><span>telc {LEVEL} · Modelltest {e(t.roman)}</span></div></section>')
+    out.append(f'<div class="foot"><a href="#list">← Modelltest</a><span>telc {LEVEL} · Modelltest {e(t.nr)}</span></div></section>')
     return "\n".join(out)
 
 
@@ -173,7 +173,7 @@ def digital_page(t):
     out.append('<div class="brand"><img src="__LOGO__" alt=""><b>Sophia Deutsch Akademie</b></div>')
     out.append('<div class="main">')
     out.append(f'<p class="eyebrow">telc Deutsch {LEVEL} · Digital</p>')
-    out.append(f'<h2 id="d{n}-h" lang="de">Modelltest {e(t.roman)}</h2>')
+    out.append(f'<h2 id="d{n}-h" lang="de">Modelltest {e(t.nr)}</h2>')
     out.append('<p class="lead">모듈을 고르면 디지털 시험 화면이 열립니다. 시작 전에 화면 사용법(튜토리얼)을 볼 수 있고, 제출하면 바로 채점됩니다.</p>')
     out.append('<div class="mod"><h3 lang="de">Am Computer<small>Lesen · Hören · Schreiben</small></h3>')
     rows = [("Lesen", "Leseverstehen + Sprachbausteine · 46 Aufgaben", "90 Minuten · Lesen 1–3 · Sprachbausteine · Markieren", "lesen"),
@@ -195,8 +195,8 @@ def digital_page(t):
 def toc(tests, prefix, label):
     lis = []
     for t in tests:
-        lis.append(f'<li><a class="tocl" href="#{prefix}{t.n}"><span class="no">{roman_no(t.n)}</span><span>'
-                   f'<span class="nm" lang="de">Modelltest {e(t.roman)}</span><span class="ds" lang="de">{e(t.short())}</span></span>'
+        lis.append(f'<li><a class="tocl" href="#{prefix}{t.n}"><span class="no">{list_no(t.n)}</span><span>'
+                   f'<span class="nm" lang="de">Modelltest {e(t.nr)}</span><span class="ds" lang="de">{e(t.short())}</span></span>'
                    f'<span class="lk">{ARROW}</span></a></li>')
     return f'<ol class="toc" aria-label="{label}">\n' + "\n".join(lis) + '\n    </ol>'
 
