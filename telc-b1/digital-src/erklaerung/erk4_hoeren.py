@@ -1,4 +1,4 @@
-# telc B1 Modelltest IV — 해설 데이터 (Hören, Schreiben, Sprechen)
+# telc B1 Modelltest 4 — 해설 데이터 (Hören, Schreiben, Sprechen)
 # 근거 문장은 문제지 22–23쪽 Hörtexte를 그대로 옮긴 것입니다.
 
 HOEREN1 = {

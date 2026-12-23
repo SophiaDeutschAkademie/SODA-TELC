@@ -1,4 +1,4 @@
-# telc B2 Modelltest V — 해설 데이터 (Lesen, Sprachbausteine)
+# telc B2 Modelltest 5 — 해설 데이터 (Lesen, Sprachbausteine)
 # 근거 문장은 문제지 본문(mt5.json)을 그대로 옮긴 것입니다.
 
 LESEN1 = {

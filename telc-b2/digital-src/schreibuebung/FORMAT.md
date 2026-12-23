@@ -1,6 +1,6 @@
 # 작문 연습 데이터 형식 — telc Deutsch B2 (swN.py)
 
-`sw1.py`(Modelltest I)가 기준 예시입니다. 같은 키, 같은 분량과 어조로 씁니다.
+`sw1.py`(Modelltest 1)가 기준 예시입니다. 같은 키, 같은 분량과 어조로 씁니다.
 
 ```python
 AUFGABEN = [

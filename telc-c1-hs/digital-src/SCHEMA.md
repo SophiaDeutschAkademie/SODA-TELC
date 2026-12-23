@@ -38,7 +38,6 @@ The numbers of the answer-key, model-text, Hörtexte and Kommentar pages are set
 ```json
 {
   "id": 1,
-  "roman": "I",
   "lesen":     { "t1": {...}, "t2": {...}, "t3": {...}, "sb": {...} },
   "hoeren":    { "t1": {...}, "t2": {...}, "t3": {...} },
   "schreiben": { "instruction": "", "minWords": 350, "minutes": 70, "themes": [ {...}, {...} ] },
@@ -47,6 +46,8 @@ The numbers of the answer-key, model-text, Hörtexte and Kommentar pages are set
   "index": { ... }
 }
 ```
+
+`id` is the number of the Modelltest. Every page shows it as an Arabic numeral (`Modelltest 4`); there is no separate field for the label.
 
 `build-digital.py` removes the top-level `notes`, `muendlich` and `index` from the data it embeds in `digital.html` (they are only for the repository and for `index.html`).
 

@@ -1,6 +1,6 @@
 # schreibuebung (telc Deutsch B2 작문 연습)
 
-Modelltest별 작문 연습 페이지(`telc B2 Modelltest N 작문 연습.html`)의 원본입니다. Schriftlicher Ausdruck Aufgabe A(Bitte um Informationen)와 B(Beschwerde)마다 Leitpunkt 세 개의 내용은 다 갖췄지만 문장이 단순한 B1 답안을 주고, 학생이 번호마다 주어진 B2 표현으로 고쳐 씁니다. 지금은 Modelltest I–V에 있습니다.
+Modelltest별 작문 연습 페이지(`telc B2 Modelltest N 작문 연습.html`)의 원본입니다. Schriftlicher Ausdruck Aufgabe A(Bitte um Informationen)와 B(Beschwerde)마다 Leitpunkt 세 개의 내용은 다 갖췄지만 문장이 단순한 B1 답안을 주고, 학생이 번호마다 주어진 B2 표현으로 고쳐 씁니다. 지금은 Modelltest 1–5에 있습니다.
 
 | 파일 | 내용 |
 |---|---|

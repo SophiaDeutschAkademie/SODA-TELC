@@ -73,8 +73,6 @@ def options_abc(it, where, letters):
 def check_structure(d, n):
     if d.get("id") != n:
         err(f"id ist {d.get('id')!r}, erwartet {n}")
-    if not is_str(d.get("roman")):
-        err("roman fehlt")
     L, H, W = d.get("lesen") or {}, d.get("hoeren") or {}, d.get("schreiben") or {}
     # ---- Lesen Teil 1
     t1 = L.get("t1") or {}
@@ -258,7 +256,7 @@ def units(o, path=""):
             yield from units(x, f"{path}[{i}]")
     elif isinstance(o, dict):
         for k, v in o.items():
-            if k in ("answer", "no", "letter", "id", "roman", "who", "minWords", "minutes", "bullet", "dash", "index", "notes"):
+            if k in ("answer", "no", "letter", "id", "who", "minWords", "minutes", "bullet", "dash", "index", "notes"):
                 continue
             if path == "" and k in ("hoertexte", "muster"):
                 continue

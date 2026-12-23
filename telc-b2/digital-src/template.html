@@ -714,7 +714,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
   var BACK = 'index.html#d' + R.mt;
   var app = document.getElementById('app');
   var AUD = document.getElementById('aud');
-  document.title = 'Modelltest ' + T.roman + ' · ' + MOD[R.mod].name + ' — telc B2 digital';
+  document.title = 'Modelltest ' + T.id + ' · ' + MOD[R.mod].name + ' — telc B2 digital';
   window.addEventListener('hashchange', function () { location.reload(); });
 
   /* ---------- item renderers ---------- */
@@ -1098,7 +1098,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
     var f = S ? S.font : (lsGet('font') || 0);
     return '<header class="top">' +
       '<img class="logo" src="' + LOGO + '" alt="Sophia Deutsch Akademie">' +
-      '<div class="id"><b><span class="gz">telc Deutsch </span>B2 · ' + MOD[R.mod].name + '</b><span>Modelltest ' + esc(T.roman) + ' · Übungsprüfung im digitalen Format · Sophia Deutsch Akademie</span></div>' +
+      '<div class="id"><b><span class="gz">telc Deutsch </span>B2 · ' + MOD[R.mod].name + '</b><span>Modelltest ' + esc(T.id) + ' · Übungsprüfung im digitalen Format · Sophia Deutsch Akademie</span></div>' +
       '<div class="sp"></div><div class="tool">' +
       (running && R.mod === 'hoeren' ? '<div class="vol" id="vol" title="Lautstärke">' + ICON.vol + '<input type="range" min="0" max="100" step="1" id="volr" aria-label="Lautstärke"></div>' : '') +
       (running ? '<button class="hlp" id="help" type="button" title="Hilfe: Tutorial noch einmal ansehen" aria-label="Hilfe">?</button>' : '') +
@@ -1137,7 +1137,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
     }[R.mod];
     var resumeOK = saved && saved.remaining > 1;
     var h = '<div class="page">' + topHTML(false) + '<main class="pgm"><section class="sheet">' +
-      '<p class="ey">Modelltest ' + esc(T.roman) + ' · Modul ' + info.name + '</p>' +
+      '<p class="ey">Modelltest ' + esc(T.id) + ' · Modul ' + info.name + '</p>' +
       '<h1>telc Deutsch B2 · ' + info.full + '</h1>' +
       '<p class="sl">Übungsprüfung im digitalen Format — wie am Computer im Prüfungszentrum.</p>' +
       '<div class="facts">' + facts.map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + '</div>' +
@@ -1156,7 +1156,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
     }
     if (res) h += '<button class="btn" id="seeres" type="button">Letztes Ergebnis</button>';
     h += '</div><p class="note">Die Prüfungszeit beginnt erst, wenn Sie auf „Starten“ klicken. · 시작 버튼을 눌러야 시간이 흐릅니다. 시험 중 창을 닫으면 그 시점까지 저장되고, 다시 열면 이어서 풀 수 있습니다.</p>' +
-      '<a class="back" href="' + BACK + '">← Modelltest ' + esc(T.roman) + ' · 모듈 선택</a></section></main></div>';
+      '<a class="back" href="' + BACK + '">← Modelltest ' + esc(T.id) + ' · 모듈 선택</a></section></main></div>';
     app.innerHTML = h;
     var nm = $('#nm');
     nm.addEventListener('input', function () { lsSet('name', nm.value.trim()); });
@@ -1665,7 +1665,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
     var ans = M.writing ? ([1, 2].filter(function (n) { return String(res.texts[n] || '').trim(); }).length ? 'Text abgegeben' : 'kein Text geschrieben')
       : Object.keys(res.answers).length + ' von ' + M.items.length + ' Aufgaben beantwortet';
     app.innerHTML = '<div class="page">' + topHTML(false).replace(/<b id="tmv">[^<]*<\/b>/, '<b id="tmv">' + (res.byTime ? '00:00' : '—') + '</b>') + '<main class="pgm"><section class="sheet">' +
-      '<p class="ey">Modelltest ' + esc(T.roman) + ' · Modul ' + MOD[R.mod].name + '</p>' +
+      '<p class="ey">Modelltest ' + esc(T.id) + ' · Modul ' + MOD[R.mod].name + '</p>' +
       '<h1>' + (res.byTime ? 'Die Prüfungszeit ist abgelaufen.' : 'Das Modul ' + MOD[R.mod].name + ' ist beendet.') + '</h1>' +
       '<p class="sl">' + esc(ans) + '. Ihre Antworten wurden gespeichert.</p>' +
       '<p class="sl" style="margin-top:4px">' + (res.byTime ? '시험 시간이 끝났습니다. ' : '') + (portalName() ? '결과는 선생님께 자동으로 제출됩니다. ' : '학습 포탈에 로그인하지 않아 선생님께 제출되지 않습니다. ') + '결과 화면에서 ' + (M.writing ? '답안을 확인할 수 있습니다.' : '점수와 정답을 확인하세요.') + '</p>' +
@@ -1696,7 +1696,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
     return s.stem || s.text || '';
   }
   function resultText(res) {
-    var lines = ['telc Deutsch B2 · Modelltest ' + T.roman + ' · ' + MOD[R.mod].name + ' (digital)', 'Name: ' + (res.name || '-'), 'Datum: ' + res.finished,
+    var lines = ['telc Deutsch B2 · Modelltest ' + T.id + ' · ' + MOD[R.mod].name + ' (digital)', 'Name: ' + (res.name || '-'), 'Datum: ' + res.finished,
       'Bearbeitungszeit: ' + fmt(res.used) + (res.byTime ? ' (Zeit abgelaufen)' : '')];
     if (res.score) {
       var sc = res.score;
@@ -1825,7 +1825,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
   function showResult(res) {
     stopAll();
     var h = '<div class="page">' + topHTML(false).replace(/<div class="timer"[\s\S]*?<\/div><\/div>/, '') + '<main class="pgm"><section class="sheet" style="max-width:880px">' +
-      '<p class="ey">Modelltest ' + esc(T.roman) + ' · Modul ' + MOD[R.mod].name + ' · Ergebnis</p>' +
+      '<p class="ey">Modelltest ' + esc(T.id) + ' · Modul ' + MOD[R.mod].name + ' · Ergebnis</p>' +
       '<h1>' + (M.writing ? 'Ihr Text' : 'Ergebnis') + (res.name ? ' · ' + esc(res.name) : '') + '</h1>' +
       '<p class="sl">' + esc(res.finished) + ' · Bearbeitungszeit ' + fmt(res.used) + (res.byTime ? ' · Zeit abgelaufen' : '') + '</p>';
     var pdf = T.pdf, pg = T.pages || {};
@@ -1872,7 +1872,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
       '<a class="back" href="index.html#digital">← 디지털 시험 목록</a></section></main></div>';
     app.innerHTML = h;
     var txt = resultText(res);
-    var fname = 'telc B2 Modelltest ' + T.roman + ' ' + MOD[R.mod].name + (res.name ? ' ' + res.name : '') + '.txt';
+    var fname = 'telc B2 Modelltest ' + T.id + ' ' + MOD[R.mod].name + (res.name ? ' ' + res.name : '') + '.txt';
     $('#cp').addEventListener('click', function () { copyText(txt); });
     $('#dl').addEventListener('click', function () { downloadText(txt, fname.replace(/[\\/:*?"<>|_]+/g, ' ')); });
     bindSubmit(res, txt);
