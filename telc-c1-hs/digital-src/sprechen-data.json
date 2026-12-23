@@ -421,12 +421,12 @@
     ]
    },
    {
-    "title": "Welche Rolle sollte die Wissenschaft in politischen Entscheidungen spielen?",
+    "title": "Welche Rolle sollte die Wissenschaft bei politischen Entscheidungen spielen?",
     "aufgabe": "Beschreiben Sie das Verhältnis von Wissenschaft und Politik, nennen Sie Chancen und Grenzen wissenschaftlicher Beratung und beziehen Sie Stellung.",
     "paras": [
      [
       "Einleitung",
-      "Guten Tag. In meiner Präsentation möchte ich der Frage nachgehen, welche Rolle die Wissenschaft in politischen Entscheidungen spielen sollte. Dieses Thema hat durch die Pandemie und die Klimadebatte enorm an Bedeutung gewonnen. Ich werde zunächst das Verhältnis von Wissenschaft und Politik beschreiben, dann erläutern, warum wissenschaftliche Beratung unverzichtbar ist, anschließend auf die Grenzen dieser Beratung eingehen und schließlich ein Fazit ziehen."
+      "Guten Tag. In meiner Präsentation möchte ich der Frage nachgehen, welche Rolle die Wissenschaft bei politischen Entscheidungen spielen sollte. Dieses Thema hat durch die Pandemie und die Klimadebatte enorm an Bedeutung gewonnen. Ich werde zunächst das Verhältnis von Wissenschaft und Politik beschreiben, dann erläutern, warum wissenschaftliche Beratung unverzichtbar ist, anschließend auf die Grenzen dieser Beratung eingehen und schließlich ein Fazit ziehen."
      ],
      [
       "Hintergrund",
@@ -670,7 +670,7 @@
    [
     "인정",
     "Da haben Sie recht.",
-    "Das ist ein berechtigter Einwand. / Da haben Sie einen Punkt."
+    "Das ist ein berechtigter Einwand. / Da ist etwas dran."
    ],
    [
     "경험 연결",
@@ -716,7 +716,7 @@
   ],
   "models": [
    {
-    "zitat": "„Bildung ist die mächtigste Waffe, um die Welt zu verändern.\"",
+    "zitat": "„Bildung ist die mächtigste Waffe, um die Welt zu verändern.“",
     "by": "— Nelson Mandela, südafrikanischer Politiker",
     "turns": [
      [
@@ -773,7 +773,7 @@
      ],
      [
       "B",
-      "Da sind wir uns einig. Vielleicht können wir festhalten: Mandela hat recht, dass Bildung die stärkste Kraft für Veränderung ist, aber sie muss gerecht verteilt sein und von fairen Strukturen begleitet werden."
+      "Da sind wir uns einig. Vielleicht können wir festhalten: Mandela hat recht damit, dass Bildung die stärkste Kraft für Veränderung ist, aber sie muss gerecht verteilt sein und von fairen Strukturen begleitet werden."
      ],
      [
       "A",
@@ -782,7 +782,7 @@
     ]
    },
    {
-    "zitat": "„Wer aufhört, besser zu werden, hat aufgehört, gut zu sein.\"",
+    "zitat": "„Wer aufhört, besser zu werden, hat aufgehört, gut zu sein.“",
     "by": "— Philip Rosenthal, deutscher Unternehmer",
     "turns": [
      [
@@ -799,7 +799,7 @@
      ],
      [
       "B",
-      "Da haben Sie einen Punkt. Ich habe das im Studium selbst erlebt: Nach jeder Prüfung kam sofort die nächste Anforderung, und niemand hat gesagt, das war gut, ruhen Sie sich aus. Trotzdem glaube ich, dass Rosenthal eher an Unternehmen und Produkte gedacht hat, nicht an Personen."
+      "Da ist etwas dran. Ich habe das im Studium selbst erlebt: Nach jeder Prüfung kam sofort die nächste Anforderung, und niemand hat gesagt, das war gut, ruhen Sie sich aus. Trotzdem glaube ich, dass Rosenthal eher an Unternehmen und Produkte gedacht hat, nicht an Personen."
      ],
      [
       "A",
@@ -848,7 +848,7 @@
     ]
    },
    {
-    "zitat": "„Die Wissenschaft kennt kein Vaterland, aber der Wissenschaftler hat eines.\"",
+    "zitat": "„Die Wissenschaft kennt kein Vaterland, aber der Wissenschaftler hat eines.“",
     "by": "— Louis Pasteur, französischer Naturwissenschaftler",
     "turns": [
      [
@@ -885,7 +885,7 @@
      ],
      [
       "A",
-      "Das ist ein berechtigter Einwand. Andererseits zeigt die Pandemie, dass Pasteurs erster Teil stimmt: Der Impfstoff wurde von einem Forscherehepaar mit türkischen Wurzeln in Mainz entwickelt, auf der Grundlage internationaler Vorarbeiten. Wissenschaft ist heute ohne grenzüberschreitende Zusammenarbeit gar nicht mehr denkbar."
+      "Das ist ein berechtigter Einwand. Andererseits hat die Pandemie gezeigt, dass der erste Teil des Zitats stimmt: Der Impfstoff wurde von einem Forscherehepaar mit türkischen Wurzeln in Mainz entwickelt, auf der Grundlage internationaler Vorarbeiten. Wissenschaft ist heute ohne grenzüberschreitende Zusammenarbeit gar nicht mehr denkbar."
      ],
      [
       "B",
@@ -905,7 +905,7 @@
      ],
      [
       "B",
-      "Genau. Vielleicht ist das die zeitgemäße Lesart von Pasteur: nicht Rückkehr, sondern Rückbindung. Dann können wir zusammenfassen: Pasteur hat recht, dass Wissenschaft universell ist und der Forscher Verantwortung trägt. Diese Verantwortung lässt sich aber auch aus der Ferne wahrnehmen, und sie liegt nicht nur beim Einzelnen, sondern auch bei den Staaten und Hochschulen."
+      "Genau. Vielleicht ist das die zeitgemäße Lesart von Pasteur: nicht Rückkehr, sondern Rückbindung. Dann können wir zusammenfassen: Pasteur hat recht damit, dass Wissenschaft universell ist und der Forscher Verantwortung trägt. Diese Verantwortung lässt sich aber auch aus der Ferne wahrnehmen, und sie liegt nicht nur beim Einzelnen, sondern auch bei den Staaten und Hochschulen."
      ],
      [
       "A",
@@ -914,7 +914,7 @@
     ]
    },
    {
-    "zitat": "„Nicht alles, was zählt, kann gezählt werden, und nicht alles, was gezählt werden kann, zählt.\"",
+    "zitat": "„Nicht alles, was zählt, kann gezählt werden, und nicht alles, was gezählt werden kann, zählt.“",
     "by": "— William Bruce Cameron, amerikanischer Soziologe",
     "turns": [
      [
@@ -959,7 +959,7 @@
      ],
      [
       "A",
-      "Ein gutes Beispiel. Auch bei der Bewertung von Forschung wäre das sinnvoll. Zurzeit zählt vor allem die Zahl der Publikationen, was dazu führt, dass viele kleine Arbeiten statt weniger bedeutender erscheinen."
+      "Ein gutes Beispiel. Auch bei der Bewertung von Forschung wäre das sinnvoll. Zurzeit zählt vor allem die Zahl der Publikationen, was dazu führt, dass viele kleine Arbeiten erscheinen statt einer großen."
      ],
      [
       "B",
