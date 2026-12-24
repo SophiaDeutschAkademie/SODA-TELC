@@ -1,0 +1,206 @@
+{
+  "modelltest": 9,
+  "teil1": [
+    {
+      "no": "",
+      "text": "Sie hören Radio Dreiländereck mit den Nachrichten um 17 Uhr für Aachen und die gesamte Grenzregion."
+    },
+    {
+      "no": "41",
+      "text": "Wer mit dem Bus von Aachen in die Niederlande oder nach Belgien fährt, benötigt ab April keinen zusätzlichen Fahrschein mehr. Die Tageskarte des Verkehrsverbunds gilt dann auch in Vaals und Kelmis, ohne dass sich der Preis erhöht. Die Regelung gilt allerdings zunächst nur für zwölf Monate. Anschließend wollen die beteiligten Verkehrsunternehmen auswerten, wie viele Fahrgäste das Angebot genutzt haben, und über eine dauerhafte Lösung entscheiden."
+    },
+    {
+      "no": "",
+      "text": "Aachen bekommt eine neue Stadtschreiberin. Die Schriftstellerin Liv Sundermann zieht im Mai für ein halbes Jahr in die kleine Wohnung über dem Stadtarchiv, wo sie an ihrem dritten Roman arbeiten möchte. Außerdem sind mehrere öffentliche Lesungen und eine Schreibwerkstatt für Jugendliche geplant. Um das Stipendium hatten sich mehr als neunzig Autorinnen und Autoren beworben."
+    },
+    {
+      "no": "42",
+      "text": "Zahlreiche Mülltonnen sind heute im Aachener Stadtgebiet nicht geleert worden. Grund dafür ist ein eintägiger Warnstreik der Beschäftigten, die höhere Löhne fordern. Nach Angaben der Stadtreinigung müssen die betroffenen Haushalte aber nicht bis zur nächsten regulären Leerung in zwei Wochen warten. Stattdessen wird die Leerung am kommenden Samstag nachgeholt, und zwar bereits ab sechs Uhr morgens."
+    },
+    {
+      "no": "43",
+      "text": "Das älteste Programmkino der Region bleibt erhalten. Nachdem der bisherige Inhaber aus Altersgründen seinen Rückzug angekündigt hatte, schien die Schließung zum Jahresende bereits festzustehen. Nun haben vier langjährige Stammgäste das Haus gemeinsam übernommen. Am Programm soll sich nach ihren Worten wenig ändern, modernisiert werden zunächst nur die Sitze und die Heizung."
+    },
+    {
+      "no": "44",
+      "text": "In Aachen sind mittlerweile gut 11.400 Hunde angemeldet und damit mehr als jemals zuvor. Gegenüber dem Vorjahr bedeutet das allerdings nur eine Zunahme um zwei Prozent, während das Plus in den vorangegangenen Jahren jeweils bei mehr als sechs Prozent lag. Das Ordnungsamt vermutet, dass die gestiegenen Kosten für Futter und Tierarztbesuche viele Interessenten abschrecken."
+    },
+    {
+      "no": "45",
+      "text": "Und zum Schluss eine erfreuliche Nachricht: Eine 19-jährige Auszubildende hat gestern in einem Linienbus eine Tasche mit 6.200 Euro entdeckt und sie sofort zur Polizei gebracht. Das Geld gehört einem Sportverein, der davon neue Trikots für seine Jugendmannschaften bezahlen wollte. Den angebotenen Finderlohn lehnte die junge Frau ab, stattdessen wünschte sie sich, dass auch dieser Betrag den Kindern zugutekommt."
+    },
+    {
+      "no": "",
+      "text": "So weit die Nachrichten, es folgt der aktuelle Verkehrsüberblick für den Feierabend."
+    }
+  ],
+  "teil2": {
+    "speakers": {
+      "M": "Moderatorin",
+      "R": "Clemens Radermacher, pensionierter Erdkundelehrer aus Aachen"
+    },
+    "turns": [
+      {
+        "who": "Moderatorin",
+        "text": "Herzlich willkommen bei „Rückenwind“, dem Reisemagazin von Radio Dreiländereck. Die meisten denken bei einer Seereise vermutlich an Pool, Buffet und Abendprogramm. Mein heutiger Gast Clemens Radermacher hat den Atlantik dagegen als Passagier auf einem Frachtschiff überquert, zwischen dreitausend Containern und ohne jeden Luxus. Herr Radermacher, wie kommt man auf eine solche Idee?"
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Durch meine Kinder, die mir zum Ruhestand ein Buch über Frachtschiffreisen geschenkt haben. Als Erdkundelehrer hatte ich dreißig Jahre lang über den Welthandel gesprochen, ohne ihn jemals aus der Nähe zu sehen."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Und dann ruft man vermutlich einfach bei einer Reederei an, bezahlt die Reise und packt ein paar Tage später seinen Koffer?"
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Schön wäre es, aber viele Reedereien nehmen seit der Pandemie keine Gäste mehr mit. Obwohl ich eine spezialisierte Agentur beauftragt hatte, musste ich mich elf Monate lang gedulden."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Da braucht man also einen langen Atem. Und wer reist dann mit? Ich stelle mir ein gutes Dutzend Weltenbummler vor, die abends gemeinsam Karten spielen und sich Abenteuergeschichten erzählen."
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Erlaubt wären zwölf Passagiere, aber ich war tatsächlich der einzige. Karten gespielt habe ich trotzdem, und zwar mit dem Koch und dem zweiten Offizier, die beide von den Philippinen stammten."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Das nenne ich Familienanschluss, aber in welcher Sprache haben Sie sich denn mit der Besatzung unterhalten?"
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Auf Englisch, und zwar so problemlos, dass ich nach einer Woche sogar in der Küche mitarbeiten und Reis für zwanzig hungrige Seeleute kochen durfte."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Bei der Unterkunft rechne ich auf einem Schiff, das schließlich für Waren und nicht für Urlauber gebaut wurde, ehrlich gesagt mit einer winzigen Kabine ohne Fenster, irgendwo tief unten neben dem Maschinenraum."
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Davor hatte mich meine Schwester auch gewarnt. In Wirklichkeit bekam ich ein geräumiges Zimmer auf dem fünften Deck, mit eigenem Bad und zwei Fenstern, von denen eines allerdings direkt auf eine Wand aus Containern ging."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Und wie sieht ein ganz gewöhnlicher Tag auf hoher See aus, wenn kein Unterhaltungsprogramm auf einen wartet?"
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Er richtet sich vollständig nach den Mahlzeiten, und das Abendessen wird bereits um halb sechs serviert. Dazwischen habe ich gelesen, Briefe geschrieben und jeden Nachmittag einen langen Spaziergang auf dem Deck unternommen."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Auf Kreuzfahrtschiffen bleibt die Kommandobrücke für Gäste aus Sicherheitsgründen meistens geschlossen, aber wie war das bei Ihnen?"
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Auf unserem Schiff stand mir die Tür fast jederzeit offen, nur bei der Einfahrt in einen Hafen wollte der Kapitän ungestört bleiben. Nachts habe ich dort den schönsten Sternenhimmel meines Lebens gesehen."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Trotzdem sieht man tagelang nichts als Wasser. Nach der ersten Begeisterung wird das doch bestimmt ziemlich langweilig."
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Das hatte ich auch befürchtet und deshalb acht Romane eingepackt, von denen ich gerade einmal zwei geschafft habe. Das Meer verändert sich nämlich ständig, und ohne Internet wird man erstaunlich schnell ruhiger."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Im Nordatlantik kann es bekanntlich auch ungemütlich werden, besonders außerhalb der Sommermonate. Sind Sie unterwegs in schlechtes Wetter geraten?"
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Südlich von Grönland sind wir zwei Tage lang durch einen heftigen Sturm gefahren. Zu meiner eigenen Überraschung bin ich nicht seekrank geworden, sondern habe beim Abendessen sogar eine zweite Portion genommen."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Und wenn das Schiff unterwegs in einem Hafen anlegt, bleibt dann genügend Zeit, um sich die jeweilige Stadt in Ruhe anzuschauen?"
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Das ist reine Glückssache, weil die Ladung immer Vorrang hat. In Halifax blieben mir gerade einmal drei Stunden, in Montreal dagegen zwei ganze Tage."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Sprechen wir über die Kosten, denn ohne Pool, ohne Shows und ohne Animation dürfte eine solche Reise ja deutlich günstiger sein als eine gewöhnliche Kreuzfahrt."
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Das vermuten fast alle, aber da muss ich Sie enttäuschen. Ungefähr 130 Euro habe ich pro Tag bezahlt, Versicherung und Rückflug noch gar nicht eingerechnet, und für diesen Betrag bekommt man auch eine einfache Kreuzfahrt."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Wem würden Sie eine Reise auf einem Frachter empfehlen, und wer sollte Ihrer Erfahrung nach lieber darauf verzichten?"
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Wer ständig Unterhaltung braucht oder einen festen Zeitplan erwartet, wird sich wahrscheinlich ärgern, denn unsere Abfahrt hat sich zweimal verschoben. Geeignet ist eine solche Reise für neugierige Menschen, die gut allein sein können."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Gibt es einen Augenblick, an den Sie heute noch besonders häufig zurückdenken, wenn Sie sich die Fotos von der Überfahrt anschauen?"
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "In Montreal hat mir ein junger Matrose stolz ein Video seiner neugeborenen Tochter gezeigt, die er erst fünf Monate später in den Arm nehmen würde. Seitdem denke ich bei jedem Paket an die Seeleute."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Das ist ein schöner Gedanke, aber haben Sie inzwischen vielleicht schon neue Reisepläne geschmiedet, oder bleiben Sie vorerst lieber an Land?"
+      },
+      {
+        "who": "Clemens Radermacher",
+        "text": "Im Herbst fahre ich auf einem Binnenschiff von Lüttich nach Rotterdam, diesmal gemeinsam mit meiner Frau. Sie besteht allerdings darauf, dass wir auf dem Rückweg im Hotel übernachten."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Dann wünschen wir Ihnen beiden ruhiges Wasser und bedanken uns herzlich für Ihren Besuch im Studio. Eine Übersicht über die Agenturen, die Frachtschiffreisen vermitteln, haben wir auf unserer Internetseite zusammengestellt."
+      }
+    ]
+  },
+  "teil3": [
+    {
+      "no": "56",
+      "situation": "Sie hören eine Nachricht auf Ihrer Mailbox:",
+      "text": "Guten Tag, Frau Dreesen, hier spricht Ansgar Tillmanns vom Architekturbüro Tillmanns und Partner. Ich rufe wegen unserer Besprechung am kommenden Dienstag an, zu der Sie eigentlich nach Köln kommen wollten. Weil unser Konferenzraum nach einem Wasserschaden gesperrt ist, werden wir uns stattdessen per Video zusammenschalten. Am Termin selbst ändert sich nichts, wir beginnen wie vereinbart um zehn Uhr. Den Zugangslink schickt Ihnen meine Kollegin noch heute per E-Mail. Ihre Zugfahrkarte sollten Sie rechtzeitig stornieren, damit Ihnen keine unnötigen Kosten entstehen. Vielen Dank für Ihr Verständnis und auf Wiederhören!"
+    },
+    {
+      "no": "57",
+      "situation": "Sie sind auf einer Messe und hören eine Durchsage:",
+      "text": "Verehrte Besucherinnen und Besucher der Ausbildungsmesse, in wenigen Minuten beginnt in Halle zwei der Vortrag über Studienmöglichkeiten in Belgien. Die Referentin spricht Französisch. Eine deutsche Übersetzung hören Sie über Kopfhörer, die wir am Halleneingang gegen Vorlage eines Ausweises kostenlos ausgeben. Wir wünschen Ihnen einen interessanten Nachmittag!"
+    },
+    {
+      "no": "58",
+      "situation": "Sie rufen abends in Ihrem Hotel an und hören eine Ansage:",
+      "text": "Herzlich willkommen im Hotel am Kurpark. Unsere Rezeption ist täglich von sieben bis zweiundzwanzig Uhr besetzt. Sollten Sie heute erst später anreisen, finden Sie Ihren Zimmerschlüssel im Kasten links neben dem Haupteingang. Den vierstelligen Code haben wir Ihnen gemeinsam mit der Buchungsbestätigung geschickt. Das Frühstück servieren wir morgen ab halb sieben im Wintergarten. Kommen Sie gut an, wir freuen uns auf Sie!"
+    },
+    {
+      "no": "59",
+      "situation": "Sie hören eine Werbung im Lokalradio:",
+      "text": "Das falsche Puzzle unterm Weihnachtsbaum? Kein Grund für lange Gesichter! Spielwaren Wunderkiste tauscht Geschenke aus dem eigenen Sortiment bis zum fünfzehnten Januar unkompliziert um, selbst wenn der Kassenbon längst im Altpapier gelandet ist. Voraussetzung ist lediglich, dass die Verpackung noch nicht geöffnet wurde. Den Kaufpreis erhalten Sie als Gutschein, den Sie sofort in allen Abteilungen einlösen können. Spielwaren Wunderkiste, direkt am Elisenbrunnen."
+    },
+    {
+      "no": "60",
+      "situation": "Sie hören im Radio einen Veranstaltungstipp:",
+      "text": "Und hier noch eine Empfehlung für den Donnerstag vor Heiligabend: Im Aachener Stadion treffen sich auch in diesem Jahr wieder Tausende Menschen, um gemeinsam Weihnachtslieder zu singen. Begleitet werden sie von einem Blasorchester und drei Kinderchören aus der Region. Wer lediglich die erste Strophe kennt, braucht sich keine Sorgen zu machen, denn auf der großen Leinwand kann man alles mitlesen. Einlass ist ab siebzehn Uhr, anderthalb Stunden später geht es los. Ziehen Sie sich warm an, denn überdacht sind nur die Plätze auf der Haupttribüne. Die Hälfte der Einnahmen kommt übrigens einem Kinderheim zugute."
+    }
+  ],
+  "aufnahmehinweise": {
+    "allgemein": "Alle Hörtexte laufen nur einmal; natürliches Sprechtempo ohne Verlangsamung. Alle Pausen zum Lesen und Markieren sind auf der Aufnahme; die Wiedergabe wird nicht angehalten. Ablauf, Stimmenwahl und Pegel nach Leitfaden Abschnitt 6 (Anweisungen mit derselben Stimme wie in allen telc-Modelltests).",
+    "teil1": "Eine Nachrichtensprecherin (in MT VIII ein Sprecher), sachlich und zügig; zwischen den Meldungen ein kurzer Absatz. Die Meldung ohne Aufgabe (Stadtschreiberin) steht an zweiter Stelle nach Meldung 41. Die letzte Meldung etwas wärmer im Ton.",
+    "teil2": "Moderatorin und Gast Clemens Radermacher (männlich, Mitte 60, ruhig und humorvoll, leichte rheinische Färbung möglich); Sendungsjingle vor und nach dem Gespräch.",
+    "teil3": {
+      "56": "Signalton der Mailbox, geschäftliche Männerstimme mit Telefonklang, leise Bürogeräusche.",
+      "57": "Durchsagegong in einer Messehalle, Stimmengewirr im Hintergrund, Stimme mit Lautsprecherfilter und leichtem Hall.",
+      "58": "Freizeichen, danach automatische Telefonansage mit freundlicher Stimme und Telefonfilter.",
+      "59": "Radiowerbung mit fröhlichem Musikbett (Glockenspiel), unter der Stimme abgesenkt.",
+      "60": "Radiomoderator mit weihnachtlicher Bläsermusik, unter der Stimme abgesenkt."
+    },
+    "umsetzung": {
+      "status": "Audio noch nicht erzeugt. Vorgehen wie bei Modelltest VII (Leitfaden Abschnitt 6).",
+      "sprachmodell": "ElevenLabs eleven_v3 (wie für MT VII und VIII gewünscht), vor der Erzeugung bestätigen",
+      "stimmen": "Anweisungen: Anneke – German Non-Fiction Educational. Alle übrigen Rollen mit Stimmen besetzen, die in MT VI bis MT VIII noch nicht vorkamen; Moderatorin weiblich, Gast männlich, Nachrichten weiblich.",
+      "aussprache": "Im Sprachskript: „Vaals“ als „Fahls“; „Kelmis“ auf der ersten Silbe betont; „Lüttich“ deutsch; „Montreal“ und „Halifax“ englisch; „11.400“ als „elftausendvierhundert“; „6.200 Euro“ als „sechstausendzweihundert Euro“."
+    }
+  }
+}

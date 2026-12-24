@@ -1,0 +1,206 @@
+{
+  "modelltest": 10,
+  "teil1": [
+    {
+      "no": "",
+      "text": "Radio Donautal mit den Nachrichten um elf Uhr, am Mikrofon ist Torben Ruess."
+    },
+    {
+      "no": "41",
+      "text": "Das Parken vor der eigenen Haustür wird für viele Ulmerinnen und Ulmer teurer. Der Gemeinderat hat gestern Abend neue Gebühren für Bewohnerparkausweise beschlossen. Wie viel man künftig bezahlt, hängt von der Länge des Fahrzeugs ab: Für Kleinwagen steigt der Preis nur geringfügig, während für besonders große Autos bis zu 240 Euro im Jahr fällig werden. Der ursprüngliche Vorschlag, sich am Schadstoffausstoß zu orientieren, fand dagegen keine Mehrheit."
+    },
+    {
+      "no": "42",
+      "text": "Gute Nachrichten für Reisende mit Kinderwagen oder schwerem Gepäck: Die Aufzüge am Ulmer Hauptbahnhof sind früher wieder in Betrieb als angekündigt. Eigentlich sollten sie bis Ende September stillstehen. Weil die Ersatzteile schneller geliefert wurden als erwartet, können die meisten Anlagen bereits ab kommendem Montag benutzt werden. Lediglich an Gleis sieben dauern die Arbeiten noch bis zum Monatsende."
+    },
+    {
+      "no": "",
+      "text": "Bei Dacharbeiten an einer Schule in Blaubeuren haben Handwerker eine rostige Keksdose entdeckt, die zwei Berufskollegen dort vor mehr als sechzig Jahren versteckt hatten. Darin lag ein gut erhaltener Brief, in dem sich die beiden ausführlich über das schlechte Wetter, ihren strengen Meister und die niedrige Bezahlung beklagen. Die Schule möchte das Schreiben demnächst ausstellen und sucht nun nach den Familien der Verfasser."
+    },
+    {
+      "no": "43",
+      "text": "Rund 9.000 Jugendliche können in dieser Woche bestimmen, wer sie im neuen Ulmer Jugendgemeinderat vertritt. Wahlberechtigt sind alle Einwohner zwischen 14 und 18 Jahren, unabhängig von ihrer Staatsangehörigkeit. Stimmzettel aus Papier gibt es zum ersten Mal nicht mehr, abgestimmt wird ausschließlich im Internet. Den persönlichen Zugangscode haben die Jugendlichen in den vergangenen Tagen per Post erhalten."
+    },
+    {
+      "no": "44",
+      "text": "Im Auwiesensee bei Erbach darf wieder gebadet werden. Das Gesundheitsamt hat das Verbot heute Morgen aufgehoben, nachdem drei Wasserproben hintereinander unauffällig waren. Vor zwei Wochen waren dort nach anhaltender Hitze giftige Algen festgestellt worden. Die Behörde empfiehlt lediglich, sich nach dem Schwimmen gründlich abzuduschen und das Wasser zu meiden, falls es sich erneut grün verfärbt."
+    },
+    {
+      "no": "45",
+      "text": "Zum Schluss ein Blick auf den gestrigen Treppenlauf im Ulmer Münster. Die schnellste Teilnehmerin erreichte die oberste Plattform nach weniger als vier Minuten. Den größten Applaus bekam jedoch der 82-jährige Alfons Botzenhart, der nach einer Viertelstunde als Letzter oben ankam. Für den Rentner aus Wiblingen war es bereits die zwanzigste Teilnahme."
+    },
+    {
+      "no": "",
+      "text": "Das waren die Nachrichten, die nächste Ausgabe mit dem ausführlichen Wetterbericht hören Sie um zwölf Uhr."
+    }
+  ],
+  "teil2": {
+    "speakers": {
+      "M": "Moderator",
+      "D": "Amelie Dangel, Bürgermeisterin der Gemeinde Lauterstetten"
+    },
+    "turns": [
+      {
+        "who": "Moderator",
+        "text": "Guten Abend und willkommen zu „Ortstermin“ auf Radio Donautal. Vor genau hundert Tagen hat in der Gemeinde Lauterstetten eine neue Bürgermeisterin ihr Amt angetreten, die mit 28 Jahren die jüngste im gesamten Landkreis ist. Heute zieht Amelie Dangel bei uns eine erste Bilanz. Frau Dangel, Sie wollten vermutlich schon als Schülerin in die Politik?"
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Überhaupt nicht, ich wollte Tierärztin werden und habe später als Bauingenieurin gearbeitet. Kandidiert habe ich erst, als mein Vorgänger in den Ruhestand ging und sich monatelang niemand sonst für das Amt interessierte."
+      },
+      {
+        "who": "Moderator",
+        "text": "Eine Kandidatur verändert ja das ganze Leben, und deshalb würde mich interessieren, wie Ihre Familie und Ihre Freunde reagiert haben, als Sie ihnen davon erzählten."
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Meine Eltern waren sofort begeistert und haben Plakate geklebt. Ausgerechnet meine beste Freundin hat mir aber dringend abgeraten, weil sie befürchtete, dass ich kein Privatleben mehr haben würde."
+      },
+      {
+        "who": "Moderator",
+        "text": "Und hat Ihre Freundin damit recht behalten? Eine Gemeinde mit 2.300 Einwohnern klingt für Außenstehende zunächst eher nach einem ruhigen Arbeitsplatz mit geregelten Bürozeiten."
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Ein wenig schon, denn die Arbeit endet nicht, wenn ich das Rathaus verlasse. Beim Einkaufen spricht man mich auf defekte Straßenlaternen an, und selbst am Sonntag klingelt manchmal jemand an meiner Haustür."
+      },
+      {
+        "who": "Moderator",
+        "text": "Sie sind deutlich jünger als die meisten Mitglieder Ihres Gemeinderats. Ich nehme an, dass man Sie in den ersten Sitzungen nicht besonders ernst genommen hat."
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Damit hatte ich auch gerechnet, aber es kam völlig anders. Gerade die älteren Kollegen, die seit Langem im Rat sitzen, haben mir geduldig erklärt, wie man einen Haushaltsplan aufstellt, und mich bei schwierigen Entscheidungen beraten."
+      },
+      {
+        "who": "Moderator",
+        "text": "Im Wahlkampf haben Sie versprochen, dass das geschlossene Gasthaus am Dorfplatz wieder öffnet. Nach hundert Tagen sitzt man dort wahrscheinlich längst gemütlich beim Abendessen?"
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "So schnell geht das leider nicht, denn die Gemeinde hat das Gebäude zwar gekauft, aber vor der Eröffnung müssen wir noch die Küche und den Brandschutz erneuern, und das dauert mindestens bis zum nächsten Sommer."
+      },
+      {
+        "who": "Moderator",
+        "text": "Und woher nimmt eine so kleine Gemeinde eigentlich das Geld, das man für ein derart aufwendiges Vorhaben benötigt?"
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Etwa die Hälfte bezahlt das Land, und außerdem sparen wir eine Menge, weil an drei Samstagen jeweils mehr als dreißig Freiwillige aus dem Ort gekommen sind, um alte Fliesen zu entfernen und Wände zu streichen."
+      },
+      {
+        "who": "Moderator",
+        "text": "Wenn Sie an Ihren Alltag im Rathaus denken, welche Aufgabe hat Sie in den vergangenen hundert Tagen am meisten überrascht?"
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Dass ich so viele Paare trauen darf, nämlich bereits neun in dieser kurzen Zeit. Vor der ersten Trauung war ich nervöser als das Brautpaar, inzwischen ist das der schönste Teil meiner Arbeit."
+      },
+      {
+        "who": "Moderator",
+        "text": "Sie sind regelmäßig in den sozialen Netzwerken aktiv, aber erreichen Sie auf diesem Weg tatsächlich die Menschen in Lauterstetten?"
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Nur die jüngeren, und deshalb gibt es zusätzlich jeden Donnerstag eine Sprechstunde, für die ich mich ganz bewusst auf die Bank vor der Bäckerei setze. Dort kommen an manchen Tagen zwanzig Leute vorbei."
+      },
+      {
+        "who": "Moderator",
+        "text": "Zwanzig Leute, die sich vermutlich der Reihe nach über Schlaglöcher, Hundehaufen und Baustellen beschweren – dafür braucht man bestimmt starke Nerven."
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Das denkt man, aber die meisten kommen mit eigenen und oft erstaunlich guten Vorschlägen. Die Idee für den beleuchteten Schulweg zum Beispiel, den wir gerade bauen, stammt von einer Zehnjährigen."
+      },
+      {
+        "who": "Moderator",
+        "text": "Wer in der Öffentlichkeit steht, wird im Internet leider häufig beleidigt. Welche Erfahrungen haben Sie damit gemacht?"
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Auf sachliche Kritik antworte ich immer persönlich. Beleidigende Kommentare lese ich dagegen gar nicht mehr, darum kümmert sich ein Kollege aus der Verwaltung, der in zwei Fällen auch die Polizei eingeschaltet hat."
+      },
+      {
+        "who": "Moderator",
+        "text": "Ihre Vorgänger waren ausschließlich Männer. Glauben Sie, dass sich durch Ihr Beispiel künftig mehr Frauen in der Gemeindepolitik engagieren?"
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Das hoffe ich sehr, und deshalb veranstalte ich nach den Sommerferien einen Informationsabend für Frauen, die sich eine Kandidatur für den Gemeinderat vorstellen können."
+      },
+      {
+        "who": "Moderator",
+        "text": "Gewählt sind Sie für acht Jahre. Danach wären Sie immer noch jung genug, um beispielsweise in den Landtag zu wechseln, und sicherlich haben Sie darüber schon nachgedacht."
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Nein, das reizt mich überhaupt nicht. Ich möchte zeigen, was man in acht Jahren vor Ort bewegen kann, und anschließend am liebsten wieder als Ingenieurin Brücken bauen."
+      },
+      {
+        "who": "Moderator",
+        "text": "Und worauf freuen Sie sich in den kommenden Wochen am meisten, wenn Sie in Ihren vollen Terminkalender schauen?"
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Auf unser Sommerfest, denn dort muss ich ausnahmsweise keine Rede halten, sondern stehe mit dem gesamten Gemeinderat am Grill. Die Erwartungen an meinen Kartoffelsalat sind allerdings ziemlich hoch."
+      },
+      {
+        "who": "Moderator",
+        "text": "Dann wünsche ich Ihnen dafür mindestens so viel Erfolg wie bei Ihrer Wahl und bedanke mich, dass Sie sich Zeit für uns genommen haben."
+      },
+      {
+        "who": "Amelie Dangel",
+        "text": "Sehr gern, und wer in der Nähe ist, darf donnerstags jederzeit an unserer Bank vorbeikommen und einen Vorschlag mitbringen."
+      },
+      {
+        "who": "Moderator",
+        "text": "Das war „Ortstermin“ mit Amelie Dangel, der Bürgermeisterin von Lauterstetten. In der nächsten Woche besuchen wir eine Gemeinde, in der es mehr Kühe als Einwohner gibt."
+      }
+    ]
+  },
+  "teil3": [
+    {
+      "no": "56",
+      "situation": "Sie rufen beim Schneetelefon an und hören eine Ansage:",
+      "text": "Herzlich willkommen beim Schneetelefon des Skigebiets Hornalpe, wo heute dreißig Zentimeter Pulverschnee liegen. Wegen des starken Windes bleiben die beiden Sessellifte bis auf Weiteres geschlossen, die fünf Schlepplifte sind dagegen von neun bis sechzehn Uhr in Betrieb. Die Tageskarte erhalten Sie deshalb zum halben Preis. Wir wünschen Ihnen viel Vergnügen!"
+    },
+    {
+      "no": "57",
+      "situation": "Sie hören eine Werbung im Radio:",
+      "text": "Sie lieben klassische Musik, möchten sich aber nicht schon im September festlegen, was Sie im März vorhaben? Dann ist das neue Wahlabonnement der Donauphilharmonie genau das Richtige für Sie! Sie bezahlen vier Konzerte im Voraus und entscheiden während der gesamten Saison spontan, an welchen Abenden Sie uns besuchen. Im Vergleich zu Einzelkarten sparen Sie dabei ungefähr ein Viertel. Erhältlich ist das Abonnement ab sofort an der Konzertkasse und auf unserer Internetseite."
+    },
+    {
+      "no": "58",
+      "situation": "Sie hören im Radio einen Veranstaltungshinweis:",
+      "text": "Am kommenden Freitag berichtet die Bergsteigerin Yvonne Hagmann im Stadthaus von ihrer zweimonatigen Expedition durch Nepal. Zu sehen sind mehr als dreihundert Aufnahmen, die zum Teil noch nie öffentlich gezeigt wurden. Beginn ist um halb acht. Übrigens müssen auch Eltern nicht auf den Vortrag verzichten: Im Nebenraum betreuen zwei Erzieherinnen Kinder jeden Alters, dort wird gemalt, gespielt und vorgelesen. Eintrittskarten gibt es in allen Buchhandlungen der Innenstadt und, sofern noch vorhanden, an der Abendkasse. Nach dem Vortrag beantwortet Yvonne Hagmann Fragen aus dem Publikum."
+    },
+    {
+      "no": "59",
+      "situation": "Sie hören eine Nachricht auf Ihrem Anrufbeantworter:",
+      "text": "Hallo, hier ist Mareen. Wir sind gut in Kroatien angekommen, und bevor hier der Empfang wieder verschwindet, wollte ich dir noch schnell etwas zu unseren Pflanzen erklären. Die Kräuter auf dem Balkon brauchen bei dieser Hitze jeden Abend Wasser. Bei den Orchideen im Wohnzimmer reicht es, wenn du sie einmal pro Woche gießt, mehr vertragen sie nicht. Den Briefkastenschlüssel findest du in der blauen Schale neben der Garderobe. Und nimm dir bitte so viele Tomaten mit, wie du möchtest. Tausend Dank und bis bald!"
+    },
+    {
+      "no": "60",
+      "situation": "Sie sind in einem Freizeitpark und hören eine Durchsage:",
+      "text": "Liebe Gäste, wegen einer technischen Störung muss unsere Achterbahn „Blauer Blitz“ leider bis etwa fünfzehn Uhr geschlossen bleiben. Besucherinnen und Besucher, die sich bereits angestellt hatten, bekommen am Ausgang der Achterbahn einen roten Chip und dürfen damit später direkt einsteigen. Wir bitten um Verständnis und wünschen Ihnen weiterhin einen erlebnisreichen Aufenthalt!"
+    }
+  ],
+  "aufnahmehinweise": {
+    "allgemein": "Alle Hörtexte laufen nur einmal; natürliches Sprechtempo ohne Verlangsamung. Alle Pausen zum Lesen und Markieren sind auf der Aufnahme; die Wiedergabe wird nicht angehalten. Ablauf, Stimmenwahl und Pegel nach Leitfaden Abschnitt 6 (Anweisungen mit derselben Stimme wie in allen telc-Modelltests).",
+    "teil1": "Ein Nachrichtensprecher (in MT IX eine Sprecherin), sachlich und zügig; zwischen den Meldungen ein kurzer Absatz. Die Meldung ohne Aufgabe (Keksdose im Schuldach) steht an dritter Stelle nach Meldung 42.",
+    "teil2": "Moderator und Gast Amelie Dangel (weiblich, 28, lebhaft und bodenständig, leichte schwäbische Färbung möglich); Sendungsjingle vor und nach dem Gespräch.",
+    "teil3": {
+      "56": "Freizeichen, danach automatische Telefonansage mit frischer Männerstimme und Telefonfilter.",
+      "57": "Radiowerbung mit Orchestermusik (eigene, einfache Melodie), unter der Stimme abgesenkt.",
+      "58": "Radiomoderatorin mit ruhigem Musikbett, unter der Stimme abgesenkt.",
+      "59": "Signalton des Anrufbeantworters, junge Frauenstimme mit Telefonklang, im Hintergrund Meeresrauschen und Stimmen.",
+      "60": "Durchsagegong im Freien, Freizeitparkgeräusche, Stimme mit Lautsprecherfilter und leichtem Hall."
+    },
+    "umsetzung": {
+      "status": "Audio noch nicht erzeugt. Vorgehen wie bei Modelltest VII (Leitfaden Abschnitt 6).",
+      "sprachmodell": "ElevenLabs eleven_v3 (wie für MT VII und VIII gewünscht), vor der Erzeugung bestätigen",
+      "stimmen": "Anweisungen: Anneke – German Non-Fiction Educational. Alle übrigen Rollen mit Stimmen besetzen, die in MT VI bis MT IX noch nicht vorkamen; Moderator männlich, Gast weiblich, Nachrichten männlich.",
+      "aussprache": "Im Sprachskript: „9.000“ als „neuntausend“; „2.300“ als „zweitausenddreihundert“; „82-jährige“ als „zweiundachtzigjährige“; „Ruess“ zweisilbig."
+    }
+  }
+}

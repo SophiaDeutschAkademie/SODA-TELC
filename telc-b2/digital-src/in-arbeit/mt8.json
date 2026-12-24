@@ -1,0 +1,860 @@
+{
+  "id": 8,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie zuerst die zehn Überschriften. Lesen Sie dann die fünf Texte und entscheiden Sie, welche Überschrift (a–j) am besten zu welchem Text (1–5) passt.\nTragen Sie Ihre Lösungen in den Antwortbogen bei den Aufgaben 1–5 ein.",
+      "headlines": [
+        {
+          "letter": "a",
+          "text": "Das Gepäck reist allein zum nächsten Gasthof"
+        },
+        {
+          "letter": "b",
+          "text": "Die Region bezahlt den Gepäckservice der Wanderer"
+        },
+        {
+          "letter": "c",
+          "text": "Eine junge Frau setzt die Familientradition fort"
+        },
+        {
+          "letter": "d",
+          "text": "Eine Schönheitskur für ein altes Instrument"
+        },
+        {
+          "letter": "e",
+          "text": "Erinnerungen an Sommerferien an der Ostsee"
+        },
+        {
+          "letter": "f",
+          "text": "Ferien nebenan, gezeigt mit Erinnerungsstücken der Einwohner"
+        },
+        {
+          "letter": "g",
+          "text": "Gegen Billigware aus Fernost ohne Chance"
+        },
+        {
+          "letter": "h",
+          "text": "Mit Motorkraft auf alten Gleisen durch das Tal"
+        },
+        {
+          "letter": "i",
+          "text": "Mit Muskelkraft über eine Bahnstrecke ohne Züge"
+        },
+        {
+          "letter": "j",
+          "text": "Sommerkonzerte ziehen für immer in die Nachbarkirche"
+        }
+      ],
+      "texts": [
+        {
+          "no": "1",
+          "paragraphs": [
+            "Wer auf dem Rennsteig mehrere Tage unterwegs ist, muss seinen Koffer nicht mehr selbst von Unterkunft zu Unterkunft schleppen. Seit gut einem Jahr holen Fahrer eines Zusammenschlusses von 26 Gasthöfen und Pensionen das Gepäck jeden Morgen ab und bringen es zur nächsten Station. Die Gäste wandern währenddessen mit einem leichten Tagesrucksack durch den Thüringer Wald. Im ersten Jahr wurde der Transport nach Angaben der Betreiber rund 4.100-mal gebucht, fast doppelt so häufig wie ursprünglich erwartet. Die Mehrheit der Kundschaft ist älter als 55 Jahre, doch auch Familien mit kleinen Kindern greifen inzwischen zunehmend auf das Angebot zurück. Pro Etappe und Gepäckstück bezahlen die Wanderer zwölf Euro; ein Koffer darf höchstens 20 Kilogramm wiegen. Gebucht wird spätestens am Vorabend an der Rezeption oder telefonisch bei der Zentrale in Oberhof. Anders als viele Gäste vermuten, finanziert nicht der regionale Tourismusverband den Service. Dieser hat lediglich die Anschaffung der drei Kleintransporter unterstützt. Die laufenden Kosten für Fahrer und Treibstoff werden dagegen vollständig über die Gebühren gedeckt. „Etliche unserer Stammgäste hätten sich die gesamte Strecke mit schwerem Rucksack nicht mehr zugetraut“, sagt Doreen Zitzmann, die in Neuhaus am Rennweg eine Pension führt. Mittlerweile prüfen Gastgeber an anderen Fernwanderwegen in Thüringen, ob sie sich dem Netzwerk anschließen."
+          ]
+        },
+        {
+          "no": "2",
+          "paragraphs": [
+            "Seit dem 19. Jahrhundert werden im Thüringer Städtchen Lauscha Christbaumkugeln aus Glas geblasen. Juliane Hopf (29) hat im vergangenen Jahr die Werkstatt ihres Großvaters übernommen und gehört damit zu den jüngsten Meisterinnen des Ortes. Drei Fragen an die Glasbläserin.",
+            "Frau Hopf, wie sind Sie zu diesem Beruf gekommen?",
+            "Obwohl ich als Kind fast jeden Nachmittag in der Werkstatt meines Großvaters verbracht habe, habe ich mich zunächst für ein Chemiestudium in Jena entschieden. Erst bei der Laborarbeit habe ich gemerkt, wie sehr mir das Handwerk fehlte, und habe anschließend eine Ausbildung an der Glasfachschule begonnen.",
+            "Viele behaupten, gegen billige Kugeln aus Fernost habe Ihr Handwerk keine Chance – stimmt das?",
+            "Diesen Satz höre ich ständig, aber er trifft schlicht nicht zu. Wer bei uns einkauft, sucht kein Massenprodukt, sondern ein Einzelstück, an dem man die Handarbeit erkennt. Unsere Auftragsbücher sind bis weit ins nächste Jahr gefüllt, und uns fehlen eher qualifizierte Fachkräfte als interessierte Kundinnen und Kunden.",
+            "Welche Pläne haben Sie für die kommenden Jahre?",
+            "Ab dem Frühjahr biete ich Kurse an, in denen Gäste unter Anleitung ihre eigene Kugel blasen und bemalen können. Ich möchte zeigen, wie viel Geschick in jedem einzelnen Stück steckt."
+          ]
+        },
+        {
+          "no": "3",
+          "paragraphs": [
+            "Ein kurzes Quietschen, dann setzt sich das schwere Gefährt langsam in Bewegung. Vier Erwachsene treten kräftig in die Pedale, zwei Kinder sitzen auf der Bank dazwischen und winken den Kühen am Waldrand zu. Wo bis 1998 Güterzüge Holz aus dem Thüringer Wald ins Tal transportierten, sind heute Fahrraddraisinen unterwegs. Auf 14 Kilometern führt die stillgelegte Strecke durch Wiesen und Wälder, über zwei Brücken und durch einen Tunnel, in dem die Kinder jedes Mal laut ihre Namen rufen. Betrieben wird die Draisinenbahn von einem Verein mit rund 60 ehrenamtlichen Mitgliedern, die Gleise und Brücken mit den Einnahmen aus dem Verleih instand halten. Weil es nur ein einziges Gleis gibt, gilt eine strenge Regel: Vormittags rollen alle Draisinen bergab, nachmittags geht es in umgekehrter Richtung zurück. „Zwei Draisinen dürfen sich auf dieser Strecke niemals begegnen, das ist unser wichtigstes Sicherheitsprinzip“, erklärt der Vereinsvorsitzende Lutz Bärwolf. Einen Motor besitzen die Fahrzeuge nicht, und daran soll sich nach seinen Worten auch nichts ändern. Wem der Rückweg mit seinen langen Steigungen zu anstrengend erscheint, der kann am Endbahnhof in einen Linienbus umsteigen, der stündlich zum Ausgangspunkt fährt. Die Saison dauert von April bis Oktober, und an Wochenenden sind die 25 Draisinen oft schon Wochen im Voraus ausgebucht. Eine Draisine für bis zu sechs Personen kostet am Wochenende 79 Euro. Besonders beliebt sind die Fahrten bei Familien und bei Firmen, die einen Betriebsausflug planen. Seit Kurzem bietet der Verein außerdem Abendfahrten an, bei denen die Gäste unterwegs in einem ehemaligen Stellwerk einkehren. Dass auf diesen Schienen jemals wieder ein Zug verkehrt, glaubt im Verein allerdings niemand. „Auf unserer Strecke“, sagt Bärwolf lächelnd, „haben die Waden Vorfahrt.“"
+          ]
+        },
+        {
+          "no": "4",
+          "paragraphs": [
+            "Ein Klappfahrrad, ein Zelt aus grünem Baumwollstoff, ein Koffer voller Ansichtskarten: Mit solchen Gegenständen erzählt die Ausstellung „Ferien vor der Haustür“ im Museum für Thüringer Alltagskultur, wie die Menschen in der Region seit den 1920er-Jahren Urlaub gemacht haben. Wer dabei Bilder von Ostseestränden oder Mittelmeerhotels erwartet, sucht vergeblich. Die Ausstellung konzentriert sich bewusst auf Reisen innerhalb Thüringens: auf Zeltplätze an Talsperren, Ferienheime im Thüringer Wald und Wanderhütten im Schiefergebirge. Überzeugend ist vor allem die Idee, die Bevölkerung selbst zu beteiligen. Rund zwei Drittel der etwa 400 Objekte sind Leihgaben aus Privatbesitz, und neben vielen Fotos steht eine kurze Erinnerung der Familie, von der das jeweilige Bild stammt. Dadurch wirkt die Schau persönlich, ohne sentimental zu werden. Besonders anschaulich sind die Tonaufnahmen, in denen frühere Urlauberinnen und Urlauber von verregneten Zeltnächten und überfüllten Ausflugsbussen berichten. Ein eigener Raum widmet sich den Betriebsferienheimen, in denen viele Familien zu DDR-Zeiten ihren Urlaub verbrachten, und ergänzt die Fotos um Speisepläne und strenge Hausordnungen. Für Kinder stehen an mehreren Stationen Koffer bereit, die ausdrücklich geöffnet und ausgeräumt werden dürfen. Weniger gelungen ist der letzte Raum über die Gegenwart, in dem einige Bildschirme mit Urlaubsvideos ziemlich verloren an den Wänden hängen. Insgesamt aber ist der Kuratorin Constanze Leutloff eine Ausstellung gelungen, die Lust macht, die eigene Umgebung mit neuen Augen zu betrachten. Bis 30. Januar, dienstags bis sonntags von 10 bis 18 Uhr."
+          ]
+        },
+        {
+          "no": "5",
+          "paragraphs": [
+            "Rund 1.800 Pfeifen, die kleinste kaum länger als ein Finger: Seit Montag wird die barocke Orgel einer Dorfkirche im Weimarer Land in ihre Einzelteile zerlegt und anschließend in eine Orgelbauwerkstatt nach Saalfeld gebracht. Dort reinigen Orgelbauer jedes Bauteil, ersetzen beschädigte Holzpfeifen und erneuern die Blasebälge aus Leder, die den Wind für die Pfeifen erzeugen. Besonders aufwendig ist die Suche nach geeignetem Holz, denn die Restauratoren verwenden möglichst Material, das ähnlich alt ist wie das Instrument selbst, etwa aus abgerissenen Fachwerkhäusern. Die Restaurierung kostet rund 380.000 Euro, die überwiegend aus Mitteln des Denkmalschutzes stammen, und soll etwa zwei Jahre dauern. Bis dahin begleitet ein geliehenes Klavier die Gottesdienste. Auf ihre beliebten Sommerkonzerte muss die Gemeinde dennoch nicht verzichten: In diesem und im kommenden Jahr finden sie in der Nachbarkirche statt, danach wieder am gewohnten Ort. Für den Tag, an dem die Orgel zurückkehrt, plant der Kirchenchor bereits ein Festkonzert."
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "1",
+          "answer": "a"
+        },
+        {
+          "no": "2",
+          "answer": "c"
+        },
+        {
+          "no": "3",
+          "answer": "i"
+        },
+        {
+          "no": "4",
+          "answer": "f"
+        },
+        {
+          "no": "5",
+          "answer": "d"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie zuerst den Artikel und lösen Sie dann die Aufgaben 6–10 zu dem Text.",
+      "kind": "article",
+      "title": "Warum uns manche Lieder nicht mehr loslassen",
+      "lead": "Ein Refrain im Radio, und schon läuft er stundenlang im Kopf weiter – Ohrwürmer kennt beinahe jeder. Die wichtigsten Fragen und Antworten zu einem alltäglichen Phänomen, das die Wissenschaft erst seit einigen Jahren genauer untersucht.",
+      "paragraphs": [
+        {
+          "h": "Wie verbreitet sind Ohrwürmer?"
+        },
+        "Ohrwürmer sind weitaus verbreiteter, als viele Menschen vermuten; in einer Umfrage gaben über 90 Prozent der Befragten an, mindestens einmal pro Woche eine Melodie nicht mehr aus dem Kopf zu bekommen. Meist handelt es sich dabei nicht um ein vollständiges Musikstück, sondern um einen wenige Sekunden langen Ausschnitt, der sich wie in einer Endlosschleife wiederholt und häufig aus dem Refrain stammt. „Unser Gehirn behandelt diesen Ausschnitt ähnlich wie eine unerledigte Aufgabe und spielt ihn deshalb immer wieder ab“, erklärt die Musikpsychologin Henrike Gebhardt. Menschen, die selbst ein Instrument spielen oder regelmäßig im Chor singen, berichten übrigens deutlich häufiger von Ohrwürmern als andere.",
+        {
+          "h": "Was macht ein Lied zum Ohrwurm?"
+        },
+        "Dieser Frage ist ein Forschungsteam aus London nachgegangen, das rund 3.000 Menschen nach ihren hartnäckigsten Ohrwürmern befragte. Anschließend verglichen die Fachleute 100 der genannten Lieder mit 100 anderen Titeln, die ähnlich erfolgreich waren, aber nie genannt wurden. Dabei zeigte sich, dass Ohrwürmer häufig ein schnelles Tempo und eine Melodie besitzen, die nach einem vertrauten Muster zunächst ansteigt und anschließend wieder abfällt, wie man es von zahlreichen Kinderliedern kennt. Gleichzeitig enthalten sie meistens eine kleine Überraschung, beispielsweise einen ungewöhnlichen Tonsprung oder eine unerwartete Wiederholung. Ein Spitzenplatz in der Hitparade allein macht ein Lied demnach noch nicht zum Ohrwurm.",
+        {
+          "h": "Wann tauchen Ohrwürmer besonders häufig auf?"
+        },
+        "Oft genügt es, ein Lied kurz zuvor gehört zu haben – besonders dann, wenn es in den vergangenen Tagen mehrmals lief. Doch auch Erinnerungen können einen Ohrwurm auslösen: Ein bestimmtes Wort, ein Ort oder eine Person ruft plötzlich eine Melodie wach, die man seit Jahren nicht mehr gehört hat. Besonders anfällig ist man in Momenten, in denen der Kopf wenig gefordert ist, etwa unter der Dusche, beim Spazierengehen oder bei eintönigen Arbeiten im Haushalt. „Wer dagegen konzentriert eine anspruchsvolle Aufgabe bearbeitet, hat kaum Kapazitäten für Musik im Kopf übrig“, sagt Gebhardt.",
+        {
+          "h": "Sind Ohrwürmer ein Problem?"
+        },
+        "Für die meisten Menschen sind sie das nicht, im Gegenteil: Viele empfinden ihre Ohrwürmer als angenehm oder nehmen sie überhaupt nicht bewusst wahr. Etwa jeder Siebte fühlt sich allerdings gestört, vor allem dann, wenn sich ein ungeliebtes Lied stundenlang festsetzt und das Einschlafen erschwert. Krankhaft ist das in aller Regel nicht, auch wenn es im Einzelfall ausgesprochen lästig sein kann. Ärztlich abklären lassen sollte man es erst, wenn die Musik im Kopf überhaupt nicht mehr verstummt oder wenn man sie für echte Geräusche aus der Umgebung hält.",
+        {
+          "h": "Wie wird man einen Ohrwurm wieder los?"
+        },
+        "Ein einfaches Mittel hat eine Arbeitsgruppe der britischen Universität Reading getestet: Versuchspersonen, die nach einem eingängigen Lied Kaugummi kauten, dachten anschließend etwa ein Drittel seltener daran; das Kauen stört offenbar die innere Stimme, mit der wir Melodien unbewusst leise mitsingen. Gebhardt empfiehlt außerdem, sich mit einer Tätigkeit zu beschäftigen, die weder zu leicht noch zu schwierig ist, zum Beispiel mit einem Kreuzworträtsel. Wenig hilfreich sei es dagegen, sich zu verbieten, an das Lied zu denken: „Je stärker man es unterdrückt, desto hartnäckiger kehrt es zurück.“ Manchen hilft es auch, sich das Lied ein einziges Mal bis zum Ende anzuhören."
+      ],
+      "source": "",
+      "taskInstruction": "Lösen Sie die Aufgaben 6–10. Entscheiden Sie, welche Lösung (a, b oder c) richtig ist, und tragen Sie Ihre Lösung in den Antwortbogen bei den Aufgaben 6–10 ein.",
+      "items": [
+        {
+          "no": "6",
+          "stem": "Bei einem Ohrwurm",
+          "options": {
+            "a": "hört man meist das ganze Lied.",
+            "b": "bleibt oft nur ein kurzes Stück hängen.",
+            "c": "handelt es sich fast immer um den Refrain."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "7",
+          "stem": "Die Londoner Studie zeigt, dass Ohrwürmer",
+          "options": {
+            "a": "ihre Wirkung vor allem guten Platzierungen in den Charts verdanken.",
+            "b": "meist ruhig und ohne Abwechslung klingen.",
+            "c": "Vertrautes mit Unerwartetem verbinden."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "8",
+          "stem": "Ohrwürmer entstehen besonders leicht,",
+          "options": {
+            "a": "wenn der Kopf kaum beschäftigt ist.",
+            "b": "während man konzentriert arbeitet.",
+            "c": "wenn man ein Lied noch nie gehört hat."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "9",
+          "stem": "Wer sich von Ohrwürmern gestört fühlt,",
+          "options": {
+            "a": "ist in der Regel krank.",
+            "b": "gehört zu einer Minderheit.",
+            "c": "sollte sofort zum Arzt gehen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "10",
+          "stem": "Laut Text hilft gegen einen Ohrwurm",
+          "options": {
+            "a": "eine Denkaufgabe mittlerer Schwierigkeit.",
+            "b": "ein strenges Verbot, an das Lied zu denken.",
+            "c": "das innere Mitsingen des Liedes."
+          },
+          "answer": "a"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie zuerst die zehn Situationen (11–20) und dann die zwölf Info-Texte (a–l). Welcher Info-Text passt zu welcher Situation? Sie können jeden Info-Text nur einmal verwenden.\nMarkieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 11–20.\nManchmal gibt es keine Lösung. Markieren Sie dann x.",
+      "items": [
+        {
+          "no": "11",
+          "text": "Ein Bekannter kann die handgeschriebene Post seines Großvaters nicht lesen.",
+          "answer": "d"
+        },
+        {
+          "no": "12",
+          "text": "Ein Kollege sucht Räume, um 60 Gäste selbst zu bewirten.",
+          "answer": "i"
+        },
+        {
+          "no": "13",
+          "text": "Ein Paar aus Ihrem Bekanntenkreis sucht einen Raum für 120 Hochzeitsgäste.",
+          "answer": "x"
+        },
+        {
+          "no": "14",
+          "text": "Eine Studentin möchte Menschen befragen, die den Mauerfall miterlebt haben.",
+          "answer": "l"
+        },
+        {
+          "no": "15",
+          "text": "Ihr Onkel möchte die Herkunft seiner Familie erforschen.",
+          "answer": "f"
+        },
+        {
+          "no": "16",
+          "text": "Ihr Vater möchte sich alte Familienfilme am Laptop ansehen.",
+          "answer": "e"
+        },
+        {
+          "no": "17",
+          "text": "Ihre Freundin möchte zum Karneval als Piratin gehen.",
+          "answer": "g"
+        },
+        {
+          "no": "18",
+          "text": "Ihre Großmutter möchte Kindheitserinnerungen für ihre Familie festhalten.",
+          "answer": "j"
+        },
+        {
+          "no": "19",
+          "text": "Ihre Nachbarin möchte die Hochzeitskarten selbst kunstvoll beschriften.",
+          "answer": "b"
+        },
+        {
+          "no": "20",
+          "text": "Ihre Schwester sucht für zehn Sechsjährige ein Geburtstagsprogramm zu Hause.",
+          "answer": "a"
+        }
+      ],
+      "infos": [
+        {
+          "letter": "a",
+          "header": "",
+          "tag": "",
+          "title": "Zauberei für kleine Gäste",
+          "subtitle": "Zauberer Balduin kommt zu Ihnen nach Hause",
+          "facts": [],
+          "body": [
+            "Ihr Kind feiert seinen fünften, sechsten oder siebten Geburtstag und wünscht sich eine Überraschung, von der seine Freunde noch wochenlang erzählen? Dann verwandle ich Ihr Wohnzimmer für 45 Minuten in eine Zauberbühne, auf der die Geburtstagsgäste selbst zu Assistenten werden. Die Vorstellung mit allen Requisiten und passender Musik eignet sich für höchstens 15 Kinder und kostet innerhalb des Stadtgebiets 120 Euro."
+          ],
+          "footer": "Anfragen: Tel. 0361 / 64 27 19 (abends)"
+        },
+        {
+          "letter": "b",
+          "header": "",
+          "tag": "",
+          "title": "Schöne Schrift für schöne Feste",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Ob Hochzeit, Taufe oder runder Geburtstag: Persönlich gestaltete Einladungen und Tischkarten machen jedes Familienfest zu etwas Besonderem. In unserem Kalligrafie-Workshop lernen Sie an zwei Samstagen, mit Feder und Tinte gleichmäßige Buchstaben zu schreiben und Namen dekorativ zu gestalten. Vorkenntnisse sind nicht erforderlich, denn wir beginnen mit einfachen Grundformen und steigern uns langsam. Papier und Federn stellen wir zur Verfügung; die Teilnahme kostet 85 Euro einschließlich aller Materialien."
+          ],
+          "footer": "Ihre Kursleiterin Kathleen Rauschert · Papeterie am Anger · Tel. 0361 / 21 58 03"
+        },
+        {
+          "letter": "c",
+          "header": "",
+          "tag": "",
+          "title": "Grillen im Grünen",
+          "subtitle": "Feuerstellen zum Mieten",
+          "facts": [],
+          "body": [
+            "Von Mai bis September können Sie an drei Grillplätzen im Nordpark eine überdachte Feuerstelle mit Tischen und Bänken für bis zu 30 Personen reservieren. Holzkohle und Geschirr bringen Sie selbst mit, während Trinkwasser und Toiletten in unmittelbarer Nähe zur Verfügung stehen. Die Nutzungsgebühr beträgt 25 Euro für einen halben Tag. Laute Musik ist aus Rücksicht auf die Anwohnerinnen und Anwohner nicht gestattet, und spätestens um 22 Uhr muss das Feuer gelöscht sein."
+          ],
+          "footer": "Reservierung: Garten- und Friedhofsamt · Tel. 0361 / 65 54 20"
+        },
+        {
+          "letter": "d",
+          "header": "VOLKSHOCHSCHULE ERFURT",
+          "tag": "",
+          "title": "Alte Handschriften entziffern",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Auf dem Dachboden liegen Briefe und Tagebücher Ihrer Großeltern, doch niemand in der Familie kann sie lesen? Bis etwa 1940 schrieben viele Menschen in Deutschland in Kurrent- oder Sütterlinschrift, die heute kaum noch jemand beherrscht. In unserem Kurs lernen Sie an sechs Nachmittagen, solche Texte Buchstabe für Buchstabe zu entziffern, bis Sie schließlich echte Briefe, Postkarten und Urkunden verstehen. Eigene Schriftstücke dürfen Sie gern mitbringen, damit wir sie gemeinsam lesen."
+          ],
+          "footer": "Mittwochs 15–17 Uhr · 48 Euro · Anmeldung in der Geschäftsstelle"
+        },
+        {
+          "letter": "e",
+          "header": "",
+          "tag": "Abholung und Versand möglich",
+          "title": "Erinnerungen in die Gegenwart holen",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "In zahlreichen Schränken lagern Dias, Super-8-Filme und Videokassetten, für die es längst keine passenden Abspielgeräte mehr gibt. Wir übertragen Ihre Aufnahmen sorgfältig in digitale Dateien, die Sie sich anschließend auf jedem Fernseher, Computer oder Smartphone ansehen können. Auf Wunsch entfernen wir außerdem Staub sowie Kratzer und frischen verblasste Farben auf. Ein Dia kostet 40 Cent, eine Filmrolle ab 12 Euro, und Ihre Originale erhalten Sie nach etwa drei Wochen unbeschädigt zurück."
+          ],
+          "footer": "Medienwerkstatt Krämpfervorstadt · Tel. 0361 / 73 40 66"
+        },
+        {
+          "letter": "f",
+          "header": "DAS STADTARCHIV LÄDT EIN",
+          "tag": "",
+          "title": "Auf den Spuren der Vorfahren",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Wer waren meine Urgroßeltern, und wo haben sie gelebt? In unserem Einführungskurs erfahren Sie an zwei Samstagen, welche Quellen bei der Suche nach Ihren Vorfahren weiterhelfen, von Kirchenbüchern und Adressbüchern bis zu Melderegistern und Datenbanken im Internet. Anschließend recherchieren Sie unter Anleitung im Lesesaal des Archivs. Kenntnisse alter Schriften sind keine Voraussetzung, da wir mit Abschriften in heutiger Schrift arbeiten; das Lesen der Handschriften selbst ist nicht Bestandteil des Kurses."
+          ],
+          "footer": "Gebühr: 20 Euro · höchstens 14 Personen · Tel. 0361 / 65 51 40"
+        },
+        {
+          "letter": "g",
+          "header": "",
+          "tag": "",
+          "title": "VERKLEIDEN WIE DIE PROFIS",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Der Fundus unseres Theaters öffnet seine Türen – rund 6.000 Kostüme aus vier Jahrzehnten Bühnengeschichte warten darauf, auf Faschingsbällen, Mottopartys oder Junggesellenabschieden getragen zu werden. Ob Ritter, Königin oder Astronaut, unsere Schneiderinnen beraten Sie bei der Anprobe und passen die Kostüme bei Bedarf direkt vor Ort an. Ein Leihkostüm kostet je nach Aufwand 15 bis 40 Euro pro Wochenende einschließlich Reinigung; Kinderkostüme können wir allerdings nicht anbieten."
+          ],
+          "footer": "THEATERFUNDUS · ANPROBE NACH VEREINBARUNG · TEL. 0361 / 22 33 50"
+        },
+        {
+          "letter": "h",
+          "header": "",
+          "tag": "",
+          "title": "DEINE PARTY, DEINE MUSIK",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Du planst eine Geburtstagsfeier, eine Abschlussparty oder eine Hochzeit und suchst jemanden, der die Tanzfläche zuverlässig füllt? Meine professionelle Licht- und Tonanlage bringe ich mit, und gespielt wird genau die Musik, die dir und deinen Gästen gefällt, von Schlagern über Hits der Achtzigerjahre bis zu den aktuellen Charts. Alle Musikwünsche besprechen wir vorher bei einem kostenlosen Kennenlernen; buchbar bin ich für Veranstaltungen ab 40 Gästen in Erfurt und Umgebung."
+          ],
+          "footer": "DJ Ronny Fleischhauer · Tel. 0151 / 438 22 71"
+        },
+        {
+          "letter": "i",
+          "header": "",
+          "tag": "",
+          "title": "Feiern im Kulturhaus",
+          "subtitle": "UNSER SAAL FÜR IHR FAMILIENFEST",
+          "facts": [],
+          "body": [
+            "Für Taufen, runde Geburtstage oder Jubiläen vermieten wir im Kulturhaus Herrenberg an Wochenenden einen hellen Saal für bis zu 80 Gäste. Zur Ausstattung gehören Tische, Stühle, eine Musikanlage und eine vollständig eingerichtete Küche mit Geschirr, in der Sie selbst kochen oder Speisen anliefern lassen können. Die Saalmiete beträgt 280 Euro pro Tag zuzüglich 200 Euro Kaution, und aus Rücksicht auf die Nachbarschaft müssen alle Feiern um Mitternacht enden."
+          ],
+          "footer": "Kulturhaus Herrenberg · Vermietung: Tel. 0361 / 41 08 36"
+        },
+        {
+          "letter": "j",
+          "header": "",
+          "tag": "SCHREIBWERKSTATT FÜR ÄLTERE",
+          "title": "Das eigene Leben erzählen",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Viele Geschichten aus dem eigenen Leben gehen verloren, wenn sie niemand aufschreibt. In unserer Werkstatt bringen Menschen ab 60 ihre Lebensgeschichten zu Papier, damit Kinder und Enkel sie später nachlesen können. Eine erfahrene Autorin zeigt Ihnen an acht Vormittagen, wie aus einzelnen Erlebnissen lebendige kleine Texte entstehen, und wer möchte, liest seine Ergebnisse in der Gruppe vor. Zum Abschluss wird jede Sammlung als kleines Buch gebunden."
+          ],
+          "footer": "Seniorenbüro der Stadt · donnerstags 10–12 Uhr · Tel. 0361 / 65 52 18"
+        },
+        {
+          "letter": "k",
+          "header": "FÖRDERVEREIN DORFSCHULE GISPERSLEBEN E. V.",
+          "tag": "",
+          "title": "Schule wie vor 100 Jahren",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "In unserem Schulmuseum erleben Gruppen eine Unterrichtsstunde wie um 1925, mit Schiefertafel, Griffel und einem strengen Lehrer im Gehrock. Anschließend führen wir Sie durch die Ausstellung mit alten Schulbänken, Lesefibeln und Zeugnissen. Das Angebot richtet sich an Schulklassen, Vereine und andere Gruppen ab zehn Personen; auch Kindergeburtstage für Kinder ab acht Jahren feiern wir gern bei uns im Museum. Der Eintritt einschließlich Führung kostet 4 Euro pro Person."
+          ],
+          "footer": "Führungen nach Vereinbarung · Tel. 0361 / 74 12 98"
+        },
+        {
+          "letter": "l",
+          "header": "4. NOVEMBER",
+          "tag": "Do",
+          "title": "Zeitzeugen erinnern sich an den Herbst 1989",
+          "subtitle": "",
+          "facts": [
+            "15–17 Uhr"
+          ],
+          "body": [
+            "Wie haben Sie die aufregenden Wochen erlebt, in denen die Mauer fiel? Bei Kaffee und Kuchen schildern Erfurterinnen und Erfurter, wie sich ihr Alltag damals veränderte, und beantworten anschließend die Fragen jüngerer Gäste. Ausdrücklich eingeladen sind auch Schülerinnen, Schüler und Studierende, die mehr über diese bewegte Zeit erfahren möchten. Damit alle offen sprechen können, wird bewusst nichts aufgezeichnet; Eintrittsgeld wird nicht erhoben, und anmelden muss sich niemand."
+          ],
+          "footer": "Stadtteilzentrum Rieth · großer Saal"
+        }
+      ]
+    },
+    "sb1": {
+      "instruction": "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort (a, b oder c) in die jeweilige Lücke passt. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 21–30.",
+      "paragraphs": [
+        "Sehr geehrte Frau Nguyen,",
+        "herzlichen Dank für Ihr Schreiben vom 8. März, {{21}} Sie uns um die Genehmigung bitten, an Ihrem Balkon ein Steckersolargerät, ein sogenanntes Balkonkraftwerk, zu installieren. Wir freuen uns, Ihnen mitteilen zu können, dass die erforderliche Zustimmung in der Eigentümerversammlung vom 22. April einstimmig erteilt {{22}} ist.",
+        "Damit die Anlage dauerhaft gefahrlos betrieben werden kann, sind allerdings einige Bedingungen einzuhalten. Die Solarmodule dürfen {{23}} an der Fassade noch außen am Balkongeländer befestigt werden, weil sie sich bei heftigen Sturmböen lösen und Passanten gefährden könnten. Zulässig ist ausschließlich ein Gerät mit einer {{24}} Leistung von 800 Watt, das auf dem Balkonboden aufgestellt und über eine gewöhnliche Haushaltssteckdose angeschlossen wird.",
+        "Außerdem weisen wir Sie {{25}} hin, dass die Anlage innerhalb eines Monats nach der Inbetriebnahme im Marktstammdatenregister der Bundesnetzagentur eingetragen werden muss. Wir empfehlen Ihnen, die Montage von einem Elektrofachbetrieb überprüfen zu lassen, {{26}} dies gesetzlich nicht vorgeschrieben ist. Bitte berücksichtigen Sie ebenfalls, dass Sie als Betreiberin {{27}} sämtliche Schäden verantwortlich sind, die durch die Anlage an Gebäude oder Fassade entstehen.",
+        "Mit Ihrer Anlage {{28}} Sie einen wertvollen Beitrag zum Klimaschutz, und wir würden uns freuen, wenn Ihr Beispiel in unserer Wohnanlage Nachahmer findet. Für unsere Unterlagen bitten wir Sie, uns nach der Installation ein aktuelles Foto der Anlage zukommen zu lassen. {{29}} Sie noch Rückfragen haben, stehe ich {{30}} gern telefonisch zur Verfügung.",
+        "Mit freundlichen Grüßen",
+        "Grit Seiffert",
+        "Hausverwaltung Ritschel GmbH"
+      ],
+      "items": [
+        {
+          "no": "21",
+          "options": {
+            "a": "indem",
+            "b": "in dem",
+            "c": "in das"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "22",
+          "options": {
+            "a": "werden",
+            "b": "geworden",
+            "c": "worden"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "23",
+          "options": {
+            "a": "weder",
+            "b": "entweder",
+            "c": "sowohl"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "24",
+          "options": {
+            "a": "maximaler",
+            "b": "maximalen",
+            "c": "maximale"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "25",
+          "options": {
+            "a": "daran",
+            "b": "darüber",
+            "c": "darauf"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "obwohl",
+            "b": "zumal",
+            "c": "sodass"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "über",
+            "b": "an",
+            "c": "für"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "schaffen",
+            "b": "leisten",
+            "c": "tragen"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "Sollten",
+            "b": "Hätten",
+            "c": "Müssten"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "Sie",
+            "b": "Ihnen",
+            "c": "sich"
+          },
+          "answer": "b"
+        }
+      ],
+      "types": [
+        "Präposition + Relativpronomen (in dem ↔ indem)",
+        "Passiv im Perfekt (worden)",
+        "zweiteiliger Konnektor (weder … noch)",
+        "Adjektivdeklination (Dativ feminin nach einer)",
+        "Pronominaladverb (hinweisen auf)",
+        "Konnektor (Gegengrund)",
+        "Rektion (verantwortlich für)",
+        "Nomen-Verb-Verbindung (einen Beitrag leisten)",
+        "uneingeleiteter Konditionalsatz (Sollten Sie …)",
+        "Personalpronomen im Dativ (jemandem zur Verfügung stehen)"
+      ]
+    },
+    "sb2": {
+      "instruction": "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort aus dem Kasten (a–o) in die Lücken 31–40 passt. Sie können jedes Wort im Kasten nur einmal verwenden. Nicht alle Wörter passen in den Text. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 31–40.",
+      "title": "Wie ein Wort in den Duden kommt",
+      "paragraphs": [
+        "Alle paar Jahre erscheint eine neue Auflage des bekanntesten deutschen Rechtschreibwörterbuchs, und jedes Mal {{31}} die Liste der Neuaufnahmen für Gesprächsstoff. In der 29. Auflage aus dem Jahr 2024 kamen rund 3.000 Wörter hinzu, darunter „Deutschlandticket“, „Kontaktgrill“ und „Granola“. Insgesamt {{32}} der Duden damit 151.000 Stichwörter. Das sind mehr als fünfmal so viele wie in der ersten Ausgabe von 1880.",
+        "Welche Wörter neu aufgenommen werden, entscheidet nicht der persönliche Geschmack der Redaktion, sondern vor allem die {{33}}, mit der sie verwendet werden. {{34}} dafür ist eine riesige Sammlung digitaler Texte, das sogenannte Dudenkorpus, das rund 6,7 Milliarden Wortformen aus Zeitungen, Romanen und Fachtexten enthält. Computerprogramme durchsuchen diese Sammlung nach Wörtern, die seit der letzten Auflage neu aufgetaucht sind oder deutlich häufiger vorkommen als früher. Auf diese Weise entsteht eine Liste mit etwa 15.000 Kandidaten, aus der die Redaktion schließlich auswählt. Eine Chance hat ein Wort allerdings nur, wenn es über einen {{35}} Zeitraum belegt ist und von mehreren Autorinnen und Autoren in verschiedenen Textsorten benutzt wird. Eine einmalige Erfindung in einem einzigen Zeitungsartikel reicht also nicht aus.",
+        "Schwieriger ist es, Wörter zu streichen, {{36}} kaum etwas lässt sich so schwer beweisen wie die Tatsache, dass ein Wort nicht mehr verwendet wird. Veraltende Begriffe werden deshalb zunächst als „veraltet“ {{37}}, bevor sie verschwinden. In der aktuellen Auflage wurden rund 300 Wörter gestrichen, darunter das DDR-Wort „Rationalisator“. Endgültig ist eine solche Entscheidung jedoch nicht: Die scherzhafte Bezeichnung „Hackenporsche“ für einen Einkaufstrolley wurde {{38}} in der vorletzten Auflage entfernt, kehrte aber nach Protesten von Leserinnen und Lesern zurück.",
+        "Für die Redaktion ist das ein Beweis dafür, {{39}} sehr sich viele Menschen mit ihrer Sprache verbunden fühlen. {{40}} solcher Erfahrungen gilt dort heute der Grundsatz, ein Wort lieber rechtzeitig zu kennzeichnen, als es zu früh zu streichen."
+      ],
+      "words": {
+        "a": "AUFGRUND",
+        "b": "DENN",
+        "c": "GEKENNZEICHNET",
+        "d": "GRUNDLAGE",
+        "e": "HÄUFIGKEIT",
+        "f": "KÜRZEREN",
+        "g": "LÄNGEREN",
+        "h": "OBWOHL",
+        "i": "SORGFALT",
+        "j": "SORGT",
+        "k": "TROTZ",
+        "l": "UMFASST",
+        "m": "VERURSACHT",
+        "n": "WIE",
+        "o": "ZWAR"
+      },
+      "items": [
+        {
+          "no": "31",
+          "answer": "j"
+        },
+        {
+          "no": "32",
+          "answer": "l"
+        },
+        {
+          "no": "33",
+          "answer": "e"
+        },
+        {
+          "no": "34",
+          "answer": "d"
+        },
+        {
+          "no": "35",
+          "answer": "g"
+        },
+        {
+          "no": "36",
+          "answer": "b"
+        },
+        {
+          "no": "37",
+          "answer": "c"
+        },
+        {
+          "no": "38",
+          "answer": "o"
+        },
+        {
+          "no": "39",
+          "answer": "n"
+        },
+        {
+          "no": "40",
+          "answer": "a"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören nun eine Nachrichtensendung. Dazu sollen Sie fünf Aufgaben lösen. Sie hören die Nachrichtensendung nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 41–45. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 41–45. Sie haben dazu 30 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "41",
+          "text": "Zeugen eines Notfalls können über die App selbst Helfer in der Nähe alarmieren.",
+          "answer": "F"
+        },
+        {
+          "no": "42",
+          "text": "Im vergangenen Jahr sind die Gäste im Durchschnitt kürzer in der Stadt geblieben als im Jahr davor.",
+          "answer": "R"
+        },
+        {
+          "no": "43",
+          "text": "Bisher ist erst ein kleiner Teil der geplanten Mobilfunkmasten im Thüringer Wald fertig.",
+          "answer": "R"
+        },
+        {
+          "no": "44",
+          "text": "Für ihr Zimmer müssen die Studierenden überhaupt nichts bezahlen.",
+          "answer": "F"
+        },
+        {
+          "no": "45",
+          "text": "Das Familienfest im egapark fällt in diesem Jahr wegen der Bauarbeiten aus.",
+          "answer": "F"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören ein Rundfunk-Interview. Dazu sollen Sie zehn Aufgaben lösen. Sie hören dieses Interview nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 46–55. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 46–55. Sie haben dazu 60 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "46",
+          "text": "Wer die Scheibe gefangen hat, muss stehen bleiben.",
+          "answer": "R"
+        },
+        {
+          "no": "47",
+          "text": "Frau Kallweit beschreibt Ultimate als körperlich wenig anstrengend.",
+          "answer": "F"
+        },
+        {
+          "no": "48",
+          "text": "Fouls regeln die Spielerinnen und Spieler unter sich.",
+          "answer": "R"
+        },
+        {
+          "no": "49",
+          "text": "Vielen Teams ist der Fairnesspreis wichtiger als ein Turniersieg.",
+          "answer": "R"
+        },
+        {
+          "no": "50",
+          "text": "Im Mixed hängt der Erfolg vor allem von der Körperkraft ab.",
+          "answer": "F"
+        },
+        {
+          "no": "51",
+          "text": "Frau Kallweit hat erst als Erwachsene mit Ultimate begonnen.",
+          "answer": "R"
+        },
+        {
+          "no": "52",
+          "text": "In Thüringen kann man zwischen vielen verschiedenen Vereinen wählen.",
+          "answer": "F"
+        },
+        {
+          "no": "53",
+          "text": "Wer mit Ultimate anfängt, muss viel Geld in die Ausrüstung stecken.",
+          "answer": "F"
+        },
+        {
+          "no": "54",
+          "text": "Die Mauersegler rechnen fest damit, bei der Meisterschaft den Titel zu gewinnen.",
+          "answer": "F"
+        },
+        {
+          "no": "55",
+          "text": "Am Sonntag können Besucher das Werfen selbst ausprobieren.",
+          "answer": "R"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören jetzt fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Ansagen nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 56–60. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "",
+      "items": [
+        {
+          "no": "56",
+          "text": "Saft aus den eigenen Äpfeln gibt es nur, wenn man eine bestimmte Mindestmenge Obst mitbringt.",
+          "answer": "R"
+        },
+        {
+          "no": "57",
+          "text": "Wer seinen Becher zurückgeben will, muss dafür nicht zum ursprünglichen Stand gehen.",
+          "answer": "R"
+        },
+        {
+          "no": "58",
+          "text": "Am Morgen vor der Behandlung darf die Hündin auch kein Wasser mehr trinken.",
+          "answer": "F"
+        },
+        {
+          "no": "59",
+          "text": "Für Menschen, die auf einen Rollstuhl angewiesen sind, ist die Führung durch den Wald nicht geeignet.",
+          "answer": "F"
+        },
+        {
+          "no": "60",
+          "text": "Wer ein Kind zur Kinderuni begleitet, kann die Vorlesung von einem anderen Raum aus mitverfolgen.",
+          "answer": "R"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "intro": "Wählen Sie zuerst zwischen Aufgabe A und Aufgabe B. Entscheiden Sie schnell, denn die zur Verfügung stehende Zeit ist begrenzt auf 30 Minuten!",
+    "tasks": [
+      {
+        "letter": "A",
+        "kind": "Bitte um Informationen",
+        "lead": "Sie haben im Newsletter Ihrer Musikschule folgende Anzeige gelesen:",
+        "ad": {
+          "header": "Klavierhaus Tastenreich",
+          "tag": "KLAVIER ZUR MIETE",
+          "title": "Erst spielen, dann entscheiden",
+          "subtitle": "",
+          "facts": [
+            "Klaviere und Digitalpianos ab 39 Euro im Monat",
+            "Mindestmietdauer drei Monate",
+            "Lieferung im Stadtgebiet kostenlos",
+            "einmal im Jahr Stimmen inklusive",
+            "Miete wird beim späteren Kauf angerechnet"
+          ],
+          "body": [
+            "Sie oder Ihr Kind möchten Klavier spielen lernen, wissen aber noch nicht, ob die Begeisterung bleibt? Mieten Sie bei uns ein gut gestimmtes Instrument, ganz ohne langfristige Verpflichtung."
+          ],
+          "footer": "Jetzt Beratungstermin vereinbaren! · info@klavierhaus-tastenreich.de"
+        },
+        "situation": [
+          "Sie möchten ein Instrument mieten, wollen aber vorher noch einiges wissen. Wenden Sie sich mit einer E-Mail an das Klavierhaus Tastenreich."
+        ],
+        "choice": [
+          "Behandeln Sie darin entweder",
+          "a) drei der folgenden Punkte oder",
+          "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl."
+        ],
+        "points": [
+          "Beschreiben Sie, wer in Ihrer Familie auf dem Instrument spielen möchte und warum.",
+          "Fragen Sie, ob ein Klavier auch in eine Wohnung im dritten Stock ohne Aufzug geliefert werden kann.",
+          "Erkundigen Sie sich, wer die Kosten trägt, wenn das Instrument beschädigt wird.",
+          "Bitten Sie um Auskunft, wie viel von der Miete bei einem Kauf angerechnet wird."
+        ],
+        "closing": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Schreiben Sie mindestens 150 Wörter.",
+        "words": 150,
+        "model": {
+          "label": "Beispiel für Variante a): drei der vier Leitpunkte (ca. 160 Wörter)",
+          "text": "Betreff: Anfrage zur Miete eines Klaviers\n\nSehr geehrte Damen und Herren,\n\nIhre Anzeige im Newsletter unserer Musikschule hat mich sofort angesprochen. Bevor ich mich für ein Mietinstrument entscheide, möchte ich Ihnen gern einige Fragen stellen.\n\nMeine Tochter ist neun Jahre alt und hat vor zwei Monaten mit dem Klavierunterricht begonnen. Bisher übt sie auf einem kleinen Keyboard, doch ihre Lehrerin rät uns dringend zu einem richtigen Instrument. Da wir noch nicht wissen, ob sie langfristig dabeibleibt, möchten wir zunächst lieber mieten als kaufen.\n\nUnsere Wohnung liegt in der dritten Etage eines alten Hauses, einen Aufzug gibt es nicht, und das Treppenhaus ist ziemlich eng. Können Sie ein Klavier trotzdem bis in die Wohnung tragen, oder wäre in unserem Fall ein Digitalpiano sinnvoller?\n\nAußerdem wüsste ich gern, wie viel von der Miete angerechnet wird, falls wir das Instrument später kaufen möchten. Gilt das für die gesamte Mietzeit oder nur für die ersten Monate?\n\nVielen Dank im Voraus für Ihre Auskunft.\n\nMit freundlichen Grüßen\nIoana Popescu",
+          "notes": "Leitpunkte\n1 Wer spielt und warum → Tochter (9), Unterricht seit zwei Monaten, Rat der Lehrerin, lieber mieten als kaufen\n2 Lieferung → dritter Stock ohne Aufzug, enges Treppenhaus, Frage nach einem Digitalpiano\n4 Anrechnung → Anteil der Miete beim Kauf, gesamte Mietzeit oder nur die ersten Monate\n– Schäden am Instrument (Leitpunkt 3) bewusst weggelassen.\nAufbau\nBetreff · förmliche Anrede · Anlass (Newsletter) · drei Leitpunkte mit je einer konkreten Frage · Dank · Gruß\nBewertung\nI Berücksichtigung der Leitpunkte: drei Leitpunkte, jeder mit Einzelheiten zur eigenen Situation und einer Frage.\nII Kommunikative Gestaltung: höfliche Fragen (Können Sie …, wüsste ich gern, wäre … sinnvoller), Verknüpfungen wie doch, da, außerdem, falls.\nIII Formale Richtigkeit: Fehler dürfen das Verständnis nicht beeinträchtigen.\nTypische Fehler: Leitpunkte nur abgeschrieben statt mit eigenen Angaben gefüllt · Bestellung statt Anfrage · Fragen ohne Verbindung zur Anzeige · weniger als 150 Wörter."
+        }
+      },
+      {
+        "letter": "B",
+        "kind": "Beschwerde",
+        "lead": "Sie haben in einem Bioladen folgenden Flyer mitgenommen:",
+        "ad": {
+          "header": "AUSZEIT IM KLOSTERHOF · ANKOMMEN, DURCHATMEN, BEI SICH SEIN",
+          "tag": "",
+          "title": "Yoga-Wochenende im Kloster",
+          "subtitle": "",
+          "facts": [
+            "kleine Gruppen mit höchstens 12 Personen",
+            "erfahrene Yogalehrerin",
+            "ruhige Einzelzimmer",
+            "Bio-Küche aus dem eigenen Klostergarten",
+            "Wochenende ab 290 Euro"
+          ],
+          "body": [
+            "Zwei Tage Yoga für Anfänger und Fortgeschrittene in den alten Mauern eines Klosters, mit vegetarischer Vollpension und viel Zeit für Spaziergänge in der Natur."
+          ],
+          "footer": "Auszeit im Klosterhof · Buchung online · kontakt@auszeit-klosterhof.de"
+        },
+        "situation": [
+          "Sie haben an einem Yoga-Wochenende im Klosterhof teilgenommen. Leider entsprach vieles nicht der Beschreibung im Flyer. Schreiben Sie eine Beschwerde an den Veranstalter."
+        ],
+        "choice": [
+          "Behandeln Sie darin entweder",
+          "a) drei der folgenden Punkte oder",
+          "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl."
+        ],
+        "points": [
+          "Erklären Sie, was Sie sich von dem Wochenende erhofft hatten.",
+          "Schildern Sie, welche Probleme es mit der Gruppe und dem Unterricht gab.",
+          "Beschreiben Sie, was bei Unterkunft und Verpflegung nicht in Ordnung war.",
+          "Teilen Sie mit, welche Entschädigung Sie erwarten."
+        ],
+        "closing": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Schreiben Sie mindestens 150 Wörter.",
+        "words": 150,
+        "model": {
+          "label": "Beispiel für Variante b): zwei Leitpunkte und ein eigener Aspekt (ca. 160 Wörter)",
+          "text": "Betreff: Beschwerde über das Yoga-Wochenende vom 14. bis 16. Mai\n\nSehr geehrte Damen und Herren,\n\nvom 14. bis 16. Mai habe ich an Ihrem Yoga-Wochenende im Klosterhof teilgenommen. Leider war ich in mehreren Punkten sehr enttäuscht.\n\nStatt höchstens zwölf Personen waren wir zwanzig Teilnehmende, sodass im Übungsraum kaum Platz für die Matten war. Außerdem wurde die angekündigte Yogalehrerin kurzfristig durch eine Praktikantin ersetzt, die auf die Fragen der Anfänger kaum eingehen konnte.\n\nAuch die Unterkunft entsprach nicht Ihrer Beschreibung: Ich musste mir ein Zimmer mit einer fremden Person teilen, obwohl ich ausdrücklich ein Einzelzimmer gebucht hatte. Das Essen war zwar vegetarisch, stammte aber offensichtlich nicht aus dem Klostergarten, sondern überwiegend aus Konserven.\n\nHinzu kommt, dass mich entgegen der Buchungsbestätigung niemand vom Bahnhof abgeholt hat. Nach einer Stunde Wartezeit musste ich ein Taxi nehmen, das 35 Euro gekostet hat.\n\nIch bitte Sie um eine Stellungnahme bis zum 15. Juni.\n\nMit freundlichen Grüßen\nLeyla Aksoy",
+          "notes": "Leitpunkte\n2 Gruppe und Unterricht → 20 statt höchstens 12 Personen, Praktikantin statt erfahrener Yogalehrerin\n3 Unterkunft und Verpflegung → geteiltes Zimmer trotz Buchung eines Einzelzimmers, Konserven statt Klostergarten\n+ eigener Aspekt → zugesagte Abholung vom Bahnhof ausgeblieben, Taxi für 35 Euro\n– Erwartungen (Leitpunkt 1) und Entschädigung (Leitpunkt 4) bewusst weggelassen.\nAufbau\nBetreff mit Datum · Anlass und Gesamturteil im Einstieg · Mängel bei Gruppe und Unterricht · Mängel bei Unterkunft und Essen · eigener Aspekt mit Betrag · Bitte um Stellungnahme mit Frist · Gruß\nRedemittel\nLeider war ich in mehreren Punkten … enttäuscht · Statt … waren … · … entsprach nicht Ihrer Beschreibung · obwohl ich ausdrücklich … gebucht hatte · Hinzu kommt, dass … · Ich bitte Sie um eine Stellungnahme bis …\nTypische Fehler: Mängel ohne Zahlen und ohne Vergleich mit dem Flyer · ein eigener Aspekt, der inhaltlich schon in einem Leitpunkt steckt (etwa noch einmal das Essen) · unsachlicher Ton · keine Frist."
+        }
+      }
+    ]
+  },
+  "notes": "Aus telc-B2-Modelltest-VIII.json erzeugt (tools/to_repo.py). Audio fehlt noch. LIX: LV 1 50.3, LV 2 49.9, LV 3 49.7, SB 1 52.0, SB 2 52.2, HV 1 48.5, HV 2 45.5, HV 3 46.8.",
+  "kommentar": {
+    "intro": "Fallen und Distraktoren je Aufgabe. Anspruchsniveau B2+: Die Aufgaben paraphrasieren den Text, die Distraktoren greifen Wörter aus dem Text auf. LV 1 stammt wie im Original aus zwei Themenbereichen (Reisen und Verkehr: 1, 3, 4; Handwerk und Tradition: 2, 5). Falsche Hör-Aussagen werden immer durch den Text widerlegt, nie nur „nicht erwähnt“.",
+    "l3_intro": "Aufbau wie im Original: zwei Themenfelder (Feste und Feiern, Geschichte und Erinnerung) mit ähnlichen Angeboten, genau eine x-Lösung, drei Info-Texte (c, h, k) bleiben übrig.",
+    "items": {
+      "1": "a – Fahrer holen „das Gepäck jeden Morgen ab und bringen es zur nächsten Station“ (↔ reist allein). b vertauscht den Kostenträger: Es „finanziert nicht der regionale Tourismusverband den Service“, er hat nur die Transporter mitbezahlt.",
+      "2": "c – Mit 29 hat sie „die Werkstatt ihres Großvaters übernommen“ (↔ junge Frau, Familientradition). g macht die Meinung anderer zur Aussage des Textes; Hopf widerspricht: „er trifft schlicht nicht zu“.",
+      "3": "i – Die Gäste „treten kräftig in die Pedale“ (↔ Muskelkraft) und fahren über „die stillgelegte Strecke“ (↔ ohne Züge). h vertauscht den Antrieb: „Einen Motor besitzen die Fahrzeuge nicht“.",
+      "4": "f – Thema sind „Reisen innerhalb Thüringens“ (↔ Ferien nebenan), zwei Drittel der Objekte sind „Leihgaben aus Privatbesitz“ (↔ Erinnerungsstücke der Einwohner). e verlegt den Ort: Bilder von „Ostseestränden“ sucht man „vergeblich“.",
+      "5": "d – Die Orgel wird „in ihre Einzelteile zerlegt“, Orgelbauer „ersetzen beschädigte Holzpfeifen“ (↔ Schönheitskur). j macht Vorübergehendes dauerhaft: Die Konzerte finden zwei Jahre lang „in der Nachbarkirche statt, danach wieder am gewohnten Ort“.",
+      "6": "b – „nicht um ein vollständiges Musikstück, sondern um einen wenige Sekunden langen Ausschnitt“ (↔ kurzes Stück). a widerspricht; c macht aus „häufig aus dem Refrain“ ein Fast-immer.",
+      "7": "c – „einem vertrauten Muster“ und zugleich „eine kleine Überraschung“ (↔ Vertrautes mit Unerwartetem). a: Die Vergleichslieder waren „ähnlich erfolgreich“; b: Ohrwürmer haben oft „ein schnelles Tempo“.",
+      "8": "a – „in Momenten, in denen der Kopf wenig gefordert ist“ (↔ kaum beschäftigt). b: Wer konzentriert arbeitet, „hat kaum Kapazitäten für Musik im Kopf übrig“; c: Auslöser ist ein Lied, das man „kurz zuvor gehört“ hat.",
+      "9": "b – „Etwa jeder Siebte fühlt sich allerdings gestört“ (↔ Minderheit). a: „Krankhaft ist das in aller Regel nicht“; c: zum Arzt erst, „wenn die Musik im Kopf überhaupt nicht mehr verstummt“.",
+      "10": "a – eine Tätigkeit, „die weder zu leicht noch zu schwierig ist“ (↔ Denkaufgabe mittlerer Schwierigkeit). b: „Je stärker man es unterdrückt, desto hartnäckiger kehrt es zurück.“; c: Kaugummi hilft, weil er die innere Stimme stört, „mit der wir Melodien unbewusst leise mitsingen“.",
+      "11": "d – Man lernt, Texte „Buchstabe für Buchstabe zu entziffern“ (↔ Post lesen); f arbeitet „mit Abschriften“, das Lesen ist „nicht Bestandteil des Kurses“.",
+      "12": "i – Saal „für bis zu 80 Gäste“, Küche, „in der Sie selbst kochen“ können (↔ selbst bewirten); c zu klein.",
+      "13": "x – Kein Raum ist groß genug: i „für bis zu 80 Gäste“, c „für bis zu 30 Personen“, h bietet nur Musik (Kapazität).",
+      "14": "l – Zeitzeugen „beantworten anschließend die Fragen jüngerer Gäste“ (↔ befragen), eingeladen sind auch „Studierende“.",
+      "15": "f – Hilfe „bei der Suche nach Ihren Vorfahren“ (↔ Herkunft der Familie); d lehrt nur das Lesen.",
+      "16": "e – Filme werden digital, ansehen kann man sie „auf jedem Fernseher, Computer oder Smartphone“ (↔ Laptop).",
+      "17": "g – Kostüme zum Tragen „auf Faschingsbällen“ (↔ Karneval); es fehlen nur „Kinderkostüme“, die Freundin ist erwachsen.",
+      "18": "j – Menschen ab 60 bringen „ihre Lebensgeschichten zu Papier“ für „Kinder und Enkel“; in l „wird bewusst nichts aufgezeichnet“, e digitalisiert nur vorhandene Aufnahmen.",
+      "19": "b – „Einladungen und Tischkarten“ schreiben „mit Feder und Tinte“ (↔ Karten kunstvoll beschriften); d lehrt das Lesen.",
+      "20": "a – „höchstens 15 Kinder“, „Dann verwandle ich Ihr Wohnzimmer“ (↔ zu Hause); k erst „ab acht Jahren“ und „bei uns im Museum“, h erst „ab 40 Gästen“.",
+      "21": "in dem (Präposition + Relativpronomen; indem leitet einen Modalsatz ein)",
+      "22": "worden (Passiv im Perfekt; geworden nur beim Vollverb)",
+      "23": "weder (mit noch)",
+      "24": "maximalen (Dativ feminin nach einer)",
+      "25": "darauf (hinweisen auf)",
+      "26": "obwohl (Gegengrund; zumal nennt einen weiteren Grund)",
+      "27": "für (verantwortlich für)",
+      "28": "leisten (einen Beitrag leisten; beitragen ist ein eigenes Verb)",
+      "29": "Sollten (uneingeleiteter Konditionalsatz; Hätten … haben ist doppelt)",
+      "30": "Ihnen (jemandem zur Verfügung stehen)",
+      "31": "SORGT – für etwas sorgen",
+      "32": "UMFASST",
+      "33": "HÄUFIGKEIT – ↔ „häufiger vorkommen“",
+      "34": "GRUNDLAGE",
+      "35": "LÄNGEREN – ↔ „Eine einmalige Erfindung“ reicht nicht",
+      "36": "DENN – Hauptsatzstellung",
+      "37": "GEKENNZEICHNET",
+      "38": "ZWAR – zwar … aber",
+      "39": "WIE – wie sehr",
+      "40": "AUFGRUND",
+      "41": "– Die App ersetzt den Notruf nicht: „Wer einen Notfall bemerkt, muss weiterhin die 112 wählen.“ Erst die Leitstelle schickt die Helfer los (Ergänzung statt Ersatz).",
+      "42": "+ Mehr Gäste, aber „Die Zahl der Übernachtungen ist dagegen leicht gesunken“, weil viele „nur noch eine einzige Nacht“ bleiben (zwei Kennzahlen).",
+      "43": "+ Geplant sind 48 Masten: „Fertiggestellt sind bislang allerdings erst elf davon“ (Ziel ↔ Zwischenstand).",
+      "44": "– Miete zahlen sie nicht, aber „Die Kosten für Strom, Wasser und Heizung übernehmen die Studierenden selbst“ (Kostenart).",
+      "45": "– Das Fest „wird verschoben“, und zwar auf das letzte Wochenende im August (verschoben ↔ abgesagt). Für den Wetterbericht ist keine Aussage vorgesehen; sechs Beiträge und fünf Aufgaben wie in der Prüfung. Er steht an sechster Stelle, zuletzt war das in Modelltest III so.",
+      "46": "+ „dass man mit der Scheibe in der Hand nicht laufen darf“ (↔ stehen bleiben; ohne vorherige Vermutung).",
+      "47": "– Gegen die Vermutung „gemütliches Spiel am Strand“: „Pro Spiel legen wir oft acht bis zehn Kilometer zurück“.",
+      "48": "+ Korrigierte Vermutung als Richtig-Aussage: „Schiedsrichter gibt es bei uns überhaupt nicht“, wer gefoult wurde, „meldet das selbst“.",
+      "49": "+ Auszeichnung für das fairste Team, „auf die viele stolzer sind als auf einen Turniersieg“.",
+      "50": "– Gegen die Vermutung: „Da Körperkontakt verboten ist, entscheiden vor allem präzise Würfe und kluge Laufwege“.",
+      "51": "+ „mit 38 Jahren zum ersten Mal eine Scheibe geworfen“ (↔ erst als Erwachsene).",
+      "52": "– Die Frage des Moderators enthält keine Vermutung: „in ganz Thüringen gibt es gerade einmal vier Vereine“.",
+      "53": "– Gegen die Vermutung „teure Spezialausrüstung“: „eine Scheibe kostet ungefähr 15 Euro“, teuer sind die Fahrten.",
+      "54": "– Gegen die Vermutung „Favorit“: Berlin und Köln „sind deutlich stärker besetzt“, das Ziel ist das Halbfinale.",
+      "55": "+ „ein Schnuppertraining“, für das „wir die Scheiben zur Verfügung stellen“ (↔ selbst ausprobieren).",
+      "56": "+ „nehmen wir Obst allerdings erst ab 50 Kilogramm an“ (Mindestmenge).",
+      "57": "+ Rückgabe „an jedem beliebigen Getränkestand“, „also nicht nur dort, wo Sie Ihr Getränk gekauft haben“ (Pfand).",
+      "58": "– Nur Futter ist verboten: „Wasser darf sie dagegen auch am Donnerstagmorgen noch ganz normal trinken“ (Vorbereitung auf eine Behandlung).",
+      "59": "– Der Weg ist „durchgehend asphaltiert und ohne Stufen“, Rollstuhlfahrer können sich „problemlos anschließen“ (Barrierefreiheit).",
+      "60": "+ Eltern „können die Vorlesung aber im Foyer auf einem großen Bildschirm verfolgen“ (Begleitpersonen)."
+    },
+    "sb2_distraktoren": "Distraktoren aus fünf Wortarten: VERURSACHT (31: kein für), SORGFALT (33: Sinn), KÜRZEREN (35: widerspricht dem Folgesatz), OBWOHL (36: Verbstellung und Sinn), TROTZ (40: Sinn)."
+  }
+}

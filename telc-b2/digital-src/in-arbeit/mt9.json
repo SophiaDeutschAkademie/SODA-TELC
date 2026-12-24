@@ -1,0 +1,839 @@
+{
+  "id": 9,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie zuerst die zehn Überschriften. Lesen Sie dann die fünf Texte und entscheiden Sie, welche Überschrift (a–j) am besten zu welchem Text (1–5) passt.\nTragen Sie Ihre Lösungen in den Antwortbogen bei den Aufgaben 1–5 ein.",
+      "headlines": [
+        {
+          "letter": "a",
+          "text": "Betrieb gewährt Großeltern unbezahlten Urlaub"
+        },
+        {
+          "letter": "b",
+          "text": "Bezahlte Auszeit für frischgebackene Omas und Opas"
+        },
+        {
+          "letter": "c",
+          "text": "Ein Tag, an dem endlich alle ungestört arbeiten"
+        },
+        {
+          "letter": "d",
+          "text": "Erst zur Vorlesung, dann in die Fahrerkabine"
+        },
+        {
+          "letter": "e",
+          "text": "Häuser aus dem Drucker machen das Wohnen deutlich billiger"
+        },
+        {
+          "letter": "f",
+          "text": "Im alten Kirchturm läuten keine Glocken mehr"
+        },
+        {
+          "letter": "g",
+          "text": "Mittwochs bleibt die gesamte Abteilung zu Hause"
+        },
+        {
+          "letter": "h",
+          "text": "Neue Technik verkürzt die Bauzeit erheblich"
+        },
+        {
+          "letter": "i",
+          "text": "Studierende verdrängen fest angestellte Busfahrer"
+        },
+        {
+          "letter": "j",
+          "text": "Vom Gotteshaus zum Zuhause"
+        }
+      ],
+      "texts": [
+        {
+          "no": "1",
+          "paragraphs": [
+            "Wenn Tim Lennartz um 19.40 Uhr den Motor startet, sitzen die meisten seiner Kommilitonen längst beim Abendessen. Der 24-Jährige studiert Maschinenbau und steuert an zwei Abenden pro Woche einen 18 Meter langen Gelenkbus durch Aachen. Auf die Idee brachte ihn ein Plakat an der Haltestelle, mit dem die städtischen Verkehrsbetriebe gezielt Studierende anwarben. Für den Busführerschein, der normalerweise mehrere Tausend Euro kostet, musste er selbst nichts bezahlen; im Gegenzug hat er sich verpflichtet, mindestens zwei Jahre lang zu fahren. Nach vier Monaten mit Theorieunterricht und Übungsfahrten saß er zum ersten Mal allein am Steuer. „Vor lauter Aufregung habe ich gleich eine Haltestelle vergessen, und der halbe Bus hat laut protestiert“, erzählt er lachend. Inzwischen empfindet er die Fahrten sogar als angenehme Abwechslung zum Hörsaal. Rund 40 Studentinnen und Studenten gehören mittlerweile zum Team. Eingesetzt werden sie hauptsächlich abends und am Wochenende, also zu Zeiten, für die sich besonders schwer Personal finden lässt. Seinen Arbeitsplatz verliert deshalb nach Auskunft des Unternehmens niemand. Viele der langjährigen Fahrer haben vielmehr zum ersten Mal seit Jahren wieder regelmäßig samstags frei. Ob Lennartz nach dem Studium selbst Fahrzeuge entwickeln wird, weiß er noch nicht. Seinen Busführerschein behält er auf jeden Fall."
+          ]
+        },
+        {
+          "no": "2",
+          "paragraphs": [
+            "Auf einer Baustelle in Rosenhain arbeitet zurzeit ein haushoher Drucker. Er fährt an einem Metallrahmen entlang und trägt Schicht für Schicht weichen Beton auf, bis daraus Wände entstehen. Zwei Fachleute reichen aus, um den Drucker zu bedienen und zu überwachen. Für die Wände des Zweifamilienhauses, das später 160 Quadratmeter Wohnfläche haben wird, benötigt er insgesamt nur 100 Stunden. Ein Team von Maurern wäre damit mehrere Wochen beschäftigt. Öffnungen für Leitungen und Steckdosen werden schon beim Drucken berücksichtigt, und selbst runde Wände, die sonst viel Handarbeit verlangen, sind für die Maschine kein Problem. „Außerdem verbrauchen wir weniger Material, weil der Beton nur dort landet, wo er wirklich gebraucht wird“, erläutert die Architektin Solveig Rahn. Wer nun auf günstige Wohnungen hofft, muss sich allerdings gedulden. Bisher kostet ein gedrucktes Haus ungefähr genauso viel wie ein gemauertes, denn der Drucker ist teuer, und jeder einzelne Schritt muss von den Behörden geprüft werden. Zudem lassen sich weder das Dach noch die Fenster oder die Heizung drucken, sodass sich darum weiterhin Handwerksbetriebe aus der Umgebung kümmern. Das Interesse an dem neuen Verfahren ist trotzdem groß. Mehr als 1.200 Menschen haben die Baustelle bereits besichtigt, und im kommenden Jahr soll in der Nachbarstadt auf dieselbe Weise ein Mietshaus mit zwölf Wohnungen entstehen."
+          ]
+        },
+        {
+          "no": "3",
+          "paragraphs": [
+            "Wo früher der Altar stand, duftet es an diesem Morgen nach frischem Kaffee. Marlies Offermann stellt zwei Tassen auf den Küchentisch und zeigt nach oben, wo sich in zwölf Metern Höhe die alten Holzbalken der Kirche St. Barbara kreuzen. „Hier bin ich getauft worden, hier habe ich geheiratet, und jetzt koche ich hier meine Suppe“, sagt die 74-Jährige. Als die Gemeinde die Kirche vor fünf Jahren aufgab, weil sonntags meistens nur noch ein Dutzend Gläubige erschien, befürchteten viele im Viertel den Abriss. Stattdessen kaufte eine Genossenschaft das Gebäude aus dem Jahr 1928 und ließ im Inneren 15 barrierefreie Wohnungen einbauen, die sich um einen gemeinsamen Innenhof gruppieren. Weil die Kirche unter Denkmalschutz steht, durfte die Fassade nicht verändert werden, und auch die bunten Fenster blieben erhalten. An sonnigen Nachmittagen werfen sie blaue und rote Lichtflecken auf die Treppen. Ganz unproblematisch ist das Leben hier allerdings nicht. Die hohen Räume lassen sich nur mühsam heizen, und jedes Geräusch aus dem Innenhof dringt bis unters Dach. Auch unter den früheren Gemeindemitgliedern waren anfangs nicht alle mit dem Umbau einverstanden, denn einige empfanden es als unpassend, dass ausgerechnet dort künftig Wäsche getrocknet und Fußball geschaut werden sollte. Versöhnt hat viele, dass die Glocken im Turm weiterhin jeden Samstag um 18 Uhr läuten und eine kleine Kapelle für die Öffentlichkeit zugänglich bleibt. Ein Drittel der Wohnungen ist für Menschen mit geringem Einkommen reserviert, und auf der Warteliste stehen derzeit mehr als 200 Namen. Offermann hatte Glück, denn ihr Name wurde bei der Verlosung gezogen. „An Heiligabend“, sagt sie lächelnd, „habe ich jetzt den kürzesten Weg von allen.“"
+          ]
+        },
+        {
+          "no": "4",
+          "paragraphs": [
+            "Seit drei Monaten gilt in unserer Abteilung eine neue Regel, die meinen Mittwoch gerettet hat: An diesem Tag darf keine Besprechung stattfinden, weder im Konferenzraum noch per Video. Eingeführt hat sie unsere Chefin, nachdem sie ausgerechnet hatte, dass manche von uns beinahe die Hälfte ihrer Arbeitszeit in Besprechungen verbringen. Zugegeben, ich war zunächst skeptisch, denn ich rechnete damit, dass sich die Besprechungen einfach auf die übrigen Tage verschieben würden. Teilweise ist genau das passiert, und der Donnerstag ist seitdem spürbar anstrengender. Trotzdem möchte ich auf den Mittwoch nicht mehr verzichten. Wir sitzen zwar alle wie gewohnt im Büro, doch zum ersten Mal seit Jahren höre ich dort stundenlang nichts als das Klappern der Tastaturen. Aufgaben, die ich früher mit nach Hause genommen hätte, sind mittlerweile schon am Nachmittag erledigt. Bemerkenswert finde ich vor allem, wie viele Besprechungen sich plötzlich als überflüssig erwiesen haben. Wer nicht sofort alle zusammenrufen kann, denkt offenbar gründlicher nach und klärt manche Angelegenheit mit einem kurzen Anruf. Eine Kollegin wünscht sich deshalb bereits einen zweiten Tag dieser Art, doch so weit würde ich nicht gehen, denn manche gute Idee entsteht erst, wenn alle gemeinsam an einem Tisch sitzen. Allen, die einen vollen Terminkalender für einen Beweis ihrer Wichtigkeit halten, kann ich den Versuch jedoch nur empfehlen."
+          ]
+        },
+        {
+          "no": "5",
+          "paragraphs": [
+            "Beschäftigte des Möbelherstellers Wenning im westfälischen Telgte erhalten seit Januar fünf zusätzliche freie Tage, sobald sie Großmutter oder Großvater werden. Das Familienunternehmen mit 340 Beschäftigten zahlt in dieser Zeit den vollen Lohn weiter und verlangt lediglich eine Kopie der Geburtsurkunde. Die sogenannte Enkelzeit muss innerhalb des ersten Lebensjahres des Enkelkindes genommen werden, auf Wunsch auch in einzelnen Tagen. Angeregt wurde sie vom Betriebsrat, der darauf hingewiesen hatte, dass beinahe ein Drittel der Belegschaft älter als 55 Jahre ist. „Viele unserer erfahrensten Leute überlegen, früher in Rente zu gehen, um sich stärker um die Familie zu kümmern“, sagt Geschäftsführer Jost Wenning. „Vielleicht bleiben sie uns auf diese Weise ein wenig länger erhalten.“ Im ersten Halbjahr haben bereits 14 Frauen und Männer das Angebot genutzt, darunter auch ein 48-jähriger Lagerarbeiter, der gleich zweifacher Großvater wurde. Mehrere Unternehmen aus der Region haben sich inzwischen nach den Erfahrungen erkundigt."
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "1",
+          "answer": "d"
+        },
+        {
+          "no": "2",
+          "answer": "h"
+        },
+        {
+          "no": "3",
+          "answer": "j"
+        },
+        {
+          "no": "4",
+          "answer": "c"
+        },
+        {
+          "no": "5",
+          "answer": "b"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie zuerst den Artikel und lösen Sie dann die Aufgaben 6–10 zu dem Text.",
+      "kind": "article",
+      "title": "Haben Sie schon gehört?",
+      "lead": "Über Abwesende zu reden, gilt als schlechte Angewohnheit. Die Psychologin Friederike Mahnke sieht das anders und hat dem Klatsch ein ganzes Buch gewidmet, das klug unterhält, aber nicht in jedem Kapitel überzeugt.",
+      "paragraphs": [
+        "Kaum hat der Kollege die Teeküche verlassen, senken die anderen die Stimme: Stimmt es, dass er gekündigt hat? Mit dieser alltäglichen Szene beginnt Friederike Mahnkes Buch „Unter uns gesagt“, und vermutlich fühlen sich die meisten Leser sofort ertappt. Denn wer von sich behauptet, niemals zu tratschen, wird schon auf den ersten Seiten mit einer amerikanischen Untersuchung konfrontiert, für die 467 Freiwillige mehrere Tage lang ein kleines Aufnahmegerät trugen. Das Gerät speicherte in regelmäßigen Abständen kurze Ausschnitte ihrer Gespräche, die anschließend ausgewertet wurden. Im Durchschnitt redeten die Versuchspersonen täglich 52 Minuten über Menschen, die gerade nicht anwesend waren, und kaum jemand verzichtete ganz darauf.",
+        "Überraschender als die Dauer ist der Inhalt. Rund drei Viertel dieser Gespräche waren weder lobend noch abwertend, sondern enthielten einfache Informationen, etwa dass die Nachbarin umzieht oder dass der Neffe eine neue Stelle gefunden hat. Nur rund 15 Prozent der Gespräche fielen negativ aus. Auch ein hartnäckiges Vorurteil widerlegt die Untersuchung. Frauen sprachen zwar insgesamt häufiger über Abwesende als Männer, doch das betraf ausschließlich die neutralen Gespräche, und schlecht geredet wurde von beiden Geschlechtern gleich oft. Einen deutlichen Unterschied machte dagegen das Alter, denn jüngere Teilnehmer äußerten sich öfter abfällig als ältere.",
+        "Warum aber reden wir überhaupt so gern über andere? Mahnke stützt sich hier auf den britischen Anthropologen Robin Dunbar, der den Klatsch mit der Fellpflege bei Affen vergleicht. Während sich die Tiere gegenseitig kraulen und dadurch Vertrauen aufbauen, übernehme beim Menschen das Gespräch diese Aufgabe. Wer mir etwas Vertrauliches erzählt, gibt mir nämlich zu verstehen, dass er mich zu seinen Verbündeten zählt. Nebenbei erfahre ich, auf wen ich mich verlassen kann und welche ungeschriebenen Regeln in einer Gemeinschaft gelten. Klatsch wäre demnach eine Art sozialer Klebstoff, der menschliche Gruppen auch dann noch zusammenhält, wenn sie für gegenseitiges Kraulen längst zu groß geworden sind.",
+        "Besonders lesenswert ist das Kapitel, in dem es um den Klatsch als Warnung geht. In einem Experiment der Universität Berkeley beobachteten Versuchspersonen ein Spiel, bei dem sich ein Teilnehmer auf Kosten der anderen bereicherte. Den Zuschauern schlug daraufhin das Herz schneller, es beruhigte sich aber wieder, sobald sie dem nächsten Mitspieler eine kurze Nachricht über den unfairen Gegner schreiben durften. Klatsch, so folgert die Autorin, schützt also nicht nur mögliche Opfer, sondern entlastet auch die Menschen, die ihn verbreiten.",
+        "So anregend diese Beispiele sind, an einer Stelle macht es sich Mahnke entschieden zu leicht. Wie sehr Menschen darunter leiden, wenn über sie Unwahres verbreitet wird, behandelt die Autorin auf ganzen vier von 270 Seiten, und Gerüchte im Internet, die sich kaum noch zurückholen lassen, erwähnt sie lediglich am Rande. Gerade hier hätte man sich von einer Psychologin mehr gewünscht. Versöhnlich stimmt dann aber das Schlusskapitel, in dem sie eine brauchbare Regel für den Alltag vorschlägt. Über Abwesende solle man nur das erzählen, was man auch in ihrer Gegenwart wiederholen würde. In der Teeküche müsste dann übrigens niemand verstummen, denn Gutes über andere zu verbreiten, ist ausdrücklich erwünscht.",
+        "Friederike Mahnke: Unter uns gesagt. Warum wir über andere reden. 270 Seiten, 22 Euro."
+      ],
+      "source": "",
+      "taskInstruction": "Lösen Sie die Aufgaben 6–10. Entscheiden Sie, welche Lösung (a, b oder c) richtig ist, und tragen Sie Ihre Lösung in den Antwortbogen bei den Aufgaben 6–10 ein.",
+      "items": [
+        {
+          "no": "6",
+          "stem": "Die amerikanische Untersuchung ergab, dass die Teilnehmenden",
+          "options": {
+            "a": "vor allem schlecht über andere redeten.",
+            "b": "sich wegen der Aufnahmegeräte zurückhielten.",
+            "c": "fast eine Stunde am Tag tratschten."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "7",
+          "stem": "Im Vergleich zu Männern",
+          "options": {
+            "a": "lästern Frauen nicht häufiger.",
+            "b": "reden Frauen seltener über Abwesende.",
+            "c": "äußern sich Frauen öfter lobend über andere."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "8",
+          "stem": "Nach Dunbars Ansicht hilft Klatsch dabei,",
+          "options": {
+            "a": "Regeln für alle Mitglieder verbindlich festzulegen.",
+            "b": "von eigenen Schwächen abzulenken.",
+            "c": "Beziehungen in einer Gruppe zu festigen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "9",
+          "stem": "Das Experiment in Berkeley zeigt, dass",
+          "options": {
+            "a": "unfaire Spieler durch Klatsch nervös werden.",
+            "b": "es guttut, andere vor Egoisten zu warnen.",
+            "c": "Zuschauer sich lieber aus Konflikten heraushalten."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "10",
+          "stem": "Im Artikel wird kritisiert, dass das Buch",
+          "options": {
+            "a": "zu wenig auf die Opfer von Gerüchten eingeht.",
+            "b": "keinerlei Ratschläge für den Alltag gibt.",
+            "c": "sich zu ausführlich mit dem Internet beschäftigt."
+          },
+          "answer": "a"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie zuerst die zehn Situationen (11–20) und dann die zwölf Info-Texte (a–l). Welcher Info-Text passt zu welcher Situation? Sie können jeden Info-Text nur einmal verwenden.\nMarkieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 11–20.\nManchmal gibt es keine Lösung. Markieren Sie dann x.",
+      "items": [
+        {
+          "no": "11",
+          "text": "Ein Kollege möchte sonntags lange wandern und etwas lernen.",
+          "answer": "j"
+        },
+        {
+          "no": "12",
+          "text": "Eine Bekannte aus dem Umland sucht Ersatzgroßeltern für ihr Kind.",
+          "answer": "x"
+        },
+        {
+          "no": "13",
+          "text": "Eine Erzieherin möchte mit ihrer Gruppe einfache Versuche machen.",
+          "answer": "l"
+        },
+        {
+          "no": "14",
+          "text": "Eine Freundin zieht ihre Kinder allein groß und sucht Kontakte.",
+          "answer": "i"
+        },
+        {
+          "no": "15",
+          "text": "Ihr Neffe (16) möchte einmal wie ein Forscher arbeiten.",
+          "answer": "d"
+        },
+        {
+          "no": "16",
+          "text": "Ihr Sohn möchte wissen, wie sich Tiere im Dunkeln zurechtfinden.",
+          "answer": "b"
+        },
+        {
+          "no": "17",
+          "text": "Ihr Vater findet Vulkane spannend, kann aber kaum laufen.",
+          "answer": "h"
+        },
+        {
+          "no": "18",
+          "text": "Ihre Mutter möchte gefahrlos Zutaten aus der Natur sammeln.",
+          "answer": "f"
+        },
+        {
+          "no": "19",
+          "text": "Ihre Nachbarn müssen arbeiten, obwohl ihr Kind Fieber hat.",
+          "answer": "c"
+        },
+        {
+          "no": "20",
+          "text": "Ihre Nichte (15) möchte sich mit Kinderbetreuung Geld verdienen.",
+          "answer": "g"
+        }
+      ],
+      "infos": [
+        {
+          "letter": "a",
+          "header": "",
+          "tag": "",
+          "title": "Wunschgroßeltern gesucht und gefunden",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Oma und Opa wohnen Hunderte Kilometer entfernt oder leben nicht mehr? Unsere Ehrenamtlichen schenken Familien jede Woche einen Nachmittag, an dem sie vorlesen, Waffeln backen oder die Kinder auf den Spielplatz begleiten. Vermittelt werden sie ausschließlich an Familien, die innerhalb der Aachener Stadtgrenzen leben und mindestens ein Kind im Alter zwischen einem und zehn Jahren haben. Bei Krankheit des Kindes können unsere Wunschgroßeltern leider nicht aushelfen."
+          ],
+          "footer": "Doris Kaulen · Generationenbüro · Tel. 0241 / 47 30 12"
+        },
+        {
+          "letter": "b",
+          "header": "28. AUGUST",
+          "tag": "Sa",
+          "title": "Unterwegs mit den Jägern der Nacht",
+          "subtitle": "",
+          "facts": [
+            "20–22 Uhr"
+          ],
+          "body": [
+            "Sie schlafen kopfüber, orientieren sich mit den Ohren und vertilgen in einer einzigen Nacht Hunderte Insekten: Fledermäuse gehören zu den erstaunlichsten Bewohnern unserer Parks. Bei einem Spaziergang über den Lousberg machen wir ihre Rufe mit speziellen Geräten hörbar und erklären, warum viele Arten gefährdet sind. Kinder ab sechs Jahren sind in Begleitung Erwachsener herzlich willkommen, die Teilnahme ist kostenlos. Bei Regen verschieben wir die Veranstaltung auf Sonntag."
+          ],
+          "footer": "Umweltzentrum am Lousberg"
+        },
+        {
+          "letter": "c",
+          "header": "",
+          "tag": "Auch kurzfristig",
+          "title": "Kind krank, Chef ungeduldig?",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Husten, Schnupfen, erhöhte Temperatur, und ausgerechnet morgen steht ein wichtiger Kundentermin an? In solchen Situationen schicken wir eine erfahrene Betreuerin zu Ihnen nach Hause, die sich liebevoll um Ihr Kind kümmert, ihm Kräutertee kocht und Geschichten vorliest. Ein Telefonanruf am Vorabend bis 19 Uhr genügt. Die Betreuung ist für Kinder bis zwölf Jahre gedacht und kostet je nach Einkommen zwischen sechs und vierzehn Euro pro Stunde, wobei manche Arbeitgeber freiwillig etwas dazuzahlen."
+          ],
+          "footer": "Betreuungsnetz Rappelkiste · Tel. 0241 / 55 91 40"
+        },
+        {
+          "letter": "d",
+          "header": "",
+          "tag": "",
+          "title": "EIN SAMSTAG IM LABOR",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Wie macht man einen Fingerabdruck sichtbar, und was verrät ein einzelnes Haar unter dem Mikroskop? In unserem Schülerlabor tauscht du das Klassenzimmer gegen einen echten Arbeitsplatz in der Wissenschaft. Unter Anleitung von Studierenden planst du eigene Experimente, wertest die Ergebnisse aus und präsentierst sie am Nachmittag den anderen Teilnehmenden. Mitmachen können alle ab 14 Jahren, die noch zur Schule gehen, auch ohne ausgezeichnete Noten in Chemie. Die notwendige Schutzkleidung bekommst du selbstverständlich von uns."
+          ],
+          "footer": "HOCHSCHULE AACHEN-SÜD · 9–16 UHR · 12 EURO · TEL. 0241 / 60 09 33"
+        },
+        {
+          "letter": "e",
+          "header": "EIN WOCHENENDE NUR FÜR EUCH",
+          "tag": "",
+          "title": "Zelten mit Papa",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Einmal jährlich laden wir Väter ein, gemeinsam mit ihren Kindern ein Wochenende zwischen Lagerfeuer und Stockbrot am Rursee zu verbringen. Auf dem Programm stehen der Bau einer Seilbrücke, eine Paddeltour zu einer kleinen Insel und ein gemeinsamer Kochabend. Erfahrung ist nicht nötig, und wer keine eigene Campingausrüstung besitzt, kann Zelte und Schlafsäcke kostenlos bei uns ausleihen. Das Angebot eignet sich für Kinder zwischen sechs und zwölf Jahren, die bereits sicher schwimmen können."
+          ],
+          "footer": "2.–4. Juli · 95 Euro für zwei Personen · Väterzentrum West"
+        },
+        {
+          "letter": "f",
+          "header": "",
+          "tag": "",
+          "title": "Was am Wegrand wächst",
+          "subtitle": "KRÄUTERSPAZIERGANG MIT KOSTPROBEN",
+          "facts": [],
+          "body": [
+            "Giersch, Brennnessel, Vogelmiere: Was viele als Unkraut ausreißen, landete früher selbstverständlich im Kochtopf. Auf einem gemütlichen Rundgang durch den Aachener Wald lernen Sie, genießbare Arten zuverlässig von ihren giftigen Doppelgängern zu unterscheiden. Anschließend bereiten wir aus den gesammelten Blättern gemeinsam eine Suppe zu. Die Strecke ist nur zwei Kilometer lang, und Vorkenntnisse brauchen Sie keine."
+          ],
+          "footer": "April bis Juni, samstags 14 Uhr · 18 Euro · Tel. 0241 / 38 72 05"
+        },
+        {
+          "letter": "g",
+          "header": "JUGENDWERK BURTSCHEID E. V.",
+          "tag": "",
+          "title": "Das Babysitter-Diplom",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Wickeln, trösten, füttern und im Notfall richtig reagieren: An zwei Samstagen vermitteln wir Jugendlichen ab 14 Jahren alles, was zuverlässige Babysitter wissen müssen. Eine Kinderkrankenpflegerin erklärt, was bei kleineren Unfällen zu tun ist, und eine Erzieherin stellt Spielideen für verschiedene Altersstufen vor. Wer die Prüfung besteht, erhält eine Urkunde und wird auf Wunsch in unsere Kartei aufgenommen, über die Eltern aus der Umgebung eine bezahlte Aushilfe suchen."
+          ],
+          "footer": "Kursgebühr: 35 Euro · Tel. 0241 / 66 18 27"
+        },
+        {
+          "letter": "h",
+          "header": "AKADEMIE AM ABEND",
+          "tag": "",
+          "title": "Feuer unter der Eifel",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Vor etwa 13.000 Jahren brach in der Eifel ein Vulkan aus, dessen Asche bis nach Schweden und Norditalien gelangte. Ist dieses Kapitel der Erdgeschichte endgültig abgeschlossen, oder brodelt es noch immer unter unseren Füßen? In ihrem bebilderten Vortrag berichtet die Geologin Ellen Rosenkranz von den neuesten Messergebnissen und zeigt verschiedene Gesteinsproben, die das Publikum anschließend sogar anfassen darf. Der Veranstaltungsort ist mit dem Aufzug erreichbar, und es gibt ausreichend Sitzplätze."
+          ],
+          "footer": "Donnerstag, 14. Oktober, 19 Uhr · Eintritt 5 Euro · Altes Zollhaus"
+        },
+        {
+          "letter": "i",
+          "header": "",
+          "tag": "OFFENER TREFF",
+          "title": "Sonntagsfrühstück für Einelternfamilien",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Sonntage können ziemlich lang werden, wenn man keinen Partner an seiner Seite hat. Deshalb laden wir an jedem ersten Sonntag im Monat alleinerziehende Mütter und Väter zu einem gemütlichen Frühstück ein. Während Sie sich in Ruhe mit anderen Eltern austauschen, werden die Kinder nebenan von einer ausgebildeten Erzieherin betreut. Alle zwei Monate beantwortet außerdem eine Rechtsanwältin Ihre Fragen zu Unterhalt und Sorgerecht. Einen festen Eintrittspreis gibt es nicht, stattdessen bezahlt jeder, was er sich leisten kann."
+          ],
+          "footer": "Familiencafé Zuckerschnute · 10–13 Uhr · ohne Anmeldung"
+        },
+        {
+          "letter": "j",
+          "header": "",
+          "tag": "",
+          "title": "Durch das Land der Krater",
+          "subtitle": "Geführte Tagestour in der Vulkaneifel",
+          "facts": [],
+          "body": [
+            "Kraterseen, erstarrte Lava und Quellen, in denen es geheimnisvoll blubbert: Auf dieser 16 Kilometer langen Rundwanderung führt Sie ein Geologe zu den eindrucksvollsten Zeugnissen der Erdgeschichte. An mehreren Stationen erfahren Sie, wie die Landschaft entstanden ist und weshalb Fachleute sie bis heute beobachten. Unterwegs überwinden wir rund 400 Höhenmeter, daher sind Ausdauer und festes Schuhwerk erforderlich."
+          ],
+          "footer": "jeden dritten Sonntag im Monat · Abfahrt 8 Uhr am Hauptbahnhof · 39 Euro einschließlich Busfahrt"
+        },
+        {
+          "letter": "k",
+          "header": "",
+          "tag": "",
+          "title": "Doppeltes Glück!",
+          "subtitle": "Treffen für Zwillingseltern",
+          "facts": [],
+          "body": [
+            "Zwei Babys, vier Augenringe und niemals eine freie Hand: Wer Zwillinge oder Drillinge hat, versteht sofort, wovon ich rede. Seit dem Frühjahr treffen wir uns alle zwei Wochen in meinem Wintergarten, trinken gemeinsam Kaffee und geben uns gegenseitig Ratschläge für den alltäglichen Wahnsinn. Außerdem werden bei uns gut erhaltene Kinderkleidung und Geschwisterwagen weitergegeben. Neue Gesichter aus Aachen und der gesamten Umgebung sind jederzeit willkommen."
+          ],
+          "footer": "Meldet euch bei Jasmin: 0157 / 392 00 48"
+        },
+        {
+          "letter": "l",
+          "header": "",
+          "tag": "",
+          "title": "FORSCHERKISTEN ZUM AUSLEIHEN",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Warum schwimmt ein Schiff, und wie kommt der Strom in die Lampe? Unsere zwölf Kisten enthalten alles, was Kindergärten und Grundschulen für kleine Experimente benötigen, nämlich Material für 20 Kinder, bebilderte Anleitungen und Hintergrundwissen für die Erwachsenen. Ausgeliehen werden die Kisten für jeweils drei Wochen, ohne dass dafür Gebühren anfallen, lediglich verbrauchtes Material muss ersetzt werden. An Privatpersonen können wir leider nichts verleihen, weil die Nachfrage der Einrichtungen bereits sehr hoch ist."
+          ],
+          "footer": "Haus der Technik, Aachen · Tel. 0241 / 90 26 71"
+        }
+      ]
+    },
+    "sb1": {
+      "instruction": "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort (a, b oder c) in die jeweilige Lücke passt. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 21–30.",
+      "paragraphs": [
+        "Sehr geehrte Frau Savelsberg,",
+        "im Namen des gesamten Fördervereins möchte ich mich herzlich {{21}} Ihre großzügige Spende bedanken. {{22}} Ihrer Unterstützung konnten wir im Frühjahr vier weitere Geigen, zwei Celli und ein Fagott anschaffen, sodass momentan 34 Kinder aus den Klassen fünf bis sieben regelmäßig gemeinsam proben können. Ohne dieses Geld {{23}} unser Nachwuchsorchester vermutlich schon vor den Sommerferien aufgelöst worden.",
+        "Auf Vorschlag unseres {{24}} haben wir uns für ältere Instrumente entschieden, die in einer Aachener Werkstatt gründlich überholt wurden. Sie sind {{25}} gebraucht, klingen aber hervorragend und haben nur einen Bruchteil des Neupreises gekostet. {{26}} die Instrumente im Musikraum bereitstehen, haben sich die Anmeldungen beinahe verdoppelt, vor allem weil sich viele Familien ein eigenes Instrument nicht leisten könnten. Selbstverständlich achten wir darauf, dass mit dem wertvollen Material vorsichtig umgegangen {{27}}, und jedes der {{28}} Instrumente wird einmal im Halbjahr von einem Fachmann überprüft.",
+        "Ein eigenes Orchester für die jüngeren Klassen ist etwas, {{29}} unsere Schule lange geträumt hat. Damit Sie sich selbst von den Fortschritten der Kinder überzeugen können, möchten wir Sie und Ihre Familie zu unserem Herbstkonzert am Freitag, dem 8. Oktober, um 18 Uhr einladen, für das wir Ihnen bereits vier Plätze in der ersten Reihe reserviert haben. Ihrer Antwort sehen wir mit großer Freude {{30}}.",
+        "Mit herzlichen Grüßen",
+        "Gregor Plum",
+        "Vorsitzender des Fördervereins"
+      ],
+      "items": [
+        {
+          "no": "21",
+          "options": {
+            "a": "für",
+            "b": "bei",
+            "c": "über"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "22",
+          "options": {
+            "a": "Trotz",
+            "b": "Dank",
+            "c": "Statt"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "23",
+          "options": {
+            "a": "würde",
+            "b": "hätte",
+            "c": "wäre"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "24",
+          "options": {
+            "a": "Dirigenten",
+            "b": "Dirigent",
+            "c": "Dirigents"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "25",
+          "options": {
+            "a": "sowohl",
+            "b": "zwar",
+            "c": "weder"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "Seitdem",
+            "b": "Obwohl",
+            "c": "Damit"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "werden",
+            "b": "wird",
+            "c": "ist"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "ausgeliehener",
+            "b": "ausleihenden",
+            "c": "ausgeliehenen"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "worauf",
+            "b": "woran",
+            "c": "wovon"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "voraus",
+            "b": "entgegen",
+            "c": "gegenüber"
+          },
+          "answer": "b"
+        }
+      ],
+      "types": [
+        "Rektion (sich bedanken für)",
+        "Präposition mit Genitiv (dank)",
+        "Konjunktiv II im Passiv (wäre … aufgelöst worden)",
+        "n-Deklination (des Dirigenten)",
+        "zweiteiliger Konnektor (zwar … aber)",
+        "temporale Konjunktion (seitdem)",
+        "unpersönliches Passiv (umgegangen wird)",
+        "Partizip II als Attribut (Genitiv Plural)",
+        "Pronominaladverb als Relativwort (wovon)",
+        "Verbzusatz (einer Sache entgegensehen)"
+      ]
+    },
+    "sb2": {
+      "instruction": "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort aus dem Kasten (a–o) in die Lücken 31–40 passt. Sie können jedes Wort im Kasten nur einmal verwenden. Nicht alle Wörter passen in den Text. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 31–40.",
+      "title": "Wie das Wetter zu seinen Namen kommt",
+      "paragraphs": [
+        "Wenn Hoch „Dieter“ für Sonnenschein sorgt und Tief „Petra“ für Dauerregen, klingt es im Wetterbericht beinahe so, als wäre von guten Bekannten die {{31}}. Dass Hoch- und Tiefdruckgebiete in Mitteleuropa überhaupt Vornamen tragen, {{32}} auf eine Berliner Studentin zurück. Karla Wege, die später als Fernsehmeteorologin bekannt wurde, schlug 1954 am Institut für Meteorologie der Freien Universität vor, den Druckgebieten Namen zu geben, {{33}} man sie auf den Wetterkarten leichter voneinander unterscheiden konnte.",
+        "Jahrzehntelang bekamen die angenehmen Hochs ausschließlich männliche, die ungemütlichen Tiefs ausschließlich weibliche Vornamen. {{34}} protestierten unter anderem Frauenverbände, und so wechseln sich die Geschlechter inzwischen jährlich ab. In geraden Jahren tragen die Tiefdruckgebiete weibliche Namen, in ungeraden Jahren die Hochdruckgebiete. Vergeben werden die Namen in alphabetischer {{35}}, sodass auf „Anton“ immer ein Name mit B folgt.",
+        "{{36}} mehr als zwanzig Jahren kann sich auch die Bevölkerung an der Namensgebung {{37}}. Eine Patenschaft für ein Hoch kostet momentan 390 Euro, während ein Tief bereits für 260 Euro zu haben ist. Dieser Preisunterschied hat einen {{38}} Grund, denn Hochdruckgebiete bleiben in der Regel länger auf der Wetterkarte, sodass ihr Name häufiger in den Nachrichten erwähnt wird. Akzeptiert werden nur Vornamen, die auch ein Standesamt zulassen würde. Die Einnahmen kommen den Studierenden zugute, die an der Wetterstation in Berlin-Dahlem rund um die Uhr Beobachtungen durchführen, wodurch eine wertvolle Messreihe erhalten bleibt, die bereits 1908 begonnen wurde.",
+        "Ein gewisses {{39}} gehen die Paten allerdings ein, denn niemand kann vorhersagen, ob das gekaufte Tief lediglich ein paar Regentropfen bringt {{40}} als schwerer Sturm in Erinnerung bleibt. Umtauschen lässt sich das bestellte Wetter jedenfalls auch bei größter Enttäuschung nicht."
+      ],
+      "words": {
+        "a": "AB",
+        "b": "BETEILIGEN",
+        "c": "DAGEGEN",
+        "d": "DAMIT",
+        "e": "DARÜBER",
+        "f": "EINFACHEN",
+        "g": "GEHT",
+        "h": "LEICHTEN",
+        "i": "ODER",
+        "j": "PROBLEM",
+        "k": "REDE",
+        "l": "REIHENFOLGE",
+        "m": "RISIKO",
+        "n": "SEIT",
+        "o": "TEILNEHMEN"
+      },
+      "items": [
+        {
+          "no": "31",
+          "answer": "k"
+        },
+        {
+          "no": "32",
+          "answer": "g"
+        },
+        {
+          "no": "33",
+          "answer": "d"
+        },
+        {
+          "no": "34",
+          "answer": "c"
+        },
+        {
+          "no": "35",
+          "answer": "l"
+        },
+        {
+          "no": "36",
+          "answer": "n"
+        },
+        {
+          "no": "37",
+          "answer": "b"
+        },
+        {
+          "no": "38",
+          "answer": "f"
+        },
+        {
+          "no": "39",
+          "answer": "m"
+        },
+        {
+          "no": "40",
+          "answer": "i"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören nun eine Nachrichtensendung. Dazu sollen Sie fünf Aufgaben lösen. Sie hören die Nachrichtensendung nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 41–45. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 41–45. Sie haben dazu 30 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "41",
+          "text": "Ob die Tageskarte auf Dauer auch im Ausland gültig bleibt, ist noch offen.",
+          "answer": "R"
+        },
+        {
+          "no": "42",
+          "text": "Haushalte, deren Tonnen heute voll geblieben sind, müssen sich zwei Wochen gedulden.",
+          "answer": "F"
+        },
+        {
+          "no": "43",
+          "text": "Dank einiger treuer Besucher werden in dem alten Kino auch künftig Filme gezeigt.",
+          "answer": "R"
+        },
+        {
+          "no": "44",
+          "text": "Die Zahl der angemeldeten Hunde wächst langsamer als in den Jahren zuvor.",
+          "answer": "R"
+        },
+        {
+          "no": "45",
+          "text": "Die junge Frau hat für ihre Ehrlichkeit eine Belohnung des Vereins angenommen.",
+          "answer": "F"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören ein Rundfunk-Interview. Dazu sollen Sie zehn Aufgaben lösen. Sie hören dieses Interview nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 46–55. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 46–55. Sie haben dazu 60 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "46",
+          "text": "Den Welthandel kannte Herr Radermacher vorher nur aus der Theorie.",
+          "answer": "R"
+        },
+        {
+          "no": "47",
+          "text": "Bis zur Abfahrt verging beinahe ein ganzes Jahr.",
+          "answer": "R"
+        },
+        {
+          "no": "48",
+          "text": "An Bord freundete er sich mit anderen Passagieren an.",
+          "answer": "F"
+        },
+        {
+          "no": "49",
+          "text": "Seine Unterkunft war klein und hatte kein Tageslicht.",
+          "answer": "F"
+        },
+        {
+          "no": "50",
+          "text": "Der Tagesablauf an Bord wurde vom Essen bestimmt.",
+          "answer": "R"
+        },
+        {
+          "no": "51",
+          "text": "Die Kommandobrücke durfte er nur im Hafen betreten.",
+          "answer": "F"
+        },
+        {
+          "no": "52",
+          "text": "Er las weniger, als er sich vorgenommen hatte.",
+          "answer": "R"
+        },
+        {
+          "no": "53",
+          "text": "Während des Sturms ging es ihm gesundheitlich schlecht.",
+          "answer": "F"
+        },
+        {
+          "no": "54",
+          "text": "Wie viel Zeit für Landgänge bleibt, lässt sich vorher kaum sagen.",
+          "answer": "R"
+        },
+        {
+          "no": "55",
+          "text": "Verglichen mit einer Kreuzfahrt war die Reise ein Schnäppchen.",
+          "answer": "F"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören jetzt fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Ansagen nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 56–60. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "",
+      "items": [
+        {
+          "no": "56",
+          "text": "Um an der Besprechung am Dienstag teilnehmen zu können, muss Frau Dreesen verreisen.",
+          "answer": "F"
+        },
+        {
+          "no": "57",
+          "text": "Auch ohne Französischkenntnisse kann man dem Vortrag in Halle zwei mit technischer Hilfe folgen.",
+          "answer": "R"
+        },
+        {
+          "no": "58",
+          "text": "Auch Gäste, die erst mitten in der Nacht im Hotel eintreffen, gelangen noch in ihr Zimmer.",
+          "answer": "R"
+        },
+        {
+          "no": "59",
+          "text": "Das Geschäft nimmt Geschenke nur dann zurück, wenn man den Kaufbeleg vorzeigen kann.",
+          "answer": "F"
+        },
+        {
+          "no": "60",
+          "text": "Wer beim gemeinsamen Singen mitmachen möchte, sollte die Texte der Lieder auswendig können.",
+          "answer": "F"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "intro": "Wählen Sie zuerst zwischen Aufgabe A und Aufgabe B. Entscheiden Sie schnell, denn die zur Verfügung stehende Zeit ist begrenzt auf 30 Minuten!",
+    "tasks": [
+      {
+        "letter": "A",
+        "kind": "Bitte um Informationen",
+        "lead": "Am Schwarzen Brett Ihrer Firma hängt folgendes Angebot:",
+        "ad": {
+          "header": "Unterwelt Eifel",
+          "tag": "ABENTEUER UNTER DER ERDE",
+          "title": "Da unten klingelt garantiert kein Telefon",
+          "subtitle": "",
+          "facts": [
+            "Touren das ganze Jahr über",
+            "rund drei Stunden unter der Erde",
+            "Gruppen von vier bis acht Personen",
+            "Helm und Lampe im Preis inbegriffen",
+            "ab 69 Euro pro Person"
+          ],
+          "body": [
+            "Entdecken Sie mit uns eine Höhle, die für Touristen sonst geschlossen bleibt! Unsere erfahrenen Höhlenführerinnen und Höhlenführer begleiten Sie sicher durch enge Gänge und riesige Hallen."
+          ],
+          "footer": "Jetzt eine Tour anfragen! · info@unterwelt-eifel.de"
+        },
+        "situation": [
+          "Sie möchten eine Höhlentour verschenken und sich vor der Buchung genauer informieren. Schreiben Sie eine E-Mail an Unterwelt Eifel."
+        ],
+        "choice": [
+          "Behandeln Sie darin entweder",
+          "a) drei der folgenden Punkte oder",
+          "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl."
+        ],
+        "points": [
+          "Erklären Sie, wem Sie die Höhlentour schenken möchten und zu welchem Anlass.",
+          "Fragen Sie, welche gesundheitlichen Voraussetzungen die Teilnehmenden erfüllen müssen.",
+          "Erkundigen Sie sich nach der passenden Kleidung.",
+          "Bitten Sie um nähere Angaben zum Ablauf, zum Beispiel zum Treffpunkt und zur Anreise."
+        ],
+        "closing": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Schreiben Sie mindestens 150 Wörter.",
+        "words": 150,
+        "model": {
+          "label": "Beispiel für Variante b): zwei Leitpunkte und ein eigener Aspekt (ca. 170 Wörter)",
+          "text": "Betreff: Fragen zu einer Höhlentour für vier Personen\n\nSehr geehrte Damen und Herren,\n\nam Schwarzen Brett unserer Firma hängt Ihr Angebot, das mich sofort neugierig gemacht hat. Bevor ich etwas buche, würde ich gern einige Einzelheiten klären.\n\nMeine Schwester wird im Oktober vierzig und wandert für ihr Leben gern. Auf hohen Bergen war sie schon oft, in einer Höhle dagegen noch nie. Deshalb möchte ich ihr zum Geburtstag die Tour schenken und sie mit zwei Freundinnen begleiten.\n\nUnsicher bin ich allerdings wegen der Kleidung. Reichen feste Wanderschuhe aus, oder brauchen wir Gummistiefel? Wie kalt ist es dort unten im Herbst, und sollten wir warme Handschuhe mitbringen? Falls Sie auch Schutzanzüge verleihen, würde mich außerdem interessieren, was das kostet.\n\nZum Schluss hätte ich noch eine besondere Bitte: Dürften wir unterwegs eine kurze Pause machen und mit einem Glas Sekt auf meine Schwester anstoßen? Die Gläser und die Flasche nehmen wir selbstverständlich wieder mit nach oben.\n\nFür eine kurze Rückmeldung in den nächsten Tagen wäre ich Ihnen dankbar.\n\nMit freundlichen Grüßen\nDilnoza Yusupova",
+          "notes": "Leitpunkte\n1 Beschenkte und Anlass → Schwester, vierzigster Geburtstag, wandert gern\n3 Kleidung → Schuhe, Temperatur im Herbst, Leihanzüge\n+ eigener Aspekt → in der Höhle auf den Geburtstag anstoßen\n– Gesundheit (Leitpunkt 2) und Ablauf (Leitpunkt 4) bewusst weggelassen.\nAufbau\nBetreff · förmliche Anrede · Angebot als Anlass · zwei Leitpunkte mit eigenen Angaben · eigener Aspekt als höfliche Bitte · Bitte um Rückmeldung · Gruß\nBewertung\nI Berücksichtigung der Leitpunkte: zwei Leitpunkte und ein eigener Aspekt, jeder mit Einzelheiten und passenden Fragen.\nII Kommunikative Gestaltung: höfliche Wendungen (würde ich gern, Dürften wir …, wäre ich Ihnen dankbar), Verknüpfungen wie bevor, dagegen, deshalb, falls.\nIII Formale Richtigkeit: Fehler dürfen das Verständnis nicht beeinträchtigen.\nTypische Fehler: Fragen, die das Angebot schon beantwortet (Preis, Dauer, Helm) · eigener Aspekt ohne Bezug zur Höhlentour · Leitpunkte nur aufgezählt · unter 150 Wörtern bleiben."
+        }
+      },
+      {
+        "letter": "B",
+        "kind": "Beschwerde",
+        "lead": "Bevor im Internet ein Video startete, haben Sie folgende Werbung gesehen:",
+        "ad": {
+          "header": "TRAUMWOLKE · AUSGESCHLAFEN IN DEN TAG",
+          "tag": "",
+          "title": "Die Matratze, die zu Ihnen passt",
+          "subtitle": "",
+          "facts": [
+            "100 Nächte Probeschlafen",
+            "Lieferung innerhalb von fünf Werktagen",
+            "Abholung und Rückgabe kostenlos",
+            "Geld spätestens nach 14 Tagen zurück",
+            "freundliche Beratung am Telefon"
+          ],
+          "body": [
+            "Testen Sie unsere Matratze in aller Ruhe dort, wo Sie später darauf schlafen, nämlich im eigenen Schlafzimmer. Sie gefällt Ihnen nicht? Dann holen wir sie einfach wieder ab."
+          ],
+          "footer": "Jetzt bestellen und besser schlafen · service@traumwolke-matratzen.de"
+        },
+        "situation": [
+          "Sie haben bei Traumwolke eine Matratze bestellt und wollten sie später zurückgeben. Dabei hat fast nichts so funktioniert wie versprochen. Schreiben Sie eine Beschwerde an die Firma."
+        ],
+        "choice": [
+          "Behandeln Sie darin entweder",
+          "a) drei der folgenden Punkte oder",
+          "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl."
+        ],
+        "points": [
+          "Erläutern Sie, warum Sie die Matratze nicht behalten wollten.",
+          "Schildern Sie, was bei Lieferung und Abholung schiefgelaufen ist.",
+          "Beschreiben Sie Ihre Erfahrungen mit der telefonischen Beratung.",
+          "Machen Sie deutlich, was Sie jetzt von der Firma erwarten."
+        ],
+        "closing": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Schreiben Sie mindestens 150 Wörter.",
+        "words": 150,
+        "model": {
+          "label": "Beispiel für Variante a): drei der vier Leitpunkte (ca. 160 Wörter)",
+          "text": "Betreff: Beschwerde, Rückgabe einer Matratze (Bestellung vom 5. Februar)\n\nSehr geehrte Damen und Herren,\n\nam 5. Februar habe ich in Ihrem Onlineshop eine Matratze bestellt und sie einige Wochen später zurückgegeben. Über den gesamten Ablauf bin ich ausgesprochen verärgert.\n\nBehalten wollte ich die Matratze nicht, weil sie für mich viel zu weich war und ich beinahe jeden Morgen mit Rückenschmerzen aufgewacht bin. Nach Ihrer Werbung sollte eine Rückgabe kein Problem sein, schließlich versprechen Sie 100 Nächte Probeschlafen.\n\nSchon die Lieferung hatte jedoch statt fünf Werktagen fast drei Wochen gedauert. Bei der Abholung habe ich dann zweimal einen ganzen Vormittag vergeblich gewartet. Als der Fahrer endlich kam, verlangte er 49 Euro, obwohl die Abholung laut Ihrer Werbung kostenlos ist.\n\nInzwischen sind fünf Wochen vergangen, und mein Geld habe ich noch immer nicht bekommen. Überweisen Sie mir deshalb bitte bis zum 15. Juni den Kaufpreis von 429 Euro sowie die 49 Euro für die Abholung. Andernfalls werde ich mich rechtlich beraten lassen.\n\nMit freundlichen Grüßen\nTomasz Wilczek",
+          "notes": "Leitpunkte\n1 Gründe für die Rückgabe → zu weich, Rückenschmerzen\n2 Lieferung und Abholung → drei Wochen statt fünf Werktage, zwei vergebliche Termine, 49 Euro trotz „kostenlos“\n4 Erwartung → Kaufpreis und Abholgebühr bis zum 15. Juni\n– telefonische Beratung (Leitpunkt 3) bewusst weggelassen.\nAufbau\nBetreff mit Bestelldatum · Anlass und Gesamturteil im Einstieg · Grund der Rückgabe · Mängel im Vergleich mit der Werbung · Forderung mit Betrag und Frist · angekündigte Folge · Gruß\nRedemittel\nÜber … bin ich ausgesprochen verärgert · Nach Ihrer Werbung sollte … · statt … hatte … gedauert · … vergeblich gewartet · obwohl … laut Ihrer Werbung … ist · Überweisen Sie mir deshalb bitte bis zum … den … · Andernfalls werde ich …\nTypische Fehler: Ärger ohne Zahlen und Daten · kein Vergleich mit den Versprechen der Werbung · Forderung ohne Frist · Drohungen statt sachlicher Ankündigung."
+        }
+      }
+    ]
+  },
+  "notes": "Aus telc-B2-Modelltest-IX.json erzeugt (tools/to_repo.py). Audio fehlt noch. LIX: LV 1 49.6, LV 2 49.5, LV 3 49.7, SB 1 51.7, SB 2 52.2, HV 1 50.0, HV 2 45.3, HV 3 47.2.",
+  "kommentar": {
+    "intro": "Fallen und Distraktoren je Aufgabe. Anspruchsniveau B2+: Die Aufgaben paraphrasieren den Text, die Distraktoren greifen Wörter aus dem Text auf. LV 1 stammt wie im Original aus zwei Themenbereichen (Arbeit und Beruf: 1, 4, 5; Wohnen und Bauen: 2, 3). Falsche Hör-Aussagen werden immer durch den Text widerlegt, nie nur „nicht erwähnt“.",
+    "l3_intro": "Aufbau wie im Original: zwei Themenfelder (Familie und Kinder, Natur und Wissenschaft) mit ähnlichen Angeboten, genau eine x-Lösung, drei Info-Texte (a, e, k) bleiben übrig.",
+    "items": {
+      "1": "d – Er studiert und „steuert an zwei Abenden pro Woche“ einen Bus (↔ Vorlesung, Fahrerkabine). i macht aus einer Ergänzung eine Verdrängung: „Seinen Arbeitsplatz verliert deshalb“ niemand.",
+      "2": "h – Der Drucker benötigt „nur 100 Stunden“, ein Team von Maurern „mehrere Wochen“ (↔ kürzere Bauzeit). e überträgt die Zeitersparnis auf den Preis: Ein gedrucktes Haus kostet „ungefähr genauso viel wie ein gemauertes“.",
+      "3": "j – Eine Genossenschaft ließ in der Kirche „15 barrierefreie Wohnungen einbauen“ (↔ Gotteshaus, Zuhause). f erklärt Erhaltenes für verloren: Die Glocken läuten „weiterhin jeden Samstag um 18 Uhr“.",
+      "4": "c – Ohne Besprechungen sind Aufgaben „schon am Nachmittag erledigt“ (↔ ungestört arbeiten). g verwechselt zwei Maßnahmen: „Wir sitzen zwar alle wie gewohnt im Büro“.",
+      "5": "b – „fünf zusätzliche freie Tage“ für neue Großeltern (↔ Auszeit, Omas und Opas). a schmälert die Leistung: Das Unternehmen zahlt „den vollen Lohn weiter“.",
+      "6": "c – „täglich 52 Minuten über Menschen, die gerade nicht anwesend waren“ (↔ fast eine Stunde). a: Nur „rund 15 Prozent der Gespräche“ waren negativ; b: „kaum jemand verzichtete ganz darauf“.",
+      "7": "a – „schlecht geredet wurde von beiden Geschlechtern gleich oft“ (↔ nicht häufiger lästern). b: Insgesamt sprachen Frauen „häufiger über Abwesende“; c: Häufiger waren „ausschließlich die neutralen Gespräche“.",
+      "8": "c – Klatsch schafft Vertrauen und ist „eine Art sozialer Klebstoff“ (↔ Beziehungen festigen). a: Regeln erfährt man nur „Nebenbei“, festgelegt werden sie nicht; b kommt bei Dunbar nicht vor.",
+      "9": "b – Das Herz „beruhigte sich aber wieder“, sobald man andere informieren durfte (↔ es tut gut). a: Schneller schlug das Herz der Beobachter, nicht der Spieler; c: Die Beobachter mischten sich ein.",
+      "10": "a – Das Leid der Betroffenen wird nur „auf ganzen vier von 270 Seiten“ behandelt (↔ zu wenig). b: Es gibt „eine brauchbare Regel für den Alltag“; c: Gerüchte im Internet „erwähnt sie lediglich am Rande“.",
+      "11": "j – Auf der „16 Kilometer langen Rundwanderung“ führt ein Geologe, und zwar „jeden dritten Sonntag im Monat“; h ist ein Vortrag am Donnerstag.",
+      "12": "x – a vermittelt „ausschließlich an Familien, die innerhalb der Aachener Stadtgrenzen leben“; k nimmt das Umland auf, ist aber ein Treffen für Zwillingseltern (Wohnort).",
+      "13": "l – Kisten für „Kindergärten und Grundschulen“ (↔ Erzieherin, Versuche); d ist für Jugendliche ab 14.",
+      "14": "i – Frühstück für „alleinerziehende Mütter und Väter“ (↔ zieht ihre Kinder allein groß); k ist ein Treffen für Eltern von Zwillingen.",
+      "15": "d – „einen echten Arbeitsplatz in der Wissenschaft“ für „alle ab 14 Jahren, die noch zur Schule gehen“ (↔ wie ein Forscher).",
+      "16": "b – Es geht um „Fledermäuse“, die sich „mit den Ohren“ orientieren (↔ im Dunkeln zurechtfinden); Kinder ab sechs dürfen mit.",
+      "17": "h – Vortrag über einen Vulkan, der Ort ist „mit dem Aufzug erreichbar“ (↔ kaum laufen); j verlangt „Ausdauer und festes Schuhwerk“.",
+      "18": "f – „genießbare Arten zuverlässig von ihren giftigen Doppelgängern zu unterscheiden“ (↔ gefahrlos sammeln), danach wird „eine Suppe“ gekocht.",
+      "19": "c – Eine Betreuerin kommt ins Haus, wenn das Kind krank ist („erhöhte Temperatur“ ↔ Fieber); a springt „Bei Krankheit des Kindes“ nicht ein.",
+      "20": "g – Der Kurs steht Jugendlichen „ab 14 Jahren“ offen, danach suchen Eltern über die Kartei „eine bezahlte Aushilfe“ (↔ Geld verdienen).",
+      "21": "für (sich bedanken für + Akkusativ; bei steht mit der Person)",
+      "22": "Dank (Präposition mit Genitiv, positiver Grund)",
+      "23": "wäre (Konjunktiv II im Passiv: wäre aufgelöst worden)",
+      "24": "Dirigenten (n-Deklination)",
+      "25": "zwar (mit aber)",
+      "26": "Seitdem (Zeit; Obwohl und Damit passen nur formal)",
+      "27": "wird (unpersönliches Passiv, immer Singular)",
+      "28": "ausgeliehenen (Partizip II, Genitiv Plural)",
+      "29": "wovon (träumen von)",
+      "30": "entgegen (einer Sache entgegensehen)",
+      "31": "REDE – die Rede sein von",
+      "32": "GEHT – zurückgehen auf",
+      "33": "DAMIT – Ziel",
+      "34": "DAGEGEN – protestieren gegen",
+      "35": "REIHENFOLGE",
+      "36": "SEIT – Beginn in der Vergangenheit",
+      "37": "BETEILIGEN – sich beteiligen an",
+      "38": "EINFACHEN",
+      "39": "RISIKO – ein Risiko eingehen",
+      "40": "ODER – ob … oder",
+      "41": "+ Die Regelung gilt „zunächst nur für zwölf Monate“, erst danach entscheidet man „über eine dauerhafte Lösung“ (Probebetrieb).",
+      "42": "– Die Haushalte müssen „nicht bis zur nächsten regulären Leerung in zwei Wochen warten“, die Leerung wird am Samstag „nachgeholt“ (Nachholtermin).",
+      "43": "+ „vier langjährige Stammgäste“ haben das Kino übernommen (↔ treue Besucher; Eigentümerwechsel statt Schließung).",
+      "44": "+ „nur eine Zunahme um zwei Prozent“ statt „mehr als sechs Prozent“ (verlangsamtes Wachstum).",
+      "45": "– „Den angebotenen Finderlohn lehnte die junge Frau ab“ (angeboten ↔ angenommen). Die Stadtschreiberin kommt in keiner Aussage vor (sechs Meldungen, fünf Aufgaben).",
+      "46": "+ Er hat „über den Welthandel gesprochen, ohne ihn jemals aus der Nähe zu sehen“ (↔ nur aus der Theorie).",
+      "47": "+ Korrigierte Vermutung als Richtig-Aussage: Er musste sich „elf Monate lang gedulden“.",
+      "48": "– Gegen die Vermutung „ein gutes Dutzend Weltenbummler“: „ich war tatsächlich der einzige“.",
+      "49": "– Gegen die Vermutung der Moderatorin (winzig, „ohne Fenster“): „ein geräumiges Zimmer auf dem fünften Deck“ mit „zwei Fenstern“.",
+      "50": "+ Der Tag „richtet sich vollständig nach den Mahlzeiten“ (↔ vom Essen bestimmt).",
+      "51": "– Ohne Vermutung widerlegt: Die Tür stand „fast jederzeit offen“, nur bei der Hafeneinfahrt nicht.",
+      "52": "+ Korrigierte Vermutung („ziemlich langweilig“) als Richtig-Aussage: acht Romane, „von denen ich gerade einmal zwei geschafft habe“.",
+      "53": "– Ohne Vermutung widerlegt: „nicht seekrank geworden“, sogar „eine zweite Portion genommen“.",
+      "54": "+ „Das ist reine Glückssache“, einmal drei Stunden, einmal zwei Tage (↔ vorher kaum sagen).",
+      "55": "– Gegen die Vermutung „deutlich günstiger“: „für diesen Betrag bekommt man auch eine einfache Kreuzfahrt“.",
+      "56": "– Man will sich „stattdessen per Video zusammenschalten“, die Fahrkarte soll sie „stornieren“ (online statt vor Ort).",
+      "57": "+ „Eine deutsche Übersetzung hören Sie über Kopfhörer“ (↔ technische Hilfe; Sprache).",
+      "58": "+ Bei später Anreise liegt der Schlüssel „im Kasten links neben dem Haupteingang“ (Zugang ohne Personal).",
+      "59": "– Umtausch, „selbst wenn der Kassenbon längst im Altpapier gelandet ist“ (Umtausch ohne Beleg).",
+      "60": "– „auf der großen Leinwand kann man alles mitlesen“ (nötige Vorkenntnisse)."
+    },
+    "sb2_distraktoren": "Distraktoren aus fünf Wortarten: AB (36: Zeitpunkt, nicht Dauer), TEILNEHMEN (37: ohne sich), DARÜBER (34: Rektion), LEICHTEN (38: keine Verbindung mit Grund), PROBLEM (39: nicht mit eingehen)."
+  }
+}

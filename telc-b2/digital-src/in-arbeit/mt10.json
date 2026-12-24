@@ -1,0 +1,839 @@
+{
+  "id": 10,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie zuerst die zehn Überschriften. Lesen Sie dann die fünf Texte und entscheiden Sie, welche Überschrift (a–j) am besten zu welchem Text (1–5) passt.\nTragen Sie Ihre Lösungen in den Antwortbogen bei den Aufgaben 1–5 ein.",
+      "headlines": [
+        {
+          "letter": "a",
+          "text": "Aus der alten Telefonzelle wird wieder telefoniert"
+        },
+        {
+          "letter": "b",
+          "text": "Aus der Luft entdeckt, vor den Messern bewahrt"
+        },
+        {
+          "letter": "c",
+          "text": "Das Ziel ist richtig, der Weg dorthin nicht"
+        },
+        {
+          "letter": "d",
+          "text": "Drohnen vertreiben Rehkitze von den Wiesen"
+        },
+        {
+          "letter": "e",
+          "text": "Ein gefiederter Mitarbeiter hält den Luftraum frei"
+        },
+        {
+          "letter": "f",
+          "text": "Eine Tanzfläche im Miniaturformat"
+        },
+        {
+          "letter": "g",
+          "text": "Katzen sind schuld am Verschwinden der Haubenlerche"
+        },
+        {
+          "letter": "h",
+          "text": "Lautsprecher ersetzen den Greifvogel am Flughafen"
+        },
+        {
+          "letter": "i",
+          "text": "Leser entscheiden, was in der Zeitung steht"
+        },
+        {
+          "letter": "j",
+          "text": "Nachrichten entstehen vor den Augen der Gäste"
+        }
+      ],
+      "texts": [
+        {
+          "no": "1",
+          "paragraphs": [
+            "Kurz vor Sonnenaufgang liegt die Wiese bei Birkenried noch kühl und fast dunkel da. Genau darauf kommt es an, denn nur vor kaltem Untergrund hebt sich ein warmer Tierkörper auf dem Bildschirm deutlich ab. Ramona Mauch lässt ihre Drohne aufsteigen und beobachtet konzentriert die Aufnahmen der Wärmebildkamera, bis zwischen den Gräsern plötzlich ein heller Punkt erscheint. „Da liegt eins“, flüstert sie, und zwei Helfer laufen mit einem Wäschekorb los. Rehkitze fliehen in den ersten Lebenswochen noch nicht, sondern drücken sich bei Gefahr regungslos auf den Boden, sodass sie den Mähmaschinen der Landwirte schutzlos ausgeliefert sind. Während der Heuernte sucht der Verein „Kitz in Sicht“ deshalb jeden Morgen die Wiesen ab, bevor dort gemäht wird. Allein im vergangenen Frühjahr haben die rund 50 Freiwilligen 138 Rehkitze in Sicherheit gebracht. Angefasst werden die Jungtiere ausschließlich mit Handschuhen und einem Büschel Gras, damit sie keinen menschlichen Geruch annehmen. Sobald die Wiese gemäht ist, lassen die Freiwilligen sie am Waldrand wieder frei, wo die Muttertiere meistens schon ungeduldig warten. Viele Landwirte waren anfangs misstrauisch, weil sie zusätzliche Arbeit befürchteten, inzwischen melden sie sich von selbst beim Verein. Als Mauch kurz nach sieben ihre Ausrüstung zusammenpackt, um zur Arbeit in die Sparkasse zu fahren, hat die Gruppe vier Rehkitze gefunden, und morgen wartet bereits die nächste Wiese."
+          ]
+        },
+        {
+          "no": "2",
+          "paragraphs": [
+            "Tabita Stegmaiers wichtigster Kollege hat scharfe Krallen und trägt manchmal eine kleine Lederhaube. Gemeinsam mit dem Bussard Balu sorgt die 36-jährige Falknerin dafür, dass sich auf dem Gelände des Regionalflughafens Altmühlberg möglichst wenige andere Vögel aufhalten. Geraten nämlich Krähen, Möwen oder Tauben in ein Triebwerk, kann das für die Passagiere gefährlich und für die Fluggesellschaft teuer werden. Zweimal täglich fährt Stegmaier deshalb mit ihrem Geländewagen an der Startbahn entlang und lässt Balu fliegen. Töten soll er die anderen Vögel ausdrücklich nicht, denn schon sein Anblick genügt, um einen ganzen Schwarm zu vertreiben. „Eine Zeit lang wurden hier Lautsprecher mit Warnrufen eingesetzt, aber daran hatten sich die Krähen nach einer Woche gewöhnt“, erzählt sie. „An einen echten Jäger gewöhnt sich niemand.“ Eigentlich ist Stegmaier gelernte Versicherungskauffrau. Eine Flugvorführung während eines Urlaubs in Österreich brachte sie auf die Idee, die anspruchsvolle Falknerprüfung abzulegen und noch einmal den Beruf zu wechseln. Ganz ohne Technik kommt aber auch sie nicht aus. Auf einem Tablet trägt sie ein, wo sich wie viele Vögel versammelt haben, und der Flughafen lässt an diesen Stellen das Gras höher wachsen, weil Krähen dort kaum Nahrung finden. Seit Stegmaier dort arbeitet, ist die Zahl der Zusammenstöße zwischen Vögeln und Flugzeugen fast um die Hälfte gesunken."
+          ]
+        },
+        {
+          "no": "3",
+          "paragraphs": [
+            "Vor dem Kulturzentrum in Biberach steht seit Samstag die vermutlich kleinste Diskothek der Region. Auf einem einzigen Quadratmeter bietet die umgebaute Telefonzelle eine Lichtanlage, eine Nebelmaschine und rund 900 Musiktitel, die sich an einem Bildschirm auswählen lassen. Für zwei Euro tanzen höchstens drei Personen genau ein Lied lang, anschließend öffnet sich die Tür automatisch. Schon am ersten Wochenende bildete sich davor eine mehr als fünfzig Meter lange Schlange. Die Umgebung bekommt von der Musik kaum etwas mit, weil die Wände sorgfältig gedämmt wurden. Gebaut haben die Anlage sechs Auszubildende der Stadtwerke, die das gelbe Häuschen vor der Verschrottung gerettet hatten. Telefonieren kann man darin allerdings nicht mehr, der alte Apparat dient lediglich als Dekoration. Sämtliche Einnahmen kommen der Jugendarbeit zugute. Zwei weitere Telefonzellen warten bereits in der Werkstatt, und über deren Zukunft sollen im Herbst die Einwohner abstimmen."
+          ]
+        },
+        {
+          "no": "4",
+          "paragraphs": [
+            "Auf der Theke steht eine Espressomaschine, dahinter hängen drei Bildschirme mit den neuesten Meldungen. Wer das Eckhaus am Marktplatz von Wallfelden betritt, weiß im ersten Moment nicht, ob er in einem Café oder in einer Zeitungsredaktion gelandet ist, und tatsächlich stimmt beides. Seit einem halben Jahr arbeiten die fünf Lokalredakteure des „Wallfelder Tagblatts“ nicht mehr im Gewerbegebiet, sondern mitten in der Stadt, und wer möchte, kann ihnen bei einem Cappuccino über die Schulter schauen. „Früher haben wir über die Menschen geschrieben, heute sitzen sie neben uns und sagen uns, was wir vergessen haben“, erzählt Redaktionsleiterin Rosalie Eisele. Einmal in der Woche ist die Themenkonferenz öffentlich, dann schlagen Rentner, Schülerinnen und Geschäftsleute vor, worüber die Zeitung berichten könnte. Mehrere Artikel sind auf diese Weise bereits entstanden, zum Beispiel über einen fehlenden Fußweg zur Grundschule, der inzwischen gebaut wird. Welche Themen am Ende tatsächlich erscheinen, entscheidet allerdings weiterhin allein die Redaktion. Für vertrauliche Gespräche steht den Journalisten ein eigener Raum im ersten Stock zur Verfügung. Billiger ist der neue Standort nicht, denn die Miete liegt sogar etwas höher als am Stadtrand, auch wenn das Café, das von einem gemeinnützigen Unternehmen betrieben wird, einen Teil davon übernimmt. Eisele hält das Geld trotzdem für gut angelegt, denn wie zahlreiche andere Regionalzeitungen hatte auch das „Tagblatt“ in den vergangenen zehn Jahren beinahe ein Drittel seiner Abonnenten verloren. Seit dem Umzug steigt ihre Zahl erstmals wieder, und unter den 240 neuen Abonnenten sind auffallend viele junge Familien. Ob sich der Trend damit dauerhaft umkehrt, wagt die Redaktionsleiterin nicht vorherzusagen. Nur in einem Punkt ist sie sich vollkommen sicher: „So guten Kaffee hatten wir noch nie.“"
+          ]
+        },
+        {
+          "no": "5",
+          "paragraphs": [
+            "Mit Erstaunen verfolge ich Ihre Berichte darüber, dass Katzen im Neubaugebiet von Hohenstett zwischen April und August nicht mehr ins Freie dürfen, damit die Haubenlerche dort ungestört brüten kann. Mir liegt der Schutz bedrohter Vögel durchaus am Herzen, zumal es von der Haubenlerche bei uns nur noch wenige Paare gibt, deren Nester ungeschützt am Boden liegen. Trotzdem trifft das Ausgehverbot die Falschen. Unser Kater Pepe ist elf Jahre alt, jagt seit Langem höchstens noch Staubflocken und versteht die Welt nicht mehr, seit die Terrassentür geschlossen bleibt. Nachts jammert er stundenlang, und tagsüber zerkratzt er unsere Wohnzimmermöbel. Vor allem aber frage ich mich, weshalb niemand über die eigentlichen Ursachen spricht. Wo die Haubenlerche früher brütete, befinden sich heute Supermärkte mit riesigen Parkplätzen, und auf den benachbarten Feldern finden die Jungvögel kaum noch Insekten. Daran sind nicht unsere Haustiere schuld, sondern wir Menschen. Sinnvoller wäre es deshalb, die wenigen Brutplätze einzuzäunen und zusätzliche Blühflächen anzulegen, statt hundert Katzen monatelang einzusperren. An solchen Arbeiten würden sich zahlreiche Katzenhalter bestimmt gern beteiligen, ich selbst natürlich auch. Der Stadtverwaltung habe ich diesen Vorschlag bereits vor drei Wochen geschickt, doch eine Antwort steht leider noch aus.",
+            "Gundula Rau, Hohenstett"
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "1",
+          "answer": "b"
+        },
+        {
+          "no": "2",
+          "answer": "e"
+        },
+        {
+          "no": "3",
+          "answer": "f"
+        },
+        {
+          "no": "4",
+          "answer": "j"
+        },
+        {
+          "no": "5",
+          "answer": "c"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie zuerst den Artikel und lösen Sie dann die Aufgaben 6–10 zu dem Text.",
+      "kind": "article",
+      "title": "Dreißig kalte Morgen",
+      "lead": "Kaltes Wasser am Morgen macht wach und verhindert Krankheiten, behaupten zumindest überzeugte Anhänger. Unser Autor Leander Vollmer hat die Methode einen ganzen Monat lang am eigenen Körper ausprobiert.",
+      "paragraphs": [
+        "Es ist November, zwanzig Minuten vor sieben, und ich stehe zitternd neben meiner eigenen Dusche. Verantwortlich dafür ist ein Kollege, der sich seit Jahren jeden Morgen unter eiskaltes Wasser stellt und in der Kantine regelmäßig verkündet, er sei deshalb nie erkältet. Weil ich das vor der versammelten Abteilung als Märchen bezeichnet hatte, schlug er mir ein Experiment vor. Ich sollte dreißig Tage lang jede warme Dusche mit dreißig Sekunden kaltem Wasser beenden und anschließend ehrlich berichten. Am ersten Morgen halte ich immerhin acht Sekunden durch, und mein Schrei weckt vermutlich sämtliche Nachbarn.",
+        "Ganz ohne Grundlage ist die Behauptung meines Kollegen allerdings nicht. An einer Studie in den Niederlanden nahmen vor gut zehn Jahren mehr als 3.000 Freiwillige teil. Einen Monat lang drehten die meisten von ihnen am Ende ihrer täglichen Dusche das kalte Wasser auf, je nach Gruppe für dreißig, sechzig oder neunzig Sekunden. Sie fehlten 29 Prozent seltener bei der Arbeit als die Vergleichsgruppe, die bei ihren Gewohnheiten geblieben war. Überraschenderweise hatten sich jedoch alle ungefähr gleich oft krank gefühlt; wer kalt duschte, ging offenbar nur häufiger krank ins Büro. Die Dauer spielte dabei keine entscheidende Rolle, denn wer neunzig Sekunden lang gelitten hatte, profitierte davon nicht stärker als jemand, der das Wasser nach einer halben Minute abgedreht hatte.",
+        "Mehr Hoffnung macht eine neuere Untersuchung der Universität Basel, deren kalt duschende Teilnehmerinnen und Teilnehmer nach zwölf Wochen angaben, auch seltener krank gewesen zu sein als die Vergleichsgruppe. Die Sportmedizinerin Henriette Sauter, die ich in der zweiten Woche anrufe, bleibt trotzdem skeptisch, weil kein Arzt überprüft habe, ob tatsächlich eine Erkältung oder ein anderer Infekt vorlag. Unbestritten sei dagegen, dass man sich nach kaltem Wasser wacher fühle, weil die Atmung schneller werde und der Körper bestimmte Stresshormone ausschütte. Genau aus diesem Grund sollten Menschen mit Herzproblemen unbedingt vorher mit ihrer Ärztin sprechen. „Alle anderen beginnen am besten mit den Füßen und lassen den Kopf einfach aus“, empfiehlt Sauter.",
+        "In der dritten Woche halte ich die dreißig Sekunden mühelos durch, und damit beginnt das eigentliche Problem. Ich erzähle nämlich jedem davon, dem Briefträger ebenso wie meiner Zahnärztin und einem völlig fremden Mann im Aufzug. Am Wochenende verschicke ich sogar Fotos unseres Thermometers an ehemalige Schulfreunde. Das Abendessen verwandelt sich in eine Vorlesung über Blutgefäße und Körpertemperatur, bis meine Tochter vorsichtig fragt, ob man kaltes Wasser auch schweigend genießen könne. Meine Frau stellt nüchtern fest, an meiner Gesundheit habe sich bisher nichts geändert, an meinen Gesprächsthemen leider umso mehr.",
+        "Nach dreißig Tagen ziehe ich Bilanz. Erkältet war ich während des gesamten Experiments kein einziges Mal, was jedoch wenig beweist, weil auch meine Tochter gesund geblieben ist, obwohl sie jeden Abend zwanzig Minuten lang heiß geduscht hat. Trotzdem beende ich weiterhin jede Dusche mit einer halben Minute kaltem Wasser. An eine Wunderwirkung glaube ich zwar nicht, aber der unangenehmste Augenblick des Tages liegt auf diese Weise schon vor dem Frühstück hinter mir. Verglichen damit erscheinen mir überfüllte Züge und endlose Besprechungen beinahe angenehm. Meinem Kollegen habe ich davon bisher nichts verraten, denn er würde bestimmt überall herumerzählen, er habe von Anfang an recht gehabt."
+      ],
+      "source": "",
+      "taskInstruction": "Lösen Sie die Aufgaben 6–10. Entscheiden Sie, welche Lösung (a, b oder c) richtig ist, und tragen Sie Ihre Lösung in den Antwortbogen bei den Aufgaben 6–10 ein.",
+      "items": [
+        {
+          "no": "6",
+          "stem": "Der Autor beginnt das Experiment, weil",
+          "options": {
+            "a": "er im Winter häufig erkältet ist.",
+            "b": "er an den Worten eines Kollegen zweifelt.",
+            "c": "er in der Kantine eine Wette verloren hat."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "7",
+          "stem": "Die niederländische Studie ergab, dass",
+          "options": {
+            "a": "kaltes Wasser vor Krankheiten schützt.",
+            "b": "neunzig Sekunden kaum jemand durchhält.",
+            "c": "sich längeres Frieren nicht lohnt."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "8",
+          "stem": "An der Basler Untersuchung kritisiert Frau Sauter, dass",
+          "options": {
+            "a": "diese kürzer war als die niederländische.",
+            "b": "man den Teilnehmenden einfach glauben musste.",
+            "c": "auch Menschen mit Herzproblemen mitmachen durften."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "9",
+          "stem": "In der dritten Woche ist die Familie des Autors",
+          "options": {
+            "a": "von seinen Vorträgen genervt.",
+            "b": "ebenfalls vom kalten Wasser überzeugt.",
+            "c": "um seine Gesundheit besorgt."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "10",
+          "stem": "Der Autor bleibt bei der neuen Gewohnheit, weil",
+          "options": {
+            "a": "er seitdem seltener krank ist.",
+            "b": "er seinem Kollegen etwas beweisen will.",
+            "c": "ihm danach vieles leichter fällt."
+          },
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie zuerst die zehn Situationen (11–20) und dann die zwölf Info-Texte (a–l). Welcher Info-Text passt zu welcher Situation? Sie können jeden Info-Text nur einmal verwenden.\nMarkieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 11–20.\nManchmal gibt es keine Lösung. Markieren Sie dann x.",
+      "items": [
+        {
+          "no": "11",
+          "text": "Ein Kollege zieht um und braucht noch Verpackungsmaterial.",
+          "answer": "b"
+        },
+        {
+          "no": "12",
+          "text": "Eine Bekannte möchte lernen, vor Publikum spontan zu reagieren.",
+          "answer": "g"
+        },
+        {
+          "no": "13",
+          "text": "Ihr Onkel kann nicht singen, möchte aber in einer Oper mitwirken.",
+          "answer": "e"
+        },
+        {
+          "no": "14",
+          "text": "Ihre Freunde streiten sich ständig mit den Leuten von nebenan.",
+          "answer": "h"
+        },
+        {
+          "no": "15",
+          "text": "Ihre Großeltern möchten ihr Bad altersgerecht gestalten.",
+          "answer": "i"
+        },
+        {
+          "no": "16",
+          "text": "Ihre Mutter möchte abends in Ruhe das Zeichnen lernen.",
+          "answer": "c"
+        },
+        {
+          "no": "17",
+          "text": "Ihre Nachbarin hat Angst vor Einbrechern.",
+          "answer": "a"
+        },
+        {
+          "no": "18",
+          "text": "Ihre Nichte sucht für ein vierwöchiges Praktikum ein möbliertes Zimmer.",
+          "answer": "x"
+        },
+        {
+          "no": "19",
+          "text": "Ihre Schwester interessiert sich für die Technik im Theater.",
+          "answer": "k"
+        },
+        {
+          "no": "20",
+          "text": "Ihre Tochter (15) begeistert sich für Kunst auf der Straße.",
+          "answer": "j"
+        }
+      ],
+      "infos": [
+        {
+          "letter": "a",
+          "header": "",
+          "tag": "KOSTENLOS UND NEUTRAL",
+          "title": "So bleibt Ihr Zuhause sicher",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Ein gekipptes Fenster oder eine schlecht gesicherte Terrassentür genügt, und schon haben Diebe leichtes Spiel. Unsere speziell geschulten Beamtinnen und Beamten kommen auf Wunsch zu Ihnen nach Hause, überprüfen sämtliche Zugänge und zeigen Ihnen, welche Schlösser und Riegel tatsächlich sinnvoll sind. Verkauft wird dabei selbstverständlich nichts, denn die Beratung erfolgt unabhängig von Herstellern und Händlern. Bitte planen Sie für den Termin ungefähr eine Stunde ein."
+          ],
+          "footer": "Polizeiliche Beratungsstelle Ulm · Tel. 0731 / 18 40 22"
+        },
+        {
+          "letter": "b",
+          "header": "",
+          "tag": "",
+          "title": "Umzug geschafft!",
+          "subtitle": "Kartons suchen neue Besitzer",
+          "facts": [],
+          "body": [
+            "Nach drei anstrengenden Wochen zwischen Klebeband und Werkzeugkoffer ist unsere neue Wohnung endlich eingerichtet, doch jetzt stapeln sich im Treppenhaus 45 leere Kisten. Zum Wegwerfen sind sie viel zu schade, weil sie nur ein einziges Mal benutzt wurden. Außerdem ist noch reichlich Seidenpapier für Geschirr und Gläser übrig geblieben. Bezahlen müsst ihr dafür überhaupt nichts, ihr solltet aber möglichst alles zusammen bei uns in Söflingen abholen, bevor sich die Nachbarn beschweren."
+          ],
+          "footer": "Wenke und Jaro · 0157 / 392 00 63"
+        },
+        {
+          "letter": "c",
+          "header": "MUSEUM AM DONAUUFER",
+          "tag": "",
+          "title": "Mit dem Bleistift durchs Museum",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Wenn die letzten Besucherinnen und Besucher gegangen sind, gehören unsere Ausstellungsräume Ihnen. Umgeben von Gemälden aus vier Jahrhunderten üben Sie unter der Anleitung einer erfahrenen Künstlerin, Formen, Licht und Schatten auf Papier festzuhalten. Ausdrücklich angesprochen sind auch Erwachsene, die seit ihrer Schulzeit keinen Stift mehr in der Hand hatten. Weil jede Gruppe aus höchstens zehn Teilnehmenden besteht, bleibt genügend Zeit für Ihre persönlichen Fragen."
+          ],
+          "footer": "acht Donnerstage, 18.30–20.30 Uhr · 120 Euro · Material vorhanden"
+        },
+        {
+          "letter": "d",
+          "header": "",
+          "tag": "",
+          "title": "BOHREN, DÜBELN, SELBERMACHEN",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Die Lampe hängt schief, der Wasserhahn tropft, und die Handwerker haben frühestens in zwei Monaten Zeit? An einem einzigen Wochenende lernst du bei uns, kleinere Reparaturen in der Wohnung selbst zu erledigen. Unter fachkundiger Aufsicht bohrst du Löcher, wechselst Dichtungen aus und schließt eine Lampe an. Du brauchst keinerlei Erfahrung, und auch das benötigte Werkzeug ist ausreichend vorhanden. Mitbringen solltest du lediglich Kleidung, die schmutzig werden darf."
+          ],
+          "footer": "Offene Werkstatt Weststadt · 95 Euro · Tel. 0731 / 37 61 08"
+        },
+        {
+          "letter": "e",
+          "header": "",
+          "tag": "",
+          "title": "Große Bühne, kleiner Auftritt",
+          "subtitle": "Statistinnen und Statisten gesucht",
+          "facts": [],
+          "body": [
+            "Für unsere Neuinszenierung von „Carmen“ suchen wir zwanzig Erwachsene, die als Soldaten, Marktfrauen oder Zuschauer beim Stierkampf auf der Bühne stehen möchten. Musikalische Kenntnisse benötigen Sie nicht, denn gesungen wird ausschließlich vom Ensemble. Wichtig sind uns Spielfreude und Zuverlässigkeit, weil zwischen Januar und März jeden Dienstag- und Donnerstagabend geprobt wird. Für jede Vorstellung bekommen Sie 25 Euro als Aufwandsentschädigung."
+          ],
+          "footer": "Auswahl: Samstag, 13. November, 11 Uhr · Stadttheater, Bühneneingang"
+        },
+        {
+          "letter": "f",
+          "header": "",
+          "tag": "Einzug sofort möglich",
+          "title": "Wohnen auf Zeit",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Sie beginnen eine neue Stelle, studieren ein Semester in Ulm oder lassen gerade Ihre eigene Wohnung renovieren? In unserem Gästehaus vermieten wir helle Einzelzimmer mit Bett, Schreibtisch und eigenem Bad. Bettwäsche, Internet und eine wöchentliche Reinigung sind im Monatspreis von 540 Euro enthalten, gekocht wird in einer gemeinsamen Küche. Die Mindestmietdauer beträgt allerdings drei Monate, kürzere Aufenthalte sind leider nicht möglich."
+          ],
+          "footer": "Gästehaus am Eselsberg · Tel. 0731 / 50 92 14"
+        },
+        {
+          "letter": "g",
+          "header": "",
+          "tag": "",
+          "title": "Theater ohne Textbuch",
+          "subtitle": "IMPROVISATIONSKURS FÜR EINSTEIGER",
+          "facts": [],
+          "body": [
+            "Beim Improvisationstheater weiß niemand, wie die Geschichte weitergeht. Die Szenen entstehen erst in dem Moment, in dem Sie die Bühne betreten, und häufig liefern die Zuschauer das Stichwort. Bei uns trainieren Sie, blitzschnell auf andere einzugehen und Fehler als Einfälle zu nutzen. Gerade schüchterne Menschen berichten, dass sie anschließend auch im Berufsleben selbstbewusster auftreten. Zum Abschluss zeigen wir Freunden und Verwandten bei einer kleinen Vorstellung, was wir gemeinsam gelernt haben."
+          ],
+          "footer": "sechs Abende ab 7. Oktober · 78 Euro · Theaterwerkstatt Oststadt"
+        },
+        {
+          "letter": "h",
+          "header": "MITEINANDER STATT VOR GERICHT",
+          "tag": "",
+          "title": "Ärger am Gartenzaun?",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Laute Musik, wuchernde Hecken, Grillrauch im Schlafzimmer: Wenn das Verhältnis zwischen Nachbarn erst einmal vergiftet ist, hilft häufig nur noch die Unterstützung einer neutralen Person. Unsere ehrenamtlichen Schlichterinnen und Schlichter laden beide Seiten zu einem vertraulichen Gespräch ein und suchen gemeinsam nach einer Lösung, mit der anschließend alle Beteiligten leben können. In zwei von drei Fällen lässt sich dadurch ein langwieriger und teurer Prozess vermeiden."
+          ],
+          "footer": "Schlichtungsstelle im Rathaus · Gebühr: 20 Euro · Tel. 0731 / 16 13 45"
+        },
+        {
+          "letter": "i",
+          "header": "SELBSTBESTIMMT WOHNEN E. V.",
+          "tag": "",
+          "title": "Zu Hause alt werden",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Hohe Badewannen, rutschige Fliesen, fehlende Haltegriffe: Zahlreiche Wohnungen sind für die zweite Lebenshälfte nicht eingerichtet. Bei einem Hausbesuch zeigen wir Ihnen, durch welche Veränderungen Sie möglichst lange selbstständig in Ihren vier Wänden leben können. Unsere Beraterinnen erklären außerdem, welche Zuschüsse Sie für einen Umbau beantragen können, und unterstützen Sie beim Ausfüllen der Formulare. Die Beratung ist kostenlos, da unser Verein von der Stadt und mehreren Krankenkassen finanziert wird."
+          ],
+          "footer": "Terminvereinbarung: Tel. 0731 / 26 77 50"
+        },
+        {
+          "letter": "j",
+          "header": "",
+          "tag": "",
+          "title": "DEINE WAND, DEINE FARBEN",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Graffiti ist viel mehr als ein hingeschmierter Name an der Bushaltestelle. Zwei bekannte Sprüher zeigen dir, wie aus einer kleinen Skizze ein riesiges Wandbild entsteht, von der ersten Linie bis zum letzten Schatten. Gearbeitet wird vollkommen legal an einer 30 Meter langen Mauer, die uns die Stadtwerke zur Verfügung stellen. Mitmachen können Jugendliche zwischen 13 und 19 Jahren, Schutzmasken und Farbdosen sind im Preis bereits enthalten."
+          ],
+          "footer": "JUGENDZENTRUM BÖFINGEN · VIER NACHMITTAGE IN DEN HERBSTFERIEN · 30 EURO"
+        },
+        {
+          "letter": "k",
+          "header": "14. NOVEMBER",
+          "tag": "So",
+          "title": "Hinter den Kulissen",
+          "subtitle": "",
+          "facts": [
+            "11–12.30 Uhr"
+          ],
+          "body": [
+            "Wie kommt der Vollmond auf die Theaterbühne, und wer lässt es im dritten Akt eigentlich regnen? Bei unserer neunzigminütigen Führung besichtigen Sie die Werkstätten, den Raum unter der Bühne und die Beleuchtungsanlage und dürfen anschließend selbst einen Scheinwerfer bedienen. Unser Bühnenmeister verrät außerdem, mit welchen Tricks er arbeitet und was in seiner dreißigjährigen Laufbahn schon alles schiefgegangen ist. Weil manche Treppen ziemlich steil sind, können Kinder unter zehn Jahren leider nicht teilnehmen."
+          ],
+          "footer": "Stadttheater · 8 Euro"
+        },
+        {
+          "letter": "l",
+          "header": "",
+          "tag": "",
+          "title": "Ihr Gesicht in Öl",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Suchen Sie ein unvergessliches Geschenk zur Silberhochzeit oder zum Abschied aus dem Berufsleben? Nach einer gewöhnlichen Fotografie male ich Porträts in Öl oder Aquarell, stundenlanges Stillsitzen ist also nicht erforderlich. Auf Wunsch porträtiere ich auch Liebespaare, Geschwister und Haustiere. Rechnen Sie bitte mit einer Wartezeit von ungefähr sechs Wochen, die sich vor Weihnachten noch verlängern kann. Ein mittelgroßes Bild kostet einschließlich Rahmen und Lieferung ab 380 Euro."
+          ],
+          "footer": "Malerin Ottilie Schwenk · Atelier im Fischerviertel · Tel. 0731 / 92 15 60"
+        }
+      ]
+    },
+    "sb1": {
+      "instruction": "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort (a, b oder c) in die jeweilige Lücke passt. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 21–30.",
+      "paragraphs": [
+        "Sehr geehrter Herr Allgaier,",
+        "mein Name ist Eszter Kovács, und ich studiere im vierten Semester Tourismusmanagement an der Hochschule in Ulm. Im Rahmen {{21}} Masterarbeit untersuche ich, aus welchen Gründen so viele Beschäftigte das Hotelgewerbe schon nach wenigen Jahren wieder verlassen. Meine Professorin hat mir Ihr Haus empfohlen, {{22}} bei Ihnen überdurchschnittlich viele Angestellte seit mehr als zehn Jahren arbeiten, und genau deren Erfahrungen wären für meine Untersuchung besonders wertvoll.",
+        "Aus diesem Grund würde ich Ihren Mitarbeiterinnen und Mitarbeitern gern einen kurzen Fragebogen zuschicken. Der Hotelbetrieb wird dadurch kaum gestört, denn das Ausfüllen dauert {{23}} zehn Minuten, und selbstverständlich werden alle Angaben vertraulich {{24}}, ohne dass der Name Ihres Hauses irgendwo erwähnt wird. {{25}} nicht teilnehmen möchte, muss diese Entscheidung natürlich nicht begründen. {{26}} Sie es wünschen, lasse ich Ihnen den Fragebogen vorab zukommen, damit Sie ihn gemeinsam mit Ihrem Betriebsrat in Ruhe überprüfen können.",
+        "Von der Befragung {{27}} nach meiner Überzeugung auch Ihr Hotel. Nach Abschluss der Masterarbeit stelle ich Ihnen die Ergebnisse nämlich kostenlos zur Verfügung, sodass Sie erfahren, {{28}} zufrieden Ihre Angestellten tatsächlich sind und welche Veränderungen sie sich wünschen würden.",
+        "Ich bin mir {{29}} bewusst, dass Sie täglich zahlreiche Anfragen bekommen, und würde mich über eine positive Antwort umso mehr freuen. Mit der Auswertung beginne ich voraussichtlich Anfang Februar, und bei Rückfragen können Sie mich jederzeit unter dieser Adresse oder unter der Telefonnummer 0731 / 55 20 18 {{30}}.",
+        "Mit freundlichen Grüßen",
+        "Eszter Kovács"
+      ],
+      "items": [
+        {
+          "no": "21",
+          "options": {
+            "a": "meine",
+            "b": "meinem",
+            "c": "meiner"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "22",
+          "options": {
+            "a": "da",
+            "b": "denn",
+            "c": "deshalb"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "23",
+          "options": {
+            "a": "mindestens",
+            "b": "höchstens",
+            "c": "spätestens"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "24",
+          "options": {
+            "a": "behandelt",
+            "b": "gehandelt",
+            "c": "behandeln"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "25",
+          "options": {
+            "a": "Wem",
+            "b": "Jeder",
+            "c": "Wer"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "Ob",
+            "b": "Falls",
+            "c": "Als"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "profitiert",
+            "b": "nützt",
+            "c": "lohnt"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "so",
+            "b": "ob",
+            "c": "wie"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "davon",
+            "b": "dessen",
+            "c": "daran"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "erreichen",
+            "b": "reichen",
+            "c": "gelangen"
+          },
+          "answer": "a"
+        }
+      ],
+      "types": [
+        "Artikelwort im Genitiv (im Rahmen meiner …)",
+        "kausale Konjunktion mit Verbendstellung (da ↔ denn)",
+        "Gradadverb (höchstens ↔ mindestens)",
+        "Partizip II (behandeln ↔ handeln)",
+        "freier Relativsatz (Wer …, …)",
+        "konditionale Konjunktion (falls ↔ ob)",
+        "Verb mit fester Präposition (profitieren von)",
+        "indirekter Fragesatz (wie + Adjektiv)",
+        "Pronomen im Genitiv (sich einer Sache bewusst sein)",
+        "Wortwahl beim Verb (jemanden erreichen)"
+      ]
+    },
+    "sb2": {
+      "instruction": "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort aus dem Kasten (a–o) in die Lücken 31–40 passt. Sie können jedes Wort im Kasten nur einmal verwenden. Nicht alle Wörter passen in den Text. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 31–40.",
+      "title": "Wo die Autos draußen bleiben",
+      "paragraphs": [
+        "Durch die Innenstadt zu bummeln, ohne auf den Verkehr achten zu müssen, war vor gut 70 Jahren noch eine Sensation. Den Anfang {{31}} im November 1953 die Treppenstraße in Kassel, die heute als älteste Fußgängerzone Deutschlands bekannt ist und ihren Namen den vielen Stufen verdankt. Weil der Zweite Weltkrieg große Teile der Stadt zerstört hatte, konnte man dort ein ganzes Viertel neu planen und entschied sich bewusst {{32}} eine Straße mit Geschäften und Cafés, aber ohne Autos.",
+        "Andere Städte zögerten zunächst, denn viele Händler waren davon {{33}}, dass ihnen ohne Parkplätze vor der Tür die Kundschaft weglaufen würde. Tatsächlich trat das Gegenteil ein. Die Menschen hielten sich viel länger in den autofreien Straßen auf, {{34}} die Umsätze mancher Geschäfte sogar stiegen. Den endgültigen {{35}} brachten die Olympischen Spiele 1972, für die München seine Innenstadt umgestalten ließ. In den folgenden Jahrzehnten wollten selbst Kleinstädte nicht mehr auf eine eigene Fußgängerzone verzichten.",
+        "Inzwischen steckt das erfolgreiche Modell allerdings in einer {{36}}. Weil immer mehr Menschen im Internet einkaufen, stehen zahlreiche Läden {{37}}, und nach Geschäftsschluss wirken manche Straßen wie ausgestorben. Nach Ansicht vieler Stadtplaner ist es deshalb falsch, die Verkaufsräume einfach an neue Modeketten zu vermieten. Gebraucht würden {{38}} Wohnungen, Spielplätze und schattige Sitzgelegenheiten, damit sich in den Zentren auch abends und am Wochenende jemand aufhält. Einige Städte gehen bereits mit gutem {{39}} voran und verwandeln ehemalige Kaufhäuser in Bibliotheken, Schulen oder Arztpraxen.",
+        "Mancherorts wird sogar darüber {{40}}, ob überhaupt noch Geschäfte im Mittelpunkt stehen müssen. Denn anziehend wird eine Innenstadt am Ende weniger durch ihre Schaufenster als durch die Menschen, die sich dort begegnen."
+      ],
+      "words": {
+        "a": "ABHÄNGIG",
+        "b": "BEISPIEL",
+        "c": "BESPROCHEN",
+        "d": "DISKUTIERT",
+        "e": "DURCHBRUCH",
+        "f": "FÜR",
+        "g": "GEGEN",
+        "h": "KRISE",
+        "i": "LEER",
+        "j": "MACHTE",
+        "k": "MUSTER",
+        "l": "SODASS",
+        "m": "TROTZDEM",
+        "n": "ÜBERZEUGT",
+        "o": "VIELMEHR"
+      },
+      "items": [
+        {
+          "no": "31",
+          "answer": "j"
+        },
+        {
+          "no": "32",
+          "answer": "f"
+        },
+        {
+          "no": "33",
+          "answer": "n"
+        },
+        {
+          "no": "34",
+          "answer": "l"
+        },
+        {
+          "no": "35",
+          "answer": "e"
+        },
+        {
+          "no": "36",
+          "answer": "h"
+        },
+        {
+          "no": "37",
+          "answer": "i"
+        },
+        {
+          "no": "38",
+          "answer": "o"
+        },
+        {
+          "no": "39",
+          "answer": "b"
+        },
+        {
+          "no": "40",
+          "answer": "d"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören nun eine Nachrichtensendung. Dazu sollen Sie fünf Aufgaben lösen. Sie hören die Nachrichtensendung nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 41–45. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 41–45. Sie haben dazu 30 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "41",
+          "text": "Für die Höhe der neuen Parkgebühren ist entscheidend, wie umweltfreundlich ein Auto ist.",
+          "answer": "F"
+        },
+        {
+          "no": "42",
+          "text": "Ein Großteil der Aufzüge wird eher wieder fahren, als zunächst mitgeteilt wurde.",
+          "answer": "R"
+        },
+        {
+          "no": "43",
+          "text": "Um ihre Stimme abzugeben, müssen die Jugendlichen persönlich in ein Wahllokal gehen.",
+          "answer": "F"
+        },
+        {
+          "no": "44",
+          "text": "Wegen der giftigen Algen sollte man im Auwiesensee zurzeit lieber nicht schwimmen.",
+          "answer": "F"
+        },
+        {
+          "no": "45",
+          "text": "Am meisten gefeiert wurde ein Teilnehmer, der keinen der vorderen Plätze erreichte.",
+          "answer": "R"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören ein Rundfunk-Interview. Dazu sollen Sie zehn Aufgaben lösen. Sie hören dieses Interview nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 46–55. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 46–55. Sie haben dazu 60 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "46",
+          "text": "Frau Dangel hatte schon früh politische Ziele.",
+          "answer": "F"
+        },
+        {
+          "no": "47",
+          "text": "Alle in ihrem Umfeld haben sie zu der Kandidatur ermutigt.",
+          "answer": "F"
+        },
+        {
+          "no": "48",
+          "text": "Auch in ihrer Freizeit wird sie als Bürgermeisterin gebraucht.",
+          "answer": "R"
+        },
+        {
+          "no": "49",
+          "text": "Erfahrene Ratsmitglieder haben sie bei der Einarbeitung unterstützt.",
+          "answer": "R"
+        },
+        {
+          "no": "50",
+          "text": "In dem Gasthaus werden inzwischen wieder Gäste bewirtet.",
+          "answer": "F"
+        },
+        {
+          "no": "51",
+          "text": "Zahlreiche Einwohner haben bei der Renovierung kostenlos mit angepackt.",
+          "answer": "R"
+        },
+        {
+          "no": "52",
+          "text": "Zu ihrer Sprechstunde empfängt sie die Einwohner in ihrem Büro.",
+          "answer": "F"
+        },
+        {
+          "no": "53",
+          "text": "In der Sprechstunde hört sie mehr Ideen als Klagen.",
+          "answer": "R"
+        },
+        {
+          "no": "54",
+          "text": "Mit Beschimpfungen aus dem Internet beschäftigt sich ein Mitarbeiter.",
+          "answer": "R"
+        },
+        {
+          "no": "55",
+          "text": "Nach ihrer Amtszeit möchte sie gern in die Landespolitik wechseln.",
+          "answer": "F"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören jetzt fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Ansagen nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 56–60. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "",
+      "items": [
+        {
+          "no": "56",
+          "text": "In dem Skigebiet kann man heute überhaupt nicht Ski fahren, weil es zu stürmisch ist.",
+          "answer": "F"
+        },
+        {
+          "no": "57",
+          "text": "Mit dem neuen Wahlabonnement ist man nicht an feste Konzerttermine gebunden.",
+          "answer": "R"
+        },
+        {
+          "no": "58",
+          "text": "Wer kleine Kinder hat, muss für den Abend niemanden suchen, der auf sie aufpasst.",
+          "answer": "R"
+        },
+        {
+          "no": "59",
+          "text": "Alle Pflanzen, um die man sich in der Urlaubszeit kümmern soll, brauchen gleich oft Wasser.",
+          "answer": "F"
+        },
+        {
+          "no": "60",
+          "text": "Besucher, die schon in der Schlange standen, müssen am Nachmittag nicht noch einmal warten.",
+          "answer": "R"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "intro": "Wählen Sie zuerst zwischen Aufgabe A und Aufgabe B. Entscheiden Sie schnell, denn die zur Verfügung stehende Zeit ist begrenzt auf 30 Minuten!",
+    "tasks": [
+      {
+        "letter": "A",
+        "kind": "Bitte um Informationen",
+        "lead": "Auf der Rückseite eines Veranstaltungskalenders haben Sie folgendes Angebot entdeckt:",
+        "ad": {
+          "header": "Stadt Altenrode",
+          "tag": "PROBEWOHNEN IN ALTENRODE",
+          "title": "Vier Wochen lang Kleinstadt testen",
+          "subtitle": "",
+          "facts": [
+            "möblierte Wohnung für bis zu vier Personen",
+            "Miete für die gesamte Zeit nur 100 Euro",
+            "Arbeitsplatz im Gründerzentrum inklusive",
+            "Patenfamilien helfen beim Einleben",
+            "Beginn an jedem ersten Montag im Monat"
+          ],
+          "body": [
+            "Sie träumen von mehr Platz, weniger Lärm und bezahlbaren Mieten? Lernen Sie unsere Stadt in aller Ruhe kennen, bevor Sie sich für einen Umzug entscheiden!"
+          ],
+          "footer": "Jetzt für vier Wochen bewerben! · probewohnen@stadt-altenrode.de"
+        },
+        "situation": [
+          "Sie können sich vorstellen, in eine kleinere Stadt zu ziehen, und interessieren sich für dieses Angebot. Schreiben Sie eine E-Mail an die Stadt Altenrode."
+        ],
+        "choice": [
+          "Behandeln Sie darin entweder",
+          "a) drei der folgenden Punkte oder",
+          "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl."
+        ],
+        "points": [
+          "Stellen Sie sich vor und begründen Sie, warum das Probewohnen für Sie interessant ist.",
+          "Fragen Sie nach den beruflichen Möglichkeiten in der Region.",
+          "Bitten Sie um Auskunft über Schulen, Kinderbetreuung oder Freizeitangebote.",
+          "Erkundigen Sie sich, welche Kosten zusätzlich zur Miete entstehen."
+        ],
+        "closing": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Schreiben Sie mindestens 150 Wörter.",
+        "words": 150,
+        "model": {
+          "label": "Beispiel für Variante a): drei der vier Leitpunkte (ca. 160 Wörter)",
+          "text": "Betreff: Fragen zum Probewohnen in Altenrode\n\nSehr geehrte Damen und Herren,\n\nin einem Veranstaltungskalender habe ich von Ihrem Probewohnen gelesen. Das Angebot klingt sehr verlockend, trotzdem sind für uns noch ein paar Punkte offen.\n\nKurz zu uns: Ich bin Webdesignerin, mein Mann arbeitet als Krankenpfleger, und unser Sohn ist sieben Jahre alt. Wir leben zu dritt in einer kleinen Dachwohnung in Stuttgart. Eine größere Wohnung könnten wir uns dort kaum leisten, deshalb denken wir seit Längerem über einen Umzug nach.\n\nIch selbst kann überall arbeiten, wo es schnelles Internet gibt. Wie stehen dagegen die Chancen für meinen Mann? Sucht vielleicht ein Krankenhaus oder ein Pflegedienst in Ihrer Umgebung Personal?\n\nWichtig ist uns außerdem, wie unser Sohn die vier Wochen verbringen würde. Könnte er in dieser Zeit den Unterricht in einer Grundschule besuchen, und welche Sportvereine gibt es für Kinder in seinem Alter?\n\nFalls Sie Unterlagen zum Projekt haben, schicken Sie mir diese bitte per E-Mail zu. Herzlichen Dank für Ihre Mühe!\n\nMit freundlichen Grüßen\nTamar Beridze",
+          "notes": "Leitpunkte\n1 Vorstellung und Interesse → Familie zu dritt, kleine Wohnung, hohe Mieten\n2 berufliche Möglichkeiten → eigener Beruf ortsunabhängig, Stelle für den Mann in der Pflege\n3 Schule und Freizeit → Unterricht während der vier Wochen, Sportvereine\n– zusätzliche Kosten (Leitpunkt 4) bewusst weggelassen.\nAufbau\nBetreff · förmliche Anrede · Anlass · drei Leitpunkte, jeder mit eigenen Angaben und einer Frage · Bitte um Unterlagen · Dank · Gruß\nBewertung\nI Berücksichtigung der Leitpunkte: drei Leitpunkte, jeder mit Einzelheiten zur eigenen Situation.\nII Kommunikative Gestaltung: abwechslungsreiche Fragen (Wie stehen die Chancen …?, Könnte er …?), Verknüpfungen wie trotzdem, deshalb, dagegen, falls.\nIII Formale Richtigkeit: Fehler dürfen das Verständnis nicht beeinträchtigen.\nTypische Fehler: lange Vorstellung ohne Bezug zum Angebot · Fragen, die das Angebot schon beantwortet · Bewerbung statt Anfrage · Text zu kurz."
+        }
+      },
+      {
+        "letter": "B",
+        "kind": "Beschwerde",
+        "lead": "Eine Freundin hat Ihnen folgendes Angebot weitergeleitet:",
+        "ad": {
+          "header": "LINGUA DIREKT · SPRACHEN LERNEN MIT ECHTEN MENSCHEN",
+          "tag": "",
+          "title": "Online-Unterricht, der sich nach Ihnen richtet",
+          "subtitle": "",
+          "facts": [
+            "eine feste Lehrkraft für den gesamten Kurs",
+            "Termine auch abends und am Wochenende",
+            "kostenlos verschieben bis 24 Stunden vorher",
+            "Unterrichtsmaterial passend zu Ihrem Ziel",
+            "zehn Stunden für 240 Euro"
+          ],
+          "body": [
+            "Verbessern Sie Ihre Sprachkenntnisse im Einzelunterricht per Video, und zwar genau dann, wenn Sie Zeit haben."
+          ],
+          "footer": "Gleich die erste Stunde vereinbaren · service@lingua-direkt.de"
+        },
+        "situation": [
+          "Sie haben bei Lingua Direkt zehn Unterrichtsstunden gebucht und bezahlt. Mit dem Unterricht sind Sie jedoch sehr unzufrieden. Schreiben Sie eine Beschwerde an das Unternehmen."
+        ],
+        "choice": [
+          "Behandeln Sie darin entweder",
+          "a) drei der folgenden Punkte oder",
+          "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl."
+        ],
+        "points": [
+          "Erklären Sie, welches Ziel Sie mit dem Unterricht erreichen wollten.",
+          "Beschreiben Sie, was bei den vereinbarten Terminen nicht funktioniert hat.",
+          "Schildern Sie, warum Sie mit den Lehrkräften und dem Material nicht zufrieden waren.",
+          "Schlagen Sie eine Lösung vor, mit der Sie einverstanden wären."
+        ],
+        "closing": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Schreiben Sie mindestens 150 Wörter.",
+        "words": 150,
+        "model": {
+          "label": "Beispiel für Variante b): zwei Leitpunkte und ein eigener Aspekt (ca. 160 Wörter)",
+          "text": "Betreff: Beschwerde über meinen Online-Unterricht, Kundennummer 20 418\n\nSehr geehrte Damen und Herren,\n\nim September habe ich bei Ihnen zehn Unterrichtsstunden gebucht und im Voraus bezahlt. Nach sechs Stunden muss ich leider feststellen, dass Sie kaum etwas von dem halten, was Sie in Ihrem Angebot versprechen.\n\nSchon die Termine waren ein Problem. Zweimal wurde der Unterricht wenige Minuten vor Beginn abgesagt, und einmal saß ich vergeblich vor dem Computer, ohne dass mich jemand informiert hatte. Diese Stunde haben Sie mir trotzdem abgezogen.\n\nStatt einer festen Lehrkraft hatte ich außerdem fünf verschiedene. Jedes Mal musste ich mich neu vorstellen, und niemand wusste, was wir zuletzt behandelt hatten. Das Material war für Anfänger gedacht, obwohl ich mich auf eine B2-Prüfung vorbereite.\n\nÜberhaupt kein Verständnis habe ich dafür, dass zwei Unterrichtsstunden aufgezeichnet wurden, ohne dass ich vorher um Erlaubnis gefragt worden war. Ich verlange, dass Sie diese Aufnahmen umgehend löschen und mir das schriftlich bestätigen.\n\nIhre Stellungnahme erwarte ich bis zum 30. November.\n\nMit freundlichen Grüßen\nAmadou Traoré",
+          "notes": "Leitpunkte\n2 Termine → zwei kurzfristige Absagen, eine Stunde ohne Lehrkraft, trotzdem abgezogen\n3 Lehrkräfte und Material → fünf Lehrkräfte statt einer, Material für Anfänger\n+ eigener Aspekt → Aufzeichnung ohne Erlaubnis, Löschung verlangt\n– Lernziel (Leitpunkt 1) und Lösungsvorschlag (Leitpunkt 4) bewusst weggelassen.\nAufbau\nBetreff mit Kundennummer · Buchung und Gesamturteil im Einstieg · Mängel bei Terminen · Mängel bei Lehrkräften und Material · eigener Aspekt mit klarer Forderung · Frist für die Stellungnahme · Gruß\nRedemittel\nLeider muss ich feststellen, dass … · Zweimal wurde … abgesagt · Statt … hatte ich … · … war für … gedacht, obwohl … · Überhaupt kein Verständnis habe ich dafür, dass … · Ich verlange, dass …\nTypische Fehler: allgemeine Kritik ohne Beispiele · Versprechen aus dem Angebot nicht erwähnt · eigener Aspekt, der schon in den Leitpunkten steht · beleidigender Ton."
+        }
+      }
+    ]
+  },
+  "notes": "Aus telc-B2-Modelltest-X.json erzeugt (tools/to_repo.py). Audio fehlt noch. LIX: LV 1 49.5, LV 2 49.5, LV 3 49.6, SB 1 51.7, SB 2 52.3, HV 1 49.4, HV 2 45.4, HV 3 46.9.",
+  "kommentar": {
+    "intro": "Fallen und Distraktoren je Aufgabe. Anspruchsniveau B2+: Die Aufgaben paraphrasieren den Text, die Distraktoren greifen Wörter aus dem Text auf. LV 1 stammt wie im Original aus zwei Themenbereichen (Tiere und Natur: 1, 2, 5; Medien und Unterhaltung: 3, 4). Falsche Hör-Aussagen werden immer durch den Text widerlegt, nie nur „nicht erwähnt“.",
+    "l3_intro": "Aufbau wie im Original: zwei Themenfelder (Wohnen und Haushalt, Kunst und Theater) mit ähnlichen Angeboten, genau eine x-Lösung, drei Info-Texte (d, f, l) bleiben übrig.",
+    "items": {
+      "1": "b – Die Drohne findet die Tiere, die sonst „den Mähmaschinen der Landwirte schutzlos ausgeliefert“ wären (↔ Luft, Messer). d vertauscht den Zweck des Geräts: Rehkitze „fliehen in den ersten Lebenswochen noch nicht“, sie werden weggetragen.",
+      "2": "e – Der Bussard Balu sorgt dafür, dass sich „möglichst wenige andere Vögel aufhalten“ (↔ gefiederter Mitarbeiter, Luftraum). h erklärt die verworfene Lösung zur aktuellen: An Lautsprecher „hatten sich die Krähen nach einer Woche gewöhnt“.",
+      "3": "f – „Auf einem einzigen Quadratmeter“ tanzen höchstens drei Personen (↔ Miniaturformat). a macht aus der neuen Nutzung eine Rückkehr zur alten: „Telefonieren kann man darin allerdings nicht mehr“.",
+      "4": "j – Gäste können den Redakteuren „bei einem Cappuccino über die Schulter schauen“ (↔ vor den Augen). i macht Mitsprache zur Entscheidung: Darüber „entscheidet allerdings weiterhin allein die Redaktion“.",
+      "5": "c – Der Schutz der Vögel liegt ihr „durchaus am Herzen“, aber das Verbot trifft „die Falschen“ (↔ Ziel, Weg). g macht den bestrittenen Vorwurf zur These: „Daran sind nicht unsere Haustiere schuld, sondern wir Menschen.“",
+      "6": "b – Er hatte die Geschichte „als Märchen bezeichnet“ (↔ zweifelt an den Worten). a: „nie erkältet“ ist angeblich der Kollege; c: In der Kantine wird nur erzählt, von einer Wette steht nichts im Text.",
+      "7": "c – Wer neunzig Sekunden aushielt, „profitierte davon nicht stärker“ (↔ lohnt sich nicht). a: Nur die Fehltage nahmen ab, krank fühlten sich alle „ungefähr gleich oft“; b: Dazu macht der Text keine Angaben.",
+      "8": "b – Es habe „kein Arzt überprüft“, ob ein Infekt vorlag (↔ einfach glauben). a: Zwölf Wochen sind länger als ein Monat; c verdreht den Rat an „Menschen mit Herzproblemen“.",
+      "9": "a – Die Tochter fragt, ob man „auch schweigend genießen könne“ (↔ genervt). b: Sie hat jeden Abend „heiß geduscht“; c: Seine Frau sieht bei der Gesundheit keine Veränderung.",
+      "10": "c – Volle Züge und lange Besprechungen erscheinen ihm „beinahe angenehm“ (↔ fällt leichter). a: „An eine Wunderwirkung glaube ich zwar nicht“; b: „Meinem Kollegen habe ich davon bisher nichts verraten“.",
+      "11": "b – „45 leere Kisten“ und „Seidenpapier für Geschirr und Gläser“ (↔ Verpackungsmaterial).",
+      "12": "g – Man lernt, „blitzschnell auf andere einzugehen“, und zwar auf der Bühne (↔ vor Publikum spontan); e braucht nur stumme Statisten.",
+      "13": "e – „gesungen wird ausschließlich vom Ensemble“ (↔ kann nicht singen); g ist kein Musiktheater, k nur eine Führung.",
+      "14": "h – Vermittlung, „Wenn das Verhältnis zwischen Nachbarn erst einmal vergiftet ist“ (↔ Leute von nebenan).",
+      "15": "i – „Hohe Badewannen, rutschige Fliesen“, Hilfe beim „Umbau“ (↔ altersgerecht); d lehrt nur „kleinere Reparaturen“.",
+      "16": "c – Zeichnen im Museum, wenn die Besucher „gegangen sind“, 18.30–20.30 Uhr (↔ abends, in Ruhe); l malt selbst.",
+      "17": "a – Beamte überprüfen „sämtliche Zugänge“, damit Diebe kein „leichtes Spiel“ haben (↔ Einbrecher).",
+      "18": "x – f vermietet möblierte Zimmer, aber „Die Mindestmietdauer beträgt allerdings drei Monate“ (Mindestdauer).",
+      "19": "k – Führung durch „die Werkstätten, den Raum unter der Bühne und die Beleuchtungsanlage“ (↔ Technik); e sucht Statisten, g ist ein Schauspielkurs.",
+      "20": "j – Graffiti-Kurs für „Jugendliche zwischen 13 und 19 Jahren“ (↔ Kunst auf der Straße); c findet im Museum statt.",
+      "21": "meiner (Genitiv nach im Rahmen)",
+      "22": "da (Verb am Ende; denn verlangt Verbzweitstellung)",
+      "23": "höchstens (geringer Aufwand; mindestens widerspricht)",
+      "24": "behandelt (Partizip von behandeln)",
+      "25": "Wer (freier Relativsatz)",
+      "26": "Falls (Bedingung; ob leitet eine indirekte Frage ein)",
+      "27": "profitiert (profitieren von; nützen steht mit Dativ)",
+      "28": "wie (wie zufrieden)",
+      "29": "dessen (sich einer Sache bewusst sein)",
+      "30": "erreichen (jemanden erreichen)",
+      "31": "MACHTE – den Anfang machen",
+      "32": "FÜR – sich entscheiden für",
+      "33": "ÜBERZEUGT – überzeugt sein von",
+      "34": "SODASS – Folge",
+      "35": "DURCHBRUCH",
+      "36": "KRISE – in einer Krise stecken",
+      "37": "LEER – leer stehen",
+      "38": "VIELMEHR – Berichtigung",
+      "39": "BEISPIEL – mit gutem Beispiel vorangehen",
+      "40": "DISKUTIERT – diskutieren über",
+      "41": "– Der Preis „hängt von der Länge des Fahrzeugs ab“, der Schadstoffausstoß „fand dagegen keine Mehrheit“ (Bemessungsgrundlage).",
+      "42": "+ Die Aufzüge sind „früher wieder in Betrieb als angekündigt“, nur an einem Gleis nicht (vorzeitig fertig).",
+      "43": "– „abgestimmt wird ausschließlich im Internet“ (neues Verfahren).",
+      "44": "– Das Amt hat „das Verbot heute Morgen aufgehoben“ (Verbot ↔ Aufhebung).",
+      "45": "+ „Den größten Applaus“ bekam ein Läufer, der „als Letzter“ oben ankam (Publikumsliebling ↔ Sieger). Zum Fund im Schuldach gehört keine Aussage (sechs Meldungen, fünf Aufgaben).",
+      "46": "– Gegen die Vermutung „schon als Schülerin“: „Überhaupt nicht, ich wollte Tierärztin werden“.",
+      "47": "– Ohne Vermutung widerlegt: „Ausgerechnet meine beste Freundin hat mir aber dringend abgeraten“.",
+      "48": "+ Sie wird beim Einkaufen angesprochen, „selbst am Sonntag klingelt manchmal jemand“ (↔ Freizeit).",
+      "49": "+ Korrigierte Vermutung als Richtig-Aussage: „Gerade die älteren Kollegen, die seit Langem im Rat sitzen,“ haben ihr vieles erklärt (↔ erfahren, Einarbeitung).",
+      "50": "– Gegen die Vermutung „längst gemütlich beim Abendessen“: Es dauert „mindestens bis zum nächsten Sommer“.",
+      "51": "+ An drei Samstagen sind „jeweils mehr als dreißig Freiwillige aus dem Ort“ gekommen (↔ Einwohner, kostenlos).",
+      "52": "– Ohne Vermutung widerlegt: Sie setzt sich „ganz bewusst auf die Bank vor der Bäckerei“.",
+      "53": "+ Korrigierte Vermutung als Richtig-Aussage: „die meisten kommen mit eigenen und oft erstaunlich guten Vorschlägen“.",
+      "54": "+ Beleidigende Kommentare: „darum kümmert sich ein Kollege aus der Verwaltung“ (↔ Beschimpfungen, Mitarbeiter).",
+      "55": "– Gegen die Vermutung zum Landtag: „Nein, das reizt mich überhaupt nicht.“",
+      "56": "– Nur die Sessellifte stehen, „die fünf Schlepplifte sind dagegen von neun bis sechzehn Uhr in Betrieb“ (Teilbetrieb).",
+      "57": "+ Man entscheidet „während der gesamten Saison spontan“ (↔ keine festen Termine; Terminbindung).",
+      "58": "+ „Im Nebenraum betreuen zwei Erzieherinnen Kinder jeden Alters“ (Kinderbetreuung).",
+      "59": "– Kräuter „jeden Abend“, Orchideen nur „einmal pro Woche“ (Häufigkeit im Vergleich).",
+      "60": "+ Mit dem Chip dürfen sie „später direkt einsteigen“ (bevorzugter Einlass)."
+    },
+    "sb2_distraktoren": "Distraktoren aus fünf Wortarten: GEGEN (32: widerspricht dem Bau), ABHÄNGIG (33: Sinn), TROTZDEM (38: kein Gegensatz), MUSTER (39: nicht mit vorangehen), BESPROCHEN (40: ohne über)."
+  }
+}

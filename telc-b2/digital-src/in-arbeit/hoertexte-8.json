@@ -1,0 +1,206 @@
+{
+  "modelltest": 8,
+  "teil1": [
+    {
+      "no": "",
+      "text": "Zwölf Uhr, Sie hören Radio Steigerwald mit den Mittagsnachrichten aus Erfurt und Thüringen."
+    },
+    {
+      "no": "41",
+      "text": "In Erfurt alarmiert seit dieser Woche eine neue App ehrenamtliche Ersthelferinnen und Ersthelfer, wenn in ihrer unmittelbaren Nähe jemand einen Herzstillstand erleidet. Registrieren können sich alle, die eine medizinische Ausbildung abgeschlossen haben, beispielsweise Pflegekräfte oder Rettungssanitäter. Die Stadtverwaltung betont allerdings, dass die App den Notruf keinesfalls ersetzt: Wer einen Notfall bemerkt, muss weiterhin die 112 wählen. Erst die Leitstelle schickt dann zusätzlich zum Rettungswagen die nächstgelegenen Helfer los, die häufig einige Minuten früher am Einsatzort eintreffen."
+    },
+    {
+      "no": "42",
+      "text": "Erfurt hat im vergangenen Jahr deutlich mehr Touristen empfangen als im Jahr davor: Nach Angaben des Tourismusamts kamen gut 760.000 Besucherinnen und Besucher, ein Plus von sechs Prozent. Die Zahl der Übernachtungen ist dagegen leicht gesunken, weil viele Gäste inzwischen nur noch eine einzige Nacht in der Stadt verbringen. Mit Pauschalangeboten für ganze Wochenenden will das Tourismusamt die Besucher künftig länger halten."
+    },
+    {
+      "no": "43",
+      "text": "Im Thüringer Wald sollen bis Ende 2028 die meisten Funklöcher verschwinden. Geplant sind insgesamt 48 neue Mobilfunkmasten, vor allem entlang von Wanderwegen und Landstraßen. Fertiggestellt sind bislang allerdings erst elf davon. An zahlreichen Standorten verzögern sich die Bauarbeiten, weil Genehmigungen fehlen oder Grundstückseigentümer ihre Flächen nicht zur Verfügung stellen wollen."
+    },
+    {
+      "no": "44",
+      "text": "Das Studierendenwerk sucht ältere Menschen, die bei sich zu Hause ein Zimmer frei haben. Beim Projekt „Wohnen für Hilfe“ wohnen Studierende ohne Miete bei Seniorinnen und Senioren und unterstützen sie dafür im Alltag, beispielsweise beim Einkaufen oder bei der Gartenarbeit. Als Faustregel gilt eine Stunde Hilfe pro Monat für jeden Quadratmeter Wohnfläche. Die Kosten für Strom, Wasser und Heizung übernehmen die Studierenden selbst; Pflegeaufgaben sind ausdrücklich ausgeschlossen."
+    },
+    {
+      "no": "45",
+      "text": "Das Familienfest im egapark wird verschoben: Wegen Bauarbeiten am Haupteingang findet es nicht wie geplant Ende Mai statt, sondern erst am letzten Wochenende im August. Bereits gekaufte Eintrittskarten behalten ihre Gültigkeit, und wer am neuen Termin verhindert ist, kann sein Ticket bis Ende Juni an allen Vorverkaufsstellen zurückgeben."
+    },
+    {
+      "no": "",
+      "text": "Und nun das Wetter: Am Nachmittag ziehen von Westen her Schauer auf, in den höheren Lagen des Thüringer Waldes kann es auch kräftig regnen. Die Temperaturen erreichen 14 bis 18 Grad, zum Wochenende hin wird es freundlicher und deutlich wärmer."
+    },
+    {
+      "no": "",
+      "text": "Das waren die Mittagsnachrichten; die nächste Ausgabe hören Sie um 13 Uhr."
+    }
+  ],
+  "teil2": {
+    "speakers": {
+      "M": "Moderator",
+      "K": "Theresa Kallweit, Spielerin und Jugendtrainerin der Erfurter Mauersegler (Ultimate Frisbee)"
+    },
+    "turns": [
+      {
+        "who": "Moderator",
+        "text": "Willkommen bei „Abseits“, unserem Magazin für Sportarten, die man nur selten im Fernsehen zu sehen bekommt. Am Wochenende findet in Erfurt die Deutsche Meisterschaft im Ultimate Frisbee statt, und bei mir im Studio ist Theresa Kallweit, Spielerin und Trainerin der Erfurter Mauersegler. Frau Kallweit, für alle, die noch nie zugeschaut haben: Worum geht es bei diesem Spiel?"
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Zwei Mannschaften mit jeweils sieben Spielerinnen und Spielern versuchen, eine Kunststoffscheibe in die gegnerische Endzone zu befördern; wird sie dort gefangen, gibt es einen Punkt. Wichtig ist außerdem, dass man mit der Scheibe in der Hand nicht laufen darf und sie innerhalb von zehn Sekunden weiterwerfen muss."
+      },
+      {
+        "who": "Moderator",
+        "text": "Das klingt komplizierter, als ich erwartet hätte, denn ehrlich gesagt habe ich bei Frisbee bisher eher an ein gemütliches Spiel am Strand gedacht, nach dem man sich entspannt in die Sonne legt."
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "So geht es vielen, doch mit dem Strandspiel hat Ultimate wenig gemeinsam: Pro Spiel legen wir oft acht bis zehn Kilometer zurück, fast ausschließlich in kurzen Sprints."
+      },
+      {
+        "who": "Moderator",
+        "text": "Bei so viel Tempo entstehen bestimmt häufig knappe Situationen. Da braucht man doch sicher Schiedsrichter, die entscheiden, ähnlich wie beim Fußball oder beim Handball."
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Nein, und genau das ist das Besondere an unserem Sport, denn Schiedsrichter gibt es bei uns überhaupt nicht. Wer gefoult wurde, meldet das selbst, und wenn die andere Seite widerspricht, wird der letzte Spielzug einfach wiederholt."
+      },
+      {
+        "who": "Moderator",
+        "text": "Und wie stellen Sie sicher, dass trotzdem alle fair bleiben, gerade wenn es um einen Meistertitel geht?"
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Nach jedem Spiel bewerten sich beide Mannschaften gegenseitig: Kannte der Gegner die Regeln, war er respektvoll? Das fairste Team erhält am Ende eine eigene Auszeichnung, auf die viele stolzer sind als auf einen Turniersieg."
+      },
+      {
+        "who": "Moderator",
+        "text": "Ihre Mannschaft spielt im Mixed, also mit Frauen und Männern gemeinsam. Da haben die Männer vermutlich einen deutlichen Vorteil, weil sie im Durchschnitt schneller und kräftiger sind."
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Das vermuten viele, aber ganz so einfach ist es nicht. Da Körperkontakt verboten ist, entscheiden vor allem präzise Würfe und kluge Laufwege, und einige der besten Werferinnen Deutschlands spielen ausgerechnet im Mixed."
+      },
+      {
+        "who": "Moderator",
+        "text": "Ein interessanter Punkt – wie sind Sie selbst eigentlich zu diesem ungewöhnlichen Sport gekommen?"
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Durch meinen Sohn – an seiner Grundschule gibt es eine Ultimate-Arbeitsgemeinschaft, und bei einem Elternturnier habe ich mit 38 Jahren zum ersten Mal eine Scheibe geworfen. Inzwischen trainiere ich im Verein sogar die Jugendmannschaft."
+      },
+      {
+        "who": "Moderator",
+        "text": "Wie sieht es mit Vereinen hier in der Region aus? Ist Ultimate in Thüringen denn schon weit verbreitet?"
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Leider nicht, denn in ganz Thüringen gibt es gerade einmal vier Vereine. Deshalb sind wir zu fast jedem Punktspiel mehrere Stunden unterwegs, dafür kennt man sich gut."
+      },
+      {
+        "who": "Moderator",
+        "text": "Lange Fahrten, Übernachtungen und dann vermutlich noch eine teure Spezialausrüstung: Da kommen auf die Spielerinnen und Spieler bestimmt erhebliche Kosten zu."
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Bei der Ausrüstung täuschen Sie sich, denn eine Scheibe kostet ungefähr 15 Euro, und dazu braucht man lediglich Stollenschuhe. Ins Geld gehen vielmehr die Fahrten zu den Turnieren, für die wir Fahrgemeinschaften bilden."
+      },
+      {
+        "who": "Moderator",
+        "text": "Am Samstag und Sonntag findet die Meisterschaft nun hier in Erfurt statt. Sie spielen vor eigenem Publikum, da gehen Sie doch sicher als Favorit in das Turnier."
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Das wäre wunderbar, aber die Mannschaften aus Berlin und Köln sind deutlich stärker besetzt. Wenn wir das Halbfinale erreichen, feiern wir das wie einen Titel; wichtiger ist uns ohnehin, dass möglichst viele Erfurterinnen und Erfurter zuschauen."
+      },
+      {
+        "who": "Moderator",
+        "text": "Was erwartet denn die Zuschauerinnen und Zuschauer, die am Wochenende zum Nordstrand hinauskommen?"
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Auf sechs Spielfeldern finden gleichzeitig spannende Begegnungen statt, und am Sonntagvormittag bieten wir außerdem zwischen den Spielen ein Schnuppertraining an, für das wir die Scheiben zur Verfügung stellen."
+      },
+      {
+        "who": "Moderator",
+        "text": "Angenommen, jemand hört uns gerade zu und hat Lust bekommen, hat aber seit Jahren keinen Sport mehr getrieben. Wäre das für den Einstieg ein Hindernis?"
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Überhaupt nicht, ich bin ja selbst das beste Beispiel. Beim Training läuft jeder so viel, wie er schafft, und das Werfen lernt man in wenigen Stunden; wichtiger als Kondition ist anfangs die Freude am Zusammenspiel."
+      },
+      {
+        "who": "Moderator",
+        "text": "Eine Frage, die sich sicher viele stellen: Woher kommt eigentlich der Name „Ultimate“?"
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Das englische Wort bedeutet ungefähr „das Höchste“; die Erfinder, Schüler aus den USA, hielten ihr Spiel offenbar für das beste überhaupt."
+      },
+      {
+        "who": "Moderator",
+        "text": "Zum Schluss noch ein Blick nach vorn – was wünschen Sie sich für die Zukunft Ihres Sports hier in Erfurt?"
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Eine eigene Halle für das Wintertraining wäre traumhaft, denn momentan trainieren wir von November bis März auf einem Kunstrasenplatz, häufig bei Regen und im Dunkeln."
+      },
+      {
+        "who": "Moderator",
+        "text": "Dann drücken wir die Daumen, dass sich da bald etwas verändert, und natürlich auch für das Turnier am Wochenende."
+      },
+      {
+        "who": "Theresa Kallweit",
+        "text": "Vielen Dank, und vielleicht sieht man sich ja am Sonntag beim Schnuppertraining."
+      },
+      {
+        "who": "Moderator",
+        "text": "Das war Theresa Kallweit von den Erfurter Mauerseglern. Die Meisterschaft beginnt am Samstag um 10 Uhr auf den Sportplätzen am Nordstrand, und der Eintritt ist frei."
+      }
+    ]
+  },
+  "teil3": [
+    {
+      "no": "56",
+      "situation": "Sie hören eine Werbung im Lokalradio:",
+      "text": "Ihre Apfelbäume tragen in diesem Herbst mehr, als Sie essen können? Dann bringen Sie Ihre Äpfel zur Mosterei Hellmund in Erfurt-Marbach, wo wir daraus Ihren eigenen Saft pressen – naturtrüb, ohne Zucker und ohne Zusatzstoffe. Aus 100 Kilogramm Äpfeln werden etwa 65 Liter Saft, abgefüllt in Fünf-Liter-Boxen, die ungeöffnet ein Jahr lang haltbar sind. Damit sich das Pressen lohnt, nehmen wir Obst allerdings erst ab 50 Kilogramm an; kleinere Mengen tauschen wir gern gegen fertigen Saft aus der gemeinsamen Pressung. Geöffnet ist von September bis November, montags bis samstags. Mosterei Hellmund – vom Baum direkt ins Glas."
+    },
+    {
+      "no": "57",
+      "situation": "Sie sind auf einem Stadtfest und hören eine Durchsage:",
+      "text": "Liebe Gäste des Altstadtfests, eine kurze Information zu unseren Mehrwegbechern, für die wir zwei Euro Pfand berechnen. Sie können die Becher an jedem beliebigen Getränkestand zurückgeben, also nicht nur dort, wo Sie Ihr Getränk gekauft haben. Selbstverständlich dürfen Sie den Becher mit dem diesjährigen Festmotiv auch als Andenken behalten. Wir wünschen Ihnen weiterhin viel Vergnügen!"
+    },
+    {
+      "no": "58",
+      "situation": "Sie hören eine Nachricht auf Ihrem Anrufbeantworter:",
+      "text": "Guten Tag, Frau Schellhorn, hier meldet sich die Tierarztpraxis Dr. Rößler wegen des Termins für Ihre Hündin Frieda am Donnerstag um halb neun. Da Frieda für die Zahnreinigung eine kurze Narkose bekommt, darf sie ab 20 Uhr am Vorabend nichts mehr fressen; Wasser darf sie dagegen auch am Donnerstagmorgen noch ganz normal trinken. Abholen können Sie Frieda voraussichtlich ab 14 Uhr, sobald sie vollständig aufgewacht ist. Bis Donnerstag!"
+    },
+    {
+      "no": "59",
+      "situation": "Sie hören im Radio einen Veranstaltungshinweis:",
+      "text": "Und noch ein Tipp für Sonntag: Der Forstbezirk lädt um 10 Uhr zu einer Herbstwanderung durch den Steigerwald ein. Unterwegs erklärt Försterin Ricarda Kühnel, welche Baumarten mit den trockenen Sommern zurechtkommen. Die Runde ist knapp drei Kilometer lang, und der Weg ist durchgehend asphaltiert und ohne Stufen, sodass sich auch Rollstuhlfahrerinnen und Rollstuhlfahrer sowie Familien mit Kinderwagen problemlos anschließen können. An zwei Stationen dürfen die Teilnehmenden außerdem Holz, Rinde und Zapfen ertasten; dieses Angebot richtet sich besonders an Menschen, die nicht oder nur wenig sehen. Treffpunkt ist der Parkplatz am Waldhaus, die Teilnahme ist kostenlos."
+    },
+    {
+      "no": "60",
+      "situation": "Sie rufen bei der Kinderuni an und hören eine Ansage:",
+      "text": "Herzlich willkommen bei der Kinderuni Erfurt. Unsere Vorlesungen für Mädchen und Jungen im Alter von acht bis zwölf Jahren finden in diesem Semester jeden zweiten Mittwoch um 16 Uhr im großen Hörsaal statt; eine Anmeldung ist nicht nötig. Bitte beachten Sie, dass Eltern nicht mit in den Hörsaal dürfen; sie können die Vorlesung aber im Foyer auf einem großen Bildschirm verfolgen. Das aktuelle Programm finden Sie auf unserer Internetseite."
+    }
+  ],
+  "aufnahmehinweise": {
+    "allgemein": "Alle Hörtexte laufen nur einmal; natürliches Sprechtempo ohne Verlangsamung. Alle Pausen zum Lesen und Markieren sind auf der Aufnahme; die Wiedergabe wird nicht angehalten. Ablauf, Stimmenwahl und Pegel nach Leitfaden Abschnitt 6 (Anweisungen mit derselben Stimme wie in allen telc-Modelltests).",
+    "teil1": "Ein Nachrichtensprecher (männlich; in MT VII las eine Sprecherin), sachlich und zügig; zwischen den Meldungen ein kurzer Absatz. Die Meldung ohne Aufgabe (Wetter) steht an sechster Stelle nach Meldung 45, unmittelbar vor der Verabschiedung.",
+    "teil2": "Moderator und Gast Theresa Kallweit: lockerer, sportlicher Magazinton, der Moderator etwas lebhafter; Sendungsjingle vor und nach dem Gespräch.",
+    "teil3": {
+      "56": "Radiowerbung mit fröhlichem Musikbett (Akustikgitarre), unter der Stimme abgesenkt.",
+      "57": "Lautsprecherdurchsage im Freien auf einem Stadtfest: Durchsagegong, Stimmengewirr und leise Musik im Hintergrund, Stimme mit Lautsprecherfilter.",
+      "58": "Signalton des Anrufbeantworters, freundliche Praxismitarbeiterin mit Telefonklang, leises Praxis-Hintergrundgeräusch.",
+      "59": "Radiomoderatorin mit ruhiger Musik (Holzbläser oder Klavier), unter der Stimme abgesenkt.",
+      "60": "Anruf mit Freizeichen, danach automatische Telefonansage mit neutraler Stimme und Telefonfilter."
+    },
+    "umsetzung": {
+      "status": "Audio noch nicht erzeugt. Vorgehen wie bei Modelltest VII (Leitfaden Abschnitt 6).",
+      "sprachmodell": "ElevenLabs; Modell vorher klären (MT VI eleven_v4, MT VII eleven_v3)",
+      "stimmen": "Anweisungen: Anneke – German Non-Fiction Educational. Alle übrigen Rollen mit Stimmen besetzen, die in MT VI und MT VII noch nicht vorkamen; Moderator männlich, Gast weiblich, Nachrichten männlich.",
+      "aussprache": "Im Sprachskript: „Ultimate“ und „Spirit of the Game“ englisch; „egapark“ als „Ega-Park“; „112“ als „Eins-Eins-Zwei“; „760.000“ als „siebenhundertsechzigtausend“; Datumsangaben als Ordnungszahl."
+    }
+  }
+}
