@@ -199,14 +199,14 @@ p = [f'<section id="l1"><h2><small>Lesen</small>Teil 1 · {e(LESEN1["title"])}</
 for it in LESEN1["items"]:
     q = q1[it["no"]]
     head = f'<p class="pick">{de(q["stem"])}</p><p class="tr">{e(it["stko"])}</p>'
-    p.append(card("l" + it["no"], it["no"], f'<b>{it["ans"]}</b>', head, quotes(it["basis"]) + f'<p>{e(it["why"])}</p>' + opts(q, it)))
+    p.append(card("b" + it["no"], it["no"], f'<b>{it["ans"]}</b>', head, quotes(it["basis"]) + f'<p>{e(it["why"])}</p>' + opts(q, it)))
 SEC_L1 = "".join(p) + "</section>"
 
 q2 = {i["no"]: i for i in L["t2"]["items"]}
 p = [f'<section id="l2"><h2><small>Lesen</small>Teil 2 · {e(LESEN2["title"])} <span lang="de">„{e(L["t2"]["title"])}“</span></h2>', f'<p class="intro">{e(LESEN2["intro"])}</p>', tip(LESEN2["tip"])]
 for it in LESEN2["items"]:
     head = f'<p class="pick">{de(q2[it["no"]]["text"])}</p><p class="tr">{e(it["stko"])}</p>'
-    p.append(card("l" + it["no"], it["no"], rfbadge(it["ans"]), head, quotes(it["basis"]) + f'<p>{e(it["why"])}</p>' + vocab(it["vocab"])))
+    p.append(card("b" + it["no"], it["no"], rfbadge(it["ans"]), head, quotes(it["basis"]) + f'<p>{e(it["why"])}</p>' + vocab(it["vocab"])))
 SEC_L2 = "".join(p) + "</section>"
 
 q3 = {i["no"]: i for i in L["t3"]["items"]}
@@ -214,7 +214,7 @@ p = [f'<section id="l3"><h2><small>Lesen</small>Teil 3 · {e(LESEN3["title"])}</
 for it in LESEN3["items"]:
     who = "맞는 광고 없음" if it["ans"] == "x" else de(ADS[it["ans"]]["head"] + " – " + ADS[it["ans"]]["tag"])
     head = f'<p class="pick">{de(q3[it["no"]]["text"])}</p><p class="tr">{e(it["stko"])}</p><p class="cond"><b>조건</b>{e(it["cond"])}</p><p class="topic">→ {it["ans"]} · {who}</p>'
-    p.append(card("l" + it["no"], it["no"], f'<b>{it["ans"]}</b>', head, quotes(it["basis"]) + f'<p>{e(it["why"])}</p>' + trap(it["trap"])))
+    p.append(card("b" + it["no"], it["no"], f'<b>{it["ans"]}</b>', head, quotes(it["basis"]) + f'<p>{e(it["why"])}</p>' + trap(it["trap"])))
 p.append(f'<p class="note">{e(LESEN3["unused"])}</p>')
 SEC_L3 = "".join(p) + "</section>"
 
@@ -276,7 +276,7 @@ def ks(part, c, fmt=str):
 kurz = lambda a: re.sub(r"\s*\((?!GmbH).*?\)$", "", a)  # noqa: E731
 KEY = ('<section id="key"><h2><small>Lösungsschlüssel</small>정답표</h2><p class="intro">번호를 누르면 해설로 이동합니다. Lesen Teil 2는 + = richtig, – = falsch입니다.</p>'
        + krow("Hören Teil 1", "#h1", ks(H["t1"], "a", kurz)) + krow("Hören Teil 2", "#h2", ks(H["t2"], "a")) + krow("Hören Teil 3", "#h3", ks(H["t3"], "a"))
-       + krow("Lesen Teil 1", "#l1", ks(L["t1"], "l")) + krow("Lesen Teil 2", "#l2", ks(L["t2"], "l", lambda a: "+" if a == "R" else "–")) + krow("Lesen Teil 3", "#l3", ks(L["t3"], "l"))
+       + krow("Lesen Teil 1", "#l1", ks(L["t1"], "b")) + krow("Lesen Teil 2", "#l2", ks(L["t2"], "b", lambda a: "+" if a == "R" else "–")) + krow("Lesen Teil 3", "#l3", ks(L["t3"], "b"))
        + krow("Schreiben Teil 1", "#w1", [("s", i["no"], kurz(i["ans"]) if "GmbH" not in i["ans"] else i["ans"]) for i in FORMULAR["items"]])
        + """<table class="tbl pts"><thead><tr><th>영역</th><th>배점</th><th>최대</th></tr></thead><tbody>
 <tr><td>Hören</td><td>문항당 1점</td><td>15점</td></tr>
@@ -360,5 +360,9 @@ page = f"""<!doctype html>
 </body>
 </html>
 """
+# 이동 주소: 같은 id가 두 번 있거나 링크가 가리키는 자리가 없으면 멈춘다
+_ids = re.findall(r'\sid="([^"]+)"', re.sub(r"<script.*?</script>", "", page, flags=re.S))
+_dup = sorted({x for x in _ids if _ids.count(x) > 1}); _weg = sorted(set(re.findall(r'href="#([^"]+)"', page)) - set(_ids) - {"top"})
+if _dup or _weg: sys.exit(f"이동 주소 오류: 겹친 id {_dup}, 없는 자리 {_weg}")
 open(OUT, "w", encoding="utf-8").write(page)
 print(OUT, os.path.getsize(OUT), "bytes,", len(cps), "glyphs")
