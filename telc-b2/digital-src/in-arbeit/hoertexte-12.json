@@ -1,0 +1,206 @@
+{
+  "modelltest": 12,
+  "teil1": [
+    {
+      "no": "",
+      "text": "Es ist achtzehn Uhr. Mit den Nachrichten aus Flensburg und Umgebung grüßt Sie Kjell Momsen von Radio Fördeland."
+    },
+    {
+      "no": "",
+      "text": "Aufatmen in der Flensburger Südstadt: Die Fliegerbombe, die gestern bei Bauarbeiten in der Nähe des Bahnhofs entdeckt worden war, konnte heute Nachmittag entschärft werden. Rund 3.200 Menschen mussten am frühen Morgen ihre Wohnungen verlassen, auch zwei Kindergärten und ein Seniorenheim wurden geräumt. Seit 15.40 Uhr dürfen alle nach Hause zurückkehren, und inzwischen fahren auch die Züge wieder nach Plan."
+    },
+    {
+      "no": "41",
+      "text": "In der Gemeinde Norderhaff sollen die Einwohner ihr Leitungswasser vorsichtshalber abkochen, bevor sie es trinken. Anlass für diese Empfehlung ist ein Rohrbruch, durch den möglicherweise Schmutz in die Leitungen gelangt ist. Krankheitserreger wurden nach Angaben des Wasserwerks bislang nicht nachgewiesen. Die endgültigen Ergebnisse aus dem Labor sollen übermorgen vorliegen."
+    },
+    {
+      "no": "42",
+      "text": "Mehr als zehntausend Menschen aus Schleswig-Holstein überqueren regelmäßig die Grenze, um in Dänemark zu arbeiten. In umgekehrter Richtung sind es nicht einmal zweitausend, wie aus einer aktuellen Untersuchung der Industrie- und Handelskammer hervorgeht. Als wichtigsten Grund nennen die Befragten die höheren Löhne, die vor allem in Hotels, Restaurants und auf Baustellen gezahlt werden."
+    },
+    {
+      "no": "43",
+      "text": "Das Schifffahrtsmuseum zeigt ab Sonntag eine bisher unbekannte Ansicht unserer Stadt. Auf dem Gemälde aus dem Jahr 1846, das jahrzehntelang in einem Hamburger Wohnzimmer hing, sieht man den Hafen mit seinen Segelschiffen. Für einen Kauf fehlte dem Museum jedoch das Geld. Die Besitzerin, eine pensionierte Ärztin, stellt ihm das wertvolle Bild stattdessen für zehn Jahre kostenlos zur Verfügung."
+    },
+    {
+      "no": "44",
+      "text": "Zum Sport: Die Basketballerinnen des TSV Fördeland haben ihr letztes Vorrundenspiel in Rostock mit 61 zu 68 Punkten verloren. Lange hielt die Enttäuschung allerdings nicht an, denn gleichzeitig verloren auch die Konkurrentinnen aus Kiel, und so verteidigte die Mannschaft ihren vierten Tabellenplatz. Damit darf sie ab der nächsten Woche um den Aufstieg mitspielen, und zwar zunächst gegen Osnabrück."
+    },
+    {
+      "no": "45",
+      "text": "Und so wird das Wetter: Nach einer trockenen Nacht zeigt sich morgen gelegentlich die Sonne, und das Thermometer steigt immerhin auf acht Grad. Im kräftigen Ostwind fühlt sich das an der Küste aber eher wie Frost an, vergessen Sie also Mütze und Handschuhe nicht. Zum Wochenende lässt der Wind allmählich nach."
+    },
+    {
+      "no": "",
+      "text": "Ausführlicher berichten wir über die Situation in Norderhaff um halb sieben in unserem „Abendjournal“, vorher hören Sie Musik aus Skandinavien."
+    }
+  ],
+  "teil2": {
+    "speakers": {
+      "M": "Moderator",
+      "F": "Maike Feddersen, Seenotretterin aus Flensburg"
+    },
+    "turns": [
+      {
+        "who": "Moderator",
+        "text": "Herzlich willkommen bei „Schichtwechsel“, dem Berufsmagazin auf Radio Fördeland! Wer heute Morgen im Stau gestanden hat, darf sich trösten, denn unser Gast fährt sogar bei Windstärke zehn zur Arbeit. Maike Feddersen gehört zur Besatzung eines Seenotrettungskreuzers auf der Ostsee. Frau Feddersen, wann sind Sie zuletzt ausgerückt?"
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Gestern Abend, kurz vor Schichtende, wegen zweier Angler, deren Motor plötzlich gestreikt hatte. Das klingt vielleicht harmlos, aber bei kräftigem Südwind treibt so ein kleines Boot innerhalb einer Stunde kilometerweit aufs offene Meer hinaus."
+      },
+      {
+        "who": "Moderator",
+        "text": "Ich hätte jetzt, ehrlich gesagt, haushohe Wellen erwartet, denn die meisten Notrufe erreichen Sie doch sicherlich im Herbst und im Winter, wenn draußen ein Sturm den nächsten ablöst?"
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Das glauben viele, doch am meisten haben wir an sonnigen Wochenenden im Juli zu tun, weil dann Tausende mit Segelbooten und Surfbrettern unterwegs sind und manche von ihnen die eigenen Kräfte gewaltig überschätzen."
+      },
+      {
+        "who": "Moderator",
+        "text": "Wie schnell sind Sie nach einem Alarm überhaupt startklar, und wie sehen Ihre Arbeitszeiten aus?"
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Innerhalb weniger Minuten legen wir ab, denn geschlafen wird bei uns direkt an Bord. Mein Dienst dauert zwei Wochen am Stück, danach habe ich vierzehn Tage frei, weshalb meine Nachbarn vermuten, ich wäre ständig im Urlaub."
+      },
+      {
+        "who": "Moderator",
+        "text": "Zwei Wochen zu viert auf engstem Raum, das stelle ich mir ziemlich anstrengend vor. Ohne gute Stimmung lässt sich das doch bestimmt überhaupt nicht aushalten?"
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Genau, und zum Glück kommen wir wirklich hervorragend miteinander aus, im Ernstfall muss sich schließlich jeder blind auf die anderen verlassen können. Diskutiert wird höchstens über das gemeinsame Abendessen, weil ein Kollege grundsätzlich alles versalzt."
+      },
+      {
+        "who": "Moderator",
+        "text": "Sprechen wir über die Finanzierung, denn so ein Rettungskreuzer kostet mehrere Millionen Euro. Vermutlich kommt dafür der Staat auf, genau wie bei der Polizei oder der Feuerwehr."
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Eben nicht, unsere Gesellschaft lebt seit ihrer Gründung im Jahr 1865 von Spenden. Überall im Land, sogar in bayerischen Gasthäusern, stehen unsere kleinen Sammelschiffchen, und manche Menschen vererben uns ihr gesamtes Vermögen."
+      },
+      {
+        "who": "Moderator",
+        "text": "Und was müssen diejenigen bezahlen, denen Sie geholfen haben? Bekommen beispielsweise die beiden Angler von gestern Abend demnächst eine Rechnung zugeschickt?"
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Wen wir aus Lebensgefahr retten, der bezahlt selbstverständlich keinen Cent. Wenn dagegen niemand in Gefahr ist und wir lediglich ein beschädigtes Boot in den nächsten Hafen schleppen, berechnen wir einen Teil unserer Kosten."
+      },
+      {
+        "who": "Moderator",
+        "text": "Arbeiten eigentlich alle deutschen Seenotretter hauptberuflich auf einem Rettungskreuzer, so wie Sie und Ihre Kollegen?"
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Keineswegs, von rund tausend Seenotrettern sind ungefähr achthundert Freiwillige. Normalerweise sitzen sie im Büro oder stehen in einer Backstube, und sobald der Alarm losgeht, lassen sie alles stehen und liegen."
+      },
+      {
+        "who": "Moderator",
+        "text": "Dafür braucht man wohl verständnisvolle Vorgesetzte. Haben Sie selbst früher ebenfalls einen anderen Beruf ausgeübt?"
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Ja, ich habe acht Jahre lang Lastwagen repariert, und davon profitiere ich täglich, weil ich an Bord für die Maschinen zuständig bin. Dieselmotor bleibt schließlich Dieselmotor, ob auf der Autobahn oder auf hoher See."
+      },
+      {
+        "who": "Moderator",
+        "text": "Nicht jeder Einsatz geht glücklich aus. Wie verarbeiten Sie persönlich Erlebnisse, bei denen jede Hilfe zu spät kommt?"
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Solche Nächte vergisst man nicht, deshalb setzen wir uns anschließend immer zusammen und reden so lange darüber, bis jeder alles losgeworden ist. Wer möchte, kann zusätzlich mit einer Psychologin sprechen."
+      },
+      {
+        "who": "Moderator",
+        "text": "Mir selbst wird ja schon auf jedem Ausflugsdampfer übel, aber nach sechs Jahren auf See werden Sie wahrscheinlich überhaupt nicht mehr seekrank?"
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Leider doch, ab Windstärke acht hilft mir weder Ingwertee noch frische Luft. Allerdings lernt man, trotzdem weiterzuarbeiten, und immerhin bin ich an Bord nicht die Einzige mit diesem Problem."
+      },
+      {
+        "who": "Moderator",
+        "text": "Manche, die uns gerade zuhören, fahren im kommenden Sommer selbst aufs Wasser hinaus. Was sollten sie dabei beachten?"
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Ziehen Sie unbedingt eine Rettungsweste an, statt sie einfach unter den Sitz zu legen. Außerdem sollte jemand an Land wissen, wann Sie zurückkehren wollen, denn gesucht wird nur, wer auch vermisst wird."
+      },
+      {
+        "who": "Moderator",
+        "text": "Sie retten Jahr für Jahr zahlreiche Menschen. Gibt es darunter jemanden, der sich auf ungewöhnliche Weise bei Ihnen bedankt hat?"
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Ein Segler aus Bremen, den wir einmal nachts aus dem eiskalten Wasser gezogen haben, schickt uns jährlich zu Weihnachten vier Paar selbst gestrickte Socken. Seitdem haben wir immer warme Füße."
+      },
+      {
+        "who": "Moderator",
+        "text": "Und wo verbringen Sie normalerweise Ihre freien Wochen, etwa auch am Strand?"
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Nein, am liebsten in meinem Garten, siebzig Kilometer von der Küste entfernt. Dort steht nur eine Regentonne, aus der ich bisher glücklicherweise niemanden retten musste."
+      },
+      {
+        "who": "Moderator",
+        "text": "Dann wünschen wir Ihnen, dass es dabei bleibt und dass Sie auch von der nächsten Fahrt gesund zurückkehren. Herzlichen Dank für dieses spannende Gespräch, Frau Feddersen."
+      },
+      {
+        "who": "Maike Feddersen",
+        "text": "Danke für die Einladung, und denken Sie beim nächsten Ausflug an den Ingwertee, vielleicht hilft er ja wenigstens Ihnen."
+      },
+      {
+        "who": "Moderator",
+        "text": "Das war „Schichtwechsel“ mit der Seenotretterin Maike Feddersen. Am kommenden Donnerstag begleiten wir einen Mann, der sein Geld mit dem Testen von Wasserrutschen verdient, und finden heraus, wie man dafür die richtige Badehose auswählt."
+      }
+    ]
+  },
+  "teil3": [
+    {
+      "no": "56",
+      "situation": "Sie hören eine Nachricht auf Ihrem Anrufbeantworter:",
+      "text": "Hallo, hier ist Jannes. Du wolltest wissen, was man am Freitag zum Firmenjubiläum anzieht. Anzug und Krawatte kannst du ruhig im Kleiderschrank lassen, denn nach dem Abendessen wird gekegelt, und zwar in zwei Mannschaften. Bring allerdings unbedingt saubere Turnschuhe mit, weil du die Bahn sonst nicht betreten darfst. Wir treffen uns um achtzehn Uhr vor dem Gasthaus. Bis dann!"
+    },
+    {
+      "no": "57",
+      "situation": "Sie hören im Radio einen Veranstaltungstipp:",
+      "text": "Wer hat den goldenen Kompass gestohlen? Am kommenden Samstag verwandelt sich das Flensburger Rathaus in den Schauplatz eines rätselhaften Verbrechens. In Gruppen von sechs Personen haben die Besucher neunzig Minuten Zeit, Spuren zu sichern, Geheimschriften zu entziffern und den Täter zu finden. Verabreden müssen Sie sich dafür mit niemandem, denn die Mannschaften werden erst am Eingang ausgelost. Los geht es zwischen vierzehn und zwanzig Uhr zu jeder vollen Stunde, Karten für elf Euro bekommen Sie bei der Touristeninformation."
+    },
+    {
+      "no": "58",
+      "situation": "Sie sitzen in einem Reisebus und hören eine Durchsage:",
+      "text": "Liebe Fahrgäste, in ungefähr zehn Minuten erreichen wir eine Raststätte, an der wir eine halbstündige Pause einlegen. Weil unsere Klimaanlage ausgefallen ist, setzen wir die Reise anschließend mit einem anderen Bus fort. Nehmen Sie deshalb beim Aussteigen bitte sämtliche Jacken und Taschen mit, auch aus den Gepäckfächern über den Sitzen. Um die Koffer kümmern sich unsere beiden Fahrer. Toiletten finden Sie links neben der Tankstelle, und im Restaurant erhalten Sie gegen Vorlage Ihrer Fahrkarte zehn Prozent Rabatt. Die Weiterfahrt ist für 13.45 Uhr vorgesehen."
+    },
+    {
+      "no": "59",
+      "situation": "Sie rufen beim Störungsdienst der Stadtwerke an und hören eine Ansage:",
+      "text": "Willkommen beim Störungsdienst der Stadtwerke. Der Stadtteil Engelsby ist seit 16.20 Uhr ohne Strom. Die Ursache ist uns bekannt, und unsere Techniker arbeiten bereits an der Reparatur. Sollten Sie aus diesem Grund anrufen, können Sie jetzt einfach auflegen. Voraussichtlich ist der Schaden bis achtzehn Uhr behoben. In allen anderen Fällen verbinden wir Sie gleich mit einem Mitarbeiter."
+    },
+    {
+      "no": "60",
+      "situation": "Sie hören eine Werbung im Radio:",
+      "text": "Wie viele Kaffeebohnen passen eigentlich in eine Badewanne? Zum vierzigsten Geburtstag unserer Rösterei steht eine bis zum Rand gefüllte Wanne im Schaufenster am Südermarkt. Schreiben Sie Ihre Schätzung einfach auf eine Postkarte und werfen Sie diese bis zum 31. März in den Briefkasten neben der Ladentür. Ob Sie vorher bei uns eingekauft haben, spielt selbstverständlich keine Rolle. Wer der richtigen Zahl am nächsten kommt, trinkt ein ganzes Jahr lang kostenlos Kaffee. Rösterei Asmussen, da ist die Bohne zu Hause!"
+    }
+  ],
+  "aufnahmehinweise": {
+    "allgemein": "Alle Hörtexte laufen nur einmal; natürliches Sprechtempo ohne Verlangsamung. Alle Pausen zum Lesen und Markieren sind auf der Aufnahme; die Wiedergabe wird nicht angehalten. Ablauf, Stimmenwahl und Pegel nach Leitfaden Abschnitt 6 (Anweisungen mit derselben Stimme wie in allen telc-Modelltests).",
+    "teil1": "Ein Nachrichtensprecher (in MT XI eine Sprecherin), sachlich und zügig; zwischen den Meldungen ein kurzer Absatz. Die Meldung ohne Aufgabe (entschärfte Fliegerbombe) steht an erster Stelle vor Meldung 41.",
+    "teil2": "Moderator und Gast Maike Feddersen (weiblich, um die 35, bodenständig, trockener Humor, leichte norddeutsche Färbung möglich); Sendungsjingle vor und nach dem Gespräch.",
+    "teil3": {
+      "56": "Signalton des Anrufbeantworters, junge Männerstimme mit Telefonklang, im Hintergrund leises Büro.",
+      "57": "Radiomoderatorin mit leisem, geheimnisvollem Musikbett (eigene Melodie), unter der Stimme abgesenkt.",
+      "58": "Durchsage im Bus über Lautsprecher, gleichmäßiges Fahrgeräusch, Frauenstimme mit leichtem Mikrofonklang.",
+      "59": "Freizeichen, danach automatische Telefonansage mit ruhiger Männerstimme und Telefonfilter.",
+      "60": "Radiowerbung mit warmer Männerstimme und kurzer, eigener Melodie, am Anfang rieselnde Kaffeebohnen."
+    },
+    "umsetzung": {
+      "status": "Audio noch nicht erzeugt. Vorgehen wie bei Modelltest VII (Leitfaden Abschnitt 6).",
+      "sprachmodell": "ElevenLabs eleven_v3 (wie für MT VII und VIII gewünscht), vor der Erzeugung bestätigen",
+      "stimmen": "Anweisungen: Anneke – German Non-Fiction Educational. Alle übrigen Rollen mit Stimmen besetzen, die in MT VI bis MT XI noch nicht vorkamen; Moderator männlich, Gast weiblich, Nachrichten männlich.",
+      "aussprache": "Im Sprachskript: „3.200“ als „dreitausendzweihundert“; „1846“ als „achtzehnhundertsechsundvierzig“; „1865“ als „achtzehnhundertfünfundsechzig“; „TSV“ als „T-S-V“; „Kjell“ wie „Schell“; „Feddersen“ mit Betonung auf der ersten Silbe; Uhrzeiten ausgeschrieben."
+    }
+  }
+}

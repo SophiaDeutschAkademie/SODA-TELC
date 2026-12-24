@@ -1,0 +1,853 @@
+{
+  "id": 12,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie zuerst die zehn Überschriften. Lesen Sie dann die fünf Texte und entscheiden Sie, welche Überschrift (a–j) am besten zu welchem Text (1–5) passt.\nTragen Sie Ihre Lösungen in den Antwortbogen bei den Aufgaben 1–5 ein.",
+      "headlines": [
+        {
+          "letter": "a",
+          "text": "Aus Resten lässt sich ein Geschäft machen"
+        },
+        {
+          "letter": "b",
+          "text": "Die Schulbank stand im Wohnzimmer"
+        },
+        {
+          "letter": "c",
+          "text": "Eine Klage endet ohne Urteil"
+        },
+        {
+          "letter": "d",
+          "text": "Fernsehsendung für Kinder wird sechzig Jahre alt"
+        },
+        {
+          "letter": "e",
+          "text": "Fingerübungen für die Zeit vor der ersten Stunde"
+        },
+        {
+          "letter": "f",
+          "text": "Friseursalon sucht auf ungewöhnliche Weise neue Auszubildende"
+        },
+        {
+          "letter": "g",
+          "text": "Für kleine Fußballer gibt es die Rote Karte"
+        },
+        {
+          "letter": "h",
+          "text": "Mit Backen das eigene Taschengeld verdienen"
+        },
+        {
+          "letter": "i",
+          "text": "Schluss mit den ewigen Ausreden"
+        },
+        {
+          "letter": "j",
+          "text": "Zu schlechte Augen, um lesen zu lernen"
+        }
+      ],
+      "texts": [
+        {
+          "no": "1",
+          "paragraphs": [
+            "Broder Matthiesen kneift die Augen zusammen und versucht, mit seinen kräftigen Händen drei dünne Haarsträhnen festzuhalten. „Auf der Baustelle bewege ich tonnenschwere Betonteile, aber das hier ist Schwerstarbeit“, stöhnt der 38-jährige Kranführer. Vor ihm sitzt allerdings nicht seine Tochter Finja, sondern ein geduldiger Übungskopf aus Kunststoff. Immer montags, wenn der Flensburger Friseursalon von Heinke Iwersen eigentlich geschlossen ist, lernen dort acht Väter gemeinsam, wie man Haare schmerzfrei kämmt, gleichmäßig teilt und so flicht, dass die Frisur auch die große Pause übersteht. Auf die Idee kam die Friseurmeisterin, nachdem ihr mehrere Kundinnen erzählt hatten, ihre Männer seien morgens mit einem einfachen Zopf hoffnungslos überfordert. Um Nachwuchs für ihren Betrieb gehe es ihr dabei nicht, betont sie, sondern darum, dass Väter eine Aufgabe übernehmen, die in vielen Familien noch immer als Frauensache gilt. Beim dritten Termin dürfen dann auch die Töchter mitkommen und Schulnoten vergeben. Auf der Warteliste stehen mittlerweile vierzig Interessenten, darunter sogar zwei Großväter. Matthiesen ist mit seinem ersten Ergebnis noch nicht zufrieden, denn es löst sich schon beim Fotografieren wieder auf. Trotzdem hat er seiner Frau bereits etwas versprochen: Ab der kommenden Woche darf sie morgens eine halbe Stunde länger schlafen."
+          ]
+        },
+        {
+          "no": "2",
+          "paragraphs": [
+            "Vierzehn Fußbälle, zwei Tennisbälle und ein Federball lagen am Mittwoch als Beweismittel im Niebüller Amtsgericht. Sie alle waren im Laufe eines einzigen Sommers über eine Hecke geflogen und in den Rosen eines 71-jährigen Rentners gelandet, der keinen davon zurückgeben wollte. Nachdem freundliche Bitten nichts geholfen hatten, verklagten ihn die Eltern der drei Kinder von nebenan. Er habe nicht das Geringste gegen fröhlichen Lärm, versicherte der Mann vor Gericht, wohl aber gegen abgebrochene Blüten und heimliche Besuche in seinem Garten. Richterin Vollstedt machte beiden Seiten deutlich, wie es um ihre Aussichten stand. Fremdes Eigentum müsse man herausgeben, selbst wenn es uneingeladen durch die Luft komme, erklärte sie dem Rentner. Die Familie wiederum habe für zerstörte Pflanzen aufzukommen. Ein Urteil brauchte die Richterin am Ende gar nicht zu sprechen, denn nach einer knappen Stunde hatten sich die zerstrittenen Nachbarn geeinigt: Die Eltern spannen auf eigene Kosten ein Netz, und was trotzdem auf dem falschen Grundstück landet, wird noch am selben Abend zurückgeworfen. Auf ihr Hobby müssen die Kinder also keineswegs verzichten. Für die größte Überraschung sorgte zum Schluss der Rentner selbst, denn als die drei ihre Schätze einpackten, stellten sie fest, dass alle vierzehn Fußbälle frisch aufgepumpt waren. „Bei mir verkommt nichts“, brummte er und verließ kopfschüttelnd den Saal."
+          ]
+        },
+        {
+          "no": "3",
+          "paragraphs": [
+            "Dreißig Jahre lang hatte Knud Truelsen angeblich seine Brille vergessen. So erklärte er es zumindest jedes Mal, wenn ihm jemand ein Formular oder eine Speisekarte reichte, und niemand schöpfte Verdacht. In Wirklichkeit hatte der Gärtner ausgezeichnete Augen, er konnte bloß keinen einzigen Satz entziffern. In der Schule hatte man seine Schwierigkeiten zwar bemerkt, sich aber nie um die Ursache gekümmert. Später half er sich mit immer neuen Tricks: Straßen erkannte er an der Farbe der Häuser, Arbeitsanweisungen ließ er sich von Kollegen vorlesen, und im Restaurant bestellte er grundsätzlich das Gleiche wie sein Tischnachbar. Mit diesem Problem war Truelsen keineswegs allein. Einer Studie der Universität Hamburg zufolge konnten 2018 rund 6,2 Millionen Erwachsene in Deutschland nicht richtig lesen und schreiben, und mehr als die Hälfte von ihnen war berufstätig. Zum Wendepunkt wurde ausgerechnet ein Bilderbuch. Als seine Enkelin ihn bat, ihr daraus vorzulesen, erfand er wie gewohnt eine Geschichte, doch die Kleine kannte den Text längst auswendig und sah ihn verwundert an. Eine Woche später saß er mit 52 Jahren wieder auf der Schulbank, diesmal in der Volkshochschule. Zweimal wöchentlich kämpfte er sich von da an nach Feierabend durch Silben und Wörter, und nach drei Jahren schaffte er zum ersten Mal einen Roman bis zur letzten Seite. Heute besucht der 58-Jährige Betriebe und Jobcenter, um dort ganz offen von seiner Vergangenheit zu erzählen. Selbst zu unterrichten, kommt für ihn allerdings nicht infrage, das überlässt er lieber ausgebildeten Lehrkräften. Er möchte lediglich erreichen, dass andere Betroffene früher um Unterstützung bitten als er. Wer heute mit Truelsen essen geht, muss übrigens Geduld mitbringen, denn er liest jede Speisekarte von der ersten bis zur letzten Zeile."
+          ]
+        },
+        {
+          "no": "4",
+          "paragraphs": [
+            "Jeden Dienstag holen Jugendliche einer Gemeinschaftsschule in Kappeln kistenweise Brot ab, das drei Bäckereien am Vortag nicht verkauft haben. Für die Schulkantine ist es aber nicht bestimmt. Getrocknet, gemahlen und mit Möhren vermischt, verwandelt sich das Brot in Hundekekse, deren Rezept eine Tierärztin geprüft hat und die es inzwischen in sechs Geschmacksrichtungen gibt. Dahinter steckt die Schülerfirma „Kekswerk“, die alle Abteilungen eines richtigen Unternehmens besitzt, von der Buchhaltung bis zum Kundendienst. Das Startkapital von 1.500 Euro stammte aus dem Verkauf von Anteilen, die hauptsächlich Eltern und Lehrkräfte erwarben. Im vergangenen Schuljahr verkauften die 22 Jugendlichen rund 3.800 Tüten und erzielten damit einen Umsatz von 19.000 Euro, viermal so viel wie im Gründungsjahr. Auf ihr Taschengeld wirkt sich das jedoch nicht aus, denn Löhne zahlt die Firma grundsätzlich nicht. Vom Gewinn fließt die eine Hälfte in neue Küchengeräte, über die andere freut sich das örtliche Tierheim. Wirtschaftslehrer Thies Marxen greift nach eigener Aussage nur im Notfall ein. Einmal habe die Gruppe einen Großauftrag angenommen, der einfach nicht zu schaffen gewesen sei, und daraus mehr gelernt als aus jedem Schulbuch. Weil die meisten Mitglieder im Sommer die Schule verlassen, suchen sie schon jetzt nach geeigneten Nachfolgern, und zwar ganz professionell mit Stellenanzeigen und Bewerbungsgesprächen."
+          ]
+        },
+        {
+          "no": "5",
+          "paragraphs": [
+            "2. Januar 1967: An diesem Montag saßen in Bayern Tausende mit Heft und Bleistift vor dem Fernseher, um sich Formeln und Grammatikregeln erklären zu lassen. Der Bayerische Rundfunk hatte das Telekolleg gestartet, ein in Deutschland bis dahin einmaliges Bildungsangebot. Gedacht war es nicht etwa für Schulkinder, sondern für Berufstätige, die neben ihrer Arbeit einen Schulabschluss nachholen wollten. Mehr als 14.000 Personen meldeten sich an. Vollkommen allein ließ man sie mit dem Stoff nicht, denn in regelmäßigen Abständen trafen sie sich mit Lehrkräften. Zum Abschluss mussten sie sogar richtige Prüfungen ablegen. Unterhaltsam war der Unterricht nach heutigen Maßstäben kaum, denn meistens stand einfach jemand mit ernstem Gesicht an einer Tafel und schrieb. Dennoch schafften in den ersten vierzig Jahren über 60.000 Zuschauer auf diesem Weg die Mittlere Reife oder die Fachhochschulreife. Ein Fernsehgerät braucht dafür inzwischen niemand mehr, weil sämtliche Sendungen im Internet abrufbar sind, und seit 2026 trägt das Angebot auch einen moderneren Namen."
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "1",
+          "answer": "e"
+        },
+        {
+          "no": "2",
+          "answer": "c"
+        },
+        {
+          "no": "3",
+          "answer": "i"
+        },
+        {
+          "no": "4",
+          "answer": "a"
+        },
+        {
+          "no": "5",
+          "answer": "b"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie zuerst den Artikel und lösen Sie dann die Aufgaben 6–10 zu dem Text.",
+      "kind": "article",
+      "title": "Was uns gähnen lässt",
+      "lead": "Müde, gelangweilt oder einfach schlecht erzogen? Über das Gähnen gibt es erstaunlich viele Halbwahrheiten. Unsere Wissenschaftsredaktion hat fünf besonders verbreitete Behauptungen überprüft.",
+      "paragraphs": [
+        {
+          "h": "„Wer gähnt, braucht Sauerstoff“"
+        },
+        "Falsch, auch wenn diese Erklärung bis heute in manchem Gesundheitsratgeber steht. Widerlegt wurde sie bereits 1987, als der amerikanische Psychologe Robert Provine Versuchspersonen unterschiedlich zusammengesetzte Luft einatmen ließ. Enthielt sie viel Kohlendioxid, atmeten die Teilnehmer zwar schneller, gähnten aber kein bisschen häufiger, und selbst reiner Sauerstoff änderte daran nichts. Auch durch körperliche Anstrengung, bei der man bekanntlich mehr Sauerstoff benötigt, ließ sich das Gähnen nicht auslösen. Gegen die verbreitete Theorie spricht außerdem, dass bereits ungeborene Kinder gähnen, obwohl sie im Bauch der Mutter noch gar keine Luft atmen.",
+        {
+          "h": "„Gähnen bedeutet Langeweile“"
+        },
+        "Das ist nur die halbe Wahrheit. Natürlich reißen viele Zuhörer den Mund auf, wenn ein Vortrag kein Ende nimmt. Dasselbe lässt sich jedoch bei Fallschirmspringern unmittelbar vor dem Absprung beobachten, bei Polizisten vor einem gefährlichen Einsatz und bei Schauspielerinnen hinter der Bühne, also ausgerechnet in Augenblicken höchster Anspannung. Manche Studierenden müssen sogar vor wichtigen Prüfungen ununterbrochen gähnen, und auch Hunger kommt als Auslöser infrage. Wer in einem Vorstellungsgespräch gähnt, ist deshalb möglicherweise überhaupt nicht gelangweilt, sondern furchtbar aufgeregt, was sich der Personalchefin allerdings nur schwer vermitteln lässt.",
+        {
+          "h": "„An heißen Tagen gähnt man mehr“"
+        },
+        "Genau das Gegenteil ist der Fall, wie eine Untersuchung aus der amerikanischen Wüstenstadt Tucson zeigt. Dort bekamen Passanten auf der Straße Fotos von gähnenden Menschen zu sehen. Bei winterlichen 22 Grad ließen sich 45 Prozent der Betrachter davon anstecken, bei 37 Grad im Frühsommer dagegen lediglich 24 Prozent. Die Ergebnisse stützen eine überraschende Vermutung: Gähnen könnte das Gehirn abkühlen, ähnlich wie ein Ventilator einen überhitzten Computer. Das funktioniert jedoch nur, solange die eingeatmete Luft kühler ist als der eigene Körper. Endgültig bewiesen ist diese Theorie noch nicht, sie passt aber zu zahlreichen weiteren Beobachtungen.",
+        {
+          "h": "„Gähnen steckt alle gleich stark an“"
+        },
+        "So allgemein stimmt das nicht, obwohl es manchmal schon genügt, das bloße Wort zu lesen, und Sie vermutlich gerade selbst dagegen ankämpfen. Wie stark die Wirkung ausfällt, hängt nämlich davon ab, wer uns gegenübersitzt. Forscher der Universität Pisa beobachteten ein Jahr lang mehr als hundert Erwachsene im Alltag und stellten fest, dass Verwandte einander am häufigsten ansteckten, gefolgt von Freunden und Bekannten, während das Gähnen fremder Personen oft ohne Folgen blieb. Kinder unter vier Jahren lässt es meistens völlig kalt, weil sie sich noch kaum in andere hineinversetzen können. Mitgähnen ist demnach weniger ein Zeichen schlechter Manieren als ein Zeichen von Nähe.",
+        {
+          "h": "„Nur Menschen gähnen mit“"
+        },
+        "Auch das ist inzwischen widerlegt, denn Hunde lassen sich sogar von Menschen anstecken, besonders von vertrauten Personen. Noch aufschlussreicher sind Filmaufnahmen aus einem südafrikanischen Wildreservat: Löwen, die kurz nacheinander gegähnt hatten, standen wenig später auch gemeinsam auf oder legten sich gemeinsam hin. Möglicherweise stimmt sich die Gruppe auf diese Weise ab, bevor sie zur Jagd aufbricht. In der nächsten Teambesprechung hilft Ihnen diese Erkenntnis allerdings wenig. Wer dort nicht unangenehm auffallen möchte, sollte gleichmäßig durch die Nase atmen oder sich unauffällig eine kühle Wasserflasche an die Stirn halten, denn in Versuchen mussten die Teilnehmer dadurch deutlich seltener gähnen. Einfach die Zähne zusammenzubeißen, nützt hingegen nichts."
+      ],
+      "source": "",
+      "taskInstruction": "Lösen Sie die Aufgaben 6–10. Entscheiden Sie, welche Lösung (a, b oder c) richtig ist, und tragen Sie Ihre Lösung in den Antwortbogen bei den Aufgaben 6–10 ein.",
+      "items": [
+        {
+          "no": "6",
+          "stem": "Der Psychologe Robert Provine fand heraus, dass",
+          "options": {
+            "a": "mehr Kohlendioxid nur die Atmung beschleunigt.",
+            "b": "reiner Sauerstoff das Gähnen eine Weile verhindert.",
+            "c": "Kinder vor der Geburt noch nicht gähnen."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "7",
+          "stem": "Wer in einem Vorstellungsgespräch gähnt,",
+          "options": {
+            "a": "braucht wahrscheinlich nur etwas frische Luft.",
+            "b": "steht vielleicht unter großem Druck.",
+            "c": "interessiert sich wohl kaum für die Stelle."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "8",
+          "stem": "Die Untersuchung in Tucson ergab, dass",
+          "options": {
+            "a": "Fotos weniger ansteckend wirken als echte Menschen.",
+            "b": "bei großer Hitze weniger Passanten mitgähnten.",
+            "c": "ein Ventilator gegen häufiges Gähnen hilft."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "9",
+          "stem": "Kleine Kinder gähnen selten mit, weil sie",
+          "options": {
+            "a": "fremden Personen meistens nicht trauen.",
+            "b": "das Gähnen der anderen oft nicht bemerken.",
+            "c": "die Gefühle anderer kaum nachempfinden."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "10",
+          "stem": "In Sitzungen gähnt man seltener, wenn man",
+          "options": {
+            "a": "die Zähne fest aufeinanderdrückt.",
+            "b": "vorher viel Wasser trinkt.",
+            "c": "etwas Kaltes ans Gesicht hält."
+          },
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie zuerst die zehn Situationen (11–20) und dann die zwölf Info-Texte (a–l). Welcher Info-Text passt zu welcher Situation? Sie können jeden Info-Text nur einmal verwenden.\nMarkieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 11–20.\nManchmal gibt es keine Lösung. Markieren Sie dann x.",
+      "items": [
+        {
+          "no": "11",
+          "text": "Ein Bekannter spielt Schlagzeug und ist gern auf dem Wasser.",
+          "answer": "a"
+        },
+        {
+          "no": "12",
+          "text": "Eine Freundin liest viel, kann sich aber nie entscheiden.",
+          "answer": "k"
+        },
+        {
+          "no": "13",
+          "text": "Eine Kollegin sucht für neun Personen etwas gegen die Januarkälte.",
+          "answer": "d"
+        },
+        {
+          "no": "14",
+          "text": "Ihr Bruder ist Trauzeuge und weiß nicht, was er sagen soll.",
+          "answer": "h"
+        },
+        {
+          "no": "15",
+          "text": "Ihr Großvater möchte seine vielen Lexika verkaufen.",
+          "answer": "x"
+        },
+        {
+          "no": "16",
+          "text": "Ihr Onkel, Tischler in Rente, vermisst seine Arbeit.",
+          "answer": "c"
+        },
+        {
+          "no": "17",
+          "text": "Ihre Eltern wollen an einem besonderen Ort übernachten.",
+          "answer": "g"
+        },
+        {
+          "no": "18",
+          "text": "Ihre Mitbewohnerin schreibt heimlich und wünscht sich Leser.",
+          "answer": "l"
+        },
+        {
+          "no": "19",
+          "text": "Ihre Schwester segelt gern, ein eigenes Boot ist ihr aber zu teuer.",
+          "answer": "e"
+        },
+        {
+          "no": "20",
+          "text": "Ihre Tochter (9) liebt Abenteuer und spannende Geschichten.",
+          "answer": "i"
+        }
+      ],
+      "infos": [
+        {
+          "letter": "a",
+          "header": "",
+          "tag": "",
+          "title": "WER GIBT UNS DEN TAKT VOR?",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Zwanzig Paddlerinnen und Paddler, ein Drachenboot und niemand, der trommelt: Unsere Mannschaft hat zwar genügend Muskeln, kommt ohne den richtigen Rhythmus aber kaum voran. Gesucht wird deshalb jemand, der ganz vorn mit dem Rücken zur Fahrtrichtung sitzt und mit gleichmäßigen Schlägen die Geschwindigkeit bestimmt. Erfahrung mit Wettkämpfen brauchst du nicht, wohl aber Rhythmusgefühl und eine kräftige Stimme. Trainiert wird zwischen April und Oktober jeden Mittwochabend, und im Juni kämpfen wir beim großen Hafenrennen gegen achtzehn andere Vereine."
+          ],
+          "footer": "WASSERSPORTCLUB SOLITÜDE · TEL. 0171 / 392 00 82"
+        },
+        {
+          "letter": "b",
+          "header": "",
+          "tag": "BUCHANKAUF REGALFREI",
+          "title": "Volle Regale, leeres Portemonnaie?",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Bevor Sie die Bibliothek Ihrer Großeltern zum Altpapier bringen, sollten Sie uns unbedingt anrufen. Unsere Mitarbeiter besuchen Sie kostenlos zu Hause, begutachten jedes einzelne Exemplar und bezahlen sofort in bar, was sie mitnehmen. Besonders interessieren wir uns für hochwertige Romanausgaben, Kunstbände und Kinderbücher aus der Zeit vor 1960. Schulbücher, Reiseführer und Lexika können wir dagegen leider nicht annehmen, weil sich dafür heutzutage praktisch keine Käufer mehr finden lassen."
+          ],
+          "footer": "Montag bis Freitag · Tel. 0176 / 040 690 27"
+        },
+        {
+          "letter": "c",
+          "header": "FREUNDE DER „AUGUSTE“ E. V.",
+          "tag": "",
+          "title": "Altes Schiff sucht geschickte Hände",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Sechzig Jahre lang hat die „Auguste“ Getreide und Ziegelsteine über die Ostsee transportiert, inzwischen liegt sie reparaturbedürftig im Museumshafen. Jeden Samstag treffen sich fünfzehn Ehrenamtliche, um beschädigte Bretter auszutauschen, Masten zu schleifen und Seile zu erneuern. Weil uns vor allem Fachkenntnisse fehlen, freuen wir uns besonders über Menschen, die ihr Handwerk gelernt haben und nicht mehr im Berufsleben stehen. Werkzeug, Arbeitskleidung und ein warmes Mittagessen stellt der Verein."
+          ],
+          "footer": "Treffpunkt: samstags, 9 Uhr, am Schiff"
+        },
+        {
+          "letter": "d",
+          "header": "",
+          "tag": "",
+          "title": "Erst schwitzen, dann springen!",
+          "subtitle": "Die Sauna auf dem Wasser",
+          "facts": [],
+          "body": [
+            "Am Ende des Holzstegs wartet ein beheiztes Floß, auf dem bis zu zehn Personen bequem Platz finden. Während der Ofen für neunzig Grad sorgt, beobachten Sie durch eine riesige Glasscheibe die vorbeifahrenden Schiffe, und zur Abkühlung springen Sie zwischendurch ins kalte Meer. Drei Stunden lang gehört Ihnen das Floß ganz allein, und im Gesamtpreis von 140 Euro sind Handtücher, Brennholz und Kräutertee enthalten. Geöffnet haben wir ausschließlich zwischen Oktober und April."
+          ],
+          "footer": "Reservierung: Tel. 0176 / 040 690 63"
+        },
+        {
+          "letter": "e",
+          "header": "",
+          "tag": "",
+          "title": "Auf unserem Boot wird ein Platz frei",
+          "subtitle": "Mitsegler oder Mitseglerin gesucht",
+          "facts": [],
+          "body": [
+            "Vor zwölf Jahren haben wir, vier Freunde aus Flensburg, gemeinsam ein gebrauchtes Segelboot gekauft, weil sich keiner allein eins leisten konnte. Nun zieht Jesko nach Süddeutschland und gibt seinen Anteil günstig ab. Du solltest allerdings Segelerfahrung mitbringen und uns jedes Frühjahr ein Wochenende lang beim Putzen und Streichen unterstützen. Hafengebühren, Versicherung und Reparaturen kosten jeden von uns ungefähr 600 Euro jährlich. Wer wann hinausfahren darf, besprechen wir sonntags telefonisch."
+          ],
+          "footer": "Momme, Bente und Torge · 0171 / 392 00 35"
+        },
+        {
+          "letter": "f",
+          "header": "",
+          "tag": "",
+          "title": "BÜCHER NACH GEWICHT",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Bei uns entscheidet eine historische Küchenwaage, was Sie bezahlen: Ein Kilogramm Lesestoff kostet drei Euro, gleichgültig, ob es sich um Kriminalromane, Kochbücher oder Klassiker handelt. Mehr als achttausend Bände liegen in der Turnhalle bereit, sortiert nach Themen und manchmal auch nach Farben. Selbstverständlich freuen wir uns über Nachschub, den Sie schon ab Donnerstag abgeben können. Geld bekommen Sie dafür zwar nicht, wohl aber ein gutes Gewissen, denn mit den Einnahmen unterstützen wir Familien in Notsituationen."
+          ],
+          "footer": "20. und 21. März, 10–17 Uhr · Turnhalle Westliche Höhe · Nachbarschaftshilfe e. V."
+        },
+        {
+          "letter": "g",
+          "header": "LEUCHTTURM SÜDERHAKEN",
+          "tag": "",
+          "title": "Eine Nacht über den Wellen",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Wo früher das Leuchtfeuer brannte, schlafen heutzutage verliebte Paare. Genau 118 Stufen führen hinauf in unser einziges Gästezimmer, das ringsherum Fenster besitzt und deshalb von Sonnenaufgang bis Sonnenuntergang hell ist. Das Frühstück ziehen Sie morgens in einem Korb an einem Seil nach oben, und abends gehört die Aussichtsplattform Ihnen ganz allein. Auf Fernseher und Internetanschluss verzichten wir bewusst, und weil es keinen Aufzug gibt, sollten Sie einigermaßen sportlich sein."
+          ],
+          "footer": "Übernachtung zu zweit: 195 Euro · Tel. 0171 / 392 00 41"
+        },
+        {
+          "letter": "h",
+          "header": "",
+          "tag": "",
+          "title": "Ihnen fehlen die Worte?",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Ob Hochzeitsfeier, Firmenjubiläum oder Verabschiedung des langjährigen Vorgesetzten: Wer vor zahlreichen Zuhörern sprechen soll, sitzt häufig nächtelang vor einem leeren Blatt Papier. Erzählen Sie mir eine Stunde lang von der betreffenden Person, und innerhalb einer Woche erhalten Sie einen fertigen Text, der garantiert nach Ihnen klingt und nicht nach mir. Auf Wunsch üben wir abschließend gemeinsam, wirkungsvolle Pausen zu setzen und trotz Aufregung ruhig zu bleiben. Zwei nachträgliche Änderungen berechne ich nicht zusätzlich."
+          ],
+          "footer": "Gesche Hollmer · Redenschreiberin · Tel. 0176 / 040 690 44"
+        },
+        {
+          "letter": "i",
+          "header": "12. MÄRZ",
+          "tag": "Fr",
+          "title": "Die Bücherei wird zum Schlafsaal",
+          "subtitle": "",
+          "facts": [
+            "ab 19 Uhr"
+          ],
+          "body": [
+            "Einmal im Jahr schließen wir abends die Türen ab, während vierzig Acht- bis Elfjährige drinnen bleiben. Mit Taschenlampen suchen sie zwischen den Regalen nach versteckten Hinweisen, lauschen einer Schauspielerin, die gruselige Märchen vorliest, und dürfen danach im Schlafsack selbst lesen, solange sie die Augen offen halten können. Fünf Betreuerinnen übernachten selbstverständlich mit. Am nächsten Morgen holen die Eltern ihren Nachwuchs nach einem gemeinsamen Frühstück wieder ab."
+          ],
+          "footer": "12 Euro · Anmeldung bis 5. März"
+        },
+        {
+          "letter": "j",
+          "header": "BOOTSFAHRSCHULE MÜRWIK",
+          "tag": "",
+          "title": "In drei Wochenenden zum Bootsführerschein",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Wer ein stärkeres Motorboot fahren möchte, braucht dafür in Deutschland einen Führerschein. Bei uns bereiten Sie sich an drei aufeinanderfolgenden Wochenenden auf die Prüfung vor. Vormittags beschäftigen Sie sich mit Verkehrsregeln, Wetterkunde und Knoten, nachmittags stehen Sie schon selbst am Steuer. Sie müssen mindestens sechzehn Jahre alt sein und ein ärztliches Zeugnis vorlegen. Falls Sie beim ersten Versuch durchfallen, wiederholen Sie den gesamten Unterricht ohne zusätzliche Kosten."
+          ],
+          "footer": "Beginn: 3. April · 480 Euro · Tel. 0176 / 040 690 71"
+        },
+        {
+          "letter": "k",
+          "header": "",
+          "tag": "Unser Überraschungsabo",
+          "title": "Wir wählen, Sie lesen",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Stehen Sie manchmal eine halbe Stunde ratlos vor den Neuerscheinungen und verlassen das Geschäft schließlich mit leeren Händen? Beantworten Sie einmalig zwölf Fragen zu Ihren Vorlieben, und schon wählen unsere Buchhändlerinnen jeden Monat einen passenden Roman für Sie aus. Weil das Exemplar in schlichtes Papier eingepackt ist, bleibt der Titel bis zum letzten Augenblick geheim. Entspricht die Auswahl ausnahmsweise nicht Ihrem Geschmack, tauschen wir das Buch innerhalb von zehn Tagen kostenlos um, und kündigen können Sie jederzeit."
+          ],
+          "footer": "monatlich 19 Euro · Buchhandlung Zeilensprung"
+        },
+        {
+          "letter": "l",
+          "header": "",
+          "tag": "",
+          "title": "Acht Seiten bis zum Ruhm",
+          "subtitle": "SCHREIBWETTBEWERB",
+          "facts": [],
+          "body": [
+            "„Und plötzlich ging das Licht aus“ – mit diesem Satz muss Ihre Kurzgeschichte beginnen, alles Weitere überlassen wir Ihrer Fantasie. Teilnehmen dürfen Erwachsene, die bisher noch nichts veröffentlicht haben. Eine fünfköpfige Jury wählt bis zum Sommeranfang die zwanzig überzeugendsten Texte aus, die wir im Oktober als Taschenbuch herausgeben und im Kulturzentrum öffentlich vorlesen lassen. Ein Preisgeld können wir leider nicht zahlen, dafür erhalten alle Gewinner zehn kostenlose Exemplare zum Verschenken."
+          ],
+          "footer": "Einsendeschluss: 30. April · Verein Wortsegel im Kulturzentrum"
+        }
+      ]
+    },
+    "sb1": {
+      "instruction": "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort (a, b oder c) in die jeweilige Lücke passt. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 21–30.",
+      "paragraphs": [
+        "Liebe Kolleginnen und Kollegen,",
+        "wie bereits im November angekündigt, wird unsere Betriebskantine ab dem 1. März grundlegend modernisiert und bleibt {{21}} der Bauarbeiten vollständig geschlossen. Nach Auskunft des verantwortlichen Architekturbüros soll der Umbau spätestens Ende Mai {{22}} sein; verbindlich versprechen kann uns das allerdings niemand, denn in einem vierzig Jahre alten Gebäude erlebt man erfahrungsgemäß manche Überraschung.",
+        "Damit in dieser Zeit niemand hungrig an den Schreibtisch zurückkehren {{23}}, steht montags bis freitags zwischen 11.30 und 13.30 Uhr ein Imbisswagen mit täglich wechselnden Gerichten auf dem Firmengelände. Außerdem ist im Erdgeschoss ein Pausenraum eingerichtet {{24}}, den Sie ohne Anmeldung benutzen können. Dort finden Sie {{25}} zwei Mikrowellen als auch einen Kaffeeautomaten. Bitte denken Sie daran, Ihr Geschirr nach dem Essen selbst {{26}}, weil wir dafür kein zusätzliches Personal eingeplant haben.",
+        "Für die Zeit nach dem Umbau dürfen Sie sich auf ein deutlich {{27}} Angebot an vegetarischen Speisen freuen. In der letzten Mitarbeiterbefragung hatten sich viele von Ihnen {{28}} beklagt, dass man an der einzigen Kasse regelmäßig lange warten muss; künftig wird es deshalb drei Kassen geben. Weitere Verbesserungsvorschläge nimmt unser Kollege Arif Nommensen jederzeit gern {{29}}.",
+        "{{30}} die neuen Räume fertig sind, laden wir die gesamte Belegschaft zu einem kostenlosen Probeessen ein. Für Ihre Geduld bis dahin danken wir Ihnen herzlich.",
+        "Mit freundlichen Grüßen",
+        "Telse Carstens, Personalabteilung"
+      ],
+      "items": [
+        {
+          "no": "21",
+          "options": {
+            "a": "anstelle",
+            "b": "aufgrund",
+            "c": "innerhalb"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "22",
+          "options": {
+            "a": "abschließen",
+            "b": "abschließend",
+            "c": "abgeschlossen"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "23",
+          "options": {
+            "a": "darf",
+            "b": "muss",
+            "c": "will"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "24",
+          "options": {
+            "a": "werden",
+            "b": "geworden",
+            "c": "worden"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "25",
+          "options": {
+            "a": "sowohl",
+            "b": "entweder",
+            "c": "weder"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "abzuspülen",
+            "b": "abspülen",
+            "c": "abgespült"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "größere",
+            "b": "größerem",
+            "c": "größeres"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "darum",
+            "b": "darüber",
+            "c": "darauf"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "entgegen",
+            "b": "teil",
+            "c": "zu"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "Seitdem",
+            "b": "Sobald",
+            "c": "Während"
+          },
+          "answer": "b"
+        }
+      ],
+      "types": [
+        "Präposition mit Genitiv (aufgrund der Bauarbeiten)",
+        "Partizip II als Zustand (abgeschlossen sein)",
+        "Modalverb im Finalsatz (damit niemand … muss)",
+        "Passiv Perfekt (worden ↔ geworden)",
+        "zweiteiliger Konnektor (sowohl … als auch)",
+        "Infinitiv mit zu (daran denken, … abzuspülen)",
+        "Adjektivendung nach dem Komparativ (ein größeres Angebot)",
+        "Präpositionaladverb (sich darüber beklagen, dass)",
+        "Verbzusatz (Vorschläge entgegennehmen)",
+        "temporale Konjunktion (sobald ↔ seitdem)"
+      ]
+    },
+    "sb2": {
+      "instruction": "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort aus dem Kasten (a–o) in die Lücken 31–40 passt. Sie können jedes Wort im Kasten nur einmal verwenden. Nicht alle Wörter passen in den Text. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 31–40.",
+      "title": "Bitte stehen bleiben!",
+      "paragraphs": [
+        "Wer in deutschen Bahnhöfen oder Kaufhäusern die Rolltreppe benutzt, kennt die ungeschriebene Regel: Rechts bleibt man stehen, und wer es {{31}} hat, geht links vorbei. In keinem Gesetz ist das festgelegt, trotzdem erntet jeder unfreundliche Blicke, der mit seinem Koffer die linke Seite versperrt.",
+        "Ausgerechnet in London, wo man auf höfliches Verhalten im Gedränge viel {{32}} legt, stellten die Verkehrsbetriebe diese Regel Ende 2015 {{33}}. An der U-Bahn-Station Holborn, deren Rolltreppen mehr als zwanzig Höhenmeter überwinden, {{34}} das Personal die Fahrgäste drei Wochen lang auf, beide Seiten ausschließlich zum Stehen zu benutzen. Selbst Fachleute waren anschließend überrascht: In der morgendlichen Hauptverkehrszeit gelangten deutlich mehr Menschen nach oben als gewöhnlich, und dadurch nahm das Gedränge vor der Treppe um ungefähr dreißig Prozent {{35}}.",
+        "Erklären {{36}} sich das mit einer einfachen Überlegung. Je höher eine Rolltreppe ist, desto weniger Menschen haben {{37}}, die vielen Stufen zu Fuß zu bewältigen; an einer Station wie Holborn sind laut einer älteren Untersuchung höchstens vierzig von hundert Fahrgästen dazu bereit. Die linke Hälfte bleibt deshalb größtenteils leer, {{38}} sich unten eine immer längere Warteschlange bildet. Stehen dagegen auf jeder zweiten Stufe zwei Personen nebeneinander, wird der vorhandene Platz wesentlich besser ausgenutzt. Wer läuft, gewinnt für sich selbst also ein paar Sekunden, doch alle Übrigen warten dadurch umso länger.",
+        "{{39}} dieser überzeugenden Zahlen hat sich die neue Regel nicht durchgesetzt. Viele Londoner reagierten verärgert, weil sie sich ihr Tempo nicht vorschreiben lassen wollten, und kehrten nach dem Versuch sofort zur alten Ordnung zurück. Auf kurzen oder wenig genutzten Rolltreppen wäre ein Gehverbot ohnehin {{40}}, denn dort entsteht überhaupt keine Schlange. Mit gutem Gewissen dürfen ungeduldige Fahrgäste also weiterhin links vorbeigehen, jedenfalls außerhalb der Stoßzeiten."
+      ],
+      "words": {
+        "a": "AB",
+        "b": "ABSICHT",
+        "c": "EILIG",
+        "d": "FORDERTE",
+        "e": "HIELT",
+        "f": "INFRAGE",
+        "g": "LÄSST",
+        "h": "LUST",
+        "i": "SOBALD",
+        "j": "TROTZ",
+        "k": "ÜBERFLÜSSIG",
+        "l": "WÄHREND",
+        "m": "WEGEN",
+        "n": "WERT",
+        "o": "ZU"
+      },
+      "items": [
+        {
+          "no": "31",
+          "answer": "c"
+        },
+        {
+          "no": "32",
+          "answer": "n"
+        },
+        {
+          "no": "33",
+          "answer": "f"
+        },
+        {
+          "no": "34",
+          "answer": "d"
+        },
+        {
+          "no": "35",
+          "answer": "a"
+        },
+        {
+          "no": "36",
+          "answer": "g"
+        },
+        {
+          "no": "37",
+          "answer": "h"
+        },
+        {
+          "no": "38",
+          "answer": "l"
+        },
+        {
+          "no": "39",
+          "answer": "j"
+        },
+        {
+          "no": "40",
+          "answer": "k"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören nun eine Nachrichtensendung. Dazu sollen Sie fünf Aufgaben lösen. Sie hören die Nachrichtensendung nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 41–45. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 41–45. Sie haben dazu 30 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "41",
+          "text": "Im Leitungswasser von Norderhaff hat man inzwischen gefährliche Keime gefunden.",
+          "answer": "F"
+        },
+        {
+          "no": "42",
+          "text": "Aus Dänemark kommen mehr Menschen zum Arbeiten nach Schleswig-Holstein als umgekehrt.",
+          "answer": "F"
+        },
+        {
+          "no": "43",
+          "text": "Das alte Bild vom Flensburger Hafen gehört auch in Zukunft einer Privatperson.",
+          "answer": "R"
+        },
+        {
+          "no": "44",
+          "text": "Obwohl sie verloren haben, ist die Saison für die Basketballerinnen noch nicht vorbei.",
+          "answer": "R"
+        },
+        {
+          "no": "45",
+          "text": "Morgen kommt es einem an der Küste kälter vor, als es tatsächlich ist.",
+          "answer": "R"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören ein Rundfunk-Interview. Dazu sollen Sie zehn Aufgaben lösen. Sie hören dieses Interview nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 46–55. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 46–55. Sie haben dazu 60 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "46",
+          "text": "Beim letzten Einsatz von Frau Feddersen ging es um ein technisches Problem.",
+          "answer": "R"
+        },
+        {
+          "no": "47",
+          "text": "In der kalten Jahreszeit hat sie besonders viel Arbeit.",
+          "answer": "F"
+        },
+        {
+          "no": "48",
+          "text": "Nach jedem Arbeitstag übernachtet sie zu Hause.",
+          "answer": "F"
+        },
+        {
+          "no": "49",
+          "text": "Mit den Kollegen an Bord versteht sie sich gut.",
+          "answer": "R"
+        },
+        {
+          "no": "50",
+          "text": "Die Rettungsschiffe werden aus Steuergeldern bezahlt.",
+          "answer": "F"
+        },
+        {
+          "no": "51",
+          "text": "Manchmal ist die Hilfe der Seenotretter nicht kostenlos.",
+          "answer": "R"
+        },
+        {
+          "no": "52",
+          "text": "Die Mehrheit der Seenotretter hat eigentlich einen anderen Beruf.",
+          "answer": "R"
+        },
+        {
+          "no": "53",
+          "text": "Kenntnisse aus ihrer früheren Tätigkeit nützen ihr bis heute.",
+          "answer": "R"
+        },
+        {
+          "no": "54",
+          "text": "Über schlimme Erlebnisse wird in der Mannschaft kaum gesprochen.",
+          "answer": "F"
+        },
+        {
+          "no": "55",
+          "text": "Inzwischen machen ihr hohe Wellen überhaupt nichts mehr aus.",
+          "answer": "F"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören jetzt fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Ansagen nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 56–60. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "",
+      "items": [
+        {
+          "no": "56",
+          "text": "Für die Feier Ihrer Firma am Freitag brauchen Sie keine elegante Kleidung.",
+          "answer": "R"
+        },
+        {
+          "no": "57",
+          "text": "Wer an dem Spiel im Rathaus teilnehmen möchte, muss vorher selbst eine Gruppe zusammenstellen.",
+          "answer": "F"
+        },
+        {
+          "no": "58",
+          "text": "Während der Pause an der Raststätte können Sie Ihre Tasche auf Ihrem Sitzplatz liegen lassen.",
+          "answer": "F"
+        },
+        {
+          "no": "59",
+          "text": "Dass in Engelsby der Strom ausgefallen ist, braucht man den Stadtwerken nicht mehr zu melden.",
+          "answer": "R"
+        },
+        {
+          "no": "60",
+          "text": "Bei dem Wettbewerb der Rösterei kann man auch mitmachen, ohne dort etwas gekauft zu haben.",
+          "answer": "R"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "intro": "Wählen Sie zuerst zwischen Aufgabe A und Aufgabe B. Entscheiden Sie schnell, denn die zur Verfügung stehende Zeit ist begrenzt auf 30 Minuten!",
+    "tasks": [
+      {
+        "letter": "A",
+        "kind": "Bitte um Informationen",
+        "lead": "Auf dem Bildschirm in einem Linienbus haben Sie folgende Werbung gesehen:",
+        "ad": {
+          "header": "Festgarderobe",
+          "tag": "LEIHEN STATT KAUFEN",
+          "title": "Elegant für ein Wochenende",
+          "subtitle": "",
+          "facts": [
+            "mehr als 600 Modelle in vielen Größen",
+            "Anprobe im Laden oder zu Hause",
+            "Änderungen durch unsere Schneiderin",
+            "Reinigung im Preis enthalten",
+            "Abendkleider ab 59 Euro"
+          ],
+          "body": [
+            "Hochzeit, Abschlussball oder Premiere: Leihen Sie Kleid, Anzug und passende Schuhe, statt für einen einzigen Abend viel Geld auszugeben!"
+          ],
+          "footer": "Rechtzeitig reservieren! · hallo@festgarderobe.de"
+        },
+        "situation": [
+          "Sie brauchen für einen bestimmten Tag festliche Kleidung und interessieren sich für dieses Angebot. Schreiben Sie eine E-Mail an die Festgarderobe."
+        ],
+        "choice": [
+          "Behandeln Sie darin entweder",
+          "a) drei der folgenden Punkte oder",
+          "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl."
+        ],
+        "points": [
+          "Beschreiben Sie, zu welchem Anlass Sie Kleidung brauchen und was Sie suchen.",
+          "Fragen Sie, wie die Anprobe abläuft.",
+          "Erkundigen Sie sich, was Änderungen an der Kleidung kosten.",
+          "Bitten Sie um Auskunft darüber, was bei Schäden oder einer verspäteten Rückgabe passiert."
+        ],
+        "closing": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Schreiben Sie mindestens 150 Wörter.",
+        "words": 150,
+        "model": {
+          "label": "Beispiel für Variante a): drei der vier Leitpunkte (ca. 170 Wörter)",
+          "text": "Betreff: Anzug für die Hochzeit meiner Schwester\n\nSehr geehrte Damen und Herren,\n\nauf dem Weg zur Arbeit habe ich gestern im Bus von Ihrem Geschäft erfahren. Festliche Kleidung nur zu leihen, finde ich sehr praktisch, denn im Alltag trage ich ausschließlich Jeans und Pullover.\n\nAm Samstag, dem 22. Mai, heiratet meine Schwester in Danzig, und die ganze Familie erwartet, dass ich wenigstens an diesem Tag einen Anzug trage. Ich suche ein dunkelblaues Modell mit Weste und dazu schwarze Schuhe in Größe 46.\n\nVor allem interessiert mich, wie die Anprobe abläuft. Da ich in Schleswig wohne und unter der Woche bis 18 Uhr arbeite, würde ich am liebsten zu Hause anprobieren. Wie viele Modelle kann ich mir gleichzeitig schicken lassen, und wer bezahlt den Rückversand?\n\nAußerdem bin ich fast zwei Meter groß, weshalb die Ärmel vermutlich verlängert werden müssen. Was würden solche Änderungen ungefähr kosten, und wie lange bräuchte Ihre Schneiderin dafür?\n\nBis zur Hochzeit bleiben nur noch sechs Wochen. Für eine schnelle Antwort wäre ich Ihnen deshalb sehr dankbar.\n\nMit freundlichen Grüßen\nMateusz Zawadzki",
+          "notes": "Leitpunkte\n1 Anlass und Wunsch → Hochzeit der Schwester, blauer Anzug mit Weste, Schuhe in Größe 46\n2 Anprobe → zu Hause, Zahl der Modelle, Rückversand\n3 Kosten für Änderungen → längere Ärmel, Preis und Dauer\n– Schäden und verspätete Rückgabe (Leitpunkt 4) bewusst weggelassen.\nAufbau\nAnlass schon im Betreff · Einstieg über die Werbung · drei Leitpunkte mit persönlichen Angaben · begründete Bitte um eine schnelle Antwort · Gruß\nBewertung\nI Berücksichtigung der Leitpunkte: Zu jedem der drei Punkte gibt es eine Begründung oder eine genauere Frage.\nII Kommunikative Gestaltung: höfliche Formulierungen im Konjunktiv II (würde ich am liebsten …, was würden … kosten?), Verknüpfungen wie da, weshalb, deshalb.\nIII Formale Richtigkeit: Fehler dürfen das Verständnis nicht beeinträchtigen.\nTypische Fehler: Anlass fehlt oder steht nur im Betreff · Fragen, die schon die Anzeige beantwortet (Reinigung im Preis) · Reservierung, bevor die Fragen geklärt sind · weniger als 150 Wörter."
+        }
+      },
+      {
+        "letter": "B",
+        "kind": "Beschwerde",
+        "lead": "Auf einer Brötchentüte haben Sie folgende Werbung gelesen:",
+        "ad": {
+          "header": "PARKSERVICE MÖWE · SIE FLIEGEN, WIR PARKEN",
+          "tag": "",
+          "title": "Urlaub ohne Parkplatzsuche",
+          "subtitle": "",
+          "facts": [
+            "überdachter Parkplatz mit Wachdienst",
+            "Rückgabe Tag und Nacht",
+            "höchstens 15 Minuten Wartezeit",
+            "auf Wunsch gründliche Innenreinigung",
+            "eine Woche ab 55 Euro"
+          ],
+          "body": [
+            "Sie fahren direkt vor das Terminal, geben uns den Schlüssel und gehen entspannt zum Check-in. Nach Ihrer Landung bringen wir Ihr Auto wieder dorthin zurück."
+          ],
+          "footer": "Jetzt online buchen · service@parkservice-moewe.de"
+        },
+        "situation": [
+          "Sie haben Ihr Auto während einer Reise beim Parkservice Möwe gelassen. Bei Ihrer Rückkehr war jedoch einiges nicht in Ordnung. Schreiben Sie eine Beschwerde an den Parkservice."
+        ],
+        "choice": [
+          "Behandeln Sie darin entweder",
+          "a) drei der folgenden Punkte oder",
+          "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl."
+        ],
+        "points": [
+          "Erzählen Sie kurz von Ihrer Reise und von der Buchung.",
+          "Berichten Sie, wie die Rückgabe des Autos abgelaufen ist.",
+          "Gehen Sie darauf ein, in welchem Zustand Sie Ihr Auto zurückbekommen haben.",
+          "Machen Sie deutlich, welche Lösung Sie erwarten."
+        ],
+        "closing": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Schreiben Sie mindestens 150 Wörter.",
+        "words": 150,
+        "model": {
+          "label": "Beispiel für Variante b): zwei Leitpunkte und ein eigener Aspekt (ca. 170 Wörter)",
+          "text": "Betreff: Beschwerde zur Buchung Nr. 4471 (Flughafen Hamburg)\n\nSehr geehrte Damen und Herren,\n\nvom 5. bis zum 14. März stand mein Auto bei Ihnen. Am Abreisetag war ich mit Ihrem Service zufrieden, bei der Rückkehr hat dagegen fast nichts funktioniert.\n\nUnser Flugzeug landete am Sonntag um 19.10 Uhr. In Ihrer Werbung versprechen Sie höchstens fünfzehn Minuten Wartezeit. Ich stand jedoch mit meinen beiden müden Kindern fast anderthalb Stunden im Regen vor dem Terminal, bis endlich ein Fahrer kam. Eine Entschuldigung hielt er nicht für nötig. Stattdessen meinte er, sonntags sei das eben normal.\n\nBesonders ärgerlich sind für mich die Folgen. Ich arbeite als Krankenpflegerin und hätte um 22 Uhr in Flensburg meinen Nachtdienst beginnen müssen. Wegen der Verspätung musste eine Kollegin an ihrem freien Tag für mich einspringen.\n\nUnter diesen Umständen halte ich den vollen Preis von 72 Euro nicht für gerechtfertigt. Überweisen Sie mir bitte die Hälfte zurück und erklären Sie mir schriftlich, wie Sie solche Wartezeiten in Zukunft vermeiden wollen. Mit Ihrer Antwort rechne ich bis zum 2. April.\n\nMit freundlichen Grüßen\nNgozi Obi",
+          "notes": "Leitpunkte\n2 Rückgabe → anderthalb Stunden Wartezeit im Regen, keine Entschuldigung\n4 Lösung → halber Preis, schriftliche Erklärung, Frist\n+ eigener Aspekt → Folgen der Verspätung im Beruf\n– Reise und Buchung (Leitpunkt 1) sowie Zustand des Autos (Leitpunkt 3) bewusst weggelassen.\nAufbau\nBetreff mit Buchungsnummer · Zeitraum und Gesamturteil im Einstieg · Ablauf der Rückgabe · persönliche Folgen · Forderung mit Betrag und Frist · Gruß\nRedemittel\n… hat dagegen fast nichts funktioniert. · In Ihrer Werbung versprechen Sie … · Ich stand jedoch … · Eine Entschuldigung hielt er nicht für nötig. · Besonders ärgerlich sind … · Unter diesen Umständen halte ich … nicht für gerechtfertigt.\nTypische Fehler: eigener Aspekt ohne Bezug zur Situation · Wartezeit behauptet, aber nicht mit Uhrzeiten belegt · keine Lösung vorgeschlagen · unhöfliche Wortwahl."
+        }
+      }
+    ]
+  },
+  "notes": "Aus telc-B2-Modelltest-XII.json erzeugt (tools/to_repo.py). Audio fehlt noch. LIX: LV 1 50.2, LV 2 49.8, LV 3 48.7, SB 1 51.4, SB 2 52.3, HV 1 47.4, HV 2 45.0, HV 3 45.3.",
+  "kommentar": {
+    "intro": "Fallen und Distraktoren je Aufgabe. Anspruchsniveau B2+: Die Aufgaben paraphrasieren den Text, die Distraktoren greifen Wörter aus dem Text auf. LV 1 stammt wie im Original aus zwei Themenbereichen (Lernen und Schule: 3, 4, 5; Familie und Nachbarschaft: 1, 2). Falsche Hör-Aussagen werden immer durch den Text widerlegt, nie nur „nicht erwähnt“.",
+    "l3_intro": "Aufbau wie im Original: zwei Themenfelder (Am und auf dem Wasser, Bücher und Schreiben) mit ähnlichen Angeboten, genau eine x-Lösung, drei Info-Texte (b, f, j) bleiben übrig.",
+    "items": {
+      "1": "e – Die Väter lernen, wie man Haare „schmerzfrei kämmt, gleichmäßig teilt und so flicht“, dass sie „auch die große Pause“ überstehen (↔ Fingerübungen, erste Stunde). f verwechselt den Kurs mit einer Personalsuche: „Um Nachwuchs für ihren Betrieb gehe es ihr dabei nicht“.",
+      "2": "c – „Ein Urteil brauchte die Richterin am Ende gar nicht zu sprechen“, weil sich alle geeinigt hatten (↔ ohne Urteil). g macht daraus eine Strafe für die Kinder: „Auf ihr Hobby müssen die Kinder also keineswegs verzichten.“",
+      "3": "i – Die angeblich vergessene Brille war ein Vorwand, heute spricht er „ganz offen“ über seine Vergangenheit (↔ Schluss mit Ausreden). b greift „Schulbank“ auf, gelernt wird aber in der Volkshochschule. j hält den Vorwand für die Ursache: „In Wirklichkeit hatte der Gärtner ausgezeichnete Augen“.",
+      "4": "a – Mit Brot, das die Bäckereien „am Vortag nicht verkauft haben“, erzielen sie „einen Umsatz von 19.000 Euro“ (↔ Reste, Geschäft). h: Auf das Taschengeld „wirkt sich das jedoch nicht aus, denn Löhne zahlt die Firma grundsätzlich nicht“.",
+      "5": "b – Tausende saßen „mit Heft und Bleistift vor dem Fernseher“ (↔ Schulbank, Wohnzimmer). d vertauscht die Zielgruppe: „Gedacht war es nicht etwa für Schulkinder, sondern für Berufstätige“.",
+      "6": "a – Bei mehr Kohlendioxid „atmeten die Teilnehmer zwar schneller, gähnten aber kein bisschen häufiger“ (↔ nur die Atmung). b: „selbst reiner Sauerstoff änderte daran nichts“; c: Im Text steht das Gegenteil, „bereits ungeborene Kinder gähnen“.",
+      "7": "b – „überhaupt nicht gelangweilt, sondern furchtbar aufgeregt“ (↔ unter großem Druck). a: Die Erklärung mit der Luft ist widerlegt; c: Desinteresse ist gerade nicht der Grund.",
+      "8": "b – Bei 37 Grad ließen sich „lediglich 24 Prozent“ anstecken (↔ weniger Passanten). a: Echte Menschen und Fotos wurden nicht verglichen; c: Der Ventilator ist nur ein Bild für die Kühlung.",
+      "9": "c – „weil sie sich noch kaum in andere hineinversetzen können“ (↔ Gefühle nachempfinden). a: Dass „das Gähnen fremder Personen oft ohne Folgen blieb“, gilt für Erwachsene und hat nichts mit Misstrauen zu tun; b steht nicht im Text.",
+      "10": "c – „eine kühle Wasserflasche an die Stirn halten“ (↔ etwas Kaltes ans Gesicht). a: „Einfach die Zähne zusammenzubeißen, nützt hingegen nichts.“; b: Getrunken werden soll aus der Flasche nicht.",
+      "11": "a – Gesucht wird jemand, der „mit gleichmäßigen Schlägen die Geschwindigkeit bestimmt“ (↔ Schlagzeug); e verlangt Segelerfahrung.",
+      "12": "k – Wer „ratlos vor den Neuerscheinungen“ steht, lässt andere auswählen (↔ nie entscheiden); bei f muss man selbst suchen.",
+      "13": "d – Neunzig Grad für „bis zu zehn Personen“, geöffnet „zwischen Oktober und April“ (↔ Januarkälte); a trainiert erst ab April.",
+      "14": "h – Hilfe für jeden, der „vor zahlreichen Zuhörern sprechen soll“ (↔ Trauzeuge); l ist ein Wettbewerb für Geschichten.",
+      "15": "x – b kauft Bücher, aber „Lexika können wir dagegen leider nicht annehmen“; bei f gilt: „Geld bekommen Sie dafür zwar nicht“.",
+      "16": "c – Menschen, „die ihr Handwerk gelernt haben und nicht mehr im Berufsleben stehen“ (↔ Tischler in Rente).",
+      "17": "g – Paare schlafen dort, „Wo früher das Leuchtfeuer brannte“ (↔ besonderer Ort); in der Bücherei (i) übernachten nur Kinder.",
+      "18": "l – Die besten Texte erscheinen „als Taschenbuch“ (↔ Leser); h schreibt Reden für andere.",
+      "19": "e – Vier Freunde teilen ein Boot, „weil sich keiner allein eins leisten konnte“, ein Anteil wird „günstig“ frei (↔ eigenes Boot zu teuer); j bildet für Motorboote aus.",
+      "20": "i – „Acht- bis Elfjährige“ suchen „nach versteckten Hinweisen“ (↔ Abenteuer); l ist nur für „Erwachsene“.",
+      "21": "aufgrund (Präposition mit Genitiv, nennt den Grund; innerhalb braucht einen Zeitraum)",
+      "22": "abgeschlossen (Partizip II: abgeschlossen sein)",
+      "23": "muss (darf und will widersprechen dem Sinn)",
+      "24": "worden (Passiv Perfekt; geworden ist Vollverb)",
+      "25": "sowohl (sowohl … als auch)",
+      "26": "abzuspülen (daran denken, … zu)",
+      "27": "größeres (nach ein, Neutrum im Akkusativ)",
+      "28": "darüber (sich darüber beklagen, dass)",
+      "29": "entgegen (entgegennehmen; teilnehmen und zunehmen haben kein Objekt)",
+      "30": "Sobald (Seitdem verlangt einen Zustand, der schon begonnen hat)",
+      "31": "EILIG – es eilig haben",
+      "32": "WERT – Wert legen auf",
+      "33": "INFRAGE – infrage stellen",
+      "34": "FORDERTE – auffordern",
+      "35": "AB – abnehmen",
+      "36": "LÄSST – sich erklären lassen",
+      "37": "LUST – Lust haben, … zu",
+      "38": "WÄHREND – Gleichzeitigkeit",
+      "39": "TROTZ – Präposition",
+      "40": "ÜBERFLÜSSIG",
+      "41": "– „Krankheitserreger wurden nach Angaben des Wasserwerks bislang nicht nachgewiesen“ (Vorsichtsmaßnahme ↔ Nachweis).",
+      "42": "– Nach Dänemark fahren über zehntausend, „In umgekehrter Richtung sind es nicht einmal zweitausend“ (Richtung vertauscht).",
+      "43": "+ „Für einen Kauf fehlte dem Museum jedoch das Geld“, die Besitzerin leiht das Bild nur (↔ gehört einer Privatperson).",
+      "44": "+ Trotz des 61 : 68 darf die Mannschaft „um den Aufstieg mitspielen“ (↔ noch nicht vorbei; Niederlage ↔ Weiterkommen).",
+      "45": "+ Acht Grad, aber „an der Küste aber eher wie Frost“ (↔ kälter vorkommen; gemessene ↔ gefühlte Temperatur). Die Spitzenmeldung über die entschärfte Fliegerbombe steht ohne Aussage am Anfang (sechs Meldungen, fünf Aufgaben).",
+      "46": "+ Die Angler brauchten Hilfe, weil ihr „Motor plötzlich gestreikt hatte“ (↔ technisches Problem).",
+      "47": "– Gegen die Vermutung „im Herbst und im Winter“: Am meisten zu tun gibt es „an sonnigen Wochenenden im Juli“.",
+      "48": "– Ohne Vermutung widerlegt: „geschlafen wird bei uns direkt an Bord“.",
+      "49": "+ Bestätigte Vermutung: „zum Glück kommen wir wirklich hervorragend miteinander aus“ (↔ versteht sich gut).",
+      "50": "– Gegen die Vermutung „Vermutlich kommt dafür der Staat auf“: Die Gesellschaft lebt „seit ihrer Gründung im Jahr 1865 von Spenden“.",
+      "51": "+ Wer nicht in Gefahr war und nur abgeschleppt wurde, zahlt „einen Teil unserer Kosten“ (↔ nicht kostenlos).",
+      "52": "+ Offene Frage: Von tausend sind „ungefähr achthundert Freiwillige“, die sonst im Büro oder in der Backstube arbeiten (↔ anderer Beruf).",
+      "53": "+ Früher hat sie Lastwagen repariert, „und davon profitiere ich täglich“ (↔ nützen ihr bis heute).",
+      "54": "– Ohne Vermutung widerlegt: Alle „reden so lange darüber, bis jeder alles losgeworden ist“.",
+      "55": "– Gegen die Vermutung „überhaupt nicht mehr seekrank“: „Leider doch“, ab Windstärke acht hilft gar nichts.",
+      "56": "+ „Anzug und Krawatte kannst du ruhig im Kleiderschrank lassen“ (↔ keine elegante Kleidung; Kleiderordnung).",
+      "57": "– „die Mannschaften werden erst am Eingang ausgelost“ (allein kommen ↔ eigene Gruppe).",
+      "58": "– Weil der Bus gewechselt wird, muss man „sämtliche Jacken und Taschen“ mitnehmen (Handgepäck in der Pause).",
+      "59": "+ „Die Ursache ist uns bekannt“, man kann „einfach auflegen“ (↔ nicht mehr melden; Meldung unnötig).",
+      "60": "+ „Ob Sie vorher bei uns eingekauft haben, spielt selbstverständlich keine Rolle“ (↔ ohne etwas gekauft zu haben)."
+    },
+    "sb2_distraktoren": "Distraktoren aus fünf Wortarten: ABSICHT (37: nur mit Artikel), HIELT (34: Sinn), SOBALD (38: Zeitpunkt statt Dauer), WEGEN (39: Grund statt Gegengrund), ZU (35: Gegenteil)."
+  }
+}
