@@ -399,7 +399,8 @@ def page(font64):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#14181E">
-<title>{TITLE}</title>
+<title>{TITLE} | SODA Modelltest</title>
+{st.TITLE_JS}
 <style>{CSS.replace("__FONT__", font64)}</style>
 {EXTRA_HEAD}<style id="soda-dark">{st.BUTTON_CSS}</style>
 <script id="soda-portal-login" src="../assets/portal-login.js?v=20261130a"></script>

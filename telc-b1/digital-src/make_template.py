@@ -47,12 +47,13 @@ def block(start, end, new):
 
 
 # ------------------------------------------------------------------ Titel, Schlüssel, Konstanten
-sub1("<title>telc Deutsch B2 digital — Sophia Deutsch Akademie</title>", "<title>telc Deutsch B1 digital — Sophia Deutsch Akademie</title>")
+sub1("<title>telc Deutsch B2 digital — Sophia Deutsch Akademie</title>", "<title>telc B1 디지털 시험 | SODA Modelltest</title>")
 sub1("var PREFIX = 'sodaTelcB2.v1.';", "var PREFIX = 'sodaTelcB1.v1.';")
 sub1("hoeren: { name: 'Hören', full: 'Hörverstehen', minutes: 20, ko: '듣기' },", "hoeren: { name: 'Hören', full: 'Hörverstehen', minutes: 30, ko: '듣기' },")
 sub1("var WORDS_MIN = 150;", "var WORDS_MIN = 0;   /* telc B1 nennt im Aufgabentext keinen Mindestumfang: nur Wörterzähler */")
 sub1("  var T = D.tests[R.mt];\n", "  var T = D.tests[R.mt];\n  if (T.minutes && T.minutes.hoeren) MOD.hoeren.minutes = T.minutes.hoeren;   /* Dauer der Audiodateien + Zeit zum Antworten */\n")
-sub1("' — telc B2 digital';", "' — telc B1 digital';")
+sub1("document.title = 'Modelltest ' + T.id + ' · ' + MOD[R.mod].name + ' — telc B2 digital';",
+     "document.title = 'telc B1 Modelltest ' + T.id + ' · ' + MOD[R.mod].name + ' | SODA Modelltest';   /* 링크 이름(저장소 README) */")
 sub1("<span class=\"gz\">telc Deutsch </span>B2 · ", "<span class=\"gz\">telc Deutsch </span>B1 · ")
 sub1("'<h1>telc Deutsch B2 · ' + info.full + '</h1>'", "'<h1>telc Deutsch B1 · ' + info.full + '</h1>'")
 sub1("var lines = ['telc Deutsch B2 · Modelltest '", "var lines = ['telc Deutsch B1 · Modelltest '")

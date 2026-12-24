@@ -22,7 +22,7 @@ def block(start, end, new):
 
 
 # ---------------------------------------------------------------- head / theme
-sub1("<title>Goethe B1 digital — Sophia Deutsch Akademie</title>", "<title>telc Deutsch B2 digital — Sophia Deutsch Akademie</title>")
+sub1("<title>Goethe B1 digital — Sophia Deutsch Akademie</title>", "<title>telc B2 디지털 시험 | SODA Modelltest</title>")
 sub1("--acc:#1d6a56;--acc-2:#165443;--acc-w:#e3f0eb;--acc-line:#93c4b2;", "--acc:#1f5a9e;--acc-2:#17457a;--acc-w:#e6eef8;--acc-line:#9db9dc;")
 sub1(".opt:hover{background:#f3f7f5;border-color:var(--line)}", ".opt:hover{background:#f1f5fa;border-color:var(--line)}")
 sub1(".cell:hover{background:#eef3f1}", ".cell:hover{background:#eef2f8}")
@@ -77,7 +77,7 @@ block("  var MOD = {", "  var FS = [16, 18, 20.5];", """  var MOD = {
   var WORDS_MIN = 150;
 """)
 sub1("document.title = 'Modelltest ' + T.id + ' · ' + MOD[R.mod].name + ' — Goethe B1 digital';",
-     "document.title = 'Modelltest ' + T.id + ' · ' + MOD[R.mod].name + ' — telc B2 digital';")
+     "document.title = 'telc B2 Modelltest ' + T.id + ' · ' + MOD[R.mod].name + ' | SODA Modelltest';   /* 링크 이름(저장소 README) */")
 
 # ---------------------------------------------------------------- item + text renderers
 block("  /* ---------- item renderers ---------- */", "  /* ---------- Anzeigen (Lesen Teil 3): Layouts ---------- */", r"""  /* ---------- item renderers ---------- */
