@@ -8,9 +8,11 @@
 | `b2.template.html` | telc B2 시험 화면 원본(변경 없는 복사본). `make_template.py`의 입력입니다 |
 | `make_template.py` | `b2.template.html`에서 B1용 `template.html`을 만듭니다(Lesen·Hören·Schreiben 구성, 점수, 이메일 한 통, 단어 수 제한 없음) |
 | `data/mtN.json` | Modelltest N의 지문, 문항, 정답, 쓰기 과제, 모범 답안, 목록 페이지용 `index` 블록. 형식은 `SCHEMA.md` |
-| `in-arbeit/` | 음원을 기다리는 Modelltest(지금 9·10회)의 PDF와 `mtN.json`. 목록에는 「작업 중」으로 보이고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md` |
-| `build-digital.py` | `data`와 `template.html`을 합쳐 이 앱 폴더의 `digital.html`을 만듭니다. 음원 길이는 이 폴더의 MP3에서 읽어 Hören 시간(올림한 분 + 2분)을 정합니다 |
-| `build-index.py` | `data`, PDF, MP3로 이 앱 폴더의 `index.html`(표지·응시 방식·목록·시험별 페이지)을 만듭니다. `in-arbeit/`에 있는 회차는 「작업 중」 줄로 넣습니다 |
+| `in-arbeit/` | 음원을 기다리는 Modelltest의 PDF와 `mtN.json`(지금은 없습니다). 목록에는 「작업 중」으로 보이고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md` |
+| `audiolib.py`, `audio.json` | 듣기 음원의 주소와 길이. 1–8회 MP3는 이 앱 폴더에, 9회부터는 `SODA-TELC-AUDIO` 저장소의 `telc-b1/`에 있습니다 |
+| `audio-src/` | 9회부터의 듣기 음원을 만드는 원본: 배역, 읽는 글, 소리, 자르고 섞는 스크립트(`audio-src/README.md`) |
+| `build-digital.py` | `data`와 `template.html`을 합쳐 이 앱 폴더의 `digital.html`을 만듭니다. 음원 길이는 `audiolib.py`에서 읽어 Hören 시간(올림한 분 + 2분)을 정합니다 |
+| `build-index.py` | `data`, PDF, 음원 길이로 이 앱 폴더의 `index.html`(표지·응시 방식·목록·시험별 페이지)을 만듭니다. `in-arbeit/`에 있는 회차는 「작업 중」 줄로 넣습니다 |
 | `guidelib.py`, `build-guide.py`, `build-sprechen.py` | 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`)를 만듭니다. 글은 `guide-data.json`, `sprechen-data.json`에 있고, 모범 답안·대화의 단어 수가 범위를 벗어나면 빌드가 멈춥니다 |
 | `index-style.css` | `index.html`의 스타일 |
 | `erklaerung/` | Modelltest별 해설 페이지 원본(`erklaerung/README.md`). 해설 파일이 있으면 `build-index.py`가 시험 페이지에 「해설」 버튼을 넣습니다 |
@@ -30,13 +32,13 @@ python3 -I digital-src/build-guide.py      # 쓰기 가이드
 python3 -I digital-src/build-sprechen.py   # 말하기 가이드
 ```
 
-`ffprobe`(ffmpeg)와 `pdftotext`(poppler)가 필요합니다. 명령은 이 앱 폴더(`telc-b1/`)에서 실행합니다. 파일을 다시 만들 때마다 `../tools/soda-theme.py`가 Lehrwerk 공통 다크 모드 스위치를 자동으로 넣습니다.
+`ffprobe`(ffmpeg)와 `pdftotext`(poppler)가 필요합니다. 명령은 이 앱 폴더(`telc-b1/`)에서 실행합니다. `build-index.py` 다음에는 저장소 루트에서 `python3 tools/add-sprechen-links.py`와 `python3 tools/add-paper-submit.py telc-b1`을 실행합니다. 파일을 다시 만들 때마다 `../tools/soda-theme.py`가 Lehrwerk 공통 다크 모드 스위치를 자동으로 넣습니다.
 
 ## 새 Modelltest 추가
 
-1. 이 앱 폴더에 `telc B1 Modelltest N.pdf`와 `telc B1 Modelltest N.1.mp3` ~ `N.3.mp3`를 올립니다.
+1. 음원 `telc B1 Modelltest N.1.mp3` ~ `N.3.mp3`를 `SODA-TELC-AUDIO` 저장소의 `telc-b1/`에 올리고, 이 앱 폴더에는 `telc B1 Modelltest N.pdf`만 넣습니다. 음원을 만드는 방법은 `audio-src/README.md`에 있습니다.
 2. `SCHEMA.md` 형식으로 `data/mtN.json`을 만들고 `validate.py`로 확인합니다. 정답은 PDF 19쪽의 Lösungsschlüssel과 대조합니다.
-3. `build-digital.py`, `build-index.py`를 차례로 실행합니다.
+3. 음원 저장소를 이 저장소 옆에 내려받거나 환경 변수 `SODA_TELC_AUDIO`에 그 폴더를 적고 `build-digital.py`, `build-index.py`를 차례로 실행합니다. 길이가 `audio.json`에 적히므로 그다음부터는 음원 저장소가 없어도 다시 만들 수 있습니다.
 
 시험 화면 주소는 `digital.html#N-lesen`, `digital.html#N-hoeren`, `digital.html#N-schreiben`입니다. 학생의 답과 결과는 학생 브라우저에만 저장됩니다(키 접두어 `sodaTelcB1.v1.`). 문항을 고쳐 정답 글자가 달라지면, 그 전에 푼 기록의 결과 화면에 안내 문장이 나옵니다(점수와 ✓/✗는 푼 날 저장한 것 그대로).
 

@@ -1,0 +1,13 @@
+[
+{"name": "strasse", "was": "거리의 차와 발소리", "sek": 10.0, "flow": "44ffIC4L7KUjC7h4WpSZ", "node": "uwY2xZEUtpFSSQwgv7Tf", "gen": "32GdtGnKAe0hku6lMVTf"},
+{"name": "altstadt", "was": "구시가지 광장", "sek": 20.0, "flow": "GZ8jAopLSFn3aUAlYdtP", "node": "JpDyJx3WQfDmwjKg087P", "gen": "LGcCi3kw9pbSX6LABmjD"},
+{"name": "halle", "was": "관중이 있는 실내 체육관", "sek": 20.0, "flow": "GZ8jAopLSFn3aUAlYdtP", "node": "ga1LA5AmTIdcXEgWjl6P", "gen": "2FkUmN54XI4mtDZq7zFq"},
+{"name": "turnhalle", "was": "체육관의 공 튀는 소리", "sek": 10.0, "flow": "44ffIC4L7KUjC7h4WpSZ", "node": "LQRgPmug7M1vMzurrUjP", "gen": "2D4KqkFTIi4Q6iYh9Ym0"},
+{"name": "theater", "was": "공연 전 큰 극장의 객석", "sek": 20.0, "flow": "GZ8jAopLSFn3aUAlYdtP", "node": "qW0RR7Vg1VvSpVfGZGDx", "gen": "eIhTUWemoDkL5xVDfr9s"},
+{"name": "speisesaal", "was": "유스호스텔 식당", "sek": 20.0, "flow": "GZ8jAopLSFn3aUAlYdtP", "node": "PnTCc90hg3TyygCjFtTA", "gen": "1tlhOOKsC2AcKIZqiZVM"},
+{"name": "reisebus", "was": "달리는 관광버스 안", "sek": 16.0, "flow": "GZ8jAopLSFn3aUAlYdtP", "node": "3F0J2FUjxs4K0xRGqM7e", "gen": "43mAlCvrUGV8sMcDZKnH"},
+{"name": "buero", "was": "사무실: 자판, 프린터, 먼 전화벨", "sek": 14.0, "flow": "44ffIC4L7KUjC7h4WpSZ", "node": "8f8YGaVdnKJwroqRcWMf", "gen": "PWnLjmBtXnSe3860wXIz"},
+{"name": "rezeption", "was": "조용한 호텔 로비", "sek": 14.0, "flow": "GZ8jAopLSFn3aUAlYdtP", "node": "bata1uMT60CVqr5SDrPA", "gen": "msMQYb0We1Z9iib87EQO"},
+{"name": "musik-a", "was": "라디오 배경 음악", "sek": 45.0, "flow": "jTJmVH8OvCHDHGVcxpFU", "node": "uAOoRfVD7ElbbcsO0dYP", "gen": "mIsnvCtoRjQ5m2YGWMxc"},
+{"name": "blaskapelle", "was": "흥겨운 바이에른 카니발 취주악단", "sek": 22.0, "flow": "GZ8jAopLSFn3aUAlYdtP", "node": "vWWwtijOzcoNdMKwTUwL", "gen": "vORf386ff6BkBZlQQONx"}
+]
