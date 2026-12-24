@@ -192,7 +192,7 @@ SB1 = {
      "ko": "… 필요하면 일주일 뒤에 가도 됩니다.",
      "why": "notfalls는 ‘필요하면, 어쩔 수 없으면’입니다. 원하는 기간이 안 될 때 대안을 말하는 단어입니다.",
      "wrong": {"a": "jedenfalls는 ‘어쨌든, 아무튼’입니다. 대안을 말하는 뜻이 없습니다.",
-               "b": "allenfalls는 ‘기껏해야, 많아야(= höchstens)’입니다. 뜻이 맞지 않습니다."}},
+               "b": "keinesfalls는 ‘절대로 …지 않다(= auf keinen Fall)’입니다. 쓰면 ‘일주일 뒤에는 절대로 가지 않겠다’는 뜻이 되어 맞지 않습니다."}},
     {"no": "30", "ans": "c",
      "sent": "Ich wäre Ihnen für eine baldige Rückmeldung sehr verbunden.",
      "ko": "빠른 답변을 주시면 대단히 감사하겠습니다.",

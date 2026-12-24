@@ -194,7 +194,7 @@ LESEN3 = {
 
 SB = {
     "intro": "카를 드라이스의 ‘달리는 기계’(Laufmaschine)에서 오늘날의 자전거까지, 자전거의 역사를 다룬 글입니다.",
-    "tip": "보기가 같은 낱말의 여러 꼴(hölzerne, hölzernen …)이면 격과 수, 문장의 시제를 확인하고, 보기가 서로 다른 낱말이면 짝이 되는 말(sowohl … als auch, je … desto, legte … zurück)을 찾습니다. 맞춤법 문제(bis auf Weiteres, im Nachhinein, Rad fahren)는 명사로 쓰였는지가 대문자의 기준입니다.",
+    "tip": "보기가 같은 낱말의 여러 꼴(hölzerne, hölzernen …)이면 격과 수, 문장의 시제를 확인하고, 보기가 서로 다른 낱말이면 짝이 되는 말(sowohl … als auch, je … desto, legte … zurück)을 찾습니다. 맞춤법 문제(im Nachhinein, Rad fahren)는 명사로 쓰였는지가 대문자의 기준입니다.",
     "items": [
         {"no": "25", "ans": "b", "topic": "격과 어미",
          "ko": "1817년 6월 12일 만하임에서 한 발명품이 화제가 되었습니다. 바덴의 산림 공무원 카를 드라이스가 바퀴 두 개를 앞뒤로 단 나무 틀에 앉아 발로 땅을 차며 나아간 것입니다.",
@@ -237,9 +237,9 @@ SB = {
          "ko": "그러나 길 상태가 나빠서 많은 사람이 인도로 달렸고, 그러자 여러 시 당국이 그곳에서 달리는 것을 당분간 금지했습니다. 이 유행은 온 것만큼이나 빨리 사라졌습니다.",
          "why": "길이 나빴던 것은 인도로 달린 이유이므로 원인을 나타내는 2격 전치사 „wegen“이 맞습니다.",
          "wrong": {"a": "„trotz“는 ‘…에도 불구하고’라는 양보입니다.", "c": "„wider“는 ‘…에 거슬러’라는 뜻이고 4격과 씁니다.", "d": "„zwecks“는 ‘…을 위해’라는 목적입니다."}},
-        {"no": "36", "ans": "d", "topic": "맞춤법", "ko": "",
-         "why": "‘당분간, 다른 지시가 있을 때까지’라는 bis auf Weiteres에서 Weiteres는 명사처럼 쓰였으므로 대문자로 씁니다. auf 뒤의 4격 중성이라 어미는 -es입니다.",
-         "wrong": {"a": "„Weitere“는 어미가 틀렸습니다.", "b": "„Weiterem“은 3격 어미입니다. 이 표현에서 auf는 4격과 씁니다.", "c": "„weiteres“는 명사처럼 쓰인 말을 소문자로 썼습니다."}},
+        {"no": "36", "ans": "d", "topic": "격과 어미", "ko": "",
+         "why": "‘당분간, 다른 지시가 있을 때까지’라는 뜻으로 쓰는 정해진 표현이 bis auf Weiteres입니다. auf 뒤의 4격 중성이라 어미는 -es입니다. 소문자로 쓴 bis auf weiteres도 맞는 표기입니다.",
+         "wrong": {"a": "„Weitere“는 어미가 틀렸습니다.", "b": "„Weiterem“은 3격 어미입니다. 이 표현에서 auf는 4격과 씁니다.", "c": "„Weiteren“은 des Weiteren(그 밖에)에 쓰는 꼴입니다. 중성 4격 어미가 아닙니다."}},
         {"no": "37", "ans": "a", "topic": "동사 형태", "ko": "",
          "why": "이야기 전체가 과거형(wichen, verboten)이므로 같은 과거형 „verschwand“가 맞습니다(verschwinden – verschwand – verschwunden).",
          "wrong": {"b": "„verschwendete“는 verschwenden(낭비하다)의 과거형입니다.", "c": "„verschwindet“는 현재형입니다.", "d": "„verschwunden“은 과거분사라 조동사(ist)가 있어야 합니다."}},
