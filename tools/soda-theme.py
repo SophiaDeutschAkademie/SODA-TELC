@@ -20,6 +20,10 @@ import sys
 
 D ='html[data-theme="dark"]'
 
+# 링크 이름(탭 제목)은 「Goethe A2 모의고사 | SODA Modelltest」처럼 씁니다. 인쇄할 때는 탭 제목이 PDF 파일 이름이 되는데
+# | 는 파일 이름에 쓸 수 없어 밑줄로 바뀌므로, 인쇄하는 동안만 · 로 바꿉니다. <title> 바로 뒤에 넣습니다.
+TITLE_JS = r"""<script id="soda-title">(function(d,t){addEventListener('beforeprint',function(){t=d.title;d.title=t.replace(/ \| /g,' · ')});addEventListener('afterprint',function(){if(t)d.title=t;t=''})})(document,'')</script>"""
+
 THEME_JS = r"""<script id="soda-theme-js">
 (function(){
   var KEY='soda-theme', d=document.documentElement, t='dark';
@@ -159,6 +163,8 @@ def patch(html, kind, toc_href=LEHRWERK_TOC):
     html = re.sub(r'<style id="soda-dark">.*?</style>\s*', "", html, flags=re.S)
     html = re.sub(r'<script id="soda-analytics"[^>]*></script>\s*', "", html)
     html = re.sub(r'<script id="soda-sync"[^>]*></script>', "", html)
+    html = re.sub(r'\n?<script id="soda-title">.*?</script>', "", html, flags=re.S)
+    html = html.replace("</title>", "</title>\n" + TITLE_JS, 1)
 
     js = build_blocks(kind, toc_href)
     if kind == "index":

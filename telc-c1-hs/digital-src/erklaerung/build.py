@@ -593,7 +593,8 @@ page = f"""<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#14181E">
-<title>telc C1 Hochschule Modelltest {NR} 해설</title>
+<title>telc C1 Hochschule Modelltest {NR} 해설 | SODA Modelltest</title>
+{st.TITLE_JS}
 <style>{CSS}</style>
 {EXTRA_HEAD}<style id="soda-dark">{st.BUTTON_CSS}</style>
 </head>

@@ -38,6 +38,18 @@ digital-src/     digital.html과 index.html의 원본(데이터, 템플릿, 빌�
 
 번호는 화면, 해설, 작문 연습, PDF의 표지와 정답 쪽 · 머리줄, 음원 제목에서 모두 아라비아 숫자로 적습니다(Modelltest 4). 화면의 번호는 `data/mtN.json`의 `id`에서 나옵니다. 새 Modelltest를 올릴 때는 PDF 표지와 Lösungsschlüssel 쪽의 번호도 아라비아 숫자인지 확인합니다. telc 채점표의 기준 번호(I, II, III)와 문법 이름(Konjunktiv II, Partizip II)은 그대로 로마 숫자로 적습니다.
 
+## 링크 이름 (2026.12.24)
+
+주소를 복사해 Teams나 카카오톡에 붙이면 나오는 글자(탭 제목)는 SODA-Lehrwerk의 모든 앱과 같은 형식 「이름 | SODA Modelltest」입니다. 규칙은 SODA-Lehrwerk README의 「링크 이름」에 있습니다.
+
+| 화면 | 예 |
+|---|---|
+| 목록(`index.html`) | telc B1 모의고사 \| SODA Modelltest |
+| 디지털 시험(`digital.html`) | telc B2 Modelltest 1 · Lesen \| SODA Modelltest |
+| 해설, 작문 연습, 가이드 | telc B1 Modelltest 1 해설 \| SODA Modelltest |
+
+`tools/soda-theme.py`의 `TITLE_JS`는 인쇄할 때만 `|`를 `·`로 바꿉니다. 인쇄 창은 탭 제목을 PDF 파일 이름으로 쓰는데, `|`는 파일 이름에 쓸 수 없어 밑줄이 되기 때문입니다.
+
 ## 말하기 실전 연습 링크
 
 Modelltest 1~5(telc B1은 1~8)의 Sprechen(Mündlicher Ausdruck) 영역(페이퍼 페이지와 디지털 페이지 모두)에 「말하기 실전 연습」 줄이 있습니다. 누르면 SODA-Lehrwerk의 `sprechen/` 페이지가 새 탭으로 열리고, 그 시험이 맨 위에 놓인 로그인 화면이 보입니다. 소피아 독일어학원 수강생이 아이디와 비밀번호로 로그인해야 연습할 수 있습니다. `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-sprechen-links.py`를 한 번 실행하십시오(이미 들어 있으면 건너뜁니다). 페이퍼 시험 페이지(`m1`, `m2` …)의 「풀이 PDF 제출하기」(PDF 업로드 → 선생님 메일, 수강생 전용 안내 포함)도 `index.html`에 들어 있습니다. `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-paper-submit.py`도 한 번 실행하십시오(이미 들어 있으면 건너뜁니다).

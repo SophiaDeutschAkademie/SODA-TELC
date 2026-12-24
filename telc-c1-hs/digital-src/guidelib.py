@@ -71,7 +71,7 @@ def page(skill, d, nav, secs, css_extra=""):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex,nofollow">
-<title>telc C1 Hochschule {skill} · {e(d["title"])} — Sophia Deutsch Akademie</title>
+<title>telc C1 Hochschule {skill} · {e(d["title"])} | SODA Modelltest</title>
 <link rel="icon" href="../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/pretendard.css">
 <style>
