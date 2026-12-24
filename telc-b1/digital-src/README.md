@@ -38,9 +38,20 @@ python3 -I digital-src/build-sprechen.py   # 말하기 가이드
 2. `SCHEMA.md` 형식으로 `data/mtN.json`을 만들고 `validate.py`로 확인합니다. 정답은 PDF 19쪽의 Lösungsschlüssel과 대조합니다.
 3. `build-digital.py`, `build-index.py`를 차례로 실행합니다.
 
-시험 화면 주소는 `digital.html#N-lesen`, `digital.html#N-hoeren`, `digital.html#N-schreiben`입니다. 학생의 답과 결과는 학생 브라우저에만 저장됩니다(키 접두어 `sodaTelcB1.v1.`).
+시험 화면 주소는 `digital.html#N-lesen`, `digital.html#N-hoeren`, `digital.html#N-schreiben`입니다. 학생의 답과 결과는 학생 브라우저에만 저장됩니다(키 접두어 `sodaTelcB1.v1.`). 문항을 고쳐 정답 글자가 달라지면, 그 전에 푼 기록의 결과 화면에 안내 문장이 나옵니다(점수와 ✓/✗는 푼 날 저장한 것 그대로).
 
 PDF 쪽 번호(Lösungsschlüssel 19, Musterlösung 20, Hörtexte 22, Kommentar 24)는 `build-digital.py`의 `PAGES`와 `build-index.py`의 `PDF_PAGES`에 있습니다. 쪽 구성이 다른 시험을 추가하면 `build-digital.py`의 `PAGES_OVERRIDE`에 그 시험 번호만 따로 적습니다.
+
+## 새 회차의 문항과 음원
+
+지문을 읽거나 듣지 않고는 답을 줄일 수 없게 합니다. 새 Modelltest를 만들 때 지키고, 이미 있는 회차는 그 문항을 다른 이유로 고칠 때 함께 맞춥니다(PDF의 문제 · Lösungsschlüssel · Kommentar, `mtN.json`, 해설).
+
+- 정답 글자(a/b/c)는 무작위로 정합니다. 이웃한 두 문항의 정답 글자가 같아도 바꾸지 않습니다(세 쌍에 한 쌍쯤 같은 글자가 나옵니다). 글자를 고르게 돌리면 앞 문항의 답으로 다음 문항의 선지 하나를 지울 수 있습니다.
+- 같은 Teil의 정답 배열이 다른 회차와 같으면 다시 정합니다. Sprachbausteine Teil 1도 같습니다.
+- 정답 선지만 늘 짧거나 늘 길지 않게 합니다. 정답이 가장 짧은 문항과 가장 긴 문항이 각각 셋에 하나쯤 되게 합니다.
+- 틀린 선지는 지문에 나온 내용을 다르게 엮어 만듭니다. 상식으로 버릴 수 있는 말이나 nie, nur, alle 같은 극단적인 말만으로 틀리게 만들지 않습니다.
+- Hören 문항은 대본에 근거가 나오는 순서로 번호를 붙입니다.
+- Hören 음원에서 번호 안내(„Aufgabe sechsundfünfzig“ …, „Sprecher eins“ …)가 제 글 바로 앞에 있는지, 문항마다 끝까지 나오는지 확인합니다. telc B1 4 · 5회 Teil 3에서 57 · 58번은 말이 중간에 끊기고 59 · 60번은 빠진 적이 있습니다.
 
 ## 시험 구성(telc Deutsch B1)
 
