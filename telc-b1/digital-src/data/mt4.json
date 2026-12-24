@@ -130,7 +130,7 @@
      "stem": "Die Kosten für den Tausch",
      "options": {
       "a": "beschränken sich auf einen jährlichen Mitgliedsbeitrag.",
-      "b": "hängen davon ab, wie oft eine Familie im Jahr tauscht.",
+      "b": "hängen davon ab, wie oft eine Familie im Jahr ihr Haus tauscht.",
       "c": "betragen für jede Familie 60 Euro pro Aufenthalt."
      },
      "answer": "a"
@@ -141,7 +141,7 @@
      "options": {
       "a": "brachten die Brandts Unterlagen und Schmuck zu einer Nachbarin.",
       "b": "räumten die Brandts sämtliche Zimmer des Hauses gründlich aus.",
-      "c": "sperrten die Brandts einen Raum ab, den die Gäste nicht nutzen sollten."
+      "c": "sperrten die Brandts einen Raum ab, den niemand nutzen sollte."
      },
      "answer": "c"
     },
@@ -149,7 +149,7 @@
      "no": "9",
      "stem": "Während des Tauschs",
      "options": {
-      "a": "teilen sich beide Familien die Kosten für die Flüge.",
+      "a": "teilen sich die beiden Familien alle Kosten für die Flüge.",
       "b": "versorgt jede Familie etwas, das der anderen gehört.",
       "c": "blieb in drei Jahren alles im Haus unbeschädigt."
      },

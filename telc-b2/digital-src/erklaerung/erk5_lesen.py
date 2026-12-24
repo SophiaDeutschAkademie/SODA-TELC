@@ -52,10 +52,10 @@ LESEN2 = {
   "items": [
     {"no": "6", "ans": "c",
      "basis": [["Am Nachmittag versagte der Akku – und die beiden standen mitten im Wald, ohne zu wissen, aus welcher Richtung sie gekommen waren.", "오후에 배터리가 나갔고, 두 사람은 어느 방향에서 왔는지도 모른 채 숲 한가운데에 서 있었습니다."]],
-     "why": "versagte der Akku(배터리가 나갔다)가 보기 c의 das Telefon ausgefallen war(전화기가 멈췄다)이고, ohne zu wissen, aus welcher Richtung(어느 방향인지 모른 채)이 die Orientierung verlieren(방향 감각을 잃다)입니다.",
+     "why": "versagte der Akku(배터리가 나갔다)가 보기 c의 nach dem Ausfall des Telefons(전화기가 멈춘 뒤)이고, ohne zu wissen, aus welcher Richtung(어느 방향인지 모른 채)이 die Orientierung verlieren(방향 감각을 잃다)입니다.",
      "wrong": {"a": "„Ich hatte mir die Route vorher überhaupt nicht angesehen“ Tom은 길을 미리 전혀 보지 않았다고 직접 말합니다. sich etwas einprägen은 ‘머릿속에 새기다’라는 뜻입니다.",
                "b": "해의 위치(Wo steht die Sonne)는 둘째 문단에서 길 찾기의 일반적인 예로만 나옵니다. 그리고 „Erst nach zwei Stunden Umherirren“ 두 시간을 헤맸으므로 rasch(빨리)도 틀립니다."},
-     "vocab": [["versagen", "작동하지 않다, 고장 나다"], ["ausfallen", "(기계가) 멈추다"], ["umherirren", "헤매다"], ["sich (Dat.) etwas einprägen", "~을 기억에 새기다"]]},
+     "vocab": [["versagen", "작동하지 않다, 고장 나다"], ["der Ausfall, ¨-e", "(기계가) 멈춤, 고장"], ["umherirren", "헤매다"], ["sich (Dat.) etwas einprägen", "~을 기억에 새기다"]]},
     {"no": "7", "ans": "a",
      "basis": [["Wer sich in unbekannter Umgebung zurechtfinden will, muss fortwährend Informationen sammeln und miteinander verknüpfen", "낯선 곳에서 길을 찾으려는 사람은 계속해서 정보를 모으고 서로 연결해야 합니다."],
                ["Aus solchen Beobachtungen entsteht allmählich eine Art innere Landkarte", "이런 관찰이 쌓여 차츰 머릿속 지도 같은 것이 생깁니다."]],

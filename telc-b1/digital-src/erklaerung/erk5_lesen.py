@@ -64,7 +64,7 @@ LESEN2 = {
      "vocab": [["hergeben", "내주다, 생산해 내다"], ["verzichten auf + Akk.", "~ 없이 지내다, ~을 포기하다"], ["lediglich", "단지, 오직(= nur)"]]},
     {"no": "8", "ans": "b",
      "basis": [["„Kinder, die im Unterricht nie den Mund aufmachen, sind hier plötzlich die Chefs im Hühnerstall“, berichtet sie.", "„수업 시간에 한 번도 입을 열지 않는 아이들이 여기서는 갑자기 닭장의 대장이 됩니다“라고 교사 Sabine Roth는 말합니다."]],
-     "why": "조용하던 아이가 농장에서는 앞장섭니다. 보기 b의 sich ganz anders verhalten als sonst(평소와 전혀 다르게 행동하다)가 이 변화를 가리킵니다. manche Kinder(몇몇 아이)도 본문의 ‘수업 시간에 말이 없는 아이들’과 맞습니다.",
+     "why": "조용하던 아이가 농장에서는 앞장섭니다. 보기 b의 sich anders verhalten als sonst(평소와 다르게 행동하다)가 이 변화를 가리킵니다. manche Kinder(몇몇 아이)도 본문의 ‘수업 시간에 말이 없는 아이들’과 맞습니다.",
      "wrong": {"a": "„nicht, weil die Kinder hier braver wären, sondern weil alle erschöpft sind“ 덜 싸우는 것은 아이들이 더 착해서가 아니라 모두 지쳐서입니다. 본문이 직접 부정한 내용입니다.",
                "c": "본문과 반대입니다. „der stärkste Junge der Klasse hatte Angst vor den Gänsen“ 반에서 가장 힘센 남자아이가 거위를 무서워했습니다."},
      "vocab": [["den Mund aufmachen", "입을 열다, 말하다"], ["sich verhalten", "행동하다"], ["erschöpft", "지친"], ["brav", "착한, 말을 잘 듣는"]]},

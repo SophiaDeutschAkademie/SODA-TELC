@@ -129,7 +129,7 @@
      "no": "7",
      "stem": "Beim Essen auf dem Hof gilt:",
      "options": {
-      "a": "Die Kinder bekommen die ganze Woche kein Fleisch zu essen.",
+      "a": "Die Kinder bekommen die ganze Woche lang kein Fleisch zu essen.",
       "b": "Die Bäuerin kocht jeden Tag allein für die ganze Gruppe.",
       "c": "Verwendet wird vor allem, was auf dem Hof produziert wird."
      },
@@ -140,7 +140,7 @@
      "stem": "Lehrerin Sabine Roth beobachtet, dass",
      "options": {
       "a": "sich die Kinder auf dem Hof besser benehmen als in der Schule.",
-      "b": "sich manche Kinder auf dem Hof ganz anders verhalten als sonst.",
+      "b": "sich manche Kinder auf dem Hof anders verhalten als sonst.",
       "c": "die stärksten Kinder sich am wenigsten vor den Tieren fürchten."
      },
      "answer": "b"
@@ -150,7 +150,7 @@
      "stem": "Die Eltern",
      "options": {
       "a": "müssen die Fahrt zum Hof getrennt vom Beitrag bezahlen.",
-      "b": "erhalten die Gummistiefel vom Förderverein der Schule.",
+      "b": "erhalten die nötigen Gummistiefel vom Förderverein der Schule.",
       "c": "können bei Bedarf Unterstützung für den Beitrag erhalten."
      },
      "answer": "c"

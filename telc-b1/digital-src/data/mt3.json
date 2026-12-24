@@ -119,7 +119,7 @@
      "no": "6",
      "stem": "Zu dem Experiment entschloss sich Tim Berger, nachdem",
      "options": {
-      "a": "seine Freundin ihm ein Jahr Verzicht vorgeschlagen hatte.",
+      "a": "seine Freundin ihm ein ganzes Jahr Verzicht vorgeschlagen hatte.",
       "b": "er von einer ähnlichen Erfahrung eines anderen gelesen hatte.",
       "c": "er mit seinen Freunden eine Wette abgeschlossen hatte."
      },
@@ -130,7 +130,7 @@
      "stem": "Im Kontakt mit Freunden",
      "options": {
       "a": "verzichtete Tim darauf, jemanden persönlich anzurufen.",
-      "b": "wurde er von seinen Freunden aus den Chats entfernt.",
+      "b": "wurde er von seinen Freunden aus den Gruppen-Chats entfernt.",
       "c": "erfuhr er von manchen Treffen erst auf eigene Nachfrage."
      },
      "answer": "c"
@@ -161,7 +161,7 @@
      "options": {
       "a": "benutzt Tim sein Smartphone wieder ohne jede Einschränkung.",
       "b": "lässt Tim das Handy im Büro, wenn er mittags essen geht.",
-      "c": "rät Tim anderen zu einem kürzeren Verzicht als seinem eigenen."
+      "c": "rät Tim anderen zu einem deutlich kürzeren Verzicht."
      },
      "answer": "c"
     }

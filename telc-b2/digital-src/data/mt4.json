@@ -163,9 +163,9 @@
      "no": "6",
      "stem": "Problematisch findet Frau Riedl vor allem,",
      "options": {
-      "a": "dass auch Heranwachsende beim Lernen fast nur noch die Tastatur benutzen.",
+      "a": "dass Heranwachsende fast nur noch an der Tastatur lernen.",
       "b": "dass Erwachsene im Alltag kaum noch zum Stift greifen.",
-      "c": "dass Glückwunschkarten nur noch selten verschickt werden."
+      "c": "dass Glückwunschkarten heute nur noch selten verschickt werden."
      },
      "answer": "a"
     },
@@ -175,7 +175,7 @@
      "options": {
       "a": "umfangreichere Notizen anfertigten.",
       "b": "den Stoff gründlicher erfasst hatten.",
-      "c": "Fragen schneller beantworten konnten."
+      "c": "Fragen erheblich schneller beantworten konnten."
      },
      "answer": "b"
     },
@@ -185,7 +185,7 @@
      "options": {
       "a": "belegen, dass handschriftlich verfasste Aufsätze besser gelingen.",
       "b": "zeigen kaum Unterschiede zwischen Tippen und Schreiben.",
-      "c": "deuten auf ein intensiveres Zusammenspiel verschiedener Hirnregionen hin."
+      "c": "lassen ein engeres Zusammenspiel der Hirnregionen erkennen."
      },
      "answer": "c"
     },
@@ -195,7 +195,7 @@
      "options": {
       "a": "hält Frau Riedl für grundsätzlich entbehrlich.",
       "b": "haben in Schweden zu besseren Leseleistungen geführt.",
-      "c": "können Kindern mit Schreibschwierigkeiten eine wertvolle Hilfe sein."
+      "c": "können Kindern mit Schreibschwierigkeiten helfen."
      },
      "answer": "c"
     },
@@ -204,7 +204,7 @@
      "stem": "Erwachsenen in der Weiterbildung empfiehlt Frau Riedl,",
      "options": {
       "a": "zentrale Inhalte in eigenen Worten von Hand aufzuschreiben.",
-      "b": "ausschließlich auf Papier zu notieren.",
+      "b": "Notizen ausschließlich auf Papier statt auf dem Tablet zu machen.",
       "c": "möglichst jedes Wort festzuhalten."
      },
      "answer": "a"

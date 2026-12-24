@@ -78,7 +78,7 @@ LESEN2 = {
      "vocab": [["etwas mit sich anfangen", "혼자서 할 거리를 찾다"], ["die Eigeninitiative", "자발성, 스스로 하는 힘"], ["die Zerstreuung", "기분 전환, 오락"], ["sich verlassen auf + Akk.", "~에 의지하다"]]},
     {"no": "10", "ans": "a",
      "basis": [["Wer sich im Beruf monatelang nutzlos fühle, solle das keinesfalls als Chance zur Selbstfindung verklären, sondern etwas verändern.", "직장에서 몇 달씩 쓸모없다고 느끼는 사람은 그것을 결코 자기 발견의 기회라고 미화하지 말고 무언가를 바꿔야 한다고 Brandl 씨는 말합니다."]],
-     "why": "sich im Beruf monatelang nutzlos fühlen(직장에서 몇 달씩 쓸모없다고 느끼다)이 보기 a의 anhaltende Unterforderung im Job(직장에서 계속되는 능력 이하의 일)이고, etwas verändern이 mit Veränderungen reagieren입니다. fühle, solle는 Brandl 씨의 말을 전하는 접속법 1식입니다.",
+     "why": "sich im Beruf monatelang nutzlos fühlen(직장에서 몇 달씩 쓸모없다고 느끼다)이 보기 a의 ständige Unterforderung(계속되는 능력 이하의 일)이고, etwas verändern이 mit Veränderungen reagieren입니다. fühle, solle는 Brandl 씨의 말을 전하는 접속법 1식입니다.",
      "wrong": {"b": "같은 문장에서 keinesfalls … als Chance zur Selbstfindung verklären(결코 자기 발견의 기회로 미화하지 말라)이라고 합니다. 보기 b는 Brandl 씨가 경고하는 생각입니다.",
                "c": "본문: „Von Seminaren, in denen man das „richtige Nichtstun“ einüben soll, hält er wenig“. ‘올바르게 아무것도 하지 않기’를 연습하는 세미나를 Brandl 씨는 좋게 보지 않습니다."},
      "vocab": [["die Unterforderung", "능력보다 쉬운 일만 주어지는 상태"], ["verklären", "미화하다"], ["wenig halten von + Dat.", "~를 별로 좋게 보지 않다"], ["chronisch", "만성적인"]]},

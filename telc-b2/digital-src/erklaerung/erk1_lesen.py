@@ -70,7 +70,7 @@ LESEN2 = {
      "basis": [["Einsamkeit, so ihre Argumentation, entsteht nicht ausschließlich dann, wenn enge Beziehungen fehlen, sondern ebenso, wenn der Alltag keine beiläufigen Kontakte mehr bereithält.", "이 전문가들의 주장에 따르면 외로움은 가까운 관계가 없을 때만 생기는 것이 아니라, 일상에서 가볍게 스치는 만남이 더 이상 없을 때도 똑같이 생깁니다."]],
      "why": "beiläufige Kontakte(지나가며 하는 가벼운 접촉)를 보기 c에서는 zufällige Alltagsbegegnungen(일상의 우연한 만남)으로, keine … mehr bereithält(더 이상 제공하지 않는다)를 das Fehlen(없음)으로 바꿔 말했습니다. zurückführen auf + 4격은 ‘~의 원인을 …에서 찾다’라는 뜻입니다.",
      "wrong": {"a": "nicht ausschließlich dann, wenn enge Beziehungen fehlen(가까운 관계가 없을 때만은 아니다)이라고 했습니다. 이 전문가들이 강조하는 원인은 친한 친구가 없는 것이 아니라 가벼운 만남이 사라진 것입니다.",
-               "b": "„obwohl sie unablässig mit Freunden chatten“ 끊임없이 채팅한다는 말은 나오지만 obwohl(~인데도)로 이어집니다. 채팅을 많이 하는데도 외롭다는 뜻이므로 스마트폰 사용이 원인으로 제시된 것이 아닙니다."},
+               "b": "„obwohl sie unablässig mit Freunden chatten“ 끊임없이 채팅한다는 말은 나오지만 obwohl(~인데도)로 이어집니다. 채팅을 많이 하는데도 외롭다는 뜻이므로 스마트폰으로 하는 연락(Kommunikation)이 원인으로 제시된 것이 아닙니다."},
      "vocab": [["zurückführen auf + Akk.", "~의 원인을 …에서 찾다"], ["beiläufig", "지나가는 김의, 가벼운"], ["unablässig", "끊임없이"], ["bereithalten", "마련해 두다, 제공하다"]]},
     {"no": "10", "ans": "b",
      "basis": [["Aus dem kleinen Gespräch dürfe keine weitere Verpflichtung werden, die man – wie die täglichen Schritte oder das Glas Wasser – pflichtschuldig abhaken müsse.", "작은 대화가 하루 걸음 수나 물 한 잔처럼 의무감으로 체크해야 하는 또 하나의 의무가 되어서는 안 된다고 Albers는 말합니다."]],

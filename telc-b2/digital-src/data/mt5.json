@@ -122,7 +122,7 @@
      "options": {
       "a": "hatten sich die Strecke vor dem Aufbruch genau eingeprägt.",
       "b": "orientierten sich am Sonnenstand und fanden rasch zurück.",
-      "c": "verloren die Orientierung, nachdem das Telefon ausgefallen war."
+      "c": "verloren nach dem Ausfall des Telefons die Orientierung."
      },
      "answer": "c"
     },
@@ -131,7 +131,7 @@
      "stem": "Eine „innere Landkarte“ entsteht",
      "options": {
       "a": "durch die Verknüpfung unterwegs gesammelter Eindrücke.",
-      "b": "durch das genaue Befolgen elektronischer Anweisungen.",
+      "b": "durch das möglichst genaue Befolgen elektronischer Anweisungen.",
       "c": "vor allem durch das Auswendiglernen von Straßennamen."
      },
      "answer": "a"
@@ -140,7 +140,7 @@
      "no": "8",
      "stem": "Die Untersuchungen aus London und Kanada",
      "options": {
-      "a": "belegen eindeutig, dass Navigationsgeräte dem Gedächtnis schaden.",
+      "a": "belegen eindeutig, dass Navigationsgeräte dem menschlichen Gedächtnis schaden.",
       "b": "legen nahe, dass der Gebrauch des Orientierungssinns das Gehirn prägt.",
       "c": "wurden von Annika Brehm selbst durchgeführt."
      },

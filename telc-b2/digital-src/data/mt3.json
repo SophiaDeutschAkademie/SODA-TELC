@@ -121,7 +121,7 @@
           "stem": "Lea Hinrichs",
           "options": {
             "a": "erlebte vor Ort ein Ärgernis, auf das kein Gast hingewiesen hatte.",
-            "b": "hatte sich vorab über die Bauarbeiten informiert.",
+            "b": "hatte sich bereits vor der Buchung über die Bauarbeiten informiert.",
             "c": "misstraut seither grundsätzlich jeglicher Reklame."
           },
           "answer": "a"
@@ -141,7 +141,7 @@
           "stem": "Seit 2022 müssen Händler",
           "options": {
             "a": "Kunden für Bestnoten mit Gutscheinen belohnen.",
-            "b": "mithilfe künstlicher Intelligenz Fälschungen aufspüren.",
+            "b": "mithilfe künstlicher Intelligenz gefälschte Bewertungen aufspüren.",
             "c": "über ihre Verfahren zur Echtheitsprüfung Auskunft geben."
           },
           "answer": "c"

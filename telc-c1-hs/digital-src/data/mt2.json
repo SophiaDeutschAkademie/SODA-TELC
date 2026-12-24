@@ -612,7 +612,7 @@
      "options": {
       "a": "davon ab, wie weit oben es kreist.",
       "b": "von seiner Geschwindigkeit ab.",
-      "c": "vom Material seiner Bauteile ab."
+      "c": "vom Material seiner einzelnen Bauteile ab."
      },
      "answer": "a"
     },
@@ -642,7 +642,7 @@
      "options": {
       "a": "Raumfahrzeuge nach getaner Arbeit ihre Umlaufbahn verlassen.",
       "b": "auf neue Satelliten ganz verzichtet wird.",
-      "c": "Satelliten mit dickerer Panzerung gebaut werden."
+      "c": "Satelliten mit einer wesentlich dickeren Panzerung gebaut werden."
      },
      "answer": "a"
     },

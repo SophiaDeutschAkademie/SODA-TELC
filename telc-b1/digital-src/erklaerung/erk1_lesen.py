@@ -74,7 +74,7 @@ LESEN2 = {
      "vocab": [["die Kasse, -n", "계산대"], ["hinstellen", "갖다 놓다"], ["sich verhalten", "행동하다"]]},
     {"no": "10", "ans": "a",
      "basis": [["„Ohne die Freiwilligen geht es nicht. Und die muss man pflegen.“ Einmal im Jahr lädt der Laden deshalb alle Helfer zu einem Fest ein.", "„자원봉사자가 없으면 가게가 돌아가지 않습니다. 그리고 자원봉사자들을 잘 챙겨야 합니다.“ 그래서 가게는 해마다 한 번 도우미 모두를 잔치에 초대합니다."]],
-     "why": "die Freiwilligen pflegen(자원봉사자를 챙기다)이 보기 a의 sich um die ehrenamtlichen Helfer bemühen(자원봉사 도우미에게 신경 쓰다)과 같은 뜻입니다. freiwillig와 ehrenamtlich는 둘 다 ‘무보수로 자원한’이라는 뜻입니다.",
+     "why": "die Freiwilligen pflegen(자원봉사자를 챙기다)이 보기 a의 sich um die Ehrenamtlichen bemühen(자원봉사자들에게 신경 쓰다)과 같은 뜻입니다. freiwillig와 ehrenamtlich는 둘 다 ‘무보수로 자원한’이라는 뜻입니다.",
      "wrong": {"b": "„Ohler gibt gern Tipps, warnt aber auch“ Ohler는 기꺼이 조언하고 주의할 점도 알려 줄 뿐, 가게를 차리지 말라고 하지는 않습니다.",
                "c": "„Gespräche mit der Post gab es bereits – bisher ohne Ergebnis.“ 우체국과 이야기는 나눴지만 아직 결과가 없습니다."},
      "vocab": [["der/die Freiwillige", "자원봉사자"], ["ehrenamtlich", "무보수 봉사의"], ["sich bemühen um + Akk.", "~를 위해 애쓰다"], ["abraten von + Dat.", "~를 하지 말라고 하다"]]},
