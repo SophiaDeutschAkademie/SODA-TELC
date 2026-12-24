@@ -7,6 +7,7 @@
 | `template.html` | 시험 화면 코드. 모든 Modelltest가 함께 씁니다. telc B1의 화면에서 A2용으로 만들었습니다(메모 채우기, 층별 안내판, 신청서, 이메일 한 통) |
 | `data/mtN.json` | Modelltest N의 지문, 문항, 정답, 쓰기 과제, 듣기 대본(`skript`), 목록 페이지용 `index` 블록. 형식은 `SCHEMA.md` |
 | `audio.json`, `audiolib.py` | 듣기 음원의 주소와 길이. 음원은 이 저장소가 아니라 `SODA-TELC-AUDIO`의 `telc-a2/`에 있습니다 |
+| `audio-src/` | 듣기 음원을 만드는 원본: 배역, 읽는 글, 자르고 붙이는 스크립트(`audio-src/README.md`) |
 | `build-digital.py` | `data`와 `template.html`을 합쳐 이 앱 폴더의 `digital.html`을 만듭니다 |
 | `build-index.py` | `data`, PDF, 음원 길이로 이 앱 폴더의 `index.html`(표지·응시 방식·목록·시험별 페이지)을 만듭니다. `in-arbeit/`에 있는 회차는 「작업 중」 줄로 넣습니다 |
 | `guidelib.py`, `build-guide.py`, `build-sprechen.py` | 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`)를 만듭니다. 글은 `guide-data.json`, `sprechen-data.json`에 있습니다. 모범 답안의 단어 수, 고른 항목 수, 대화의 순서가 맞지 않으면 빌드가 멈춥니다 |

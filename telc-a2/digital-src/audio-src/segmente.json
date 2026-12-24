@@ -1,0 +1,1178 @@
+[
+{
+"id": "A-start",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "telc Deutsch A2. Hören. Dieser Prüfungsteil dauert circa zwanzig Minuten.",
+"node": "YAsQKcOQMxRDj2LmlUvh",
+"gen": "e4TGgsooapGrdn2idLI1"
+},
+{
+"id": "A-t1",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "Hören, Teil eins. Sie hören fünf Ansagen am Telefon. Zu jeder Ansage gibt es eine Notiz. Ergänzen Sie die Notizen eins bis fünf. Sie hören jede Ansage zweimal. Lesen Sie jetzt die Notizen. Sie haben dazu dreißig Sekunden Zeit.",
+"node": "2J2RV2UnAHdmrbOoPKNc",
+"gen": "D6bKdOf83pHzSOkk2zl7"
+},
+{
+"id": "A-t2",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "Hören, Teil zwei. Sie hören fünf Informationen aus dem Radio. Zu jeder Information gibt es eine Aufgabe. Kreuzen Sie an: a, b oder c. Sie hören jede Information einmal. Lesen Sie jetzt die Aufgaben sechs bis zehn. Sie haben dazu dreißig Sekunden Zeit.",
+"node": "tQobm5p9xS8MAEtp5Bva",
+"gen": "Wj5szUWd4BbZmf61Rcn1"
+},
+{
+"id": "A-t3",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "Hören, Teil drei. Sie hören ein Gespräch. Zu diesem Gespräch gibt es fünf Aufgaben. Ordnen Sie zu, und notieren Sie den Buchstaben. Sie hören das Gespräch zweimal.",
+"node": "DdmOJ84n10rlPXZGCkz4",
+"gen": "z8BQnEszDTHSXdLUxM8I"
+},
+{
+"id": "A-t3lesen",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "Lesen Sie jetzt die Aufgaben elf bis fünfzehn. Sie haben dazu dreißig Sekunden Zeit.",
+"node": "CAk1O4RiNbK3Dhepqs1x",
+"gen": "EQaYeKjlmx6fX7mZk68z"
+},
+{
+"id": "A-nochmal",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "Sie hören das Gespräch jetzt noch einmal.",
+"node": "EctTCcFgkaZsTMy8WiSl",
+"gen": "YbEwxleGaPXjftdgU0NY"
+},
+{
+"id": "A-ende",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "Das ist das Ende des Prüfungsteils Hören.",
+"node": "No7pclbO0OMfIbtIu0zA",
+"gen": "IwE4lO1OURtMYVJu8qag"
+},
+{
+"id": "A-nummern",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "Zuerst ein Beispiel.\n\nNummer eins.\n\nNummer zwei.\n\nNummer drei.\n\nNummer vier.\n\nNummer fünf.\n\nNoch einmal.\n\nNummer sechs.\n\nNummer sieben.\n\nNummer acht.\n\nNummer neun.\n\nNummer zehn.",
+"node": "ULWEIqVK9qNAr0jH80Ad",
+"gen": "qmjYLRFO3NscmcW8pTXU"
+},
+{
+"id": "1-sit",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "Catarina und Ravi sprechen über das Treffen ihrer alten Wohngemeinschaft.",
+"node": "V0LL7gRxHF4YRGeszyKi",
+"gen": "yv8KTZ3TqnkneWz1mu8j"
+},
+{
+"id": "1-H1-00",
+"v": "zLd785CYtzW2Wndqs0Wx",
+"t": "Guten Tag. Die Telefonnummer der Schreinerei Stamm hat sich geändert. Bitte wählen Sie ab sofort die Vorwahl null sechs neun, und danach die neunzig, null null, zweiundneunzig, achtundvierzig.",
+"node": "exKvTHM8LZR08j048wYF",
+"gen": "I2cdZI6JUjpb33mJtNUi"
+},
+{
+"id": "1-H1-01",
+"v": "KJGvwDt0zADAAvDmMQEN",
+"t": "Hallo Basma, hier ist Nuno. Getränke haben wir für die Gartenparty genug, aber es fehlen noch Sitzplätze. Kannst du morgen vier Stühle mitbringen?",
+"node": "gAV7L7Da2pgtvV6r8n17",
+"gen": "5BQuAY107CMUhdfkFOyX"
+},
+{
+"id": "1-H1-02",
+"v": "phYFnUf42IOdIU4OIa1X",
+"t": "Guten Tag, Frau Duarte, hier spricht Dettmer von der Tauchschule Seestern. Morgen Abend beginnt Ihr Anfängerkurs. Im Hallenbad ist um fünf Uhr leider noch Kinderschwimmen, deshalb treffen wir uns erst um halb sieben. Die komplette Ausrüstung bekommen Sie von uns. Sie brauchen also nur Ihre Badesachen, ein großes Handtuch und natürlich gute Laune.",
+"node": "fnfg8egNhja0p0b69q07",
+"gen": "QetA4Jc52jtQnAyxymgR"
+},
+{
+"id": "1-H1-03",
+"v": "wHR4cJTJPHxuaVKVowsw",
+"t": "Guten Tag, hier ist der Kindergarten Regenbogen. Morgen haben wir unseren Waldtag. Bringen Sie Hana also bitte nicht zu uns, sondern direkt zum Parkplatz hinter dem Krankenhaus. Wir gehen pünktlich um neun los.",
+"node": "RoijOG2pDO7t2oJzmSAn",
+"gen": "P9b9NDbqBUuOAPNm5eWk"
+},
+{
+"id": "1-H1-04",
+"v": "soHmiIubT10zZnlm8aIb",
+"t": "Guten Tag, Herr Radu, hier ist die Firma Lohse. Ihr Kaminholz ist angekommen. Mit Lieferung nach Hause kostet es hundertvierzig Euro. Wenn Sie es selbst bei uns abholen, bezahlen Sie nur hundertfünfzehn.",
+"node": "NHEqytEwLDomIGQQhiuU",
+"gen": "WMAgqkraDDTojUaaes8J"
+},
+{
+"id": "1-H1-05",
+"v": "Ns3AEOIovhjdrxad17pt",
+"t": "Guten Tag, Frau Reimann, hier ist das Küchenstudio Barth. Am nächsten Montag kommt unser Mitarbeiter zu Ihnen und misst die Küche aus. Danach bestellen wir die Schränke. Am sechzehnten Juni bringen wir Ihnen dann alles und bauen es an einem einzigen Tag auf.",
+"node": "XHJHkND26ofbmAOMNxSl",
+"gen": "1xPR22DL9bql1bmRUxiR"
+},
+{
+"id": "1-H2-00",
+"v": "p3PXBllUMbQE3CpehWbA",
+"t": "Es ist achtzehn Uhr. Nach den Nachrichten senden wir heute nicht das Sportmagazin, sondern den zweiten Teil unseres spannenden Hörspiels für Kinder.",
+"node": "Y6QxWzYf9NACfvO8gmUX",
+"gen": "Lcp2bXOd09axrg1EPPKM"
+},
+{
+"id": "1-H2-06",
+"v": "A4sNSe9rxi7b8dct5Llg",
+"t": "Achtung auf der A neun: Zwischen Bayreuth und Nürnberg liegt ein Sofa auf der rechten Spur. Überholen Sie dort bitte nicht, und fahren Sie besonders vorsichtig.",
+"node": "2E2WMJ3y2v7RyjoIQ4P1",
+"gen": "o6lJFc4tVartFVpiea8S"
+},
+{
+"id": "1-H2-07",
+"v": "3EKymYQPdS1Q9fxZBuq8",
+"t": "Heute regnet es in ganz Niedersachsen. Wer seine Wäsche draußen trocknen möchte, sollte deshalb lieber bis morgen warten, denn dann scheint von früh bis spät die Sonne.",
+"node": "ZVuzK07CAHrWTcnuYgDs",
+"gen": "l3m2ZhjAsCG7ZIzHosfz"
+},
+{
+"id": "1-H2-08",
+"v": "nNYsW9btUgH3ncgkfzdY",
+"t": "Unser nächstes Lied ist für Erna Möbius. Einundvierzig Jahre lang hat sie bei der Post Briefe und Pakete sortiert. Heute ist ihr letzter Arbeitstag, und ihre Kolleginnen wünschen ihr damit alles Gute.",
+"node": "sfXEF9zJAZocWX27b9Ln",
+"gen": "hvc1YniUFFlZpaerRrtd"
+},
+{
+"id": "1-H2-09",
+"v": "iyscHPBBWOqnjHpyGETU",
+"t": "Haben Sie einen besonders großen Hund? Dann machen Sie bei unserem Wettbewerb mit! Messen Sie Ihr Tier ganz genau, und schicken Sie uns das Ergebnis bis Ende Juni per Nachricht. Als Preis gibt es kostenloses Hundefutter für ein Jahr.",
+"node": "TESIRbsAwce4HDwuqO7u",
+"gen": "ZBLuVuLna39OCvjyY6PO"
+},
+{
+"id": "1-H2-10",
+"v": "l7usswZdmcZbkoGVuEhI",
+"t": "Jedes Jahr bleiben am Flughafen fast dreihundert Koffer stehen, die niemand abholt. Am kommenden Samstag verkauft der Flughafen diese Gepäckstücke in Halle zwei für jeweils vierzig Euro. Öffnen dürfen Sie Ihren Koffer aber erst zu Hause. Vorher wissen Sie also nicht, was Sie bekommen haben.",
+"node": "TBQkCIAHOgfWvsmDxIud",
+"gen": "hKK7MAbdOZJjWBnGLz81"
+},
+{
+"id": "1-H3-00R",
+"v": "GpMEuRGYD0oLjmn4ptQZ",
+"t": "Na, Catarina, kommen alle?",
+"node": "CPMwDfQ1DJSdiboKuHGS",
+"gen": "n2VL7iPecuRAb2Nvglsy"
+},
+{
+"id": "1-H3-01C",
+"v": "QXHnki3JKYlV5gTqZISB",
+"t": "Ja, stell dir vor, Ravi! Am Samstag sehen wir nach sechs Jahren endlich unsere ganze Wohngemeinschaft wieder. Jeder reist anders an, das ist wirklich lustig. Bojan zum Beispiel wohnt inzwischen gleich um die Ecke. Trotzdem wollte er mit dem Auto kommen. Für die paar Meter brauchst du doch keinen Wagen, habe ich gesagt.",
+"node": "kxD8ybNqgfqJ3c39Ogm7",
+"gen": "lfHhuhCrrwZ1xhEaUvZg"
+},
+{
+"id": "1-H3-02R",
+"v": "GpMEuRGYD0oLjmn4ptQZ",
+"t": "Und jetzt?",
+"node": "17p31lO5FnIJ8SfC4TBQ",
+"gen": "fsPlBfRqwmsih0E1u8Rs"
+},
+{
+"id": "1-H3-03C",
+"v": "QXHnki3JKYlV5gTqZISB",
+"t": "Jetzt läuft er natürlich. Das dauert höchstens fünf Minuten.",
+"node": "IITmLsegA4rInf4jp0X6",
+"gen": "wmbyaBsa1tV56JrxMjW0"
+},
+{
+"id": "1-H3-04C",
+"v": "QXHnki3JKYlV5gTqZISB",
+"t": "Weiter weg wohnt Judit, nämlich in Wien. Ihr Flugticket hatte sie schon, aber der Flug fällt leider aus. Jetzt steigt sie am Freitagabend in Wien ein, schläft im Liegewagen und steht am Samstag um halb acht am Hauptbahnhof.",
+"node": "2HhhV0UnymvFpPjvjYG0",
+"gen": "moSq2hW7qkxmtj2kk7A8"
+},
+{
+"id": "1-H3-05R",
+"v": "GpMEuRGYD0oLjmn4ptQZ",
+"t": "Das klingt gemütlich. Kommt Taras auch?",
+"node": "7JYrkZ2s7aJZ7qwLmQEz",
+"gen": "WfWpoRtKWXFcTM0sbin8"
+},
+{
+"id": "1-H3-06C",
+"v": "QXHnki3JKYlV5gTqZISB",
+"t": "Natürlich. Früher hat er immer den Fernbus genommen, weil die Fahrkarten so günstig sind. Aber im Mai hat er sich ein Motorrad gekauft, und das möchte er uns gern zeigen. Hoffentlich regnet es am Samstag nicht!",
+"node": "sUwJi1JTaXN8SwOWH9YY",
+"gen": "o0SQNVRKb1vpz9hRnPtz"
+},
+{
+"id": "1-H3-07R",
+"v": "GpMEuRGYD0oLjmn4ptQZ",
+"t": "Und unsere Freja?",
+"node": "bikjW4LTTm6QxXTACxbP",
+"gen": "MFniNOGfdejBJ2xeZoPd"
+},
+{
+"id": "1-H3-08C",
+"v": "QXHnki3JKYlV5gTqZISB",
+"t": "Freja arbeitet zurzeit in Norwegen. Fliegen würde nur zwei Stunden dauern, aber das findet sie langweilig. Sie hat lieber eine Kabine reserviert und fährt eine ganze Nacht über das Meer.",
+"node": "LFR7f7f022BgI46mpcRn",
+"gen": "D8gR47hnLlAErfhu0I2d"
+},
+{
+"id": "1-H3-09R",
+"v": "GpMEuRGYD0oLjmn4ptQZ",
+"t": "Toll! Und Minji mit den Kindern?",
+"node": "YfKo1lFeCfCSC4Y89eRZ",
+"gen": "rjEV841HiLLPed3BfbrH"
+},
+{
+"id": "1-H3-10C",
+"v": "QXHnki3JKYlV5gTqZISB",
+"t": "Mit zwei kleinen Kindern ist Bahnfahren ziemlich anstrengend, sagt sie: Kinderwagen, Taschen, Spielzeug. Da packt sie zu Hause lieber alles in den Kofferraum und macht unterwegs Pause, wann sie möchte.",
+"node": "0f499H2BDBBYmTky7xOn",
+"gen": "KTnG66Cw0a9EE5b7g8gp"
+},
+{
+"id": "1-H3-11R",
+"v": "GpMEuRGYD0oLjmn4ptQZ",
+"t": "Das verstehe ich gut.",
+"node": "QorRAr2SzuJdhlU5lSND",
+"gen": "zrBGTmjBUBRdw5NrREpO"
+},
+{
+"id": "1-H3-12C",
+"v": "QXHnki3JKYlV5gTqZISB",
+"t": "Bleibt noch Paolo. Erinnerst du dich? Letztes Mal wollte er die neunzig Kilometer unbedingt mit dem Fahrrad schaffen, und dann kam er um Mitternacht müde im Taxi an.",
+"node": "MY1n2Gn886rp8Nvar3Zi",
+"gen": "HaS1Zj6PZKa2PzcGRykH"
+},
+{
+"id": "1-H3-13R",
+"v": "GpMEuRGYD0oLjmn4ptQZ",
+"t": "Versucht er es noch einmal?",
+"node": "bbnHCaHol5RIouSwHpJz",
+"gen": "zYetb2O9DPDiQ7rHZz6p"
+},
+{
+"id": "1-H3-14C",
+"v": "QXHnki3JKYlV5gTqZISB",
+"t": "Ja! Er hat den ganzen Sommer trainiert und startet diesmal schon am Donnerstag. Wenn er wieder ins Taxi steigt, muss er am Samstag für alle kochen.",
+"node": "fBcLPCB4kZfxOOssBAcR",
+"gen": "cNP0K79jjGlI1cfv1f4g"
+},
+{
+"id": "1-H3-15R",
+"v": "GpMEuRGYD0oLjmn4ptQZ",
+"t": "Soll ich etwas mitbringen?",
+"node": "wdl9sbZHtni6alKUUTjP",
+"gen": "5JAcJTluIsO9g90x4PMX"
+},
+{
+"id": "1-H3-16C",
+"v": "QXHnki3JKYlV5gTqZISB",
+"t": "Bring bitte deine Gitarre mit, dann singen wir wieder wie früher. Um die Getränke kümmern sich Bojan und ich.",
+"node": "0FjJ7rUqnUqGDNNhOYbP",
+"gen": "BWbUg8ofXJCWP2Ct0OoH"
+},
+{
+"id": "1-H3-17R",
+"v": "GpMEuRGYD0oLjmn4ptQZ",
+"t": "Gern. Bis Samstag!",
+"node": "ySr53nEs8TcYeh4FTHDr",
+"gen": "1BVzZUXeOYwfmsjXIcGZ"
+},
+{
+"id": "1-H3-18C",
+"v": "QXHnki3JKYlV5gTqZISB",
+"t": "Bis dann, ich freue mich!",
+"node": "89gpcDYMTJkaiIoQJc6V",
+"gen": "CiR4CiXQZnQkRpnLOguc"
+},
+{
+"id": "2-sit",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "Insa zeigt ihrem Kollegen Walid ein Foto vom Geburtstag ihrer Großmutter.",
+"node": "SjN3DzdtTU3DY1F6T0Pj",
+"gen": "Cb1iUERagtRzyjXSUasq"
+},
+{
+"id": "2-H1-00",
+"v": "FYApxSjS8KYRctrV8YqI",
+"t": "Guten Tag. Hier ist der Anrufbeantworter vom Restaurant Olivenbaum. Dienstags bleibt unsere Küche geschlossen, sonst öffnen wir täglich um siebzehn Uhr.",
+"node": "JO7uLO6IaPjeyf9lTXTD",
+"gen": "7PHCJOFk1z61GroLZco7"
+},
+{
+"id": "2-H1-01",
+"v": "aTTiK3YzK3dXETpuDE2h",
+"t": "Hallo Camila, hier ist Duc. Mein Handy ist mir gestern ins Wasser gefallen. Bis Freitag erreichst du mich nur bei meiner Schwester: null eins sieben eins, drei neun zwei, null null, vierundsechzig.",
+"node": "VL9fwpQcEUKUNbbfYPAZ",
+"gen": "6wOPCm5el7Sd5PQ6TCQI"
+},
+{
+"id": "2-H1-02",
+"v": "XJWHuOvSoCriK1Q4wPAN",
+"t": "Guten Tag, Herr Novotny, hier spricht Kehrer vom Ordnungsamt. Ihr Auto stand in der Kantstraße, aber dort wird seit heute Morgen gebaut. Unsere Kollegen mussten es deshalb wegbringen. Sie finden Ihren Wagen jetzt auf dem Parkplatz neben der Feuerwehr. Bezahlen müssen Sie dafür nichts, denn die Schilder haben wir leider zu spät aufgestellt.",
+"node": "lsH0YuDw8E6CzKl8XE39",
+"gen": "6foQ4iNEulQpoipyPC4K"
+},
+{
+"id": "2-H1-03",
+"v": "5w7OG77X4YR7wSEEwuqX",
+"t": "Guten Tag, Frau Oertel, hier spricht Halina. Am Donnerstag kann ich leider nicht zum Putzen kommen, weil meine Kinder schulfrei haben. Passt es Ihnen vielleicht schon am Mittwoch zur gleichen Zeit?",
+"node": "MLmjbKWGXdmyb9DC7q0h",
+"gen": "QZDjJxzapjB006j7KWSB"
+},
+{
+"id": "2-H1-04",
+"v": "AxqgXe9z4gMqt4gvyRfG",
+"t": "Guten Tag, hier spricht Klaassen. Die Nähmaschine habe ich noch. In meiner Anzeige stehen neunzig Euro, aber wenn Sie heute Nachmittag vorbeikommen, verkaufe ich sie Ihnen auch für fünfundsiebzig.",
+"node": "wDppxa1HxJdzBBiVSF1V",
+"gen": "EDnaVc1HJ3Pr3F1KrW85"
+},
+{
+"id": "2-H1-05",
+"v": "1cKQEMgoKkQYQZ0tk6nc",
+"t": "Guten Tag, Frau Sorin, hier ist das Brautmodengeschäft Prinz. Am Dienstag können Sie Ihr neues Kleid zum ersten Mal anprobieren. Danach braucht unsere Schneiderin ungefähr zwei Wochen für die Änderungen. Kommen Sie dann bitte am zweiundzwanzigsten April noch einmal zu uns ins Geschäft.",
+"node": "Qw6oeBoKxXTahZZbvBYm",
+"gen": "Yj1R8HsEh2R5dSR32a31"
+},
+{
+"id": "2-H2-00",
+"v": "LDCdGI9VBV7e0FNytPbb",
+"t": "In wenigen Minuten beginnt bei uns das große Sonntagskonzert. Zuerst erfahren Sie aber noch, wer heute beim Fußball und beim Handball gewonnen hat.",
+"node": "DkDtaNDUJc5fCgeMhWfZ",
+"gen": "2rDqwGJXnPrQ9CxkhKHI"
+},
+{
+"id": "2-H2-06",
+"v": "BWfLElHIfDtE09FrC6tz",
+"t": "Eine Information für alle Fahrgäste der Straßenbahn: Viele Fahrer sind krank. Die Linie drei kommt heute deshalb nur jede halbe Stunde, sonst fährt sie alle zehn Minuten.",
+"node": "KWXjDyeSyZDDBniKSbai",
+"gen": "mzwQn7FwP7uZzYqOZdma"
+},
+{
+"id": "2-H2-07",
+"v": "wDgTLNrmbt5WPHB96NMA",
+"t": "Heute Nacht sinken die Temperaturen zum ersten Mal in diesem Herbst unter null Grad. Holen Sie also Ihre Pflanzen vom Balkon, bevor Sie schlafen gehen.",
+"node": "ED3eeMqD500ZM3znYbEf",
+"gen": "7HPeI1qWd2bddwMGF3qH"
+},
+{
+"id": "2-H2-08",
+"v": "iiABcyfvsoqbxubwCKFM",
+"t": "Heute Abend um acht besucht uns die neue Bürgermeisterin im Studio. Was möchten Sie von ihr wissen? Rufen Sie einfach während der Sendung an! Sie antwortet Ihnen gern persönlich.",
+"node": "plm3JJFRsKMBa8vxB4tl",
+"gen": "z7jdf30KB1UahHTqX3Ls"
+},
+{
+"id": "2-H2-09",
+"v": "sfvr7YvLiUzfCQofFm6n",
+"t": "Die Handballerinnen aus Emden haben gestern Abend mit vierundzwanzig zu siebenundzwanzig Toren verloren. Traurig war danach aber niemand. Weil auch die Mannschaft aus Cottbus kein Glück hatte, stehen unsere Spielerinnen weiterhin ganz oben in der Tabelle.",
+"node": "cx2XxoIj33r7CNzO7wkF",
+"gen": "vrOl3p2OoMY6FQcF75BY"
+},
+{
+"id": "2-H2-10",
+"v": "tR9bEXIX9ixlxSis0fqv",
+"t": "In unserer Stadt hängen an vielen Bäumen reife Äpfel, aber niemand isst sie. Ab morgen bekommen deshalb zweihundert Bäume ein gelbes Band. Dort dürfen Sie so viele Früchte pflücken, wie Sie tragen können. Bezahlen müssen Sie nichts, nur Leitern sind aus Sicherheitsgründen verboten.",
+"node": "cqaJ9aJer1uN1bCXwSLw",
+"gen": "SPJYfilO0jsZhywzC7H0"
+},
+{
+"id": "2-H3-00W",
+"v": "A4Yn8VXRxdefW577r0SK",
+"t": "Schönes Foto, Insa!",
+"node": "u545kvF7ppLnX18NjLFL",
+"gen": "ym7bPQcD651wNeeP2kz7"
+},
+{
+"id": "2-H3-01I",
+"v": "I592VybgtSQDGgm2P1db",
+"t": "Danke, Walid! Das war am neunzigsten Geburtstag meiner Großmutter. Sie sitzt vorne auf der Gartenbank, genau wie der Fotograf es wollte. Die anderen sind leider nicht dort, wo sie stehen sollten. Der kräftige Mann mit dem Bart ist mein Onkel Ottmar. Eigentlich war sein Platz direkt neben meiner Großmutter.",
+"node": "HJhLqja88lfyeN87RCBZ",
+"gen": "1Zu8CcWEzIcmDRXFxKvq"
+},
+{
+"id": "2-H3-02W",
+"v": "A4Yn8VXRxdefW577r0SK",
+"t": "Da ist er aber nicht.",
+"node": "LNcHRBmF8XtsJDFectQc",
+"gen": "P4zxiYmcflpEC6f8OHro"
+},
+{
+"id": "2-H3-03I",
+"v": "I592VybgtSQDGgm2P1db",
+"t": "Nein, er musste wieder einmal telefonieren. Darum steht er noch draußen vor der Haustür.",
+"node": "qH9dcZquky3dwAvbbdXr",
+"gen": "HfPHQrrRBeZu86jvlVKO"
+},
+{
+"id": "2-H3-04I",
+"v": "I592VybgtSQDGgm2P1db",
+"t": "Und hier siehst du Tante Rosemarie. Sie wollte unbedingt in der Mitte stehen, aber ihre neuen Schuhe waren zu klein, und nach zehn Minuten hatte sie schreckliche Schmerzen. Da hat sie sich einfach auf die unterste Stufe gesetzt, direkt neben die Blumentöpfe.",
+"node": "QMkrfsI4C8AfOyuQHmeM",
+"gen": "ZtS8EjpsNJF1Ck2PSfrw"
+},
+{
+"id": "2-H3-05W",
+"v": "A4Yn8VXRxdefW577r0SK",
+"t": "Die Arme! Und wer ist das?",
+"node": "xRLeDLF3bWbwkczKqom1",
+"gen": "DfowgxmeRT1q4vlN033G"
+},
+{
+"id": "2-H3-06I",
+"v": "I592VybgtSQDGgm2P1db",
+"t": "Meinst du die junge Frau, die von drinnen winkt? Das ist meine Cousine Lucie. Sie war stark erkältet und wollte niemanden anstecken. Darum ist sie im Wohnzimmer geblieben und schaut durch die Scheibe nach draußen.",
+"node": "o6zNein3X2YLTyVmibjW",
+"gen": "HxxumH97pIjdX67e2RiS"
+},
+{
+"id": "2-H3-07W",
+"v": "A4Yn8VXRxdefW577r0SK",
+"t": "Und die Kinder?",
+"node": "0irEGNXS84iGzfLa8t5U",
+"gen": "omh54DP3pISDTdudtJhD"
+},
+{
+"id": "2-H3-08I",
+"v": "I592VybgtSQDGgm2P1db",
+"t": "Zwei Kinder findest du nur, wenn du genau hinschaust. Mein Neffe Fokko sollte eigentlich zwischen seinen Eltern stehen, aber Klettern macht ihm mehr Spaß. Oben zwischen den Blättern erkennst du seine roten Socken.",
+"node": "vJpKEp2GUmK4076EFEMc",
+"gen": "heGqNF90nbvCzeP0vAGR"
+},
+{
+"id": "2-H3-09W",
+"v": "A4Yn8VXRxdefW577r0SK",
+"t": "Tatsächlich! Und das andere?",
+"node": "gBLxc0OWtDXcoMAV9cre",
+"gen": "DjYGMnfkghysvVCW2Dt2"
+},
+{
+"id": "2-H3-10I",
+"v": "I592VybgtSQDGgm2P1db",
+"t": "Meine Nichte Ama hat gerade mit unserem Hund gespielt, als der Fotograf alle gerufen hat. Man sieht nur ihre Füße, denn die Tischdecke ist unglaublich lang.",
+"node": "nkHMNCtHwt4OLZBuqEJ8",
+"gen": "x7P7PRdSa9WdecKEzIbk"
+},
+{
+"id": "2-H3-11W",
+"v": "A4Yn8VXRxdefW577r0SK",
+"t": "Lustig! Und wo ist dein Bruder?",
+"node": "TTT7j5S3gVYFjnXnw8Uj",
+"gen": "9ChOy0VPs2jsOKxYbpgP"
+},
+{
+"id": "2-H3-12I",
+"v": "I592VybgtSQDGgm2P1db",
+"t": "Hauke kommt immer zu spät. Er ist im letzten Moment aus dem Auto gesprungen und losgelaufen, aber vorne auf der Bank war kein Platz mehr frei. Hinter meiner Großmutter siehst du seinen Kopf und eine Hand.",
+"node": "6cIWsDe7UWQf1VnwDWqb",
+"gen": "Gpc7MNCdya1GOlB2raZs"
+},
+{
+"id": "2-H3-13W",
+"v": "A4Yn8VXRxdefW577r0SK",
+"t": "Und wo bist du?",
+"node": "yCHIE2MS5oi8VrRehkUG",
+"gen": "fGkqpDmCbYvHXX2nki4m"
+},
+{
+"id": "2-H3-14I",
+"v": "I592VybgtSQDGgm2P1db",
+"t": "Ich habe in der Küche Kaffee für alle gekocht, deshalb fehle ich auf dem Familienfoto.",
+"node": "1N2mxNKYUY5ymSNdviPx",
+"gen": "62ipzZIeQjDj4lGY1sQM"
+},
+{
+"id": "2-H3-15W",
+"v": "A4Yn8VXRxdefW577r0SK",
+"t": "Wie schade!",
+"node": "cYh0iUL2V2i8XRh768Bu",
+"gen": "rSCeu2dPHI419lmD32ok"
+},
+{
+"id": "2-H3-16I",
+"v": "I592VybgtSQDGgm2P1db",
+"t": "Ach, meine Großmutter findet das Bild trotzdem wunderbar. Perfekte Fotos gibt es schließlich überall, sagt sie immer.",
+"node": "ccd0RltOjOwjyXeBLff9",
+"gen": "UkLujoUxW31ikEjKG49i"
+},
+{
+"id": "2-H3-17W",
+"v": "A4Yn8VXRxdefW577r0SK",
+"t": "Da hat sie recht.",
+"node": "oSIujE2jgNay57oi82II",
+"gen": "kG1ulKLruBqRF3uTAjEX"
+},
+{
+"id": "2-H3-18I",
+"v": "I592VybgtSQDGgm2P1db",
+"t": "Jetzt hängt es in ihrem Schlafzimmer.",
+"node": "KoDrJdGJ06CnHj8P9IM4",
+"gen": "0v3zefkICiVoIa5GH3JH"
+},
+{
+"id": "3-sit",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "Dörthe spricht mit ihrem Nachbarn Zoran über das nächste Wochenende.",
+"node": "TJyUjJO6GTWRT7547zan",
+"gen": "WQIjHVsl1HnMcy3CsUwi"
+},
+{
+"id": "3-H1-00",
+"v": "BxuobKJ1M56iBQ4gzwkN",
+"t": "Guten Tag, hier ist das Hutgeschäft Mertins. Wir sind umgezogen. Sie finden uns jetzt im ersten Stock über dem Blumenladen.",
+"node": "jaHq4yFOWfvwrYiI8z1S",
+"gen": "WCk56LZlwjPypaLqZtZW"
+},
+{
+"id": "3-H1-01",
+"v": "19XBIXVDTRBpMrO8uObd",
+"t": "Hallo Rui, hier ist Catalina. Morgen holen wir meinen neuen Spiegel ab. Bring für den Transport bitte eine dicke Decke mit, sonst geht er kaputt.",
+"node": "V1TEQ247rnlmJIos9abb",
+"gen": "Mo0J7XlEXL4bd6RCyxGJ"
+},
+{
+"id": "3-H1-02",
+"v": "KydzL3M9Qp9DgRpYRFf4",
+"t": "Guten Tag, Frau Kobayashi, hier spricht Ossenkopp, Ihr Klavierstimmer. Eigentlich wollte ich morgen um zwei Uhr bei Ihnen sein. In der Musikschule warten aber gleich vier Instrumente auf mich, und das dauert länger als gedacht. Ich komme deshalb erst um Viertel nach vier. Schließen Sie dann bitte alle Fenster, denn bei Straßenlärm höre ich die leisen Töne nicht.",
+"node": "8iWRozajW0cxvzzNgmEq",
+"gen": "QSb6s95A1ok2TIIrS6gy"
+},
+{
+"id": "3-H1-03",
+"v": "t0Y4hGP9K8xPIGau5ZuH",
+"t": "Guten Tag, Herr Alves, hier ist der Kostümverleih Maskerade. Ihr Piratenkostüm liegt bereit. Für das Wochenende bezahlen Sie fünfundzwanzig Euro. Wenn Sie es die ganze Woche behalten möchten, kostet es vierzig.",
+"node": "WFxDaV7MPK8hsdex2oFa",
+"gen": "q2Au1oloSciLbzFiNxtH"
+},
+{
+"id": "3-H1-04",
+"v": "ACMp1hg7ZfMxI58VUD5N",
+"t": "Guten Tag, Frau Vidal, hier spricht Dittrich, der Hausmeister. Ihre Gruppe trainiert heute Abend in unserer Turnhalle, aber ich habe schon um fünf Feierabend. Den Schlüssel bekommen Sie gegenüber in der Pizzeria.",
+"node": "58frY6724ZViun8qsSLb",
+"gen": "fsyUvQcFS01Ca886oAix"
+},
+{
+"id": "3-H1-05",
+"v": "rCc3ncX1QOxPUph04Gkc",
+"t": "Guten Tag, Frau Danso, hier ist das Prüfungszentrum am Hafen. Herzlichen Glückwunsch, Sie haben die Deutschprüfung bestanden! Das genaue Ergebnis schicken wir Ihnen am Montag per E-Mail. Ihr Zertifikat ist etwas später fertig. Abholen können Sie es ab dem zwölften November in unserem Büro.",
+"node": "ux4i7DjlEYm5BGAZuQrq",
+"gen": "8aCQPOBoY2oxBWF5OsBK"
+},
+{
+"id": "3-H2-00",
+"v": "AnvlJBAqSLDzEevYr9Ap",
+"t": "Unser Moderator Björn hat heute verschlafen und ist deshalb noch nicht im Studio. Bis er endlich kommt, hören Sie bei uns einfach Musik.",
+"node": "dmK9IpDBb3B8raDuwdST",
+"gen": "DCeVq89HQoQKgwWI5lXR"
+},
+{
+"id": "3-H2-06",
+"v": "VyTD35PiSzuJT9snRWkx",
+"t": "Kein Rot, kein Gelb, kein Grün – in der Innenstadt bleiben heute alle Lichter aus. Fahren Sie langsam, und achten Sie an Kreuzungen auf die Polizisten.",
+"node": "OFRAkK7z7zWv4YRFohxt",
+"gen": "XYNH9Y7FOGYa12hfHEXa"
+},
+{
+"id": "3-H2-07",
+"v": "Ew9k3hOjG0x2iTWems98",
+"t": "Wer heute in Bayern Sonnenschein möchte, muss mit der Seilbahn nach oben fahren. Überall sonst bleibt es grau, denn der dichte Nebel verschwindet erst morgen.",
+"node": "PjFN9kmcPosSckxvogUN",
+"gen": "kK7UylN3qgE0vRmILwY8"
+},
+{
+"id": "3-H2-08",
+"v": "P2ygBICzuOljdRNfs7RT",
+"t": "In fünf Minuten beginnt unsere Radiogymnastik, und heute machen wir alle Übungen im Sitzen. Sportschuhe brauchen Sie dafür nicht, aber holen Sie bitte noch einen festen Stuhl aus der Küche.",
+"node": "7Whql8j0Wp3Lh62zxemA",
+"gen": "QEytl6Dm6yhJOKwb2t5Q"
+},
+{
+"id": "3-H2-09",
+"v": "U5mZveNsvFcf5s6uGfs2",
+"t": "Am Sonntag startet in Dresden ein neues Ausflugsschiff, das Helene heißt. Zur Feier des Tages bezahlen deshalb alle Frauen nichts, die genauso heißen. Bringen Sie aber unbedingt Ihren Ausweis mit, sonst kostet die Fahrt neunzehn Euro.",
+"node": "wcfhkKwKldlacL3YzBbv",
+"gen": "7KZCAWe9vipkfygt74gg"
+},
+{
+"id": "3-H2-10",
+"v": "uZCiMraXvGgdBPlDzm6l",
+"t": "Morgen haben Sie ein Vorstellungsgespräch, aber in Ihrem Kleiderschrank hängt nichts Passendes? Im Rathaus steht ab sofort ein großer Schrank mit Krawatten, Blusen und Jacken für alle Einwohner. Zwei Wochen lang dürfen Sie die Sachen kostenlos behalten, und danach werden sie dort sogar gewaschen.",
+"node": "J8ZgLTWwpUFMI5lVFIhO",
+"gen": "AQJhfzTpGY5JzEsCKDnQ"
+},
+{
+"id": "3-H3-00Z",
+"v": "xpx2H2DghGxsTBJ1pQO1",
+"t": "Alles fertig, Dörthe?",
+"node": "5Gl7KgluWVljQSVYQ1Mc",
+"gen": "l5I0wHwjtejfZGN3tC7f"
+},
+{
+"id": "3-H3-01D",
+"v": "X3pPkRqi74RbpbXMpacI",
+"t": "Fast, Zoran! Am Samstag feiern wir endlich in unserem neuen Haus, und sechs Gäste bleiben über Nacht. So viele Betten haben wir natürlich gar nicht. Meine Freundin Fritzi wollte zuerst ins Hotel gehen, aber in der ganzen Stadt ist kein einziges Zimmer mehr frei. Zum Glück hat sie noch ihre alten Campingsachen.",
+"node": "wwoY6IL3WztY6ioWcQdR",
+"gen": "MiTvduAvmGS1ydhHhSPs"
+},
+{
+"id": "3-H3-02Z",
+"v": "xpx2H2DghGxsTBJ1pQO1",
+"t": "Wo schläft sie?",
+"node": "RCYYNIC5h8uE1B7TtPc6",
+"gen": "ga3LQVAqn6sto5wmK8PH"
+},
+{
+"id": "3-H3-03D",
+"v": "X3pPkRqi74RbpbXMpacI",
+"t": "Draußen zwischen unseren Apfelbäumen. Hoffentlich regnet es nicht!",
+"node": "LUDNvoE05NwaSumutHOu",
+"gen": "t3Av13OeDLPqK1Qljoph"
+},
+{
+"id": "3-H3-04D",
+"v": "X3pPkRqi74RbpbXMpacI",
+"t": "Mein Onkel Eberhard ist so groß, dass unser Sofa für ihn viel zu kurz ist. Er bekommt deshalb unser eigenes Bett, und mein Mann und ich machen es uns im Wohnzimmer bequem.",
+"node": "qDB2bVnEgOdS3WjF1Hwy",
+"gen": "WDhJdDCWn5WATQfTf94i"
+},
+{
+"id": "3-H3-05Z",
+"v": "xpx2H2DghGxsTBJ1pQO1",
+"t": "Das ist aber nett von euch.",
+"node": "4hMCwVAtXox4cNWbWLni",
+"gen": "JNW9NSosBigkE9Mz73Yr"
+},
+{
+"id": "3-H3-06D",
+"v": "X3pPkRqi74RbpbXMpacI",
+"t": "Meine Kollegin Radka bringt ihre Tochter Juna mit. Die Kleine ist genauso alt wie unsere Enna, und die beiden möchten unbedingt nebeneinander schlafen, zwischen Puppen und Spielzeugautos. Radka selbst fährt nach der Feier wieder nach Hause.",
+"node": "MUCwBjdQRBfDVnCnfw1F",
+"gen": "dwBKcXDjwqJNkCW6sel8"
+},
+{
+"id": "3-H3-07Z",
+"v": "xpx2H2DghGxsTBJ1pQO1",
+"t": "Und Moussa?",
+"node": "1RkydYeNTieKB5bfsE4N",
+"gen": "ZwRMm9lJCLwazgWF3tmM"
+},
+{
+"id": "3-H3-08D",
+"v": "X3pPkRqi74RbpbXMpacI",
+"t": "Moussa muss leider am Sonntag arbeiten, und zwar schon ab sechs Uhr. Für ihn haben wir das Klappbett neben meinen Schreibtisch gestellt. Dort stört ihn niemand, und Internet und Drucker hat er auch.",
+"node": "vDrSE9wdztJZhxVWSOuV",
+"gen": "I06jX6LJchA7vsGsTPJj"
+},
+{
+"id": "3-H3-09Z",
+"v": "xpx2H2DghGxsTBJ1pQO1",
+"t": "Praktisch! Kommt Katalin auch?",
+"node": "gatdHLTl3nmP2iNd3WPL",
+"gen": "3zdr5SmkjULvNzYvdIIc"
+},
+{
+"id": "3-H3-10D",
+"v": "X3pPkRqi74RbpbXMpacI",
+"t": "Natürlich. Katalin reist seit Monaten quer durch Europa. In ihrem alten Lieferwagen hat sie hinten ein Bett und sogar eine kleine Küche eingebaut. Ich habe ihr trotzdem einen Platz im Haus angeboten, aber sie bleibt lieber bei ihren eigenen Sachen und parkt einfach vor unserer Garage.",
+"node": "wqfzn7pHVVU1Br0yaKQI",
+"gen": "lo8DpijOHQKINb1V2j8a"
+},
+{
+"id": "3-H3-11Z",
+"v": "xpx2H2DghGxsTBJ1pQO1",
+"t": "Dann fehlt nur noch dein Bruder.",
+"node": "2HMNlOkhipJHqDhyZazk",
+"gen": "sictOGVLa66Y8zJlS0RE"
+},
+{
+"id": "3-H3-12D",
+"v": "X3pPkRqi74RbpbXMpacI",
+"t": "Ja, Ronald. Er wollte zuerst auf dem Boden im Flur schlafen. Aber er geht schon um neun Uhr ins Bett und braucht absolute Ruhe, und bei uns läuft die Musik bis Mitternacht. Deshalb bin ich eigentlich hier, lieber Zoran.",
+"node": "Ck7ySVLuTYLMAKrV5aF2",
+"gen": "S0eHjZB2PF0YdgLeq81h"
+},
+{
+"id": "3-H3-13Z",
+"v": "xpx2H2DghGxsTBJ1pQO1",
+"t": "Ach so! Du brauchst unser Gästebett?",
+"node": "wWSFjg1dc1yxML66skIB",
+"gen": "mOjAiN21FvG4EfzCoqsF"
+},
+{
+"id": "3-H3-14D",
+"v": "X3pPkRqi74RbpbXMpacI",
+"t": "Genau, aber nur für eine einzige Nacht. Bei euch ist es immer so herrlich still.",
+"node": "9hstiFu7TP85VZ6ao2iy",
+"gen": "pzCTwKc2FRPW09XtRZzJ"
+},
+{
+"id": "3-H3-15Z",
+"v": "xpx2H2DghGxsTBJ1pQO1",
+"t": "Einverstanden. Dafür bringt er Brötchen mit!",
+"node": "UTCDQ3C55uT474RPQcn9",
+"gen": "1PSv5G0ODGCK9kq7ZM0C"
+},
+{
+"id": "3-H3-16D",
+"v": "X3pPkRqi74RbpbXMpacI",
+"t": "Das verspreche ich dir.",
+"node": "UT71m2qQvbUtwTAGQqrk",
+"gen": "YaPPeDftwZSZVfS59it8"
+},
+{
+"id": "3-H3-17Z",
+"v": "xpx2H2DghGxsTBJ1pQO1",
+"t": "Dann bis Samstag!",
+"node": "VGZQesqCWnOAub6hYMNl",
+"gen": "quy1RQuf0ANyaSLC7xag"
+},
+{
+"id": "3-H3-18D",
+"v": "X3pPkRqi74RbpbXMpacI",
+"t": "Danke, du bist der beste Nachbar der Welt!",
+"node": "5n5uZhajDnZiXyEgEWu1",
+"gen": "cAruiiFU5EgSUQ3nzRQW"
+},
+{
+"id": "4-sit",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "Die Firma hat ein neues Büro. Anjali war im Urlaub, und Ulf erzählt ihr davon.",
+"node": "GnIG50dOtHwk3ny90D63",
+"gen": "uqFJqSQogsvCv24qkBmV"
+},
+{
+"id": "4-H1-00",
+"v": "petid4zVzpITlltH2r3L",
+"t": "Guten Tag, hier ist die Burg Falkenstein. Die nächste Führung beginnt um elf Uhr. Treffpunkt ist nicht die Kasse, sondern das große Tor.",
+"node": "AgWjhqftQ8p4U14m0Vbq",
+"gen": "NjRUTB9iIjGkH9UfxjbY"
+},
+{
+"id": "4-H1-01",
+"v": "s4tfUoQXKHI6ERH0abfW",
+"t": "Hallo Thao, hier ist Volkan. Am Samstag kochen wir in der Wohnung meiner Tante. Klingle dort bitte bei Quast: Q, U, A, S, T.",
+"node": "9V6gGj4XOWHB5AJkgvSo",
+"gen": "riw4lFmMHhRKkNS5lvLc"
+},
+{
+"id": "4-H1-02",
+"v": "JYudphO8UYOu2c2dTwFg",
+"t": "Guten Tag, Herr Horak, hier spricht Evers von der Malerfirma Evers und Sohn. Am Montag streichen wir Ihr Wohnzimmer. Das helle Gelb aus unserem Katalog bekommen wir zurzeit aber nirgends. Ihre Frau war vorhin bei uns im Geschäft und hat Hellgrün ausgesucht. Schieben Sie bitte am Sonntagabend alle Möbel in die Mitte des Zimmers.",
+"node": "xtXWaOGJUWkFApcGDEXN",
+"gen": "Sgz0RN0Bk5Nz4Mu33rHa"
+},
+{
+"id": "4-H1-03",
+"v": "VwrOyjuYiIhDmERAlgrS",
+"t": "Guten Tag, Frau Oliveira, hier ist die Taxizentrale. Auf dem Weg zum Flughafen wird zurzeit gebaut. Ihr Taxi kommt deshalb morgen früh nicht um sechs, sondern schon um zwanzig vor sechs.",
+"node": "hABB6bM62Bp84E9V79K1",
+"gen": "05RP3ve3sQXCd28v4Xuk"
+},
+{
+"id": "4-H1-04",
+"v": "crSbS9ABBBabUbnpWzT3",
+"t": "Guten Tag, Herr Jović, hier ist das Elektrogeschäft Haase. Die Reparatur von Ihrem Fernseher lohnt sich leider nicht, denn sie kostet hundertachtzig Euro. Gebrauchte Geräte verkaufen wir schon für fünfundneunzig.",
+"node": "XBVevY97Jt6ZoszsAUmo",
+"gen": "RVznFC2nPvptkydUrGRs"
+},
+{
+"id": "4-H1-05",
+"v": "v6XYrOKAHyw9UAOSMAHP",
+"t": "Guten Tag, Frau Eklund, hier ist das Konzerthaus Speicher. Sie haben Karten für das Geigenkonzert am nächsten Freitag gekauft. Unsere Geigerin hat sich aber die Hand gebrochen und darf nicht spielen. Das Konzert findet deshalb erst am dreiundzwanzigsten Mai statt. Werfen Sie Ihre Karten also nicht weg!",
+"node": "MN4XcOXdPjNJBEbw8nNf",
+"gen": "kNq5p4Du9FmgDginMRqP"
+},
+{
+"id": "4-H2-00",
+"v": "ixLmwctSy5pm2K22a9tV",
+"t": "In Frankfurt steigen die Temperaturen heute auf sechsunddreißig Grad. Deshalb endet der Unterricht in allen Schulen schon um elf Uhr, und das Freibad bleibt länger geöffnet.",
+"node": "2PpdNoVChqzqwNM5uOp9",
+"gen": "gS20mYLOkceguzd42YKM"
+},
+{
+"id": "4-H2-06",
+"v": "zvyy63RNSf5TkjmNRMDJ",
+"t": "Unsere Straßenbahn feiert heute ihren hundertsten Geburtstag. Bis Mitternacht dürfen deshalb alle Fahrgäste in jede Linie einsteigen, ohne vorher eine Fahrkarte zu kaufen.",
+"node": "nzLo2okKHHZeVjgkofn8",
+"gen": "Z8QqfTv0aRi78V2dbFs5"
+},
+{
+"id": "4-H2-07",
+"v": "QO9jxWK4FT8uzNSih2aP",
+"t": "An der Nordsee wird es heute nass und stürmisch. Lassen Sie Ihren Regenschirm aber lieber zu Hause, denn bei diesem Wind hält er höchstens zwei Minuten.",
+"node": "Z948qWyZptOtr28pwRgX",
+"gen": "2B8ovg6xlaSzVlgBHmfq"
+},
+{
+"id": "4-H2-08",
+"v": "paJLeKT4SGdqKEMFGc6U",
+"t": "Herr Polat aus Remscheid hat heute Nacht nicht geschlafen. Bis gestern waren er und seine Frau noch zu zweit, jetzt sind sie zu viert. Beide Mädchen wiegen fast drei Kilo.",
+"node": "jiC8I7mtYJxQVrekL72M",
+"gen": "C0EPkJkaOox9lS7pNbOU"
+},
+{
+"id": "4-H2-09",
+"v": "A3zVAMPSHAGDmSEDcIbz",
+"t": "Die Fußballer aus Nordhausen hatten gestern Pech, denn beide Torhüter waren krank. Da fragte der Trainer den Busfahrer. Der Zweiundfünfzigjährige hat früher selbst im Verein gespielt. Er zog schnell Handschuhe an und hielt jeden einzigen Ball.",
+"node": "ybgXbvoB59HkettiYCH6",
+"gen": "cHtZLJs3JTMUy0hMhWv5"
+},
+{
+"id": "4-H2-10",
+"v": "J2pDWBc4LN4AHYCPxbNu",
+"t": "Am Sonntag gehört die alte Rheinbrücke nicht den Autos, sondern den Frühstücksgästen. Um Tische, Bänke und heißen Kaffee für vierhundert Personen kümmert sich die Stadt. Brötchen, Käse und Marmelade packen Sie bitte selbst ein, außerdem Teller und Tassen. Beginn ist um neun Uhr.",
+"node": "n9Upg56TDJLvCtvewSSo",
+"gen": "nEKsVi4kTetbFago5sP7"
+},
+{
+"id": "4-H3-00A",
+"v": "krYs4UGlOJ9RA8enVbqQ",
+"t": "Na, Ulf, alles gut?",
+"node": "aAiixA7Y24ZMSGExq3FX",
+"gen": "RsMv8jH0fRfCZaSO1lfj"
+},
+{
+"id": "4-H3-01U",
+"v": "HROO9x9bYZ0OmKaT5WNl",
+"t": "Fast alles, Anjali. Unser neues Büro ist hell und modern, aber jeder beschwert sich über etwas anderes. Während du im Urlaub warst, habe ich eine lange Liste geschrieben. Frau Timmermann zum Beispiel muss jetzt zwei Treppen steigen, aber das stört sie gar nicht. Ihr fehlt allerdings die alte Maschine aus unserer Küche.",
+"node": "ZP4FZvSKJa477vwn1wvY",
+"gen": "PuDAhekdQocQS5lRZLZT"
+},
+{
+"id": "4-H3-02A",
+"v": "krYs4UGlOJ9RA8enVbqQ",
+"t": "Und der Automat?",
+"node": "FAB4PJho4ueS3wfFczGG",
+"gen": "pbd94EQ7CXrDw3BWaxic"
+},
+{
+"id": "4-H3-03U",
+"v": "HROO9x9bYZ0OmKaT5WNl",
+"t": "Da kommt nur braunes Wasser heraus, sagt sie.",
+"node": "Jbx41DL2tc8Nztow8eV7",
+"gen": "wN0hlB12WDqAk6TCcwWf"
+},
+{
+"id": "4-H3-04U",
+"v": "HROO9x9bYZ0OmKaT5WNl",
+"t": "Gábor findet die großen Fenster herrlich, weil er morgens die Sonne aufgehen sieht. Aber seit Montag hat er schreckliche Rückenschmerzen. Er sitzt nämlich viel zu tief, und weil man nichts verstellen kann, legt er sich immer zwei dicke Kissen unter.",
+"node": "lDuucQHlHu9ypCcmS35a",
+"gen": "gVDjbkjZx2Buzo90m96W"
+},
+{
+"id": "4-H3-05A",
+"v": "krYs4UGlOJ9RA8enVbqQ",
+"t": "Der Arme! Und Frau Mattes?",
+"node": "mLJfuuwkHjVCV5L0aq1V",
+"gen": "6yqbOez3KWzfglN0Z0TE"
+},
+{
+"id": "4-H3-06U",
+"v": "HROO9x9bYZ0OmKaT5WNl",
+"t": "Frau Mattes ist früher immer zu Fuß gekommen, doch jetzt braucht sie über eine Stunde und muss zweimal umsteigen. Unser großer Parkplatz hilft ihr leider nicht, denn sie hat gar keinen Führerschein.",
+"node": "pPOofItJNUDkBKfnVnbt",
+"gen": "l4gFuT7rf2ZCpkGuAO38"
+},
+{
+"id": "4-H3-07A",
+"v": "krYs4UGlOJ9RA8enVbqQ",
+"t": "Stimmt. Was sagt Tjark?",
+"node": "4RIPwpATGf09kQk9QOkR",
+"gen": "BuDEyjVMR6Urd31qTq6F"
+},
+{
+"id": "4-H3-08U",
+"v": "HROO9x9bYZ0OmKaT5WNl",
+"t": "Tjark ist am ersten Tag richtig erschrocken. Alles ist orange, von der Eingangstür bis in die letzte Ecke. Nach zwei Stunden am Computer bekommt er davon Kopfschmerzen. Am Wochenende möchte er mit einem großen Eimer Weiß wiederkommen.",
+"node": "sX91VrNh1rVzUKZDWa3n",
+"gen": "bgql1xWqNqucTUFTIrIR"
+},
+{
+"id": "4-H3-09A",
+"v": "krYs4UGlOJ9RA8enVbqQ",
+"t": "Das glaube ich sofort!",
+"node": "ZUEjVNHQAZEvGi0uWULa",
+"gen": "JrK6tNUL6m5WcUabBjrs"
+},
+{
+"id": "4-H3-10U",
+"v": "HROO9x9bYZ0OmKaT5WNl",
+"t": "Berfin wollte unbedingt am Fenster sitzen, und das hat auch geklappt. Leider liegt genau darunter ein Schulhof, und in jeder Pause schreien dort dreihundert Kinder. Dann versteht sie am Telefon kein einziges Wort mehr.",
+"node": "eHd6fnEatM6nTxufJ0eJ",
+"gen": "JliP5971uVHw3XlZsvxg"
+},
+{
+"id": "4-H3-11A",
+"v": "krYs4UGlOJ9RA8enVbqQ",
+"t": "Oje! Und unser Chef?",
+"node": "klQJcAPtFyHZBqgBrE08",
+"gen": "pzWFf0JDqGjyVccukc3b"
+},
+{
+"id": "4-H3-12U",
+"v": "HROO9x9bYZ0OmKaT5WNl",
+"t": "Bei Herrn Niemann ist es besonders lustig. Die Lampen gehen automatisch aus, sobald sich niemand mehr bewegt. Wenn er lange Berichte liest, sitzt er plötzlich im Dunkeln und winkt mit beiden Armen, bis er wieder etwas sieht.",
+"node": "DCj2dkRs3vTJChmYuV1O",
+"gen": "c0VwvYi4FqqKxpt6RUTJ"
+},
+{
+"id": "4-H3-13A",
+"v": "krYs4UGlOJ9RA8enVbqQ",
+"t": "Und du, Ulf?",
+"node": "PMRqv3hpdO5FG0GtXm4Q",
+"gen": "GvRwo1sDB0OaCv3qfNE9"
+},
+{
+"id": "4-H3-14U",
+"v": "HROO9x9bYZ0OmKaT5WNl",
+"t": "Mich stört überhaupt nichts. Ich habe das schnellste Internet im ganzen Haus und sitze direkt neben der Kantine.",
+"node": "K7nylPxQbNtXCLcsywbU",
+"gen": "g48YHVlBZLA9CyUAxCNh"
+},
+{
+"id": "4-H3-15A",
+"v": "krYs4UGlOJ9RA8enVbqQ",
+"t": "Dann freue ich mich auf Montag.",
+"node": "Vpcj4Xh82x18j8pSVJXq",
+"gen": "O0nNufqPQY0fvvLCunM1"
+},
+{
+"id": "4-H3-16U",
+"v": "HROO9x9bYZ0OmKaT5WNl",
+"t": "Bring dir aber am besten eine Thermoskanne mit!",
+"node": "5izpBdb3W4hyTVnRc0s9",
+"gen": "kme9tYDZlljSLGXNQuk8"
+},
+{
+"id": "4-H3-17A",
+"v": "krYs4UGlOJ9RA8enVbqQ",
+"t": "Und eine Sonnenbrille?",
+"node": "EYb4Mt7vJnApxEa2EOA4",
+"gen": "jfVk5h4vAYqStTGiCOgV"
+},
+{
+"id": "4-H3-18U",
+"v": "HROO9x9bYZ0OmKaT5WNl",
+"t": "Gute Idee, die brauchen hier alle!",
+"node": "lF2cCat12grWgIFaQ0Ab",
+"gen": "rOb0GbbIDoTCYdJXwzxL"
+},
+{
+"id": "5-sit",
+"v": "m1xJVQ4AuvhAWXoSQdeA",
+"t": "Silvio hat gestern eine Party gefeiert. Jetzt telefoniert er mit Elin.",
+"node": "zeXNuHBmjchJF1fJv4np",
+"gen": "UvAATOidUS5FkFAPHgUM"
+},
+{
+"id": "5-H1-00",
+"v": "cUA1YLMKXNXfvUF2GBGX",
+"t": "Guten Tag, hier ist die Waschanlage Glanzauto. Bei diesen Temperaturen können wir leider keine Autos waschen. Wir öffnen wieder am dritten März.",
+"node": "GbbHemAc3qG8MPkMx5HJ",
+"gen": "XTrqTc14GaQuhef8tOzP"
+},
+{
+"id": "5-H1-01",
+"v": "NE7AIW5DoJ7lUosXV2KR",
+"t": "Hallo Sizwe, hier ist Nisha. Für dreißig Teller Suppe brauche ich fünf Kilo Kartoffeln, aber ich habe nur zwei. Bring mir bitte drei mit.",
+"node": "A1sXR5QVmZzqV9ThrhuY",
+"gen": "8ix45eefze5VLtGF7Vaf"
+},
+{
+"id": "5-H1-02",
+"v": "6qywo1mnr9QS1iNi67no",
+"t": "Guten Tag, Frau Kovacs, hier spricht Stolte vom Getränkemarkt. Ich habe Ihre zehn Kisten Mineralwasser im Lieferwagen, aber durch Ihre Straße fahren gerade zweihundert Radrennfahrer. Bis zu Ihrer Haustür komme ich deshalb nicht. Ich stehe jetzt mit den Getränken am Spielplatz gleich um die Ecke. Können Sie die Kisten dort abholen? Ich warte noch zwanzig Minuten.",
+"node": "EuEYmpcKMmWYiqfFHEct",
+"gen": "JchyEyhCItrCNKCqrqv9"
+},
+{
+"id": "5-H1-03",
+"v": "oZ93adalcGPeqhpETMt5",
+"t": "Herzlichen Glückwunsch, Frau Petkova! Hier ist Radio Elbe. Sie haben bei unserem Quiz ein Kinderfahrrad gewonnen. Holen Sie es bitte bis Donnerstag im Studio ab, denn am Freitag haben wir geschlossen.",
+"node": "TSjU72tTlzdjXv9wTWea",
+"gen": "boAZ0LX0RXwAWfkTf9qN"
+},
+{
+"id": "5-H1-04",
+"v": "np9FjtlQJCoP4JcE5qD9",
+"t": "Guten Tag, Herr Nagy, hier ist die Glaserei Vahl. Das neue Fenster für Ihr Badezimmer kostet hundertdreißig Euro. Den Einbau machen wir für fünfzig, zusammen bezahlen Sie also hundertachtzig Euro.",
+"node": "BO3UjdnFL5SEaCHvvVmK",
+"gen": "WLC8LJh4A6TsQ1si9rlL"
+},
+{
+"id": "5-H1-05",
+"v": "A1Er13FF7pTf5zVFXe3J",
+"t": "Guten Abend, Herr Kang, hier spricht Thore, Ihr Bergführer. Morgen wandern wir zum Sonnenaufgang auf den Hochkopf. Um sechs Uhr möchte ich mit der Gruppe oben frühstücken. Deshalb gehen wir schon um Viertel vor vier an Ihrem Hotel los. Vergessen Sie Ihre Taschenlampe nicht!",
+"node": "Fe8jgLYNobS44emAUHl2",
+"gen": "gj0NlR37xCsIFRmS7O6B"
+},
+{
+"id": "5-H2-00",
+"v": "K75lPKuh15SyVhQC1LrE",
+"t": "Im Nudelsalat vom Supermarkt Frischland hat eine Kundin Glasstücke gefunden. Bitte essen Sie ihn nicht, sondern geben Sie ihn an der Kasse zurück.",
+"node": "J3gdYF33wQVO3AXwU1SF",
+"gen": "btwU6DxDD3Gn5Qn3snnG"
+},
+{
+"id": "5-H2-06",
+"v": "4LGl9vcIlBA26XGSPOpo",
+"t": "Für alle, die jetzt Feierabend haben, gibt es gute Nachrichten. Auf allen Straßen in Thüringen haben wir im Moment keinen einzigen Stau.",
+"node": "xHvkBrXVadJQlYmGaKYv",
+"gen": "uHhslEabSwvrxsRms2RK"
+},
+{
+"id": "5-H2-07",
+"v": "wS0C5L90qPH6eTPrFEbj",
+"t": "In den Alpen sind in der letzten Nacht vierzig Zentimeter Schnee gefallen. In vielen Dörfern sieht man weder Straßen noch Autos, und die Skilifte öffnen schon am Wochenende.",
+"node": "DoOrXCua4vDs1CiLCPYq",
+"gen": "lrklg1ukTDyFVpM2LJTx"
+},
+{
+"id": "5-H2-08",
+"v": "MMwckqU477oQxnAk1SgA",
+"t": "Frau Hoang aus Aurich sucht einen jungen Mann mit blauer Mütze. Er hat gestern ihren schweren Koffer bis in den vierten Stock getragen, aber sie kennt leider seinen Namen nicht.",
+"node": "yiAapPCFQW7Y8TJs5Den",
+"gen": "bQ3KBI45nN7b3ZjEm6HT"
+},
+{
+"id": "5-H2-09",
+"v": "Jpm0FNvrnzdW3k4rnWVH",
+"t": "Am Sonntag spielen im Tennisfinale von Cloppenburg zwei Brüder gegeneinander. Ihre Eltern haben Karten für die erste Reihe, bleiben aber lieber zu Hause. „Einer von beiden verliert auf jeden Fall, und das wollen wir nicht sehen“, sagt die Mutter.",
+"node": "O4I3qDsr4KpH9fRMKmlk",
+"gen": "MD2ehzEK8VL0ddnOXBlV"
+},
+{
+"id": "5-H2-10",
+"v": "cak9jaHxueWvmIKm71BN",
+"t": "Unsere Stadt hat fünf neue Müllautos gekauft, und jedes soll einen eigenen Namen bekommen. Schicken Sie Ihre Vorschläge bitte bis Mittwoch an das Rathaus. Die lustigsten Namen stehen bald in großen Buchstaben auf den Autos, und wer gewinnt, darf einen ganzen Vormittag lang vorne neben dem Fahrer sitzen.",
+"node": "0ZXgJKcXNlq7StSGQP6w",
+"gen": "Qo94aJ1obk0FoxNAWj1f"
+},
+{
+"id": "5-H3-00E",
+"v": "NgJT2MH21QwkYX8nxGmP",
+"t": "Schön war es gestern, Silvio!",
+"node": "xzHLmDKtdLXta5CREbQK",
+"gen": "jAQ48nrCrrz0KfrIpgiX"
+},
+{
+"id": "5-H3-01S",
+"v": "phYFnUf42IOdIU4OIa1X",
+"t": "Danke, Elin! Aber meine Wohnung sieht aus wie ein Fundbüro. Weil ein schweres Gewitter kam, wollten alle ganz schnell nach Hause, und jeder hat etwas bei mir liegen lassen. Heiko zum Beispiel hat stundenlang barfuß getanzt. Gegangen ist er dann in meinen warmen Hausschuhen und hat es nicht einmal gemerkt.",
+"node": "UVz7ewkTvOZAGm0UL4jM",
+"gen": "IoYPUpMMcOqM29Dh0yD7"
+},
+{
+"id": "5-H3-02E",
+"v": "NgJT2MH21QwkYX8nxGmP",
+"t": "Wirklich?",
+"node": "2Tbv7oW2BdSWrljlFQBH",
+"gen": "uykHlJ88RwF9kTCkOyvF"
+},
+{
+"id": "5-H3-03S",
+"v": "phYFnUf42IOdIU4OIa1X",
+"t": "Ja! Seine eigenen stehen noch unter meinem Sofa, Größe siebenundvierzig.",
+"node": "MZw0ulFKZPAqi9yJM718",
+"gen": "PKdGE1MJFjBnhbXEpSDl"
+},
+{
+"id": "5-H3-04S",
+"v": "phYFnUf42IOdIU4OIa1X",
+"t": "Lindiwe wollte heute früh gemütlich die Zeitung lesen, aber alle Buchstaben waren viel zu klein. Zuerst dachte sie, dass sie einfach noch müde ist. Dann hat sie mich angerufen, und ich habe das Ding neben meinem Radio gefunden.",
+"node": "IfAv2xIiVtG9XE87ScqP",
+"gen": "BX1VkirL9OohULbjXRMy"
+},
+{
+"id": "5-H3-05E",
+"v": "NgJT2MH21QwkYX8nxGmP",
+"t": "Die Arme! Und Friedhelm?",
+"node": "0WEQWo3M0Qu33JwYoieX",
+"gen": "QV4ARsZfbHiVFXpN3koV"
+},
+{
+"id": "5-H3-06S",
+"v": "phYFnUf42IOdIU4OIa1X",
+"t": "Friedhelm hat es erst beim Bäcker gemerkt. Er hatte schon sechs Brötchen in der Hand, konnte sie aber nicht bezahlen. Sein Geld, sein Ausweis und seine Karten lagen zum Glück alle zusammen zwischen meinen Sofakissen.",
+"node": "DA3PlbIXSkUCuQRhEu2m",
+"gen": "gP0aq5kBH21NovxroV7P"
+},
+{
+"id": "5-H3-07E",
+"v": "NgJT2MH21QwkYX8nxGmP",
+"t": "Wie peinlich! Was fehlt Ebru?",
+"node": "cLE4KMStWuoxDFyeOmDA",
+"gen": "blbYNxEbwY1SgCwDGDMH"
+},
+{
+"id": "5-H3-08S",
+"v": "phYFnUf42IOdIU4OIa1X",
+"t": "Ebru ist mit dem Taxi gefahren, deshalb hat sie draußen überhaupt nicht gefroren. Ihren Regenschirm hat sie mitgenommen, aber ihr warmes rotes Lieblingsstück hängt noch in meinem Kleiderschrank.",
+"node": "AGwSyjSUhvugsAPEkWei",
+"gen": "OYXUmLygoCpIUY7HEo4e"
+},
+{
+"id": "5-H3-09E",
+"v": "NgJT2MH21QwkYX8nxGmP",
+"t": "Und Quang?",
+"node": "XL1GNOsWrdfXISRSBpSg",
+"gen": "THNGMLiPuhYU5hLzaGba"
+},
+{
+"id": "5-H3-10S",
+"v": "phYFnUf42IOdIU4OIa1X",
+"t": "Quang hat den ganzen Abend fotografiert, und seine Kamera hat er auch wieder eingepackt. Zur Party ist er mit dem Bus gekommen, weil er Bier trinken wollte. Heute Mittag stand er dann zu Hause vor seinem Wagen und konnte nicht einsteigen.",
+"node": "PqicURPdwjB2AnnXmFdJ",
+"gen": "EMigh3Hjll33Fyaplt4n"
+},
+{
+"id": "5-H3-11E",
+"v": "NgJT2MH21QwkYX8nxGmP",
+"t": "Hat Traudel nichts vergessen?",
+"node": "QZ1ZqM6qHYHsxsVyWJXD",
+"gen": "NJgP4uVlAqnTNNKrxp2X"
+},
+{
+"id": "5-H3-12S",
+"v": "phYFnUf42IOdIU4OIa1X",
+"t": "Doch, natürlich! Um drei Uhr nachts bin ich aufgewacht, weil in der Küche plötzlich Musik spielte. Ihre Mutter wollte unbedingt mit ihr sprechen und hat es noch viermal versucht, bis ich endlich den Ton ausgeschaltet habe.",
+"node": "49zA3OnVkbE2inVINlSC",
+"gen": "ONYoPi6U30tR6k5o5EUn"
+},
+{
+"id": "5-H3-13E",
+"v": "NgJT2MH21QwkYX8nxGmP",
+"t": "Du hast ja kaum geschlafen!",
+"node": "7edZ8r0Cu9eqHuxECiWV",
+"gen": "aseYoUsZfU71pEfLTZ1L"
+},
+{
+"id": "5-H3-14S",
+"v": "phYFnUf42IOdIU4OIa1X",
+"t": "Nein, und jetzt muss ich auch noch alles zurückbringen.",
+"node": "cQUk94mCBdY1X3MWxavR",
+"gen": "Mul5FeKLfMRjEizidWWb"
+},
+{
+"id": "5-H3-15E",
+"v": "NgJT2MH21QwkYX8nxGmP",
+"t": "Ich helfe dir. Um drei?",
+"node": "U0BKJudzLcZIccw3KqrG",
+"gen": "qRxyDkzXmavQV0VIDhBa"
+},
+{
+"id": "5-H3-16S",
+"v": "phYFnUf42IOdIU4OIa1X",
+"t": "Gern! Dann machen wir zusammen eine kleine Rundfahrt durch die halbe Stadt.",
+"node": "1Uf90MaNw3HXu0UlqpP6",
+"gen": "4mEGrMQWDM5kOb3ze81f"
+},
+{
+"id": "5-H3-17E",
+"v": "NgJT2MH21QwkYX8nxGmP",
+"t": "Und was habe ich vergessen?",
+"node": "iF1XpP4Vw9ZCrQisvODb",
+"gen": "mffPlJwPOzTHrD2thegX"
+},
+{
+"id": "5-H3-18S",
+"v": "phYFnUf42IOdIU4OIa1X",
+"t": "Nur dein Stück Apfelkuchen! Das steht noch in meinem Kühlschrank, aber vielleicht nicht mehr lange.",
+"node": "CL34HCsfMH0pIKGNBYJ9",
+"gen": "neg594yXptK3erfb10HA"
+}
+]
