@@ -1,0 +1,777 @@
+{
+ "id": 2,
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören fünf Ansagen am Telefon. Zu jeder Ansage gibt es eine Notiz. Ergänzen Sie die Notizen 1–5. Sie hören jede Ansage zweimal.",
+   "example": {
+    "no": "0",
+    "head": "Restaurant Olivenbaum",
+    "pre": "Geschlossen am",
+    "post": "",
+    "answer": "Dienstag"
+   },
+   "items": [
+    {
+     "no": "1",
+     "head": "Duc bis Freitag anrufen",
+     "pre": "Nummer: 0171 /",
+     "post": "",
+     "answer": "392 00 64",
+     "accept": [
+      "392 00 64",
+      "0171 392 00 64"
+     ],
+     "exact": true
+    },
+    {
+     "no": "2",
+     "head": "Das Auto steht nicht mehr in der Kantstraße",
+     "pre": "Neuer Platz: neben der",
+     "post": "",
+     "answer": "Feuerwehr",
+     "accept": [
+      "Feuerwehr",
+      "der Feuerwehr",
+      "neben der Feuerwehr"
+     ],
+     "exact": false
+    },
+    {
+     "no": "3",
+     "head": "Halina möchte früher zum Putzen kommen",
+     "pre": "Neuer Tag:",
+     "post": "",
+     "answer": "Mittwoch",
+     "accept": [
+      "Mittwoch",
+      "am Mittwoch",
+      "Mittwochs"
+     ],
+     "exact": false
+    },
+    {
+     "no": "4",
+     "head": "Nähmaschine heute abholen",
+     "pre": "Preis:",
+     "post": "Euro",
+     "answer": "75",
+     "accept": [
+      "75",
+      "75 Euro",
+      "75,00",
+      "75,00 Euro",
+      "fünfundsiebzig"
+     ],
+     "exact": true
+    },
+    {
+     "no": "5",
+     "head": "Hochzeitskleid anprobieren",
+     "pre": "Zweiter Termin am",
+     "post": "",
+     "answer": "22. April (22.4.)",
+     "accept": [
+      "22. April",
+      "22.4.",
+      "22.04.",
+      "22.4.2027",
+      "22.04.2027",
+      "22. April 2027",
+      "22ten April",
+      "zweiundzwanzigsten April",
+      "zweiundzwanzigster April",
+      "Donnerstag, 22. April"
+     ],
+     "exact": true
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören fünf Informationen aus dem Radio. Zu jeder Information gibt es eine Aufgabe. Kreuzen Sie an: a, b oder c. Sie hören jede Information einmal.",
+   "example": {
+    "no": "0",
+    "stem": "Was hört man jetzt?",
+    "options": {
+     "a": "Klassische Musik.",
+     "b": "Informationen über Sport.",
+     "c": "Tipps für den nächsten Sonntag."
+    },
+    "answer": "b"
+   },
+   "items": [
+    {
+     "no": "6",
+     "stem": "Was ist heute mit der Linie 3?",
+     "options": {
+      "a": "Sie hält nicht überall.",
+      "b": "Sie kommt zehn Minuten später.",
+      "c": "Sie fährt seltener als sonst."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "7",
+     "stem": "Was soll man heute Abend tun?",
+     "options": {
+      "a": "Früher schlafen gehen.",
+      "b": "Die Blumen in die Wohnung bringen.",
+      "c": "Alle Fenster und die Balkontür schließen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "8",
+     "stem": "Was können die Hörer heute Abend tun?",
+     "options": {
+      "a": "Einem Gast Fragen stellen.",
+      "b": "Ins Studio kommen.",
+      "c": "Sich eine neue Sendung wünschen."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "9",
+     "stem": "Was ist mit den Handballerinnen aus Emden?",
+     "options": {
+      "a": "Sie haben gestern gewonnen.",
+      "b": "Sie spielen als Nächstes gegen Cottbus.",
+      "c": "Sie bleiben auf dem ersten Platz."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "10",
+     "stem": "Was bedeutet das gelbe Band?",
+     "options": {
+      "a": "Das Obst ist noch nicht reif.",
+      "b": "Das Obst darf jeder mitnehmen.",
+      "c": "Das Obst kann man dort günstig kaufen."
+     },
+     "answer": "b"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören ein Gespräch. Zu diesem Gespräch gibt es fünf Aufgaben. Ordnen Sie zu, und notieren Sie den Buchstaben. Sie hören das Gespräch zweimal.",
+   "lead": "Wo sind die Personen auf dem Foto?",
+   "setting": "Insa zeigt ihrem Kollegen Walid ein Foto vom Geburtstag ihrer Großmutter.",
+   "options": {
+    "a": "am Fenster",
+    "b": "auf dem Baum",
+    "c": "auf der Treppe",
+    "d": "hinter der Bank",
+    "e": "im Auto",
+    "f": "neben dem Fotografen",
+    "g": "unter dem Tisch",
+    "h": "vor der Haustür",
+    "i": "zwischen den Eltern"
+   },
+   "example": {
+    "no": "0",
+    "name": "Onkel Ottmar",
+    "answer": "h"
+   },
+   "items": [
+    {
+     "no": "11",
+     "name": "Tante Rosemarie",
+     "answer": "c"
+    },
+    {
+     "no": "12",
+     "name": "Lucie",
+     "answer": "a"
+    },
+    {
+     "no": "13",
+     "name": "Fokko",
+     "answer": "b"
+    },
+    {
+     "no": "14",
+     "name": "Ama",
+     "answer": "g"
+    },
+    {
+     "no": "15",
+     "name": "Hauke",
+     "answer": "d"
+    }
+   ]
+  }
+ },
+ "lesen": {
+  "t1": {
+   "instruction": "Sie sind in der Markthalle. Lesen Sie die Aufgaben 1–5 und den Plan. In welche Reihe gehen Sie? Kreuzen Sie an: a, b oder c.",
+   "board": {
+    "title": "Markthalle am Kornplatz",
+    "sub": "Plan der Stände",
+    "rows": [
+     {
+      "floor": "Reihe 1",
+      "items": [
+       "Zitronen",
+       "Erdbeeren",
+       "Weintrauben",
+       "Trockenfrüchte",
+       "Walnüsse",
+       "Obstsäfte"
+      ]
+     },
+     {
+      "floor": "Reihe 2",
+      "items": [
+       "Kartoffeln",
+       "Zwiebeln",
+       "Karotten",
+       "Gurken",
+       "Tomaten",
+       "Paprika",
+       "Pilze",
+       "Spinat",
+       "Blattsalate",
+       "Kräuter",
+       "Bohnen und Erbsen",
+       "Kürbisse",
+       "Biogemüse"
+      ]
+     },
+     {
+      "floor": "Reihe 3",
+      "items": [
+       "Rindfleisch",
+       "Geflügel",
+       "Schinken",
+       "Bratwurst",
+       "Forellen",
+       "Lachs",
+       "Fischbrötchen",
+       "Frische Eier",
+       "Milch und Butter",
+       "Joghurt",
+       "Bergkäse"
+      ]
+     },
+     {
+      "floor": "Reihe 4",
+      "items": [
+       "Brot und Brötchen",
+       "Torten",
+       "Schokolade",
+       "Honig und Marmelade",
+       "Nudeln",
+       "Olivenöl",
+       "Gewürze",
+       "Kaffeebohnen",
+       "Kräutertee",
+       "Mineralwasser"
+      ]
+     },
+     {
+      "floor": "Reihe 5",
+      "items": [
+       "Schnittblumen",
+       "Kerzen",
+       "Kochbücher",
+       "Messerschleiferei",
+       "Geldautomat",
+       "Information und Fundbüro",
+       "Toiletten"
+      ]
+     }
+    ]
+   },
+   "example": {
+    "no": "0",
+    "stem": "Sie haben kein Bargeld mehr dabei.",
+    "options": {
+     "a": "Reihe 1",
+     "b": "Reihe 5",
+     "c": "andere Reihe"
+    },
+    "answer": "b"
+   },
+   "items": [
+    {
+     "no": "1",
+     "stem": "Sie brauchen etwas Süßes fürs Frühstücksbrot.",
+     "options": {
+      "a": "Reihe 3",
+      "b": "Reihe 4",
+      "c": "andere Reihe"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "2",
+     "stem": "Ihre Suppe schmeckt nach nichts.",
+     "options": {
+      "a": "Reihe 1",
+      "b": "Reihe 5",
+      "c": "andere Reihe"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "3",
+     "stem": "Ihr Mann isst kein Schweinefleisch, aber gern Huhn.",
+     "options": {
+      "a": "Reihe 3",
+      "b": "Reihe 5",
+      "c": "andere Reihe"
+     },
+     "answer": "a"
+    },
+    {
+     "no": "4",
+     "stem": "Ihr Küchenmesser schneidet nicht mehr gut.",
+     "options": {
+      "a": "Reihe 3",
+      "b": "Reihe 4",
+      "c": "andere Reihe"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "5",
+     "stem": "Für Ihr Müsli brauchen Sie noch Rosinen.",
+     "options": {
+      "a": "Reihe 1",
+      "b": "Reihe 2",
+      "c": "andere Reihe"
+     },
+     "answer": "a"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 6–10. Sind die Aussagen richtig (+) oder falsch (–)? Kreuzen Sie an.",
+   "form": "Leserbericht",
+   "paper": "Magazin am Sonntag",
+   "rubric": "Unsere Leser erzählen",
+   "title": "Eine Nachricht für Lasse",
+   "paragraphs": [
+    "Vor drei Jahren bin ich zum Studieren nach Greifswald gekommen. Am Anfang kannte ich in der Stadt niemanden und fühlte mich besonders an den Wochenenden ziemlich allein. Eines Abends bekam ich plötzlich die Nachricht „Lieber Lasse, am Sonntag um eins wartet deine Großmutter mit Entenbraten auf dich“.",
+    "Ich heiße aber Rami, und meine Großmutter lebt in Tunesien. Deshalb antwortete ich höflich, dass die Unbekannte leider eine falsche Telefonnummer benutzt hat. Zwei Minuten später schrieb sie zurück, dass ich trotzdem kommen soll, denn eine Ente reicht immer für drei Personen.",
+    "So lernte ich Hertha Nissen und ihren richtigen Enkel kennen. Nach dem leckeren Mittagessen haben wir stundenlang Karten gespielt, und seitdem bin ich an jedem ersten Sonntag im Monat eingeladen. Lasse gehört inzwischen zu meinen besten Freunden.",
+    "Im nächsten Frühling besuchen wir drei gemeinsam meine Familie. Für die 79-jährige Hertha ist es die erste Flugreise ihres Lebens, und sie lernt sogar schon fleißig Französisch."
+   ],
+   "image": "img/mt2-lesen2.webp",
+   "imageAlt": "Porträt eines jungen Mannes mit kurzem Bart.",
+   "square": true,
+   "example": {
+    "no": "0",
+    "text": "Rami wohnt seit drei Jahren in Greifswald.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "6",
+     "text": "Am Anfang hatte Rami in Greifswald keine Freunde.",
+     "answer": "R"
+    },
+    {
+     "no": "7",
+     "text": "Hertha kannte Rami schon, als sie ihm schrieb.",
+     "answer": "F"
+    },
+    {
+     "no": "8",
+     "text": "Rami durfte am Sonntag nicht zum Essen kommen.",
+     "answer": "F"
+    },
+    {
+     "no": "9",
+     "text": "Hertha und Rami sehen sich heute noch regelmäßig.",
+     "answer": "R"
+    },
+    {
+     "no": "10",
+     "text": "Hertha ist schon früher mit dem Flugzeug gereist.",
+     "answer": "F"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Anzeigen a–h und die Aufgaben 11–15. Welche Anzeige passt zu welcher Situation? Für eine Aufgabe gibt es keine Lösung. Schreiben Sie dort ein x.",
+   "theme": "Apps fürs Handy",
+   "look": "app",
+   "ads": [
+    {
+     "letter": "a",
+     "head": "Sparschwein",
+     "tag": "Das digitale Haushaltsbuch",
+     "body": "Notiert alle Einnahmen und Ausgaben. Übersichtliche Tabellen zeigen, wofür Sie wie viel bezahlt haben.",
+     "foot": "kostenlos",
+     "image": "img/mt2-a.webp"
+    },
+    {
+     "letter": "b",
+     "head": "Parkprofi",
+     "tag": "Für Autofahrer",
+     "body": "Findet freie Parkplätze in Ihrer Umgebung. Parkgebühren bezahlen Sie einfach mit dem Smartphone.",
+     "foot": "kostenlos, mit Werbung",
+     "image": "img/mt2-b.webp"
+    },
+    {
+     "letter": "c",
+     "head": "Restepfanne",
+     "tag": "Kochen ohne Einkaufen",
+     "body": "Geben Sie Ihre Lebensmittel ein, und Sie bekommen passende Rezepte, manchmal mit nur zwei Zutaten.",
+     "foot": "1,99 €",
+     "image": "img/mt2-c.webp"
+    },
+    {
+     "letter": "d",
+     "head": "Kofferliste",
+     "tag": "Reisevorbereitung",
+     "body": "Packlisten für Geschäftsreisen und Familienurlaub. Nie wieder das Ladegerät vergessen!",
+     "foot": "0,99 €",
+     "image": "img/mt2-d.webp"
+    },
+    {
+     "letter": "e",
+     "head": "Mondschein",
+     "tag": "Entspannung am Abend",
+     "body": "Regentropfen, Meeresrauschen oder Kaminfeuer: beruhigende Geräusche, die nach dem Einschlafen automatisch aufhören.",
+     "foot": "2,49 €",
+     "image": "img/mt2-e.webp"
+    },
+    {
+     "letter": "f",
+     "head": "Grünfinder",
+     "tag": "Natur erleben",
+     "body": "Unbekannte Pflanzen einfach fotografieren, sofort Namen und Informationen bekommen.",
+     "foot": "kostenlos",
+     "image": "img/mt2-f.webp"
+    },
+    {
+     "letter": "g",
+     "head": "Wortwörtlich",
+     "tag": "Fremdsprachen lernen",
+     "body": "Täglich zehn neue Vokabeln mit Aussprache. Auch ohne Internetverbindung benutzbar.",
+     "foot": "monatlich 3,99 €",
+     "image": "img/mt2-g.webp"
+    },
+    {
+     "letter": "h",
+     "head": "Pillenwecker",
+     "tag": "Gesundheit",
+     "body": "Erinnert pünktlich an Tabletten und Tropfen. Informiert auf Wunsch auch die Familie.",
+     "foot": "1,49 €",
+     "image": "img/mt2-h.webp"
+    }
+   ],
+   "example": {
+    "no": "0",
+    "text": "Beim Spazierengehen sehen Sie oft Blumen, die Sie nicht kennen.",
+    "answer": "f"
+   },
+   "items": [
+    {
+     "no": "11",
+     "text": "Ihr Kühlschrank ist fast leer, aber Sie möchten heute Abend trotzdem etwas Warmes essen.",
+     "answer": "c"
+    },
+    {
+     "no": "12",
+     "text": "Ihre Mutter ist schon achtundsiebzig und vergisst manchmal, morgens ihre Medikamente zu nehmen.",
+     "answer": "h"
+    },
+    {
+     "no": "13",
+     "text": "Sie möchten schnell wissen, wann der nächste Bus abfährt.",
+     "answer": "x"
+    },
+    {
+     "no": "14",
+     "text": "Am Monatsende haben Sie nie Geld und wissen nicht, warum.",
+     "answer": "a"
+    },
+    {
+     "no": "15",
+     "text": "Sie liegen abends oft stundenlang wach und sind am nächsten Tag bei der Arbeit schrecklich müde.",
+     "answer": "e"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "t1": {
+   "intro": [
+    "Ihre Bekannte Marisol Vega möchte ihre Tochter Ximena in den Sommerferien zu einem Feriencamp anmelden.",
+    "Lesen Sie die Informationen, und schreiben Sie die fünf fehlenden Angaben in das Formular."
+   ],
+   "docs": {
+    "id": {
+     "title": "Kinderausweis",
+     "rows": [
+      [
+       "Familienname",
+       "Vega"
+      ],
+      [
+       "Vorname",
+       "Ximena"
+      ],
+      [
+       "Geburtsdatum",
+       "06.05.2016"
+      ],
+      [
+       "Geburtsort",
+       "Quito"
+      ],
+      [
+       "Anschrift",
+       "Bachstraße 21\n24103 Kiel"
+      ]
+     ]
+    },
+    "photo": "img/mt2-pass.webp",
+    "card": {
+     "title": "Versichertenkarte",
+     "org": "Krankenkasse Küste",
+     "name": "Ximena Vega",
+     "lines": [
+      "Versichertennummer: K 482 069 137",
+      "gültig bis 12/29"
+     ]
+    },
+    "text": "Im Juli bekommt Frau Vega keinen Urlaub. Ihre Tochter soll die zweite Ferienwoche im Camp verbringen. Das Mädchen kann sehr gut schwimmen, isst aber weder Fleisch noch Wurst. In dringenden Fällen soll das Camp bitte die Nachbarin anrufen, denn sie ist telefonisch immer erreichbar: 0171 / 392 00 58."
+   },
+   "form": {
+    "title": "Feriencamp Waldsee",
+    "sub": "Anmeldung für Kinder von 8 bis 12 Jahren",
+    "fields": [
+     {
+      "label": "Familienname",
+      "value": "Vega"
+     },
+     {
+      "label": "Vorname",
+      "value": "Ximena",
+      "no": "0"
+     },
+     {
+      "label": "Geburtsdatum",
+      "value": "06.05.2016"
+     },
+     {
+      "label": "Straße, Hausnummer",
+      "value": "Bachstraße 21"
+     },
+     {
+      "label": "Postleitzahl, Wohnort",
+      "value": "24103 Kiel"
+     },
+     {
+      "label": "Krankenversicherung",
+      "answer": "Krankenkasse Küste",
+      "accept": [
+       "Krankenkasse Küste",
+       "Küste"
+      ],
+      "exact": false,
+      "no": "1"
+     },
+     {
+      "label": "Zeitraum",
+      "options": {
+       "a": "5.–11. Juli (1. Woche)",
+       "b": "12.–18. Juli (2. Woche)"
+      },
+      "answer": "b",
+      "no": "2"
+     },
+     {
+      "label": "Schwimmen",
+      "options": {
+       "a": "Nichtschwimmer/in",
+       "b": "Schwimmer/in"
+      },
+      "answer": "b",
+      "no": "3"
+     },
+     {
+      "label": "Verpflegung",
+      "options": {
+       "a": "normal",
+       "b": "vegetarisch",
+       "c": "ohne Milchprodukte"
+      },
+      "answer": "b",
+      "no": "4"
+     },
+     {
+      "label": "Telefonnummer für Notfälle",
+      "answer": "0171 / 392 00 58",
+      "accept": [
+       "0171 392 00 58"
+      ],
+      "exact": true,
+      "no": "5"
+     }
+    ]
+   },
+   "notes": [
+    [
+     "1",
+     "Versichertenkarte: „Krankenkasse Küste“"
+    ],
+    [
+     "2",
+     "Text: „die zweite Ferienwoche“"
+    ],
+    [
+     "3",
+     "Text: „kann sehr gut schwimmen“"
+    ],
+    [
+     "4",
+     "Text: „weder Fleisch noch Wurst“"
+    ],
+    [
+     "5",
+     "Text: „In dringenden Fällen“ = Notfall; Nummer der Nachbarin"
+    ]
+   ]
+  },
+  "t2": {
+   "lead": "Sie waren am Wochenende bei Ihren Freunden Deepa und Thierry in Bremen. Jetzt sind Sie wieder zu Hause. Schreiben Sie ihnen eine E-Mail.",
+   "instruction": [
+    "Wählen Sie drei von den vier Punkten aus.",
+    "Schreiben Sie zu jedem Punkt ein bis zwei Sätze (zusammen etwa 40 Wörter).",
+    "Vergessen Sie die Anrede und den Gruß nicht."
+   ],
+   "points": [
+    "Dank",
+    "Ihre Rückfahrt",
+    "etwas bei den Freunden vergessen",
+    "nächstes Treffen bei Ihnen"
+   ],
+   "model": {
+    "text": "Liebe Deepa, lieber Thierry,\n\nvielen Dank für das schöne Wochenende! Besonders gut hat mir die Fahrt mit dem Boot gefallen. Leider liegt meine Brille noch in eurem Bad. Könnt ihr sie mir bitte schicken? Im Herbst möchte ich euch gern zu mir einladen.\n\nHerzliche Grüße\nJiho",
+    "words": 46,
+    "notes": "Behandelte Punkte\n1 Dank: für das schöne Wochenende\n2 Vergessen: Brille im Bad\n3 Treffen: Einladung im Herbst\n\nForm: Anrede für zwei Personen (Liebe Deepa, lieber Thierry,) · ihr-Form · Gruß und Name\n\nTypische Fehler: „du“ statt „ihr“, obwohl zwei Personen die E-Mail lesen · „vergessen“ ohne den Gegenstand oder den Ort · Datum oder Ort beim nächsten Treffen fehlt ganz."
+   }
+  }
+ },
+ "index": {
+  "hoeren": {
+   "t1": "Telefonansagen: Handy im Wasser, umgestelltes Auto, Putztermin, Nähmaschine, Hochzeitskleid",
+   "t2": "Radio: Linie 3, erste Frostnacht, Bürgermeisterin im Studio, Handball, gelbes Band",
+   "t3": "Wo sind die Personen auf dem Foto?"
+  },
+  "lesen": {
+   "t1": "Plan der Markthalle",
+   "t2": "Eine Nachricht für Lasse",
+   "t3": "Apps fürs Handy"
+  },
+  "schreiben": [
+   "Formular: Anmeldung zum Feriencamp",
+   "E-Mail an Deepa und Thierry: nach dem Besuch"
+  ],
+  "sprechen": {
+   "t2": "Pakete",
+   "t3": "Drei Stunden bis zum nächsten Zug"
+  },
+  "short": "Eine Nachricht für Lasse · Apps fürs Handy · Wo sind die Personen auf dem Foto?"
+ },
+ "skript": {
+  "t1": {
+   "0": "Guten Tag. Hier ist der Anrufbeantworter vom Restaurant Olivenbaum. Dienstags bleibt unsere Küche geschlossen, sonst öffnen wir täglich um siebzehn Uhr.",
+   "1": "Hallo Camila, hier ist Duc. Mein Handy ist mir gestern ins Wasser gefallen. Bis Freitag erreichst du mich nur bei meiner Schwester: 0171 / 392 00 64.",
+   "2": "Guten Tag, Herr Novotny, hier spricht Kehrer vom Ordnungsamt. Ihr Auto stand in der Kantstraße, aber dort wird seit heute Morgen gebaut. Unsere Kollegen mussten es deshalb wegbringen. Sie finden Ihren Wagen jetzt auf dem Parkplatz neben der Feuerwehr. Bezahlen müssen Sie dafür nichts, denn die Schilder haben wir leider zu spät aufgestellt.",
+   "3": "Guten Tag, Frau Oertel, hier spricht Halina. Am Donnerstag kann ich leider nicht zum Putzen kommen, weil meine Kinder schulfrei haben. Passt es Ihnen vielleicht schon am Mittwoch zur gleichen Zeit?",
+   "4": "Guten Tag, hier spricht Klaassen. Die Nähmaschine habe ich noch. In meiner Anzeige stehen 90 Euro, aber wenn Sie heute Nachmittag vorbeikommen, verkaufe ich sie Ihnen auch für 75.",
+   "5": "Guten Tag, Frau Sorin, hier ist das Brautmodengeschäft Prinz. Am Dienstag können Sie Ihr neues Kleid zum ersten Mal anprobieren. Danach braucht unsere Schneiderin ungefähr zwei Wochen für die Änderungen. Kommen Sie dann bitte am zweiundzwanzigsten April noch einmal zu uns ins Geschäft."
+  },
+  "t2": {
+   "0": "In wenigen Minuten beginnt bei uns das große Sonntagskonzert. Zuerst erfahren Sie aber noch, wer heute beim Fußball und beim Handball gewonnen hat.",
+   "6": "Eine Information für alle Fahrgäste der Straßenbahn: Viele Fahrer sind krank. Die Linie 3 kommt heute deshalb nur jede halbe Stunde, sonst fährt sie alle zehn Minuten.",
+   "7": "Heute Nacht sinken die Temperaturen zum ersten Mal in diesem Herbst unter null Grad. Holen Sie also Ihre Pflanzen vom Balkon, bevor Sie schlafen gehen.",
+   "8": "Heute Abend um acht besucht uns die neue Bürgermeisterin im Studio. Was möchten Sie von ihr wissen? Rufen Sie einfach während der Sendung an! Sie antwortet Ihnen gern persönlich.",
+   "9": "Die Handballerinnen aus Emden haben gestern Abend mit 24 zu 27 Toren verloren. Traurig war danach aber niemand. Weil auch die Mannschaft aus Cottbus kein Glück hatte, stehen unsere Spielerinnen weiterhin ganz oben in der Tabelle.",
+   "10": "In unserer Stadt hängen an vielen Bäumen reife Äpfel, aber niemand isst sie. Ab morgen bekommen deshalb zweihundert Bäume ein gelbes Band. Dort dürfen Sie so viele Früchte pflücken, wie Sie tragen können. Bezahlen müssen Sie nichts, nur Leitern sind aus Sicherheitsgründen verboten."
+  },
+  "t3": [
+   [
+    "Walid",
+    "Schönes Foto, Insa!"
+   ],
+   [
+    "Insa",
+    "Danke, Walid! Das war am neunzigsten Geburtstag meiner Großmutter. Sie sitzt vorne auf der Gartenbank, genau wie der Fotograf es wollte. Die anderen sind leider nicht dort, wo sie stehen sollten. Der kräftige Mann mit dem Bart ist mein Onkel Ottmar. Eigentlich war sein Platz direkt neben meiner Großmutter."
+   ],
+   [
+    "Walid",
+    "Da ist er aber nicht."
+   ],
+   [
+    "Insa",
+    "Nein, er musste wieder einmal telefonieren. Darum steht er noch draußen vor der Haustür."
+   ],
+   [
+    "Insa",
+    "Und hier siehst du Tante Rosemarie. Sie wollte unbedingt in der Mitte stehen, aber ihre neuen Schuhe waren zu klein, und nach zehn Minuten hatte sie schreckliche Schmerzen. Da hat sie sich einfach auf die unterste Stufe gesetzt, direkt neben die Blumentöpfe."
+   ],
+   [
+    "Walid",
+    "Die Arme! Und wer ist das?"
+   ],
+   [
+    "Insa",
+    "Meinst du die junge Frau, die von drinnen winkt? Das ist meine Cousine Lucie. Sie war stark erkältet und wollte niemanden anstecken. Darum ist sie im Wohnzimmer geblieben und schaut durch die Scheibe nach draußen."
+   ],
+   [
+    "Walid",
+    "Und die Kinder?"
+   ],
+   [
+    "Insa",
+    "Zwei Kinder findest du nur, wenn du genau hinschaust. Mein Neffe Fokko sollte eigentlich zwischen seinen Eltern stehen, aber Klettern macht ihm mehr Spaß. Oben zwischen den Blättern erkennst du seine roten Socken."
+   ],
+   [
+    "Walid",
+    "Tatsächlich! Und das andere?"
+   ],
+   [
+    "Insa",
+    "Meine Nichte Ama hat gerade mit unserem Hund gespielt, als der Fotograf alle gerufen hat. Man sieht nur ihre Füße, denn die Tischdecke ist unglaublich lang."
+   ],
+   [
+    "Walid",
+    "Lustig! Und wo ist dein Bruder?"
+   ],
+   [
+    "Insa",
+    "Hauke kommt immer zu spät. Er ist im letzten Moment aus dem Auto gesprungen und losgelaufen, aber vorne auf der Bank war kein Platz mehr frei. Hinter meiner Großmutter siehst du seinen Kopf und eine Hand."
+   ],
+   [
+    "Walid",
+    "Und wo bist du?"
+   ],
+   [
+    "Insa",
+    "Ich habe in der Küche Kaffee für alle gekocht, deshalb fehle ich auf dem Familienfoto."
+   ],
+   [
+    "Walid",
+    "Wie schade!"
+   ],
+   [
+    "Insa",
+    "Ach, meine Großmutter findet das Bild trotzdem wunderbar. Perfekte Fotos gibt es schließlich überall, sagt sie immer."
+   ],
+   [
+    "Walid",
+    "Da hat sie recht."
+   ],
+   [
+    "Insa",
+    "Jetzt hängt es in ihrem Schlafzimmer."
+   ]
+  ]
+ }
+}

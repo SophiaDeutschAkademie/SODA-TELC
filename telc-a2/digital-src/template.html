@@ -1,0 +1,1635 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex,nofollow">
+<title>telc A2 디지털 시험 | SODA Modelltest</title>
+<style>
+/* Pretendard (SIL Open Font License 1.1, digital-src/fonts/Pretendard-OFL.txt), Teilmenge mit den hier verwendeten Zeichen */
+@font-face{font-family:"Pretendard SODA";src:url(data:font/woff;base64,__UI_FONT__) format("woff");font-weight:45 930;font-style:normal;font-display:swap}
+:root{
+  --bg:#e7eaee;--panel:#fff;--bar:#f5f6f8;--line:#cbd2da;--line-2:#e2e6eb;
+  --ink:#1b2430;--ink-2:#434f5e;--muted:#68727f;
+  --acc:#1f5a9e;--acc-2:#17457a;--acc-w:#e6eef8;--acc-line:#9db9dc;
+  --warn:#a8322a;--warn-w:#fbecea;--mark:#ffe680;
+  --fs:16px;
+  --font:"Pretendard SODA",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- top bar ---------- */
+.top{display:flex;align-items:center;gap:14px;height:58px;padding:0 16px;background:#fff;border-bottom:1px solid var(--line);flex:none;position:relative;z-index:5}
+.top .logo{width:22px;height:auto;display:block;flex:none}
+.top .id{display:flex;flex-direction:column;min-width:0;line-height:1.25;padding-left:12px;border-left:1px solid var(--line-2)}
+.top .id b{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .id > span{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .sp{flex:1}
+.tool{display:flex;align-items:center;gap:6px}
+.hlp{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;background:#fff;font-weight:700;font-size:16px;color:var(--ink-2);padding:0}
+.hlp:hover{background:var(--acc-w)}
+.fz{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
+.fz button{border:0;background:none;width:34px;height:32px;padding:0;font-weight:700;color:var(--ink-2)}
+.fz button+button{border-left:1px solid var(--line-2)}
+.fz button[aria-pressed="true"]{background:var(--acc-w);color:var(--acc-2)}
+.fz .s1{font-size:12px}.fz .s2{font-size:14px}.fz .s3{font-size:17px}
+.vol{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:6px;padding:0 10px;height:34px;background:#fff;color:var(--ink-2)}
+.vol input{width:96px;accent-color:var(--acc)}
+.timer{display:flex;align-items:center;gap:9px;height:42px;padding:0 12px 0 10px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.timer svg{flex:none;color:var(--ink-2)}
+.timer .tl{display:flex;flex-direction:column;line-height:1.1}
+.timer .tl small{font-size:10.5px;color:var(--muted);letter-spacing:.02em}
+.timer .tl b{font-size:19px;font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.timer.low{border-color:var(--warn);background:var(--warn-w)}
+.timer.low b,.timer.low svg{color:var(--warn)}
+
+/* ---------- part tabs ---------- */
+.tabs{display:flex;align-items:stretch;gap:0;background:var(--bar);border-bottom:1px solid var(--line);flex:none;padding:0 10px;min-height:46px}
+.tabs .tl{display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
+.tabs .tl::-webkit-scrollbar{display:none}
+.tab{display:flex;align-items:center;gap:8px;border:0;border-top:3px solid transparent;background:none;padding:0 16px;font-weight:700;color:var(--ink-2);white-space:nowrap;position:relative}
+.tab .pr{font-weight:400;font-size:12px;color:var(--muted);background:#fff;border:1px solid var(--line-2);border-radius:10px;padding:0 7px;line-height:18px}
+.tab.done .pr{background:var(--acc-w);border-color:var(--acc-line);color:var(--acc-2)}
+.tab[aria-selected="true"]{background:#fff;border-top-color:var(--acc);color:var(--ink);box-shadow:1px 0 0 var(--line),-1px 0 0 var(--line)}
+.tab:disabled{cursor:not-allowed;color:#9aa3ad}
+.tab:disabled .pr{opacity:.6}
+.tab .lock{display:inline-flex;color:#9aa3ad}
+.tabs .tr{display:flex;align-items:center;gap:8px;padding-left:10px}
+.tbtn{display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:#fff;font-size:13.5px;font-weight:700;color:var(--ink-2);white-space:nowrap}
+.tbtn[aria-pressed="true"]{background:#fff6c7;border-color:#d9bf44;color:#5c4a00}
+.tbtn.icon{padding:0 9px}
+
+/* ---------- audio bar ---------- */
+.abar{display:flex;align-items:center;gap:14px;padding:9px 18px;background:#fff;border-bottom:1px solid var(--line);flex:none}
+.abar .st{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;white-space:nowrap;min-width:0}
+.abar .st .dot{width:10px;height:10px;border-radius:50%;background:#9aa3ad;flex:none}
+.abar.on .st .dot{background:var(--acc);animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.abar .pg{flex:1;height:6px;border-radius:3px;background:var(--line-2);overflow:hidden;min-width:60px}
+.abar .pg i{display:block;height:100%;width:0;background:var(--acc);transition:width .25s linear}
+.abar .tm{font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted);white-space:nowrap}
+
+/* ---------- main panes ---------- */
+.exam{display:flex;flex-direction:column;height:100vh;height:100dvh}
+.main{flex:1;min-height:0;display:flex;gap:12px;padding:12px}
+.pane{flex:1 1 0;min-width:0;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.pane.l{flex-basis:54%}.pane.r{flex-basis:46%}
+.pane.one{max-width:980px;margin:0 auto;width:100%}
+.ph{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:0 18px;border-bottom:1px solid var(--line-2);background:#fafbfc;flex:none}
+.ph h2{font-size:14px;font-weight:700;color:var(--ink-2);letter-spacing:.01em}
+.ph .sub{display:flex;gap:4px}
+.ph .sub button{border:1px solid var(--line);background:#fff;border-radius:5px;padding:3px 10px;font-size:13px;font-weight:700;color:var(--ink-2)}
+.ph .sub button[aria-current="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.pb{flex:1;overflow:auto;padding:20px 24px 48px;font-size:var(--fs);line-height:1.62;-webkit-overflow-scrolling:touch}
+.pb.mk{cursor:text}
+.pb.mk ::selection{background:var(--mark)}
+mark.hl{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
+.pb.mk mark.hl{cursor:pointer}
+.inst{color:var(--ink-2);font-weight:500;margin-bottom:16px}
+.inst+.inst{margin-top:-8px}
+.ctx{margin-bottom:16px;padding:12px 14px;background:#f6f8f9;border-left:3px solid var(--line);border-radius:0 4px 4px 0}
+.h1t{font-size:calc(var(--fs)*1.15);font-weight:700;margin-bottom:10px}
+
+/* texts */
+.card{border:1px solid var(--line);border-radius:6px;padding:16px 18px;background:#fff}
+.blog .bh{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.86em;color:var(--muted);border-bottom:1px solid var(--line-2);padding-bottom:8px;margin-bottom:12px}
+.blog .bh b{color:var(--ink-2)}
+.blog h3,.art h3{font-size:1.3em;line-height:1.25;margin-bottom:10px}
+.blog p,.art p,.doc p{margin:0 0 .75em}
+.blog .cl{margin-top:.6em}
+.art .lead{font-weight:600;color:var(--ink-2);margin-bottom:12px}
+.art .src{text-align:right;font-size:.85em;color:var(--muted);margin-top:8px}
+.art .fn{font-size:.85em;color:var(--muted);margin-top:8px}
+/* ---------- Anzeigen (Lesen Teil 3) ---------- */
+.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px 16px;align-items:start}
+.adw{min-width:0}
+.adl{display:flex;align-items:flex-end;gap:8px;font-weight:800;font-size:1.05em;line-height:1;margin:0 0 7px;color:var(--ink)}
+.adl::after{content:"";flex:1;border-bottom:1px solid #8a9099;margin-bottom:2px}
+.a2ad{display:grid;grid-template-columns:78px minmax(0,1fr);gap:13px;align-items:start;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:12px 13px;overflow-wrap:break-word}
+.a2ad .pic{display:flex;align-items:center;justify-content:center;width:78px;height:92px;border-radius:6px;background:#efe6d6;padding:7px}
+.a2ad .pic img{display:block;max-width:100%;max-height:100%;width:auto;height:auto}
+.a2ad h4{margin:0;font-size:1.06em;line-height:1.25}
+.a2ad .tg{margin:2px 0 6px;font-size:.8em;font-weight:700;line-height:1.35;color:var(--muted)}
+.a2ad p{margin:0 0 .45em;font-size:.94em;line-height:1.5}
+.a2ad .af{margin:0;font-size:.84em;font-weight:700;color:var(--ink-2)}
+.adw:nth-child(4n+2) .pic{background:#e3e8ef}.adw:nth-child(4n+3) .pic{background:#ece3da}.adw:nth-child(4n+4) .pic{background:#e4eae2}
+.look-app .a2ad .pic{width:66px;height:66px;border-radius:16px;margin:2px 6px 0}
+.look-cast .a2ad .pic{height:78px;border-radius:8px}
+.look-karte .a2ad{grid-template-columns:minmax(0,1fr)}
+.look-karte .a2ad .pic{width:100%;height:104px}
+.themeh{font-size:1.12em;font-weight:700;margin:0 0 14px}
+.q{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line-2)}
+.q:last-child{border-bottom:0}
+.q .qn{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em;background:#fff;color:var(--ink-2)}
+.q.ans .qn{background:var(--acc);border-color:var(--acc);color:#fff}
+.q.ex{background:#f7f8f9;margin:0 -12px;padding-left:12px;padding-right:12px;border-radius:6px;border-bottom:0;margin-bottom:6px}
+.q.ex .qn{font-size:.72em;border-style:dashed}
+.q .bsp{display:block;font-size:.72em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.q .qt{margin:3px 0 8px}
+.q.flash{animation:flash 1.2s ease}
+@keyframes flash{0%,40%{background:#fff6c7}100%{background:transparent}}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opts.row{flex-direction:row;flex-wrap:wrap;gap:8px}
+.opt{position:relative;display:flex;align-items:flex-start;gap:10px;padding:8px 12px;border:1px solid var(--line-2);border-radius:6px;cursor:pointer;background:#fff;line-height:1.45}
+.opts.row .opt{min-width:112px}
+.opt:hover{background:#f1f5fa;border-color:var(--line)}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt .rb{width:18px;height:18px;border:2px solid #7c8693;border-radius:50%;flex:none;margin-top:2px;position:relative;background:#fff}
+.opt .lt{font-weight:700;color:var(--ink-2);min-width:12px}
+.opt.on{background:var(--acc-w);border-color:var(--acc-line)}
+.opt.on .rb{border-color:var(--acc)}
+.opt.on .rb::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--acc)}
+.opt input:focus-visible+.rb{outline:2px solid var(--acc);outline-offset:2px}
+.opt.dis{cursor:default}
+.opt.dis:hover{background:#fff}
+.q.ex .opt{background:transparent}
+.q.ex .opt.on{background:#e9ecef;border-color:#c5ccd3}
+.q.ex .opt.on .rb{border-color:#7c8693}
+.q.ex .opt.on .rb::after{background:#7c8693}
+.selw{display:flex;align-items:center;gap:10px;margin-top:6px;flex-wrap:wrap}
+.selw label{font-size:.92em;color:var(--ink-2);font-weight:700}
+.selw select{min-width:92px;height:36px;border:1.5px solid var(--line);border-radius:6px;background:#fff;padding:0 10px;font-weight:700}
+.q.ans .selw select{border-color:var(--acc);background:var(--acc-w)}
+.grid{width:100%;border-collapse:collapse;font-size:var(--fs)}
+.grid th{font-size:.82em;color:var(--ink-2);text-align:center;padding:6px 4px 8px;vertical-align:bottom;border-bottom:2px solid var(--line);line-height:1.3;position:sticky;top:-20px;background:#fff;z-index:2;box-shadow:0 1px 0 var(--line)}
+.grid th:first-child,.grid th:nth-child(2){text-align:left}
+.grid th .k{display:block;font-size:1.05em;color:var(--ink)}
+.grid td{border-bottom:1px solid var(--line-2);padding:10px 4px;vertical-align:middle}
+.grid td.no{width:40px;font-weight:700;color:var(--ink-2)}
+.grid td.c{width:84px;text-align:center}
+.grid tr.ex td{background:#f7f8f9}
+.grid tr.ans td.no{color:var(--acc)}
+.grid .bsp{display:block;font-size:.72em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.cell{display:inline-flex;width:40px;height:40px;align-items:center;justify-content:center;border-radius:50%;cursor:pointer;position:relative}
+.cell:hover{background:#eef2f8}
+.cell input{position:absolute;opacity:0}
+.cell .rb{width:20px;height:20px;border:2px solid #7c8693;border-radius:50%;position:relative;background:#fff}
+.cell.on .rb{border-color:var(--acc)}
+.cell.on .rb::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--acc)}
+.cell input:focus-visible+.rb{outline:2px solid var(--acc);outline-offset:2px}
+tr.ex .cell.on .rb{border-color:#7c8693}tr.ex .cell.on .rb::after{background:#7c8693}
+.txh{font-size:.8em;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:18px 0 0;padding-top:12px;border-top:2px solid var(--line-2)}
+.txh:first-child{margin-top:0;border-top:0;padding-top:0}
+
+/* Schreiben */
+.task p{margin:0 0 .7em}
+.task ul{margin:0 0 .9em;padding-left:1.2em}
+.task ul li{margin:.25em 0}
+.post{border:1px solid var(--line);border-radius:6px;margin:4px 0 14px;overflow:hidden}
+.post .pt{display:flex;justify-content:space-between;gap:10px;background:#f3f5f7;padding:6px 12px;font-size:.85em;color:var(--ink-2);border-bottom:1px solid var(--line-2)}
+.post .pa{padding:10px 12px 0;font-weight:700;font-size:.9em}
+.post p{padding:4px 12px 12px;margin:0}
+.wr{display:flex;flex-direction:column;flex:1;min-height:0}
+.wr .pb{display:flex;flex-direction:column;padding:14px 16px 12px;gap:10px}
+.sz{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.sz span{font-size:12px;color:var(--muted);margin-right:4px}
+.sz button{min-width:32px;height:30px;border:1px solid var(--line);border-radius:5px;background:#fff;font-weight:700;font-size:15px;padding:0 6px}
+.sz button:hover{background:var(--acc-w)}
+textarea.ed{flex:1;min-height:260px;width:100%;resize:none;border:1.5px solid var(--line);border-radius:6px;padding:14px 16px;font-size:var(--fs);line-height:1.65;background:#fff}
+textarea.ed:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-w)}
+.wc{display:flex;justify-content:space-between;align-items:center;font-size:13.5px;color:var(--muted)}
+.wc b{color:var(--ink);font-variant-numeric:tabular-nums;font-size:15px}
+
+
+/* ---------- telc A2: Notizen, Wegweiser, Zeitung, Ausweis, Formular ---------- */
+input.nin{width:100%;height:42px;border:1.5px solid var(--line);border-radius:6px;padding:0 12px;background:var(--panel);font-size:var(--fs);color:var(--ink)}
+input.nin:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-w)}
+.q.ans input.nin,.fr.ans input.nin{border-color:var(--acc)}
+input.nin:disabled{background:var(--soft,#f1f3f5);color:var(--ink-2);opacity:1;-webkit-text-fill-color:currentColor}
+.memo{border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:11px 14px 13px;max-width:640px}
+.memo .mh{margin:0 0 8px;font-weight:700}
+.memo .ml{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.memo .ml input.nin{flex:1 1 120px;width:100px;min-width:0;max-width:330px}
+.q.ex .memo{background:transparent}
+.rate{display:inline-flex;gap:4px}
+.rate button{width:34px;height:30px;border:1px solid var(--line);border-radius:5px;background:var(--panel);font-weight:700;color:var(--ink-2);padding:0}
+.rate button.on{background:var(--acc-w);border-color:var(--acc);color:var(--acc-2)}
+.rate button.no.on{background:var(--warn-w);border-color:var(--warn);color:var(--warn)}
+table.rv td.m.r{width:84px;white-space:nowrap}
+.mgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:6px 30px;align-items:start}
+.mgrid .hlist{margin-bottom:0;position:sticky;top:0}
+.leadq{font-size:1.1em;font-weight:700;margin:0 0 12px}
+.board{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel)}
+.board .bh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:11px 16px;background:#27313d;color:#fff}
+.board .bh b{font-size:1.08em}
+.board .bh small{font-size:.78em;font-weight:700;color:#c5ced8}
+.board .br{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:14px;padding:11px 16px;border-top:1px solid var(--line-2);line-height:1.6}
+.board .bf{font-weight:700;color:var(--ink)}
+.board .bt{color:var(--ink-2)}
+.board .bt span{white-space:nowrap}
+.board .bt span small{font-size:.8em;color:var(--muted);margin-left:.35em}
+.art .pap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84em;color:var(--muted);border-bottom:1px solid var(--line-2);padding-bottom:8px;margin-bottom:14px}
+.art .pap b{color:var(--ink-2)}
+.art .pic2{display:block;width:100%;max-height:300px;object-fit:contain;border-radius:6px;background:#fff;margin:0 0 14px}
+.art .pic2.sq{float:right;width:34%;max-width:190px;margin:2px 0 10px 18px}
+.docs{display:grid;gap:14px;margin-top:4px}
+.idc{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:13px 16px}
+.idc .dt{display:flex;justify-content:space-between;gap:10px;font-size:.82em;font-weight:700;color:var(--muted);border-bottom:1px solid var(--line-2);padding-bottom:7px;margin-bottom:11px}
+.idc .dg{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:start}
+.idc .dg img{display:block;width:92px;height:112px;object-fit:cover;border-radius:5px;background:#dfe4ea}
+.idc dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 14px;margin:0;line-height:1.5}
+.idc dt{color:var(--muted);font-size:.88em}
+.idc dd{margin:0;font-weight:700}
+.idc .org{font-weight:700;font-size:1.08em;margin:0 0 3px}
+.idc p{margin:0 0 2px}
+.frm{border:1px solid var(--line);border-radius:8px;background:var(--panel);overflow:hidden}
+.frm .fh{padding:12px 16px;background:#27313d;color:#fff}
+.frm .fh b{display:block;font-size:1.1em}
+.frm .fh span{font-size:.88em;color:#c5ced8}
+.fr{display:grid;grid-template-columns:30px minmax(0,11em) minmax(0,1fr);gap:4px 12px;align-items:center;padding:10px 16px;border-top:1px solid var(--line-2)}
+.fr .fl{font-size:.92em;color:var(--ink-2);line-height:1.35}
+.fr .fv{font-weight:700}
+.fr .qn{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.82em;background:var(--panel);color:var(--ink-2)}
+.fr .qn.e{border-style:dashed}
+.fr.ans .qn{background:var(--acc);border-color:var(--acc);color:#fff}
+.fr.flash{animation:flash 1.2s ease}
+.fr .opts{gap:5px}
+.fr .opt{padding:6px 10px}
+.mailto{border-bottom:1px solid var(--line-2);padding:0 0 8px;margin:0 0 12px;font-size:.92em;color:var(--ink-2)}
+@media (max-width:900px){.mgrid{grid-template-columns:minmax(0,1fr);gap:16px}.mgrid .hlist{position:static}}
+@media (max-width:560px){.board .br{grid-template-columns:minmax(0,1fr);gap:2px}.fr{grid-template-columns:30px minmax(0,1fr)}.fr .fv,.fr .fi{grid-column:2}.idc .dg{grid-template-columns:72px minmax(0,1fr);gap:12px}.idc .dg img{width:72px;height:88px}.idc dl{grid-template-columns:minmax(0,1fr);gap:0}.idc dd{margin-bottom:5px}.art .pic2.sq{width:42%}}
+html[data-theme="dark"] .frm .fh{border-bottom:1px solid var(--line)}
+html[data-theme="dark"] .q.ex .memo{border-color:#4A5668}
+
+/* ---------- telc: Texte, Luecken, Hilfslisten ---------- */
+.txs .tn{display:flex;align-items:center;gap:10px;font-size:1.05em;margin:0 0 6px}
+.txs .tn b{display:inline-flex;width:28px;height:28px;border-radius:4px;background:var(--ink);color:#fff;align-items:center;justify-content:center;font-size:.9em}
+.txs .tb{padding:0 0 18px;margin:0 0 18px;border-bottom:1px solid var(--line-2)}
+.txs .tb:last-child{border-bottom:0;margin-bottom:0}
+.txs p,.doc p{margin:0 0 .75em}
+.art .iq{font-weight:700;color:var(--ink-2)}
+.rh{font-size:.8em;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.hlist{list-style:none;padding:0;margin:0 0 18px;border:1px solid var(--line);border-radius:6px;background:#f8f9fb}
+.hlist li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;padding:7px 12px;border-bottom:1px solid var(--line-2);line-height:1.4}
+.hlist li:last-child{border-bottom:0}
+.hlist li b{color:var(--ink-2)}
+.hlist li.used{color:#8a929d}
+.hlist li.used span{text-decoration:line-through;text-decoration-color:#b4bbc4}
+.gapx{display:inline-flex;align-items:baseline;gap:6px;min-width:84px;margin:0 2px;padding:0 6px;border-bottom:2px solid var(--ink-2);background:#f1f4f9;border-radius:3px 3px 0 0;cursor:pointer;font-weight:700;line-height:1.45;vertical-align:baseline}
+.gapx b{font-size:.74em;color:var(--muted)}
+.gapx i{font-style:normal;color:var(--ink)}
+.gapx.filled{background:var(--acc-w);border-bottom-color:var(--acc)}
+.gapx.filled b{color:var(--acc-2)}
+.gapx:hover{background:#e3eaf4}
+.wbox{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 14px;border:1px solid var(--line);border-radius:6px;background:#f8f9fb;padding:10px 14px;margin:0 0 18px;font-size:.92em}
+.wbox span{display:flex;gap:8px;padding:3px 0;letter-spacing:.03em}
+.wbox span b{color:var(--ink-2);min-width:14px}
+.wbox span.used{color:#8a929d;text-decoration:line-through;text-decoration-color:#b4bbc4}
+.opts.row.w .opt{min-width:132px}
+.ads.one{grid-template-columns:minmax(0,560px);margin:4px 0 16px}
+.task .ctxl{font-weight:700}
+.task ol,.task ul.pts{margin:.2em 0 .9em;padding-left:1.25em}
+.task .chl p{margin:0 0 .25em}
+.wc.low b{color:var(--warn)}
+.mailbox{border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:6px;background:#f8f9fb;padding:12px 16px 4px;margin:4px 0 14px}
+.mailbox p{margin:0 0 .7em}
+.mdl.pp{white-space:normal}
+.mdl.pp p{position:relative;margin:0 0 .75em;padding-left:30px}
+.mdl.pp p.nolp{padding-left:0}
+.mdl.pp .lp{position:absolute;left:0;top:.15em;display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:50%;background:var(--acc);color:#fff;font-size:12.5px;font-weight:700}
+.mnotes{white-space:pre-wrap;font-family:var(--font);font-size:14px;line-height:1.55;color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:10px 0 0}
+html[data-theme="dark"] .mailbox{background:var(--soft)}
+html[data-theme="dark"] .mnotes{background:var(--panel)}
+@media (max-width:560px){.wbox{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- footer ---------- */
+.foot{display:flex;align-items:center;gap:14px;min-height:60px;padding:8px 16px;background:#fff;border-top:1px solid var(--line);flex:none}
+.ovw{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
+.ovw .lbl{font-size:11.5px;color:var(--muted);line-height:1.25;white-space:nowrap}
+.ovw .lbl b{display:block;color:var(--ink);font-size:13px}
+.chips{display:flex;align-items:center;gap:3px;overflow-x:auto;scrollbar-width:thin;padding:4px 2px;min-width:0}
+.chip{flex:none;min-width:25px;height:26px;padding:0 2px;border:1px solid var(--line);border-radius:4px;background:#fff;font-size:11.5px;font-weight:700;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.chip.ans{background:var(--acc);border-color:var(--acc);color:#fff}
+.chip.cur{box-shadow:0 0 0 2px var(--ink)}
+.chip:disabled{opacity:.45;cursor:not-allowed}
+.gap{flex:none;width:7px}
+.foot .ovbtn{display:none}
+.nav{display:flex;gap:8px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:40px;padding:0 18px;border-radius:6px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:14.5px;color:var(--ink);white-space:nowrap;text-decoration:none}
+.btn:hover{background:#f3f5f7}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.pri:hover{background:var(--acc-2)}
+.btn.out{border-color:var(--acc);color:var(--acc-2)}
+.btn:disabled{opacity:.42;cursor:not-allowed}
+.btn.sm{height:34px;padding:0 13px;font-size:13.5px}
+
+/* ---------- overlays ---------- */
+.mbg{position:fixed;inset:0;background:rgba(14,22,31,.56);display:flex;align-items:center;justify-content:center;z-index:900;padding:16px}
+.modal{background:#fff;border-radius:8px;width:100%;max-width:470px;padding:22px 24px 20px;box-shadow:0 18px 50px rgba(0,0,0,.28)}
+.modal h3{font-size:18px;margin-bottom:8px}
+.modal p{color:var(--ink-2);margin-bottom:6px}
+.modal .ko{font-size:13px;color:var(--muted)}
+.modal .mb{display:flex;justify-content:flex-end;gap:8px;margin-top:18px;flex-wrap:wrap}
+.ovgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px;margin-top:12px}
+.ovgrid .chip{height:36px;font-size:13px}
+.ovgrid .tp{grid-column:1/-1;font-size:12px;font-weight:700;color:var(--muted);margin-top:6px}
+.toast{position:fixed;left:50%;top:70px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:6px;font-size:14px;font-weight:700;z-index:950;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:calc(100% - 32px);text-align:center}
+.toast.w{background:var(--warn)}
+.hole{position:fixed;z-index:1000;border-radius:7px;box-shadow:0 0 0 9999px rgba(12,19,28,.64);outline:3px solid #fff;pointer-events:none;transition:all .25s ease}
+.tip{position:fixed;z-index:1001;width:340px;max-width:calc(100vw - 24px);background:#fff;border-radius:8px;padding:16px 18px 14px;box-shadow:0 12px 36px rgba(0,0,0,.3)}
+.tip .stp{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.tip p{margin:6px 0 0;font-size:15px;color:var(--ink)}
+.tip p.ko{font-size:13px;color:var(--muted);margin-top:6px}
+.tip .tb{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px}
+.tipblock{position:fixed;inset:0;z-index:999}
+
+/* ---------- start / end / result pages ---------- */
+.page{min-height:100vh;display:flex;flex-direction:column}
+.pgm{flex:1;display:flex;align-items:flex-start;justify-content:center;padding:28px 16px 48px}
+.sheet{background:#fff;border:1px solid var(--line);border-radius:8px;width:100%;max-width:760px;padding:30px 34px 28px}
+.sheet .ey{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.sheet h1{font-size:28px;line-height:1.2;margin:6px 0 4px}
+.sheet .sl{color:var(--muted)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px}
+.facts span{border:1px solid var(--line-2);background:#f6f8f9;border-radius:5px;padding:5px 11px;font-size:13.5px;font-weight:700;color:var(--ink-2)}
+.rules{border-top:1px solid var(--line-2);padding-top:16px;margin-bottom:18px}
+.rules h2{font-size:15px;margin-bottom:8px}
+.rules ul{padding-left:1.15em;margin:0}
+.rules li{margin:6px 0}
+.rules li small{display:block;color:var(--muted);font-size:13px}
+.namef{display:flex;flex-direction:column;gap:6px;margin:6px 0 20px;max-width:360px}
+.namef label{font-size:13px;font-weight:700;color:var(--ink-2)}
+.namef input{height:40px;border:1.5px solid var(--line);border-radius:6px;padding:0 12px}
+.namef input:focus{outline:none;border-color:var(--acc)}
+.sub{margin:22px 0 0;padding:16px 18px;border:1px solid var(--line);border-radius:8px}
+.sub h3{margin:0 0 4px;font-size:16px}
+.sub h3 em{font-style:normal;font-size:12.5px;font-weight:700;color:var(--muted);margin-left:8px}
+.sub p{margin:6px 0 0;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.sub p.mem{color:inherit;font-weight:700}
+.sub .nm{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 4px;font-size:14px;font-weight:700}
+.sub .nm input{height:38px;min-width:200px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit;font:inherit;font-weight:500}
+.sub .st{font-size:13.5px;font-weight:700}
+.sub .st.ok{color:#1f7a4d}
+.sub .st.no{color:#b3261e}
+#autoSt{font-size:13.5px;font-weight:700}
+#autoSt.ok{color:#1f7a4d}
+#autoSt.no{color:#b3261e}
+.sub a{color:inherit;text-decoration:underline}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.note{margin-top:16px;font-size:13px;color:var(--muted)}
+.back{display:inline-block;margin-top:22px;font-size:13.5px;font-weight:700;color:var(--ink-2);text-decoration:none}
+.back:hover{text-decoration:underline}
+.score{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.score .bx{flex:1 1 150px;border:1px solid var(--line-2);border-radius:8px;padding:12px 14px;background:#f8f9fa}
+.score .bx small{display:block;font-size:12px;color:var(--muted);font-weight:700}
+.score .bx b{font-size:26px;font-variant-numeric:tabular-nums}
+.score .bx.ok{border-color:var(--acc-line);background:var(--acc-w)}
+.score .bx.ok b{color:var(--acc-2)}
+.score .bx.no{border-color:#e3b4ae;background:var(--warn-w)}
+.score .bx.no b{color:var(--warn)}
+.tparts{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 18px}
+.tparts span{font-size:13px;border-radius:5px;padding:4px 10px;background:#f2f4f6;color:var(--ink-2);font-weight:700}
+table.rv{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+table.rv th{text-align:left;font-size:12px;color:var(--muted);border-bottom:2px solid var(--line);padding:6px}
+table.rv td{border-bottom:1px solid var(--line-2);padding:8px 6px;vertical-align:top}
+table.rv td.n{font-weight:700;width:40px}
+table.rv td.m{width:34px;text-align:center;font-weight:700}
+table.rv tr.ok td.m{color:var(--acc)}
+table.rv tr.no td.m{color:var(--warn)}
+table.rv tr.no td.g{color:var(--warn)}
+table.rv .tp td{background:#f6f8f9;font-weight:700;font-size:12.5px;color:var(--ink-2);letter-spacing:.04em}
+.rvq{color:var(--ink-2);font-size:13px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.wtask{border:1px solid var(--line-2);border-radius:8px;padding:14px 16px;margin-top:14px}
+.wtask h3{font-size:16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.wtask h3 small{font-size:13px;color:var(--muted)}
+.wtask pre,.mdl{white-space:pre-wrap;font-family:var(--font);font-size:15px;line-height:1.6;background:#f8f9fa;border-radius:6px;padding:12px 14px;margin:10px 0 0}
+.mdl{background:var(--acc-w)}
+.terr{font-size:13px;color:var(--ink-2);margin-top:8px}
+details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2);margin-top:10px}
+
+/* ---------- responsive ---------- */
+@media (max-width:1440px){.ovw .lbl{display:none}}
+@media (max-width:900px){
+  .exam{height:auto;min-height:100vh}
+  .top{position:sticky;top:0}
+  .top .id > span{display:none}
+  .tabs{position:sticky;top:58px;z-index:4}
+  .abar{position:sticky;top:104px;z-index:4}
+  .vol input{width:70px}
+  .main{flex-direction:column;padding:10px;gap:10px}
+  .pane{flex:none}
+  .pb{overflow:visible}
+  .chips{display:none}
+  .foot .ovbtn{display:inline-flex}
+  .foot{position:sticky;bottom:0;z-index:4}
+  textarea.ed{min-height:320px}
+  .grid thead th{top:156px}
+}
+@media (max-width:560px){
+  .top{gap:8px;padding:0 10px;height:54px}
+  .tabs{top:54px}
+  .abar{top:100px}
+  .top .id{padding-left:8px}
+  .top .id b{font-size:14px}
+  .top .gz{display:none}
+  .fz button{width:28px}
+  .hlp{display:none}
+  .vol{padding:0 6px}.vol input{width:52px}
+  .timer{padding:0 8px;height:40px;gap:6px}.timer .tl small{display:none}.timer .tl b{font-size:17px}
+  .tab{padding:0 11px}
+  .tabs .tr .tx{display:none}
+  .pb{padding:16px 16px 32px}
+  .foot{gap:6px;padding:8px 10px}
+  .btn{padding:0 12px}
+  #prev .tx{display:none}
+  #prev{padding:0 11px}
+  .sheet{padding:22px 18px}
+  .sheet h1{font-size:23px}
+  .abar{padding:8px 12px;gap:10px}
+  .abar .sx{display:none}
+  .vol input{width:44px}
+  .ovw{flex:0 1 auto}
+  /* Ergebnisliste: Aufgabe oben, darunter Antwort und Lösung nebeneinander */
+  table.rv,table.rv tbody{display:block}
+  table.rv thead{display:none}
+  table.rv tr{display:grid;grid-template-columns:26px minmax(0,1fr) minmax(0,1fr) auto;column-gap:8px;padding:9px 0;border-bottom:1px solid var(--line-2)}
+  table.rv td{display:block;border:0;padding:0;overflow-wrap:break-word;hyphens:auto}
+  table.rv td.n{width:auto;grid-row:1 / span 2;padding-left:4px}
+  table.rv td.rvq{grid-column:2 / 4;padding-bottom:5px}
+  table.rv td.g{grid-column:2;grid-row:2}
+  table.rv td.l{grid-column:3;grid-row:2}
+  table.rv td.g::before,table.rv td.l::before{display:block;font-size:11.5px;font-weight:400;color:var(--muted)}
+  table.rv td.g::before{content:"Ihre Antwort"}
+  table.rv td.l::before{content:"Lösung"}
+  table.rv td.m,table.rv td.m.r{width:auto;min-width:26px;grid-column:4;grid-row:1 / span 2;align-self:center}
+  table.rv tr.tp{display:block;padding:0;border:0}
+  table.rv tr.tp td{padding:7px 8px}
+}
+@media (max-width:400px){
+  .top .logo{display:none}
+  .top .id{padding-left:0;border-left:0}
+}
+@media print{.top,.tabs,.foot,.abar{display:none}}
+</style>
+<script id="soda-portal-login" src="../assets/portal-login.js?v=20261130a"></script>
+</head>
+<body>
+<div id="app"></div>
+<audio id="aud" preload="auto"></audio>
+<script id="exam-data" type="application/json">__EXAM_DATA__</script>
+<script>
+(function () {
+  'use strict';
+
+  /* SODA-SUBMIT: 제출 주소(Google Apps Script 웹 앱). tools/제출 받기/ 설정 안내.md 참고. */
+  var SUBMIT_URL = 'https://script.google.com/macros/s/AKfycbxMAWjrhVgLqgKBYa3tZBIxbfnQ7Y1DYzmKO9fOonJbSdHE6_g1TDEXeykziZo1ujTt7g/exec';
+  var EXAM_LABEL = 'telc A2';
+  var SPRECHEN_ID = '';
+  var NO_NAME = '(이름 없음)';
+  var SPRECHEN = 'https://sophiadeutschakademie.github.io/SODA-Lehrwerk/sprechen/';
+
+  var D = JSON.parse(document.getElementById('exam-data').textContent);
+  var LOGO = '__LOGO_DATA_URI__';
+  var PREFIX = 'sodaTelcA2.v1.';
+  var MOD = {
+    hoeren: { name: 'Hören', full: 'Hören', minutes: 20, ko: '듣기' },
+    lesen: { name: 'Lesen und Schreiben', full: 'Lesen und Schreiben', minutes: 50, ko: '읽기·쓰기' }
+  };
+  var WORDS_AIM = 40;   /* Schreiben Teil 2: „zusammen etwa 40 Wörter“ */
+  var FS = [16, 18, 20.5];
+
+  /* ---------- helpers ---------- */
+  function lsGet(k) { try { var v = window.localStorage.getItem(PREFIX + k); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+  function lsSet(k, v) { try { window.localStorage.setItem(PREFIX + k, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } }
+  function lsDel(k) { try { window.localStorage.removeItem(PREFIX + k); } catch (e) { /* storage unavailable */ } }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function fmt(sec) {
+    sec = Math.max(0, Math.ceil(sec));
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+  }
+  function wordCount(t) {
+    var m = String(t || '').match(/[A-Za-zÀ-ÖØ-öø-ÿĀ-žẞ0-9]+(?:['’\-][A-Za-zÀ-ÖØ-öø-ÿĀ-žẞ0-9]+)*/g);
+    return m ? m.length : 0;
+  }
+  function nowStr() {
+    var d = new Date();
+    function p(n) { return (n < 10 ? '0' : '') + n; }
+    return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+  }
+  var ICON = {
+    clock: '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 5.5V10l3 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>',
+    lock: '<svg width="13" height="13" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.5" y="6" width="9" height="6.5" rx="1.3" fill="currentColor"/><path d="M4.5 6V4.5a2.5 2.5 0 0 1 5 0V6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>',
+    check: '<svg width="13" height="13" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5 5.6 10.5 11.5 3.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    marker: '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13.5h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4.2 10.6 10.6 4.2l2 2-6.4 6.4H4.2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>',
+    erase: '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.2 13.5h7.3M2.8 10.2l6.4-6.4 3.4 3.4-5.6 5.6H5.1z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>',
+    vol: '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 7h2.6L9 4v10l-3.4-3H3z" fill="currentColor"/><path d="M11.5 6.2a4 4 0 0 1 0 5.6M13.4 4.3a6.7 6.7 0 0 1 0 9.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',
+    prev: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M8.8 2.5 4.3 7l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    next: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5.2 2.5 9.7 7l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+  };
+
+  /* ---------- route ---------- */
+  function parseRoute() {
+    var m = /^#?(\d{1,2})-(lesen|hoeren|schreiben)(?:-(ergebnis))?$/.exec(location.hash);
+    return m ? { mt: m[1], mod: m[2] === 'schreiben' ? 'lesen' : m[2], view: m[3] || '' } : null;   /* Lesen und Schreiben sind in der Prüfung ein Teil (50 Minuten) */
+  }
+  var R = parseRoute();
+  if (!R || !D.tests[R.mt]) { location.replace('index.html#digital'); return; }
+  var T = D.tests[R.mt];
+  if (T.minutes && T.minutes.hoeren) MOD.hoeren.minutes = T.minutes.hoeren;   /* Prüfungszeit laut Aufgabenheft: ca. 20 Minuten */
+  var STATE_KEY = 'mt' + R.mt + '.' + R.mod + '.state';
+  var RESULT_KEY = 'mt' + R.mt + '.' + R.mod + '.result';
+  var BACK = 'index.html#d' + R.mt;
+  var app = document.getElementById('app');
+  var AUD = document.getElementById('aud');
+  document.title = 'telc A2 Modelltest ' + T.id + ' · ' + MOD[R.mod].name + ' | SODA Modelltest';   /* 링크 이름(저장소 README) */
+  window.addEventListener('hashchange', function () { location.reload(); });
+
+  /* ---------- item renderers ---------- */
+  function optRow(no, val, label, letter, checked, dis) {
+    return '<label class="opt' + (checked ? ' on' : '') + (dis ? ' dis' : '') + '"><input type="radio" name="a' + esc(no) + '" value="' + esc(val) + '"' +
+      (checked ? ' checked' : '') + (dis ? ' disabled' : ' data-no="' + esc(no) + '"') + '><span class="rb"></span>' +
+      (letter ? '<span class="lt">' + esc(letter) + '</span>' : '') + '<span>' + esc(label) + '</span></label>';
+  }
+  function qWrap(no, inner) {
+    return '<div class="q" id="q-' + esc(no) + '"><div class="qn">' + esc(no) + '</div><div class="qb">' + inner + '</div></div>';
+  }
+  function rfItem(it) {
+    return qWrap(it.no, '<p class="qt">' + esc(it.text) + '</p><div class="opts row" role="radiogroup" aria-label="Aufgabe ' + esc(it.no) + '">' +
+      optRow(it.no, 'R', 'richtig (+)', '', false, false) + optRow(it.no, 'F', 'falsch (–)', '', false, false) + '</div>');
+  }
+  /* Beispiel: Lösung ist angekreuzt, nichts ist anklickbar */
+  function exWrap(inner) { return '<div class="q ex"><div class="qn">0</div><div class="qb"><span class="bsp">Beispiel</span>' + inner + '</div></div>'; }
+  function exABC(ex) {
+    return ex ? exWrap('<p class="qt">' + esc(ex.stem) + '</p><div class="opts">' + ['a', 'b', 'c'].map(function (k) { return optRow('ex', k, ex.options[k], k, k === ex.answer, true); }).join('') + '</div>') : '';
+  }
+  function exRF(ex) {
+    return ex ? exWrap('<p class="qt">' + esc(ex.text) + '</p><div class="opts row">' + optRow('ex', 'R', 'richtig (+)', '', ex.answer === 'R', true) + optRow('ex', 'F', 'falsch (–)', '', ex.answer === 'F', true) + '</div>') : '';
+  }
+  /* Hören Teil 1: Notizen ergänzen */
+  function memo(it, field) {
+    return '<div class="memo"><p class="mh">' + esc(it.head) + '</p><div class="ml">' + (it.pre ? '<span>' + esc(it.pre) + '</span>' : '') + field + (it.post ? '<span>' + esc(it.post) + '</span>' : '') + '</div></div>';
+  }
+  function gapInput(no, label) {
+    return '<input class="nin" type="text" data-no="' + esc(no) + '" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="60" aria-label="' + esc(label) + '">';
+  }
+  function memoItem(it) { return qWrap(it.no, memo(it, gapInput(it.no, 'Notiz ' + it.no + ': ' + it.pre))); }
+  function exMemo(ex) { return exWrap(memo(ex, '<input class="nin" type="text" value="' + esc(ex.answer) + '" disabled aria-label="Beispiel">')); }
+  function abcItem(it) {
+    var h = '<p class="qt">' + esc(it.stem) + '</p><div class="opts" role="radiogroup" aria-label="Aufgabe ' + esc(it.no) + '">';
+    ['a', 'b', 'c'].forEach(function (k) { h += optRow(it.no, k, it.options[k], k, false, false); });
+    return qWrap(it.no, h + '</div>');
+  }
+  function selItem(it, label, keys, fmtOpt) {
+    var h = '<p class="qt">' + it.prompt + '</p><div class="selw">' + (label ? '<label for="s-' + esc(it.no) + '">' + esc(label) + '</label>' : '') +
+      '<select id="s-' + esc(it.no) + '" data-no="' + esc(it.no) + '" aria-label="Aufgabe ' + esc(it.no) + '"><option value="">–</option>';
+    keys.forEach(function (k) { h += '<option value="' + k + '">' + esc(fmtOpt ? fmtOpt(k) : k) + '</option>'; });
+    return qWrap(it.no, h + '</select></div>');
+  }
+  var L8 = 'abcdefgh'.split(''), L9 = 'abcdefghi'.split('');
+  function para(arr) { return (arr || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join(''); }
+  function clip(s, n) { s = String(s || ''); return s.length > n ? s.slice(0, n).replace(/\s+\S*$/, '') + ' …' : s; }
+
+  /* ---------- text renderers ---------- */
+  function boardHTML(b) {
+    return '<section class="board" aria-label="' + esc(b.title) + '"><div class="bh"><b>' + esc(b.title) + '</b><small>' + esc(b.sub) + '</small></div>' +
+      b.rows.map(function (r) {
+        return '<div class="br"><div class="bf">' + esc(r.floor) + '</div><div class="bt">' + r.items.map(function (x, i) {
+          return '<span>' + esc(x) + (r.pages ? '<small>' + esc(r.pages[i]) + '</small>' : '') + (i < r.items.length - 1 ? ' ·' : '') + '</span>';
+        }).join(' ') + '</div></div>';
+      }).join('') + '</section>';
+  }
+  function articleHTML(t) {
+    return '<article class="card art"><div class="pap"><b>' + esc(t.paper) + '</b><span>' + esc(t.rubric) + '</span></div>' +
+      (t.image && !t.square ? '<img class="pic2" src="' + esc(t.image) + '" alt="' + esc(t.imageAlt) + '">' : '') + '<h3>' + esc(t.title) + '</h3>' +
+      (t.image && t.square ? '<img class="pic2 sq" src="' + esc(t.image) + '" alt="' + esc(t.imageAlt) + '">' : '') + para(t.paragraphs) + '</article>';
+  }
+  function adsHTML(t) {
+    return '<p class="themeh">' + esc(t.theme) + '</p><div class="ads look-' + esc(t.look) + '">' + t.ads.map(function (a) {
+      return '<div class="adw" id="ad-' + esc(a.letter) + '"><div class="adl">' + esc(a.letter) + '</div><div class="a2ad"><div class="pic"><img src="' + esc(a.image) + '" alt=""></div>' +
+        '<div><h4>' + esc(a.head) + '</h4><p class="tg">' + esc(a.tag) + '</p><p>' + esc(a.body) + '</p><p class="af">' + esc(a.foot) + '</p></div></div></div>';
+    }).join('') + '</div>';
+  }
+  function hlistHTML(o) {
+    return '<ol class="hlist" id="hlist">' + Object.keys(o).map(function (k) { return '<li data-k="' + k + '"><b>' + k + '</b><span>' + esc(o[k]) + '</span></li>'; }).join('') + '</ol>';
+  }
+  /* Schreiben Teil 1: Ausweis, zweite Karte, kurzer Text und Formular */
+  function docsHTML(t) {
+    var d = t.docs;
+    return '<div class="docs"><section class="idc"><div class="dt"><span>' + esc(d.id.title) + '</span></div><div class="dg"><img src="' + esc(d.photo) + '" alt=""><dl>' +
+      d.id.rows.map(function (r) { return '<dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]).replace(/\n/g, '<br>') + '</dd>'; }).join('') + '</dl></div></section>' +
+      '<section class="idc"><div class="dt"><span>' + esc(d.card.title) + '</span></div>' + (d.photo2 ? '<div class="dg"><img src="' + esc(d.photo2) + '" alt=""><div>' : '') +
+      '<p class="org">' + esc(d.card.org) + '</p><p>' + esc(d.card.name) + '</p>' + d.card.lines.map(function (l) { return '<p>' + esc(l) + '</p>'; }).join('') + (d.photo2 ? '</div></div>' : '') + '</section>' +
+      '<section class="card"><p>' + esc(d.text) + '</p></section></div>';
+  }
+  function formHTML(f) {
+    return '<div class="frm"><div class="fh"><b>' + esc(f.title) + '</b><span>' + esc(f.sub) + '</span></div>' + f.fields.map(function (x) {
+      if (!x.no) return '<div class="fr"><span></span><span class="fl">' + esc(x.label) + '</span><span class="fv">' + esc(x.value) + '</span></div>';
+      if (x.no === '0') return '<div class="fr"><span class="qn e">0</span><span class="fl">' + esc(x.label) + '</span><span class="fv">' + esc(x.value) + '</span></div>';
+      var no = 'S' + x.no;
+      return '<div class="fr" id="q-' + no + '"><span class="qn">' + esc(x.no) + '</span><span class="fl">' + esc(x.label) + '</span><div class="fi">' +
+        (x.options ? '<div class="opts" role="radiogroup" aria-label="' + esc(x.label) + '">' + Object.keys(x.options).map(function (k) { return optRow(no, k, x.options[k], '', false, false); }).join('') + '</div>' : gapInput(no, x.label)) + '</div></div>';
+    }).join('') + '</div>';
+  }
+
+  /* ---------- module models ---------- */
+  function reg(items, list, type, teil, page, pre) {
+    list.forEach(function (it) { items.push({ no: (pre || '') + it.no, lab: it.no, type: type, answer: it.answer, teil: teil, page: page, w: 1, src: it }); });
+  }
+  function buildLesen() {
+    var L = T.lesen, W = T.schreiben, pages = [], items = [];
+    pages.push({ key: 'L1', teil: 1, title: 'Lesen Teil 1', inst: [L.t1.instruction], leftTitle: L.t1.board.sub, rightTitle: 'Aufgaben 1–5',
+      left: boardHTML(L.t1.board), right: exABC(L.t1.example) + L.t1.items.map(abcItem).join('') });
+    reg(items, L.t1.items, 'abc', 1, 0);
+    pages.push({ key: 'L2', teil: 2, title: 'Lesen Teil 2', inst: [L.t2.instruction], leftTitle: 'Text', rightTitle: 'Aufgaben 6–10',
+      left: articleHTML(L.t2), right: exRF(L.t2.example) + L.t2.items.map(rfItem).join('') });
+    reg(items, L.t2.items, 'rf', 2, 1);
+    L.t3.items.forEach(function (it) { it.prompt = esc(it.text); });
+    pages.push({ key: 'L3', teil: 3, title: 'Lesen Teil 3', inst: [L.t3.instruction], leftTitle: 'Anzeigen a–h', rightTitle: 'Aufgaben 11–15',
+      left: adsHTML(L.t3), right: exWrap('<p class="qt">' + esc(L.t3.example.text) + '</p><div class="selw"><label>Anzeige:</label><b>' + esc(L.t3.example.answer) + '</b></div>') +
+        L.t3.items.map(function (it) { return selItem(it, 'Anzeige:', L8.concat(['x'])); }).join('') });
+    reg(items, L.t3.items, 'ad', 3, 2);
+    pages.push({ key: 'S1', teil: 4, title: 'Schreiben Teil 1', inst: W.t1.intro, leftTitle: 'Informationen', rightTitle: 'Formular',
+      left: docsHTML(W.t1), right: formHTML(W.t1.form) });
+    reg(items, W.t1.form.fields.filter(function (x) { return x.no && x.no !== '0'; }).map(function (x) { return x; }), 'form', 4, 3, 'S');
+    pages.push({ key: 'S2', teil: 5, title: 'Schreiben Teil 2', leftTitle: 'E-Mail schreiben', left: taskHTML(W.t2), writing: true });
+    return { pages: pages, items: items, teile: [1, 2, 3, 4, 5], two: true, max: 20, text: 5,
+      labels: { 1: 'Lesen 1', 2: 'Lesen 2', 3: 'Lesen 3', 4: 'Schreiben 1', 5: 'Schreiben 2' } };
+  }
+
+  function buildHoeren() {
+    var H = T.hoeren, pages = [], items = [];
+    pages.push({ key: 'H1', teil: 1, title: 'Hören Teil 1', inst: [H.t1.instruction], rightTitle: 'Notizen 1–5', right: exMemo(H.t1.example) + H.t1.items.map(memoItem).join('') });
+    reg(items, H.t1.items, 'gap', 1, 0);
+    pages.push({ key: 'H2', teil: 2, title: 'Hören Teil 2', inst: [H.t2.instruction], rightTitle: 'Aufgaben 6–10', right: exABC(H.t2.example) + H.t2.items.map(abcItem).join('') });
+    reg(items, H.t2.items, 'abc', 2, 1);
+    var O = H.t3.options;
+    H.t3.items.forEach(function (it) { it.prompt = '<b>' + esc(it.name) + '</b>'; });
+    pages.push({ key: 'H3', teil: 3, title: 'Hören Teil 3', inst: [H.t3.instruction], rightTitle: 'Aufgaben 11–15',
+      right: '<p class="leadq">' + esc(H.t3.lead) + '</p><div class="mgrid">' + hlistHTML(O) + '<div>' +
+        exWrap('<p class="qt"><b>' + esc(H.t3.example.name) + '</b></p><div class="selw"><b>' + esc(H.t3.example.answer) + '</b><span>' + esc(O[H.t3.example.answer]) + '</span></div>') +
+        H.t3.items.map(function (it) { return selItem(it, '', L9, function (k) { return k + ' – ' + O[k]; }); }).join('') + '</div></div>' });
+    reg(items, H.t3.items, 'who', 3, 2);
+    return { pages: pages, items: items, teile: [1, 2, 3], two: false, max: 15, labels: { 1: 'Teil 1', 2: 'Teil 2', 3: 'Teil 3' } };
+  }
+
+  function taskHTML(tk) {
+    return '<div class="task"><p class="ctxl">' + esc(tk.lead) + '</p>' + tk.instruction.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') +
+      '<ul class="pts">' + tk.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div>';
+  }
+
+  var M = R.mod === 'lesen' ? buildLesen() : buildHoeren();
+  var ITEM = {};
+  M.items.forEach(function (it) { ITEM[it.no] = it; });
+
+  /* ---------- state ---------- */
+  var S = null;
+  var timerId = null, lastTick = 0, saveTimer = null, lastSave = 0, warned = {};
+  var markMode = false, audioAllowPause = false, audioLastPos = 0, advanceTimer = null, probeTimer = null;
+
+  function freshState() {
+    return { build: D.build, page: 0, remaining: MOD[R.mod].minutes * 60, answers: {}, marks: {}, text: '',
+      started: Date.now(), audio: { track: 0, pos: 0, done: false }, font: (lsGet('font') || 0) };
+  }
+  function save() { if (S) { S.saved = Date.now(); lsSet(STATE_KEY, S); lastSave = Date.now(); } }
+  function saveSoon() { clearTimeout(saveTimer); saveTimer = setTimeout(save, 350); }
+
+  /* ---------- top bar ---------- */
+  function topHTML(running) {
+    var sec = S ? S.remaining : MOD[R.mod].minutes * 60;
+    var f = S ? S.font : (lsGet('font') || 0);
+    return '<header class="top">' +
+      '<img class="logo" src="' + LOGO + '" alt="Sophia Deutsch Akademie">' +
+      '<div class="id"><b><span class="gz">telc Deutsch </span>A2 · ' + MOD[R.mod].name + '</b><span>Modelltest ' + esc(T.id) + ' · Übungsprüfung im digitalen Format · Sophia Deutsch Akademie</span></div>' +
+      '<div class="sp"></div><div class="tool">' +
+      (running && R.mod === 'hoeren' ? '<div class="vol" id="vol" title="Lautstärke">' + ICON.vol + '<input type="range" min="0" max="100" step="1" id="volr" aria-label="Lautstärke"></div>' : '') +
+      (running ? '<button class="hlp" id="help" type="button" title="Hilfe: Tutorial noch einmal ansehen" aria-label="Hilfe">?</button>' : '') +
+      (running ? '<div class="fz" id="fz" role="group" aria-label="Schriftgröße">' +
+        [0, 1, 2].map(function (i) { return '<button type="button" class="s' + (i + 1) + '" data-fz="' + i + '" aria-pressed="' + (f === i) + '" aria-label="Schriftgröße ' + (i + 1) + '">A</button>'; }).join('') + '</div>' : '') +
+      '<div class="timer" id="tm" role="timer" aria-live="off">' + ICON.clock + '<div class="tl"><small>Verbleibende Zeit</small><b id="tmv">' + fmt(sec) + '</b></div></div>' +
+      '</div></header>';
+  }
+
+  /* ---------- start page ---------- */
+  function showStart() {
+    stopAll();
+    var saved = lsGet(STATE_KEY), res = lsGet(RESULT_KEY);
+    var info = MOD[R.mod];
+    var facts = R.mod === 'lesen' ? ['50 Minuten', 'Lesen 1–3 · 15 Aufgaben', 'Schreiben 1 · Formular', 'Schreiben 2 · E-Mail, etwa 40 Wörter'] : ['ca. ' + MOD.hoeren.minutes + ' Minuten', '3 Teile', '15 Aufgaben', 'Teil 1 und 3 zweimal · Teil 2 einmal', 'Kopfhörer empfohlen'];
+    var rules = {
+      lesen: [
+        ['Lesen (Teil 1–3) und Schreiben (Teil 1–2) haben zusammen 50 Minuten Zeit, wie in der Prüfung. Die Reihenfolge der Teile können Sie selbst wählen.', '시험과 같이 읽기(Teil 1–3)와 쓰기(Teil 1–2)를 합쳐 50분입니다. 어느 Teil부터 풀지는 자유롭게 정할 수 있습니다.'],
+        ['Links sehen Sie den Text, rechts die Aufgaben. Wählen Sie die richtige Lösung aus.', '왼쪽은 지문, 오른쪽은 문항입니다. 정답을 고르세요.'],
+        ['Schreiben Teil 1: Lesen Sie links die Informationen und ergänzen Sie rechts die fünf fehlenden Angaben im Formular.', '쓰기 Teil 1은 왼쪽 정보를 읽고 오른쪽 신청서의 빈칸 다섯 개를 채웁니다.'],
+        ['Schreiben Teil 2: Wählen Sie drei von den vier Punkten und schreiben Sie eine E-Mail mit etwa 40 Wörtern. Die Wörter werden automatisch gezählt.', '쓰기 Teil 2는 네 항목 가운데 세 개를 골라 약 40단어로 이메일을 씁니다. 단어 수는 자동으로 계산됩니다.'],
+        ['Mit „Markieren“ können Sie Textstellen farbig hervorheben.', '‘Markieren’을 켜고 드래그하면 지문에 형광펜을 칠할 수 있습니다.'],
+        ['Sie können Ihre Antworten bis zum Ende der Prüfungszeit ändern. Danach wird das Modul automatisch abgegeben.', '시간이 끝날 때까지 답을 고칠 수 있고, 시간이 끝나면 자동으로 제출됩니다.']
+      ],
+      hoeren: [
+        ['Die drei Hörtexte werden automatisch nacheinander abgespielt. Teil 1 und Teil 3 hören Sie zweimal, Teil 2 einmal (die Wiederholung steht schon in der Aufnahme). Sie können nicht anhalten oder zurückspulen.', '음원 3개가 자동으로 이어서 재생됩니다. Teil 1과 3은 두 번, Teil 2는 한 번 들려주며(다시 들려주는 부분도 음원에 들어 있음), 멈추거나 되감을 수 없습니다.'],
+        ['Der Bildschirm wechselt mit dem Hörtext automatisch zum nächsten Teil. Lesen Sie die Aufgaben schon vor dem Hören. Frühere Teile können Sie wieder öffnen und Antworten ändern.', '음원에 맞춰 화면이 다음 Teil로 넘어갑니다. 듣기 전에 문항을 미리 읽으세요. 지나간 Teil은 다시 열어 답을 고칠 수 있습니다.'],
+        ['Teil 1: Ergänzen Sie die Notizen, meist mit einem Wort oder einer Zahl. Kleine Rechtschreibfehler zählen nicht.', 'Teil 1은 메모의 빈칸을 한 단어나 숫자로 채웁니다. 작은 철자 실수는 틀린 것으로 보지 않습니다.'],
+        ['Stellen Sie die Lautstärke vor dem Start ein. Verwenden Sie am besten Kopfhörer.', '시작 전에 음량을 맞추세요. 헤드폰 사용을 권합니다.']
+      ]
+    }[R.mod];
+    var resumeOK = saved && saved.remaining > 1;
+    var h = '<div class="page">' + topHTML(false) + '<main class="pgm"><section class="sheet">' +
+      '<p class="ey">Modelltest ' + esc(T.id) + ' · Modul ' + info.name + '</p>' +
+      '<h1>telc Deutsch A2 · ' + info.full + '</h1>' +
+      '<p class="sl">Übungsprüfung im digitalen Format — wie am Computer im Prüfungszentrum.</p>' +
+      '<div class="facts">' + facts.map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + '</div>' +
+      '<div class="rules"><h2>Hinweise</h2><ul>' + rules.map(function (r) { return '<li>' + esc(r[0]) + '<small>' + esc(r[1]) + '</small></li>'; }).join('') + '</ul></div>' +
+      '<div class="namef"><label for="nm">Name (für das Ergebnis) · 이름</label><input id="nm" autocomplete="name" maxlength="40" value="' + esc(portalName() || lsGet('name') || '') + '"' + (portalName() ? ' readonly title="학습 포탈 아이디"' : '') + '></div>';
+    if (R.mod === 'hoeren') {
+      h += '<div class="rules" style="margin-top:-6px"><h2>Tonprobe</h2><div class="acts"><div class="vol">' + ICON.vol +
+        '<input type="range" min="0" max="100" step="1" id="volr0" aria-label="Lautstärke"></div><button class="btn sm" id="probe" type="button">Tonprobe abspielen</button></div>' +
+        '<p class="note" style="margin-top:8px">Spielt die ersten Sekunden von Teil 1 ab. · 음량 확인용으로 Teil 1 앞부분을 몇 초 들려줍니다.</p></div>';
+    }
+    h += '<div class="acts">';
+    if (resumeOK) {
+      h += '<button class="btn pri" id="resume" type="button">Prüfung fortsetzen (' + fmt(saved.remaining) + ')</button><button class="btn" id="restart" type="button">Neu beginnen</button>';
+    } else {
+      h += '<button class="btn pri" id="tour" type="button">Tutorial ansehen und starten</button><button class="btn out" id="go" type="button">Ohne Tutorial starten</button>';
+    }
+    if (res) h += '<button class="btn" id="seeres" type="button">Letztes Ergebnis</button>';
+    h += '</div><p class="note">Die Prüfungszeit beginnt erst, wenn Sie auf „Starten“ klicken. · 시작 버튼을 눌러야 시간이 흐릅니다. 시험 중 창을 닫으면 그 시점까지 저장되고, 다시 열면 이어서 풀 수 있습니다.</p>' +
+      '<a class="back" href="' + BACK + '">← Modelltest ' + esc(T.id) + ' · 모듈 선택</a></section></main></div>';
+    app.innerHTML = h;
+    var nm = $('#nm');
+    nm.addEventListener('input', function () { lsSet('name', nm.value.trim()); });
+    if (R.mod === 'hoeren') {
+      var vr = $('#volr0'); vr.value = Math.round(getVol() * 100);
+      vr.addEventListener('input', function () { setVol(vr.value / 100); });
+      $('#probe').addEventListener('click', function () {
+        var b = this;
+        if (curSrc() !== T.audio[0].src) AUD.src = T.audio[0].src;
+        else { try { AUD.currentTime = 0; } catch (e) { /* ignore */ } }
+        AUD.volume = getVol();
+        var p = AUD.play();
+        b.disabled = true; b.textContent = 'Tonprobe läuft …';
+        clearTimeout(probeTimer);
+        probeTimer = setTimeout(function () {
+          probeTimer = null;
+          if (!timerId) { audioAllowPause = true; AUD.pause(); audioAllowPause = false; }
+          b.disabled = false; b.textContent = 'Tonprobe abspielen';
+        }, 6000);
+        if (p && p.catch) p.catch(function () { b.disabled = false; b.textContent = 'Tonprobe abspielen'; toast('Audio konnte nicht abgespielt werden.', true); });
+      });
+    }
+    if ($('#tour')) $('#tour').addEventListener('click', function () { begin(freshState(), true); });
+    if ($('#go')) $('#go').addEventListener('click', function () { begin(freshState(), false); });
+    if ($('#resume')) $('#resume').addEventListener('click', function () { begin(saved, false); });
+    if ($('#restart')) $('#restart').addEventListener('click', function () {
+      modal('Neu beginnen?', ['Ihre bisherigen Antworten in diesem Modul werden gelöscht.', '지금까지의 답이 지워집니다.'], [
+        { label: 'Abbrechen' },
+        { label: 'Neu beginnen', pri: true, fn: function () { lsDel(STATE_KEY); showStart(); } }
+      ]);
+    });
+    if ($('#seeres')) $('#seeres').addEventListener('click', function () { showResult(res); });
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- volume ---------- */
+  function getVol() { var v = lsGet('vol'); return typeof v === 'number' ? v : 0.85; }
+  function setVol(v) { v = Math.max(0, Math.min(1, v)); AUD.volume = v; lsSet('vol', v); }
+
+  /* ---------- exam shell ---------- */
+  function begin(state, withTour) {
+    clearTimeout(probeTimer); probeTimer = null;
+    if (R.mod === 'hoeren') { audioAllowPause = true; try { AUD.pause(); } catch (e) { /* ignore */ } audioAllowPause = false; }
+    S = state;
+    warned = {}; markMode = false;
+    if (S.build !== D.build) { S.marks = {}; S.build = D.build; }
+    if (typeof S.font !== 'number') S.font = 0;
+    if (!(S.page >= 0 && S.page < M.pages.length)) S.page = 0;
+    if (S.remaining < 60 * 10) warned[10] = true;
+    if (S.remaining < 60 * 5) warned[5] = true;
+    renderExam();
+    if (withTour) runTour(function () { startClock(); });
+    else startClock();
+  }
+
+  function renderExam() {
+    var h = '<div class="exam" id="exam">' + topHTML(true);
+    h += '<nav class="tabs" aria-label="Teile"><div class="tl" role="tablist" id="tabs"></div><div class="tr" id="tools"></div></nav>';
+    if (R.mod === 'hoeren') {
+      h += '<div class="abar" id="abar"><div class="st"><span class="dot"></span><span id="ast">Bereit</span></div><div class="pg"><i id="apg"></i></div><span class="tm" id="atm"></span></div>';
+    }
+    h += '<main class="main" id="main"></main>';
+    h += '<footer class="foot"><div class="ovw" id="ov"><div class="lbl">Aufgabenübersicht<b id="ovc"></b></div><div class="chips" id="chips"></div>' +
+      '<button class="btn sm ovbtn" id="ovbtn" type="button"></button></div>' +
+      '<div class="nav" id="nav"><button class="btn" id="prev" type="button" aria-label="Zurück">' + ICON.prev + '<span class="tx">Zurück</span></button><button class="btn pri" id="next" type="button">Weiter' + ICON.next + '</button>' +
+      '<button class="btn out" id="submit" type="button">Abgeben</button></div></footer></div>';
+    app.innerHTML = h;
+    applyFont();
+    // tools
+    var tools = '';
+    if (R.mod === 'lesen') {
+      tools = '<button class="tbtn" id="mk" type="button" aria-pressed="false" title="Textstellen markieren">' + ICON.marker + '<span class="tx">Markieren</span></button>' +
+        '<button class="tbtn icon" id="mkx" type="button" title="Markierungen auf dieser Seite löschen" aria-label="Markierungen löschen">' + ICON.erase + '</button>';
+    }
+    $('#tools').innerHTML = tools;
+    // events
+    $$('#fz button').forEach(function (b) { b.addEventListener('click', function () { S.font = +b.getAttribute('data-fz'); lsSet('font', S.font); applyFont(); saveSoon(); }); });
+    if (R.mod === 'hoeren') {
+      var vr = $('#volr'); vr.value = Math.round(getVol() * 100); AUD.volume = getVol();
+      vr.addEventListener('input', function () { setVol(vr.value / 100); });
+    }
+    $('#help').addEventListener('click', function () { if (!tourEls) runTour(null); });
+    $('#prev').addEventListener('click', function () { go(S.page - 1); });
+    $('#next').addEventListener('click', function () { go(S.page + 1); });
+    $('#submit').addEventListener('click', askSubmit);
+    $('#ovbtn').addEventListener('click', openOverview);
+    if (R.mod === 'lesen') {
+      $('#mk').addEventListener('click', function () { markMode = !markMode; this.setAttribute('aria-pressed', String(markMode)); var pl = $('#pbL'); if (pl) pl.classList.toggle('mk', markMode); });
+      $('#mkx').addEventListener('click', function () {
+        var pl = $('#pbL'); if (!pl) return;
+        $$('mark.hl', pl).forEach(unwrap); pl.normalize(); delete S.marks[M.pages[S.page].key]; saveSoon();
+      });
+    }
+    var main = $('#main');
+    main.addEventListener('change', onAnswer);
+    main.addEventListener('input', onGapInput);
+    main.addEventListener('mouseup', onMarkUp);
+    main.addEventListener('touchend', function (e) { setTimeout(function () { onMarkUp(e); }, 30); });
+    main.addEventListener('click', onMarkClick);
+    renderPage();
+  }
+
+  function applyFont() {
+    var root = document.documentElement;
+    root.style.setProperty('--fs', FS[S ? S.font : 0] + 'px');
+    $$('#fz button').forEach(function (b) { b.setAttribute('aria-pressed', String(+b.getAttribute('data-fz') === S.font)); });
+  }
+
+  function teilPages(teil) { var r = []; M.pages.forEach(function (p, i) { if (p.teil === teil) r.push(i); }); return r; }
+  function maxReachable() {
+    if (R.mod !== 'hoeren' || S.audio.done) return M.pages.length - 1;
+    return S.audio.track;
+  }
+
+  function renderTabs() {
+    var cur = M.pages[S.page].teil;
+    var h = M.teile.map(function (teil) {
+      var pidx = teilPages(teil)[0];
+      var locked = pidx > maxReachable();
+      var label, pr = '', done = false;
+      if (teil === M.text) {
+        var wc = wordCount(S.text);
+        label = M.labels[teil];
+        pr = wc + ' Wörter';
+        done = wc > 0;
+      } else {
+        var its = M.items.filter(function (it) { return it.teil === teil; });
+        var ans = its.filter(function (it) { return S.answers[it.no] != null; }).length;
+        label = M.labels[teil]; pr = ans + '/' + its.length; done = ans === its.length;
+      }
+      return '<button class="tab' + (done ? ' done' : '') + '" role="tab" type="button" data-teil="' + teil + '" aria-selected="' + (teil === cur) + '"' + (locked ? ' disabled' : '') + '>' +
+        (locked ? '<span class="lock">' + ICON.lock + '</span>' : '') + esc(label) + ' <span class="pr">' + (done && teil !== M.text ? ICON.check + ' ' : '') + esc(pr) + '</span></button>';
+    }).join('');
+    var tabs = $('#tabs');
+    tabs.innerHTML = h;
+    $$('.tab', tabs).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var teil = +b.getAttribute('data-teil');
+        if (teil === M.pages[S.page].teil) return;
+        go(teilPages(teil)[0]);
+      });
+    });
+    var sel = $('.tab[aria-selected="true"]', tabs);
+    if (sel && sel.scrollIntoView) { try { sel.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (e) { /* old browser */ } }
+  }
+
+  function renderChips() {
+    var chips = $('#chips');
+    var page = M.pages[S.page], h = '', lastTeil = 0;
+    var open = 0, reach = maxReachable();
+    M.items.forEach(function (it) {
+      if (lastTeil && it.teil !== lastTeil) h += '<span class="gap"></span>';
+      lastTeil = it.teil;
+      var ans = S.answers[it.no] != null;
+      if (!ans) open++;
+      h += '<button class="chip' + (ans ? ' ans' : '') + (it.page === S.page ? ' cur' : '') + '" type="button" data-no="' + esc(it.no) + '"' +
+        (it.page > reach ? ' disabled' : '') + ' title="' + (it.type === 'form' ? 'Formular ' : 'Aufgabe ') + esc(it.lab) + (ans ? ' – beantwortet' : ' – offen') + '">' + esc(it.lab) + '</button>';
+    });
+    if (M.text) h += '<span class="gap"></span><button class="chip' + (wordCount(S.text) ? ' ans' : '') + (page.writing ? ' cur' : '') + '" type="button" data-text="1" title="Schreiben Teil 2: E-Mail">E-Mail</button>';
+    chips.innerHTML = h;
+    $('#ovc').textContent = (M.items.length - open) + ' von ' + M.items.length + ' beantwortet';
+    $('#ovbtn').textContent = 'Übersicht ' + (M.items.length - open) + '/' + M.items.length;
+    $$('.chip', chips).forEach(function (c) { c.addEventListener('click', function () { if (c.getAttribute('data-text')) go(teilPages(M.text)[0]); else jumpTo(c.getAttribute('data-no')); }); });
+    var cur = $('.chip.cur', chips);
+    if (cur && chips.scrollWidth > chips.clientWidth) { chips.scrollLeft = cur.offsetLeft - chips.clientWidth / 2; }
+    void page;
+  }
+
+  function renderNav() {
+    $('#prev').disabled = S.page <= 0;
+    $('#next').disabled = S.page >= M.pages.length - 1 || S.page + 1 > maxReachable();
+  }
+
+  function renderPage() {
+    var p = M.pages[S.page];
+    var main = $('#main');
+    var h = '';
+    var inst = (p.inst || []).filter(Boolean).map(function (s) { return '<p class="inst">' + esc(s) + '</p>'; }).join('');
+    var sub = '';
+    var tp = teilPages(p.teil);
+    if (tp.length > 1) {
+      sub = '<div class="sub">' + tp.map(function (pi, k) { return '<button type="button" data-go="' + pi + '" aria-current="' + (pi === S.page) + '">Text ' + (k + 1) + '</button>'; }).join('') + '</div>';
+    }
+    if ($('#tools')) $('#tools').style.visibility = p.writing ? 'hidden' : '';
+    if (p.writing) {
+      h += '<section class="pane l" aria-label="Aufgabe"><div class="ph"><h2>' + esc(p.title) + ' · ' + esc(p.leftTitle) + '</h2></div><div class="pb">' + p.left + '</div></section>';
+      h += '<section class="pane r wr" aria-label="Ihr Text"><div class="ph"><h2>Ihr Text</h2></div><div class="pb">' +
+        '<div class="sz" id="sz"><span>Sonderzeichen</span>' + ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'].map(function (c) { return '<button type="button" data-ch="' + c + '" tabindex="-1">' + c + '</button>'; }).join('') + '</div>' +
+        '<textarea class="ed" id="ed" spellcheck="false" autocomplete="off" autocapitalize="sentences" aria-label="Ihre E-Mail"></textarea>' +
+        '<div class="wc" id="wc"><span>etwa ' + WORDS_AIM + ' Wörter</span><span>Wörter: <b id="wcn">0</b></span></div></div></section>';
+    } else if (M.two) {
+      var left = S.marks[p.key] || p.left;
+      h += '<section class="pane l" id="paneL" aria-label="Text"><div class="ph"><h2>' + esc(p.title) + ' · ' + esc(p.leftTitle) + '</h2>' + sub + '</div><div class="pb' + (markMode ? ' mk' : '') + '" id="pbL">' + inst + left + '</div></section>';
+      h += '<section class="pane r" id="paneR" aria-label="Aufgaben"><div class="ph"><h2>' + esc(p.rightTitle) + '</h2></div><div class="pb" id="pbR">' + p.right + '</div></section>';
+    } else {
+      h += '<section class="pane one" id="paneR" aria-label="Aufgaben"><div class="ph"><h2>' + esc(p.title) + ' · ' + esc(p.rightTitle) + '</h2></div><div class="pb" id="pbR">' + inst +
+        (p.ctx ? '<p class="ctx">' + esc(p.ctx) + '</p>' : '') + p.right + '</div></section>';
+    }
+    main.innerHTML = h;
+    // restore answers
+    if (!p.writing) {
+      Object.keys(S.answers).forEach(function (no) {
+        var v = S.answers[no];
+        var ni = main.querySelector('input.nin[data-no="' + no + '"]');
+        if (ni) ni.value = v;
+        else {
+          var inp = main.querySelector('input[data-no="' + no + '"][value="' + v + '"]');
+          if (inp) { inp.checked = true; setOn(inp); }
+        }
+        var sel = main.querySelector('select[data-no="' + no + '"]');
+        if (sel) sel.value = v;
+        markAnswered(no);
+      });
+    } else {
+      var ed = $('#ed');
+      ed.value = S.text || '';
+      updateWC();
+      ed.addEventListener('input', function () { S.text = ed.value; updateWC(); renderTabs(); renderChips(); saveSoon(); });
+      $$('#sz button').forEach(function (b) {
+        b.addEventListener('mousedown', function (e) { e.preventDefault(); });
+        b.addEventListener('click', function () { insertAtCaret(ed, b.getAttribute('data-ch')); });
+      });
+    }
+    $$('.ph .sub button', main).forEach(function (b) { b.addEventListener('click', function () { go(+b.getAttribute('data-go')); }); });
+    $$('.pb', main).forEach(function (pb) { pb.scrollTop = 0; });
+    if (window.innerWidth <= 900) window.scrollTo(0, 0);
+    syncRefs();
+    renderTabs(); renderChips(); renderNav();
+    if (R.mod === 'hoeren') renderAudioBar();
+  }
+
+  /* Hören Teil 3: schon benutzte Buchstaben */
+  function syncRefs() {
+    var used = {};
+    Object.keys(S.answers).forEach(function (no) { var it = ITEM[no]; if (it && it.type === 'who') used[S.answers[no]] = true; });
+    if (R.mod === 'hoeren') used[T.hoeren.t3.example.answer] = true;
+    $$('#hlist li').forEach(function (li) { li.classList.toggle('used', !!used[li.getAttribute('data-k')]); });
+  }
+
+  function insertAtCaret(ed, ch) {
+    var s = ed.selectionStart, e = ed.selectionEnd, v = ed.value;
+    ed.value = v.slice(0, s) + ch + v.slice(e);
+    ed.selectionStart = ed.selectionEnd = s + ch.length;
+    ed.focus();
+    ed.dispatchEvent(new Event('input'));
+  }
+  function updateWC() { var ed = $('#ed'); if (ed) $('#wcn').textContent = wordCount(ed.value); }
+
+  function go(i) {
+    if (i < 0 || i >= M.pages.length) return;
+    if (i > maxReachable()) { toast('Dieser Teil beginnt erst mit dem nächsten Hörtext.'); return; }
+    if (R.mod === 'lesen') saveMarks();
+    S.page = i; renderPage(); saveSoon();
+  }
+  function jumpTo(no) {
+    var it = ITEM[no]; if (!it) return;
+    if (it.page !== S.page) go(it.page);
+    var el = document.getElementById('q-' + no);
+    if (el) {
+      try { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) { el.scrollIntoView(); }
+      el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+      var f = el.querySelector('input:not([disabled]),select:not([disabled])'); if (f) { try { f.focus({ preventScroll: true }); } catch (e2) { /* ignore */ } }
+    }
+  }
+
+  function setOn(inp) {
+    $$('input[name="' + inp.name + '"]').forEach(function (o) {
+      var lab = o.closest('label'); if (lab) lab.classList.toggle('on', o.checked);
+    });
+  }
+  function markAnswered(no) {
+    var el = document.getElementById('q-' + no);
+    if (el) el.classList.toggle('ans', S.answers[no] != null);
+  }
+  function onAnswer(e) {
+    var t = e.target, no = t.getAttribute && t.getAttribute('data-no');
+    if (!no || !S || (t.classList && t.classList.contains('nin'))) return;
+    if (t.type === 'radio') { S.answers[no] = t.value; setOn(t); }
+    else if (t.tagName === 'SELECT') { if (t.value) S.answers[no] = t.value; else delete S.answers[no]; }
+    markAnswered(no); syncRefs(); renderTabs(); renderChips(); saveSoon();
+  }
+  function onGapInput(e) {
+    var t = e.target, no = t.getAttribute && t.getAttribute('data-no');
+    if (!no || !S || !t.classList || !t.classList.contains('nin')) return;
+    if (t.value.trim()) S.answers[no] = t.value; else delete S.answers[no];
+    markAnswered(no); renderTabs(); renderChips(); saveSoon();
+  }
+
+
+  /* ---------- highlighting (Lesen) ---------- */
+  function unwrap(m) { var p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); }
+  function saveMarks() {
+    var pl = $('#pbL'); if (!pl || !S) return;
+    var key = M.pages[S.page].key;
+    if ($('mark.hl', pl)) {
+      var clone = pl.cloneNode(true);
+      $$('.inst', clone).forEach(function (n) { n.parentNode.removeChild(n); });
+      S.marks[key] = clone.innerHTML;
+    } else delete S.marks[key];
+  }
+  function onMarkUp() {
+    if (!markMode || R.mod !== 'lesen') return;
+    var pl = $('#pbL'); if (!pl) return;
+    var sel = window.getSelection();
+    if (!sel || sel.isCollapsed || !sel.rangeCount) return;
+    var range = sel.getRangeAt(0);
+    if (!pl.contains(range.commonAncestorContainer)) return;
+    var rootNode = range.commonAncestorContainer.nodeType === 1 ? range.commonAncestorContainer : range.commonAncestorContainer.parentNode;
+    var walker = document.createTreeWalker(rootNode, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [], n;
+    while ((n = walker.nextNode())) { if (range.intersectsNode(n)) nodes.push(n); }
+    nodes.forEach(function (node) {
+      if (node.parentNode && node.parentNode.closest && (node.parentNode.closest('mark.hl') || node.parentNode.closest('.inst'))) return;
+      var start = node === range.startContainer ? range.startOffset : 0;
+      var end = node === range.endContainer ? range.endOffset : node.nodeValue.length;
+      if (end <= start) return;
+      var mid = node;
+      if (start > 0) mid = node.splitText(start);
+      if (end - start < mid.nodeValue.length) mid.splitText(end - start);
+      if (!mid.nodeValue.replace(/\s/g, '')) return;
+      var mk = document.createElement('mark'); mk.className = 'hl';
+      mid.parentNode.insertBefore(mk, mid); mk.appendChild(mid);
+    });
+    sel.removeAllRanges();
+    saveMarks(); saveSoon();
+  }
+  function onMarkClick(e) {
+    if (!markMode) return;
+    var m = e.target.closest && e.target.closest('mark.hl');
+    if (!m) return;
+    var sel = window.getSelection();
+    if (sel && !sel.isCollapsed) return;
+    var p = m.parentNode; unwrap(m); p.normalize(); saveMarks(); saveSoon();
+  }
+
+  /* ---------- clock ---------- */
+  function startClock() {
+    stopClock();
+    lastTick = performance.now();
+    timerId = setInterval(tick, 250);
+    window.addEventListener('beforeunload', onLeave);
+    document.addEventListener('visibilitychange', onVis);
+    if (R.mod === 'hoeren') startAudioFlow();
+    save();
+  }
+  function stopClock() { if (timerId) clearInterval(timerId); timerId = null; }
+  function tick() {
+    var t = performance.now(), dt = (t - lastTick) / 1000; lastTick = t;
+    if (dt > 5) dt = 5;
+    S.remaining -= dt;
+    var tv = $('#tmv'); if (tv) tv.textContent = fmt(S.remaining);
+    var tm = $('#tm'); if (tm) tm.classList.toggle('low', S.remaining <= 300);
+    [10, 5, 1].forEach(function (m) {
+      if (S.remaining <= m * 60 && S.remaining > m * 60 - 3 && !warned[m]) {
+        warned[m] = true;
+        toast(m === 1 ? 'Sie haben noch 1 Minute Zeit.' : 'Sie haben noch ' + m + ' Minuten Zeit.', m <= 5);
+      }
+    });
+    if (Date.now() - lastSave > 5000) save();
+    if (S.remaining <= 0) timeUp();
+  }
+  function onLeave(e) { save(); if (timerId) { e.preventDefault(); e.returnValue = ''; return ''; } }
+  function onVis() { if (document.visibilityState === 'hidden') save(); }
+  function stopAll() {
+    stopClock(); clearTimeout(advanceTimer); clearTimeout(probeTimer); probeTimer = null;
+    audioAllowPause = true; try { AUD.pause(); } catch (e) { /* ignore */ } audioAllowPause = false;
+    window.removeEventListener('beforeunload', onLeave);
+    document.removeEventListener('visibilitychange', onVis);
+    closeTour();
+  }
+  function timeUp() {
+    S.remaining = 0;
+    finish(true);
+  }
+
+  /* ---------- audio (Hören) ---------- */
+  function startAudioFlow() {
+    if (S.audio.done) { renderAudioBar(); return; }
+    playTrack(S.audio.track, S.audio.pos || 0);
+  }
+  function curSrc() { return (AUD.getAttribute('src') || '').split('#')[0]; }
+  function playTrack(i, pos) {
+    clearTimeout(advanceTimer);
+    var seek = Math.max(0, pos || 0);
+    S.audio.track = i; S.audio.pos = seek; audioLastPos = seek;
+    if (S.page !== i) { S.page = i; renderPage(); }
+    AUD.volume = getVol();
+    var src = T.audio[i].src;
+    if (curSrc() !== src || seek > 0) {
+      AUD.src = src + (seek > 0 ? '#t=' + seek.toFixed(1) : '');
+    } else if (AUD.readyState >= 1 && AUD.currentTime > 0.2) {
+      try { AUD.currentTime = 0; } catch (e) { /* ignore */ }
+    }
+    var pr = AUD.play();
+    if (pr && pr.catch) pr.catch(playFailed);
+    renderAudioBar(); renderTabs(); renderChips(); renderNav();
+  }
+  function playFailed(err) {
+    if (err && err.name === 'AbortError') return;   // superseded by a newer play()/src change
+    if (err && err.name === 'NotSupportedError') return; // handled by the 'error' event
+    needGesture();
+  }
+  function needGesture() {
+    modal('Hörtext fortsetzen', ['Klicken Sie auf „Weiter hören“, um den Hörtext fortzusetzen.', '‘Weiter hören’을 누르면 음원이 이어서 재생됩니다.'], [
+      { label: 'Weiter hören', pri: true, fn: function () { var pr = AUD.play(); if (pr && pr.catch) pr.catch(function () { toast('Audio konnte nicht abgespielt werden.', true); }); } }
+    ], true);
+  }
+  AUD.addEventListener('timeupdate', function () {
+    if (!S || R.mod !== 'hoeren' || !timerId) return;
+    if (!AUD.seeking) { S.audio.pos = AUD.currentTime; audioLastPos = AUD.currentTime; }
+    renderAudioBar();
+  });
+  AUD.addEventListener('seeking', function () {
+    if (!S || R.mod !== 'hoeren' || !timerId) return;
+    if (Math.abs(AUD.currentTime - audioLastPos) > 1.2) { try { AUD.currentTime = audioLastPos; } catch (e) { /* ignore */ } }
+  });
+  AUD.addEventListener('pause', function () {
+    if (!S || R.mod !== 'hoeren' || !timerId || audioAllowPause || AUD.ended || S.audio.done) return;
+    setTimeout(function () { if (timerId && AUD.paused && !AUD.ended && !S.audio.done) { var pr = AUD.play(); if (pr && pr.catch) pr.catch(playFailed); } }, 150);
+  });
+  AUD.addEventListener('ended', function () {
+    if (!S || R.mod !== 'hoeren' || !timerId) return;
+    var i = S.audio.track;
+    if (i < T.audio.length - 1) {
+      S.audio.track = i + 1; S.audio.pos = 0; save();
+      renderAudioBar();
+      advanceTimer = setTimeout(function () { playTrack(i + 1, 0); toast('Hören Teil ' + (i + 2)); }, 1500);
+    } else {
+      S.audio.done = true; S.audio.pos = 0; save();
+      renderAudioBar(); renderTabs(); renderChips(); renderNav();
+      toast('Die Hörtexte sind zu Ende. Sie können Ihre Antworten noch überprüfen.');
+    }
+  });
+  AUD.addEventListener('error', function () {
+    if (!S || R.mod !== 'hoeren' || !timerId) return;
+    modal('Audio-Fehler', ['Der Hörtext konnte nicht geladen werden. Prüfen Sie die Internetverbindung.', '음원을 불러오지 못했습니다. 인터넷 연결을 확인한 뒤 다시 시도하세요.'], [
+      { label: 'Erneut versuchen', pri: true, fn: function () { var i = S.audio.track, p = S.audio.pos; AUD.removeAttribute('src'); playTrack(i, p); } }
+    ], true);
+  });
+  function renderAudioBar() {
+    var bar = $('#abar'); if (!bar || !S) return;
+    var i = S.audio.track, dur = T.audio[i] ? T.audio[i].dur : 0;
+    var playing = timerId && !AUD.paused && !S.audio.done;
+    bar.classList.toggle('on', !!playing);
+    var main = S.audio.done ? 'Alle Hörtexte sind beendet.' : 'Hören Teil ' + (i + 1);
+    var extra = S.audio.done ? '' : playing ? ' · Der Hörtext läuft' : (timerId ? ' · Gleich geht es weiter …' : '');
+    $('#ast').innerHTML = esc(main) + (extra ? '<span class="sx">' + esc(extra) + '</span>' : '');
+    var pos = S.audio.done ? dur : (curSrc() === (T.audio[i] && T.audio[i].src) ? AUD.currentTime : S.audio.pos) || 0;
+    $('#apg').style.width = (S.audio.done ? 100 : Math.min(100, dur ? pos / dur * 100 : 0)) + '%';
+    $('#atm').textContent = S.audio.done ? '' : fmt(pos) + ' / ' + fmt(dur);
+  }
+
+  /* ---------- submit / finish ---------- */
+  function countOpen() { return M.items.filter(function (it) { return S.answers[it.no] == null; }).length; }
+  function askSubmit() {
+    var open = countOpen(), leer = M.text && !wordCount(S.text);
+    var de = open ? 'Sie haben noch ' + open + ' offene ' + (open === 1 ? 'Aufgabe' : 'Aufgaben') + '.' : 'Sie haben alle Aufgaben bearbeitet.';
+    var ko = open ? '아직 풀지 않은 문항이 ' + open + '개 있습니다.' : '모든 문항을 풀었습니다.';
+    if (leer) { de += ' In Schreiben Teil 2 steht noch kein Text.'; ko += ' 쓰기 Teil 2에는 아직 글이 없습니다.'; }
+    de += open || leer ? ' Möchten Sie das Modul trotzdem abgeben?' : ' Möchten Sie das Modul jetzt abgeben?';
+    ko += open || leer ? ' 그래도 제출할까요?' : ' 지금 제출할까요?';
+    if (R.mod === 'hoeren' && !S.audio.done) { de += ' Der Hörtext wird dann beendet.'; ko += ' 음원 재생도 끝납니다.'; }
+    modal('Modul abgeben', [de, ko], [{ label: 'Zurück zur Prüfung' }, { label: 'Abgeben', pri: true, fn: function () { finish(false); } }]);
+  }
+
+  /* Notizen und Formular: Groß-/Kleinschreibung, Punkte und Leerzeichen zählen nicht; bei Wörtern sind kleine Schreibfehler erlaubt, Zahlen müssen stimmen */
+  function norm(t) {
+    return String(t || '').toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').normalize('NFD').replace(/[^a-z0-9]/g, '');
+  }
+  function lev(a, b) {
+    var p = [], i, j; for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      var d = p[0]; p[0] = i;
+      for (j = 1; j <= b.length; j++) { var t = p[j]; p[j] = Math.min(p[j] + 1, p[j - 1] + 1, d + (a[i - 1] === b[j - 1] ? 0 : 1)); d = t; }
+    }
+    return p[b.length];
+  }
+  function gapOK(g, it) {
+    var a = norm(g); if (!a) return false;
+    return it.accept.some(function (x) {
+      var b = norm(x); if (a === b) return true;
+      if (it.exact || a.replace(/\D/g, '') !== b.replace(/\D/g, '')) return false;
+      var w = b.replace(/\d/g, '').length;
+      return w >= 6 && lev(a, b) <= (w >= 9 ? 2 : 1);
+    });
+  }
+  function isGap(it) { return it.type === 'gap' || (it.type === 'form' && !it.src.options); }
+  function score(ans, self) {
+    ans = ans || {}; self = self || {};
+    var per = {}, correct = 0, rows = [], pts = 0;
+    M.items.forEach(function (it) {
+      var g = ans[it.no], gap = isGap(it), auto = gap ? gapOK(g, it.src) : g != null && g === it.answer;
+      var ok = gap && (self[it.no] === 1 || self[it.no] === 0) ? self[it.no] === 1 : auto;
+      if (!per[it.teil]) per[it.teil] = { c: 0, n: 0, p: 0, max: 0 };
+      per[it.teil].n++; per[it.teil].max += it.w;
+      if (ok) { per[it.teil].c++; per[it.teil].p += it.w; correct++; pts += it.w; }
+      rows.push({ no: it.no, teil: it.teil, g: g == null ? null : g, a: it.answer, ok: ok, gap: gap });
+    });
+    return { correct: correct, total: M.items.length, points: pts, max: M.max, percent: Math.round(pts * 100 / M.max), per: per, rows: rows };
+  }
+
+  function finish(byTime) {
+    if (R.mod === 'lesen') saveMarks();
+    stopAll();
+    var res = { v: 1, build: D.build, mt: R.mt, mod: R.mod, name: portalName() || lsGet('name') || '', finished: nowStr(), byTime: !!byTime,
+      used: Math.round(MOD[R.mod].minutes * 60 - Math.max(0, S.remaining)) };
+    res.answers = S.answers; res.self = {}; res.score = score(S.answers, res.self);
+    if (M.text) res.text = S.text || '';
+    lsSet(RESULT_KEY, res);
+    lsDel(STATE_KEY);
+    S = null;
+    showEnd(res);
+    autoSubmit(res);
+  }
+
+  function showEnd(res) {
+    var ans = Object.keys(res.answers).length + ' von ' + M.items.length + ' Aufgaben beantwortet' + (M.text ? ' · ' + (wordCount(res.text) ? 'E-Mail mit ' + wordCount(res.text) + ' Wörtern' : 'keine E-Mail geschrieben') : '');
+    app.innerHTML = '<div class="page">' + topHTML(false).replace(/<b id="tmv">[^<]*<\/b>/, '<b id="tmv">' + (res.byTime ? '00:00' : '—') + '</b>') + '<main class="pgm"><section class="sheet">' +
+      '<p class="ey">Modelltest ' + esc(T.id) + ' · ' + MOD[R.mod].name + '</p>' +
+      '<h1>' + (res.byTime ? 'Die Prüfungszeit ist abgelaufen.' : 'Der Prüfungsteil ' + MOD[R.mod].name + ' ist beendet.') + '</h1>' +
+      '<p class="sl">' + esc(ans) + '. Ihre Antworten wurden gespeichert.</p>' +
+      '<p class="sl" style="margin-top:4px">' + (res.byTime ? '시험 시간이 끝났습니다. ' : '') + (portalName() ? '결과는 선생님께 자동으로 제출됩니다. ' : '학습 포탈에 로그인하지 않아 선생님께 제출되지 않습니다. ') + '결과 화면에서 점수와 정답을 확인하세요.</p>' +
+      '<p class="st" id="autoSt" role="status" style="margin:6px 0 0"></p>' +
+      '<div class="acts" style="margin-top:22px"><button class="btn pri" id="toRes" type="button">Ergebnis ansehen · 결과 보기</button>' +
+      '<a class="btn" href="' + BACK + '">Zur Modulübersicht</a></div></section></main></div>';
+    $('#toRes').addEventListener('click', function () { showResult(res); });
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- results ---------- */
+  function adName(k) { var x = T.lesen.t3.ads.filter(function (a) { return a.letter === k; })[0]; return x ? x.head : ''; }
+  function ansLabel(it, v) {
+    if (v == null || v === '') return '—';
+    if (it.type === 'rf') return v === 'R' ? 'richtig (+)' : 'falsch (–)';
+    if (it.type === 'abc') return v + ') ' + (it.src.options[v] || '');
+    if (it.type === 'who') return v + ') ' + (T.hoeren.t3.options[v] || '');
+    if (it.type === 'ad') return v === 'x' ? 'x (keine Anzeige passt)' : v + ') ' + adName(v);
+    if (it.type === 'form' && it.src.options) return it.src.options[v] || v;
+    return String(v);
+  }
+  function itemPrompt(it) {
+    var s = it.src;
+    if (it.type === 'gap') return s.head + ' – ' + (s.pre || '') + ' …' + (s.post ? ' ' + s.post : '');
+    if (it.type === 'who') return T.hoeren.t3.lead + ' – ' + s.name;
+    return s.stem || s.text || s.label || '';
+  }
+  function resultText(res) {
+    var lines = ['telc Deutsch A2 · Modelltest ' + T.id + ' · ' + MOD[R.mod].name + ' (digital)', 'Name: ' + (res.name || '-'), 'Datum: ' + res.finished,
+      'Bearbeitungszeit: ' + fmt(res.used) + (res.byTime ? ' (Zeit abgelaufen)' : '')];
+    var sc = res.score;
+    lines.push('Ergebnis: ' + sc.correct + '/' + sc.total + ' richtig · ' + fp(sc.points) + ' von ' + sc.max + ' Punkten (' + sc.percent + ' %)' + (M.text ? ' · ohne Schreiben Teil 2 (10 Punkte)' : ''));
+    lines.push('Teile: ' + Object.keys(sc.per).map(function (k) { return M.labels[k] + ' ' + sc.per[k].c + '/' + sc.per[k].n; }).join(' · '));
+    var notes = sc.rows.filter(function (r) { return r.gap; });
+    if (notes.length) {
+      lines.push('', M.text ? 'Schreiben Teil 1 (Formular, geschriebene Angaben):' : 'Hören Teil 1 (Notizen):');
+      notes.forEach(function (r) { var it = ITEM[r.no]; lines.push('  ' + it.lab + ': ' + (r.g == null ? 'offen' : r.g) + (r.ok ? '  ✓' : '  ✗ → Lösung ' + r.a) + (res.self && res.self[r.no] != null ? ' (selbst bewertet)' : '')); });
+    }
+    var wrong = sc.rows.filter(function (r) { return !r.ok && !r.gap; });
+    if (wrong.length) {
+      lines.push('', 'Falsch / offen:');
+      wrong.forEach(function (r) { var it = ITEM[r.no]; lines.push('  ' + (it.type === 'form' ? 'Formular ' : '') + it.lab + ': ' + (r.g == null ? 'offen' : it.type === 'form' ? ansLabel(it, r.g) : r.g) + ' → Lösung ' + (it.type === 'form' ? ansLabel(it, r.a) : r.a)); });
+    }
+    if (M.text) {
+      var tx = res.text || '';
+      lines.push('', '— Schreiben Teil 2 · E-Mail · ' + wordCount(tx) + ' Wörter —', tx.trim() || '(kein Text)');
+    }
+    return lines.join('\n');
+  }
+  function fp(n) { return String(Math.round(n * 10) / 10).replace('.', ','); }
+  function copyText(txt) {
+    function fallback() {
+      var ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false; try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      toast(ok ? '복사했습니다.' : '복사하지 못했습니다. 텍스트를 직접 선택해 복사하세요.', !ok);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () { toast('복사했습니다.'); }, fallback);
+    } else fallback();
+  }
+  function downloadText(txt, name) {
+    try {
+      var blob = new Blob([txt], { type: 'text/plain;charset=utf-8' });
+      var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+      document.body.appendChild(a); a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); document.body.removeChild(a); }, 500);
+    } catch (e) { toast('파일을 저장하지 못했습니다.', true); }
+  }
+
+  /* 학습 포탈 로그인(../assets/portal-login.js): 제출은 로그인한 학생만, 이름은 포탈 아이디 */
+  function portalName() { var u = window.SODAPortal ? window.SODAPortal.user() : null; return u ? u.id : ''; }
+  function portalLine() { return window.SODAPortal ? window.SODAPortal.lineHtml(true) : '<p class="pl-line pl-need">학습 포탈에 로그인해야 제출할 수 있습니다.</p>'; }
+  /* ---------- SODA-SUBMIT: 선생님께 제출하기 (소피아 독일어학원 수강생 전용) ---------- */
+  function speakingRec() {
+    if (!SPRECHEN_ID) return null;
+    var id = String(R.mt) === '1' ? SPRECHEN_ID : SPRECHEN_ID + '-' + R.mt;
+    try {
+      var v = window.localStorage.getItem('soda-sprechen:mdt:' + id);
+      var o = v ? JSON.parse(v) : null;
+      return o && o.text ? o : null;
+    } catch (e) { return null; }
+  }
+  /* 제출 내용을 Apps Script 웹 앱에 보냅니다. 직접 제출하기와 시험 종료 때의 자동 제출이 함께 씁니다. */
+  function postSubmission(res, nm, onOk, onFail) {
+    var sp = speakingRec();
+    var body = resultText(res).replace(/^Name: .*$/m, 'Name: ' + nm);
+    var payload = {
+      v: 1, kind: 'modelltest', exam: EXAM_LABEL, mt: String(R.mt), module: MOD[R.mod].name, name: nm, finished: res.finished,
+      used: fmt(res.used), byTime: !!res.byTime, body: body,
+      speaking: sp ? { label: sp.label || '', teile: sp.teile || [], user: sp.user || '', updated: sp.updated || '', text: sp.text } : null,
+      page: location.href.split('#')[0]
+    };
+    var done = false;
+    var timer = setTimeout(function () { fail('응답이 없습니다. 인터넷 연결을 확인하고 다시 눌러 주십시오.'); }, 60000);
+    function fail(msg) { if (done) return; done = true; clearTimeout(timer); onFail(msg); }
+    fetch(SUBMIT_URL, { method: 'POST', body: JSON.stringify(payload) }).then(function (r) { return r.json(); }).then(function (j) {
+      if (done) return;
+      if (!j || !j.ok) { fail((j && j.message) || '제출하지 못했습니다. 잠시 뒤 다시 눌러 주십시오.'); return; }
+      done = true; clearTimeout(timer);
+      var at = nowStr();
+      if (nm !== NO_NAME) lsSet('name', nm);
+      lsSet(RESULT_KEY + '.sent', { finished: res.finished, at: at });
+      onOk(at, sp);
+    }, function () { fail('서버에 연결하지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주십시오. 계속 안 되면 위의 txt 저장으로 파일을 받아 선생님께 보내 주십시오.'); });
+  }
+  /* 시험이 끝나면(제출하기를 눌렀거나 시간이 다 되었을 때) 결과를 자동으로 선생님께 보냅니다. 실패하면 4초 뒤 한 번 더 보냅니다. */
+  function autoSubmit(res) {
+    if (!SUBMIT_URL) return;
+    var nm = portalName(), tries = 0;
+    function show(cls, msg) { var el = $('#autoSt'); if (el) { el.className = 'st ' + cls; el.textContent = msg; } }
+    if (!nm) { show('no', '자동 제출하지 않았습니다. 학습 포탈에 로그인한 뒤 결과 화면의 「선생님께 제출하기」를 눌러 주십시오.'); return; }
+    show('', '선생님께 자동 제출하고 있습니다…');
+    (function go() {
+      tries++;
+      postSubmission(res, nm, function (at, sp) {
+        show('ok', at + ' 선생님께 자동 제출했습니다.' + (sp ? ' 말하기 기록도 함께 제출되었습니다.' : ''));
+      }, function (msg) {
+        if (tries < 2) { show('', '자동 제출을 다시 시도하고 있습니다…'); setTimeout(go, 4000); return; }
+        show('no', '자동 제출하지 못했습니다. 결과 화면에서 「선생님께 제출하기」를 눌러 주십시오. (' + msg + ')');
+      });
+    })();
+  }
+  function submitBox(res) {
+    var sp = speakingRec(), sent = lsGet(RESULT_KEY + '.sent');
+    var done = sent && sent.finished === res.finished;
+    var h = '<div class="sub" id="subbox"><h3>선생님께 제출하기<em>소피아 독일어학원 수강생 전용</em></h3>' +
+      '<p>이 제출하기는 <b>소피아 독일어학원 수강생 전용</b>입니다. 수강생이 아니라면 제출하지 말고 위의 복사·txt 저장으로 결과를 보관하십시오.</p>' +
+      '<p>제출하면 ' + (M.text ? '점수와 답안, 작성한 이메일' : '점수와 답안') + '이 선생님 메일로 전송됩니다. 학습 포탈에 로그인한 상태에서 시험이 끝나면 자동으로 제출되며, ✓/✗를 바꾼 뒤에는 다시 제출하십시오. 이름은 학습 포탈 아이디로 갑니다.</p>';
+    if (SPRECHEN_ID) {
+      h += '<p class="mem">' + (sp ? '말하기 기록 포함: Teil ' + sp.teile.join(', ') + ' (' + esc(sp.user || '') + ' · ' + esc(String(sp.updated || '').slice(0, 10)) + ')' : '말하기 기록: 이 브라우저에는 이 Modelltest의 말하기 연습 기록이 없습니다.') + '</p>' +
+        '<p>말하기는 <a href="' + SPRECHEN + '#' + (String(R.mt) === '1' ? SPRECHEN_ID : SPRECHEN_ID + '-' + R.mt) + '" target="_blank" rel="noopener">말하기 실전 연습</a>(수강생 로그인)에서 연습합니다. 같은 브라우저에서 연습한 기록은 제출할 때 자동으로 함께 전송됩니다.</p>';
+    }
+    h += portalLine() +
+      '<div class="acts" style="margin-top:8px"><button class="btn pri" id="sb" type="button" data-portal-gate' + (portalName() ? '' : ' disabled') + '>' + (done ? '다시 제출하기' : '선생님께 제출하기') + '</button>' +
+      '<span class="st' + (done ? ' ok' : '') + '" id="subSt" role="status">' + (done ? esc(sent.at) + ' 제출했습니다.' : '') + '</span></div></div>';
+    return h;
+  }
+  function bindSubmit(res, txt) {
+    var btn = $('#sb'), st = $('#subSt');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var nm = portalName();
+      if (!nm) { toast('학습 포탈에 로그인해야 제출할 수 있습니다.', true); return; }
+      if (!SUBMIT_URL) { st.className = 'st no'; st.textContent = '제출 주소가 아직 설정되지 않았습니다. 선생님께 문의하십시오.'; return; }
+      btn.disabled = true; st.className = 'st'; st.textContent = '제출하고 있습니다…';
+      postSubmission(res, nm, function (at, sp) {
+        btn.disabled = false; btn.textContent = '다시 제출하기';
+        st.className = 'st ok'; st.textContent = at + ' 제출했습니다.' + (sp ? ' 말하기 기록도 함께 제출되었습니다.' : '');
+      }, function (msg) { btn.disabled = false; st.className = 'st no'; st.textContent = msg; });
+    });
+  }
+
+  function showResult(res) {
+    stopAll();
+    var h = '<div class="page">' + topHTML(false).replace(/<div class="timer"[\s\S]*?<\/div><\/div>/, '') + '<main class="pgm"><section class="sheet" style="max-width:880px">' +
+      '<p class="ey">Modelltest ' + esc(T.id) + ' · Modul ' + MOD[R.mod].name + ' · Ergebnis</p>' +
+      '<h1>Ergebnis' + (res.name ? ' · ' + esc(res.name) : '') + '</h1>' +
+      '<p class="sl">' + esc(res.finished) + ' · Bearbeitungszeit ' + fmt(res.used) + (res.byTime ? ' · Zeit abgelaufen' : '') + '</p>';
+    var pdf = T.pdf, pg = T.pages || {};
+    var sc = res.score = score(res.answers, res.self), ok = sc.percent >= 60;
+    h += '<div class="score"><div class="bx"><small>Richtige Antworten</small><b>' + sc.correct + ' / ' + sc.total + '</b></div>' +
+      '<div class="bx ' + (ok ? 'ok' : 'no') + '"><small>Punkte (von ' + sc.max + ')</small><b>' + fp(sc.points) + '</b></div>' +
+      '<div class="bx ' + (ok ? 'ok' : 'no') + '"><small>Anteil · Richtwert 60 %</small><b>' + sc.percent + ' %</b></div></div>' +
+      '<div class="tparts">' + Object.keys(sc.per).map(function (k) { return '<span>' + esc(M.labels[k]) + ' · ' + sc.per[k].c + '/' + sc.per[k].n + '</span>'; }).join('') + '</div>' +
+      '<p class="note" style="margin:0 0 12px">' + (M.text ? 'Lesen 15 Punkte + Schreiben Teil 1 5 Punkte = 20 Punkte. Schreiben Teil 2 (10 Punkte) bewertet Ihre Lehrkraft.' : 'Hören 15 Punkte (je Aufgabe 1 Punkt).') +
+      ' 실제 telc A2 시험은 Hören · Lesen · Schreiben · Sprechen이 15점씩 모두 60점이고, 36점(60 %)부터 합격입니다. 60 %는 이 모듈만 볼 때의 참고 기준입니다.</p>' +
+      '<p class="note" style="margin:0 0 12px"><b>' + (M.text ? 'Schreiben Teil 1' : 'Teil 1') + ':</b> Geschriebene Antworten werden automatisch verglichen; kleine Rechtschreibfehler zählen nicht. Stimmt die Bewertung nicht, klicken Sie auf ✓ oder ✗. · 직접 쓴 답은 자동으로 채점하고 작은 철자 실수는 맞은 것으로 봅니다. 채점이 맞지 않으면 ✓ 또는 ✗를 눌러 고치세요.</p>';
+    h += '<table class="rv"><thead><tr><th>Nr.</th><th>Aufgabe</th><th>Ihre Antwort</th><th>Lösung</th><th></th></tr></thead><tbody>';
+    var lastT = 0;
+    sc.rows.forEach(function (r) {
+      var it = ITEM[r.no]; if (!it) return;
+      if (r.teil !== lastT) { h += '<tr class="tp"><td colspan="5">' + esc(M.labels[r.teil]) + '</td></tr>'; lastT = r.teil; }
+      var mark = !r.gap ? (r.ok ? '✓' : '✗') : '<span class="rate" data-no="' + esc(r.no) + '"><button type="button" data-v="1" class="' + (r.ok ? 'on' : '') + '" aria-pressed="' + r.ok + '" aria-label="Aufgabe ' + esc(it.lab) + ' richtig">✓</button>' +
+        '<button type="button" data-v="0" class="no' + (r.ok ? '' : ' on') + '" aria-pressed="' + !r.ok + '" aria-label="Aufgabe ' + esc(it.lab) + ' falsch">✗</button></span>';
+      h += '<tr class="' + (r.ok ? 'ok' : 'no') + '"><td class="n">' + esc(it.lab) + '</td><td class="rvq">' + esc(itemPrompt(it)) + '</td><td class="g">' + esc(ansLabel(it, r.g)) + '</td><td class="l">' + esc(ansLabel(it, r.a)) +
+        '</td><td class="m' + (r.gap ? ' r' : '') + '">' + mark + '</td></tr>';
+    });
+    h += '</tbody></table>';
+    if (M.text) {
+      var tk = T.schreiben.t2, tx = res.text || '', wc = wordCount(tx);
+      h += '<div class="wtask"><h3>Schreiben Teil 2 · E-Mail<small>' + (tx.trim() ? wc + ' Wörter' : 'nicht bearbeitet') + '</small></h3>';
+      if (tx.trim()) h += '<pre>' + esc(tx) + '</pre>';
+      h += '<details><summary>Musterlösung · ' + esc(tk.model.words) + ' Wörter</summary><div class="mdl pp">' + tk.model.text.split('\n\n').map(function (p) { return '<p class="nolp">' + esc(p).replace(/\n/g, '<br>') + '</p>'; }).join('') + '</div>' +
+        '<div class="mnotes">' + esc(tk.model.notes) + '</div></details></div>' +
+        '<p class="note">Schreiben Teil 2 wird von Prüfenden bewertet (10 Punkte). · 쓰기 Teil 2는 자동 채점되지 않습니다. 수강생은 아래 「선생님께 제출하기」로 답안을 보내 첨삭을 받으세요.</p>';
+    }
+    h += '<div class="links">' +
+      (T.erk ? '<a class="btn sm" href="' + T.erk + '">해설</a>' : '') +
+      '<a class="btn sm" href="' + pdf + '#page=' + pg.loesung + '" target="_blank" rel="noopener">Lösungsschlüssel (PDF S. ' + pg.loesung + ')</a>' +
+      (M.text ? '<a class="btn sm" href="' + pdf + '#page=' + pg.muster + '" target="_blank" rel="noopener">Musterlösungen (S. ' + pg.muster + ')</a>' : '<a class="btn sm" href="' + pdf + '#page=' + pg.hoertexte + '" target="_blank" rel="noopener">Hörtexte (S. ' + pg.hoertexte + ')</a>') +
+      '<a class="btn sm" href="' + pdf + '#page=' + pg.kommentar + '" target="_blank" rel="noopener">Kommentar für Lehrende (S. ' + pg.kommentar + ')</a></div>';
+    h += submitBox(res);
+    h += '<div class="acts" style="margin-top:22px"><button class="btn pri" id="cp" type="button">결과 복사</button>' +
+      '<button class="btn" id="dl" type="button">txt로 저장</button>' +
+      '<button class="btn" id="again" type="button">다시 풀기</button><a class="btn" href="' + BACK + '">모듈 선택</a></div>' +
+      '<a class="back" href="index.html#digital">← 디지털 시험 목록</a></section></main></div>';
+    app.innerHTML = h;
+    var txt = resultText(res);
+    var fname = 'telc A2 Modelltest ' + T.id + ' ' + MOD[R.mod].name + (res.name ? ' ' + res.name : '') + '.txt';
+    $('#cp').addEventListener('click', function () { copyText(txt); });
+    $('#dl').addEventListener('click', function () { downloadText(txt, fname.replace(/[\\/:*?"<>|_]+/g, ' ')); });
+    bindSubmit(res, txt);
+    $$('.rate button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var no = b.parentNode.getAttribute('data-no'), y = window.pageYOffset;
+        res.self = res.self || {}; res.self[no] = +b.getAttribute('data-v'); res.score = score(res.answers, res.self);
+        lsSet(RESULT_KEY, res); showResult(res); window.scrollTo(0, y);
+      });
+    });
+    $('#again').addEventListener('click', function () {
+      modal('Noch einmal?', ['Das Modul beginnt von vorn. Das letzte Ergebnis bleibt gespeichert, bis Sie das Modul erneut abgeben.', '처음부터 다시 풉니다. 다시 제출하기 전까지 지난 결과는 남아 있습니다.'], [
+        { label: 'Abbrechen' }, { label: 'Neu beginnen', pri: true, fn: function () { lsDel(STATE_KEY); showStart(); } }
+      ]);
+    });
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- overlays ---------- */
+  function modal(title, lines, buttons, blocking) {
+    var bg = document.createElement('div');
+    bg.className = 'mbg';
+    bg.innerHTML = '<div class="modal" role="dialog" aria-modal="true" aria-labelledby="mdt"><h3 id="mdt">' + esc(title) + '</h3>' +
+      lines.map(function (l, i) { return '<p class="' + (i ? 'ko' : '') + '">' + esc(l) + '</p>'; }).join('') +
+      '<div class="mb">' + buttons.map(function (b, i) { return '<button type="button" class="btn' + (b.pri ? ' pri' : '') + '" data-i="' + i + '">' + esc(b.label) + '</button>'; }).join('') + '</div></div>';
+    document.body.appendChild(bg);
+    function close() { if (bg.parentNode) bg.parentNode.removeChild(bg); document.removeEventListener('keydown', onKey); }
+    close.el = bg;
+    function onKey(e) { if (e.key === 'Escape' && !blocking) close(); }
+    document.addEventListener('keydown', onKey);
+    $$('button', bg).forEach(function (btn) {
+      btn.addEventListener('click', function () { var b = buttons[+btn.getAttribute('data-i')]; close(); if (b.fn) b.fn(); });
+    });
+    if (!blocking) bg.addEventListener('click', function (e) { if (e.target === bg) close(); });
+    var pri = $('.btn.pri', bg) || $('.btn', bg); if (pri) pri.focus();
+    return close;
+  }
+  var toastTimer = null;
+  function toast(msg, warn) {
+    var t = $('.toast');
+    if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
+    t.textContent = msg; t.classList.toggle('w', !!warn); t.hidden = false;
+    clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.hidden = true; }, 4200);
+  }
+  function openOverview() {
+    var reach = maxReachable();
+    var h = '<div class="ovgrid">', last = 0;
+    M.items.forEach(function (it) {
+      if (it.teil !== last) { h += '<span class="tp">' + esc(M.labels[it.teil]) + '</span>'; last = it.teil; }
+      var ans = S.answers[it.no] != null;
+      h += '<button class="chip' + (ans ? ' ans' : '') + '" type="button" data-no="' + esc(it.no) + '"' + (it.page > reach ? ' disabled' : '') + '>' + esc(it.lab) + '</button>';
+    });
+    if (M.text) h += '<span class="tp">' + esc(M.labels[M.text]) + '</span><button class="chip' + (wordCount(S.text) ? ' ans' : '') + '" type="button" data-text="1" style="grid-column:span 2">E-Mail</button>';
+    h += '</div>';
+    var close = modal('Aufgabenübersicht', [countOpen() + ' offene Aufgaben', '번호를 누르면 그 문항으로 이동합니다.'], [{ label: 'Schließen' }]);
+    var md = $('.modal', close.el);
+    md.insertAdjacentHTML('beforeend', h);
+    $$('.ovgrid .chip', md).forEach(function (c) { c.addEventListener('click', function () { close(); if (c.getAttribute('data-text')) go(teilPages(M.text)[0]); else jumpTo(c.getAttribute('data-no')); }); });
+  }
+
+  /* ---------- tutorial ---------- */
+  var tourEls = null;
+  function tourSteps() {
+    var common = [
+      ['#tm', timerId ? 'Hier sehen Sie die verbleibende Zeit. Die Zeit läuft weiter, während Sie das Tutorial ansehen.' : 'Hier sehen Sie die verbleibende Zeit. Die Zeit läuft erst, wenn Sie die Prüfung starten.',
+        timerId ? '남은 시험 시간입니다. 튜토리얼을 보는 동안에도 시간은 흐릅니다.' : '남은 시험 시간입니다. 시험을 시작해야 시간이 흐릅니다.']
+    ];
+    if (R.mod === 'lesen') return common.concat([
+      ['#tabs', 'Hier wechseln Sie zwischen den fünf Teilen: Lesen 1–3 und Schreiben 1–2. Die Zahl zeigt, wie viele Aufgaben Sie im Teil schon gelöst haben.', '다섯 Teil(읽기 1–3, 쓰기 1–2) 사이를 이동합니다. 숫자는 그 Teil에서 푼 문항 수입니다.'],
+      ['#paneL', 'Links steht der Text. In Schreiben Teil 1 finden Sie hier die Informationen für das Formular.', '왼쪽에는 지문이 있습니다. 쓰기 Teil 1에서는 신청서에 옮겨 쓸 정보가 나옵니다.'],
+      ['#paneR', 'Rechts stehen die Aufgaben. Sie können Ihre Antwort jederzeit ändern.', '오른쪽에는 문항이 있습니다. 답은 언제든 바꿀 수 있습니다.'],
+      ['#mk', 'Mit „Markieren“ heben Sie wichtige Textstellen farbig hervor: einschalten, dann Text mit der Maus markieren. Ein Klick auf die Markierung löscht sie wieder.', '‘Markieren’을 켜고 지문을 드래그하면 형광펜이 칠해집니다. 칠한 곳을 누르면 지워집니다.'],
+      ['#fz', 'Hier ändern Sie die Schriftgröße.', '글자 크기를 바꿉니다.'],
+      ['#ov', 'In der Aufgabenübersicht sehen Sie, welche Aufgaben schon beantwortet (blau) und welche noch offen sind. Mit einem Klick springen Sie direkt zur Aufgabe.', '문항 번호표에서 푼 문항(파랑)과 남은 문항을 확인하고, 번호를 눌러 바로 이동합니다.'],
+      ['#nav', 'Mit „Weiter“ und „Zurück“ blättern Sie. Wenn Sie fertig sind, klicken Sie auf „Abgeben“.', '‘Weiter’와 ‘Zurück’으로 넘기고, 다 풀면 ‘Abgeben’을 누릅니다.']
+    ]);
+    return common.concat([
+      ['#vol', 'Hier stellen Sie die Lautstärke ein.', '음량을 조절합니다.'],
+      ['#abar', 'Hier sehen Sie, welcher Hörtext gerade läuft. Die Hörtexte starten automatisch; die Wiederholung (Teil 1 und 3) steht schon in der Aufnahme. Sie können nicht anhalten oder zurückspulen.', '지금 재생 중인 음원이 표시됩니다. 음원은 자동으로 시작되고, Teil 1·3은 다시 들려주는 부분까지 음원에 들어 있습니다. 멈추거나 되감을 수 없습니다.'],
+      ['#tabs', 'Mit dem Hörtext wechselt auch der Teil. Spätere Teile sind gesperrt, frühere Teile können Sie wieder öffnen.', '음원에 맞춰 Teil이 바뀝니다. 다음 Teil은 잠겨 있고, 지나간 Teil은 다시 열 수 있습니다.'],
+      ['#paneR', 'In Teil 1 schreiben Sie die Antwort in das Feld der Notiz. In Teil 2 und 3 wählen Sie die Lösung aus.', 'Teil 1은 메모의 빈칸에 답을 쓰고, Teil 2와 3은 정답을 고릅니다.'],
+      ['#fz', 'Hier ändern Sie die Schriftgröße.', '글자 크기를 바꿉니다.'],
+      ['#ov', 'Die Aufgabenübersicht zeigt, welche Aufgaben noch offen sind.', '문항 번호표에서 남은 문항을 확인합니다.'],
+      ['#nav', 'Nach dem letzten Hörtext können Sie Ihre Antworten noch prüfen und dann auf „Abgeben“ klicken.', '마지막 음원이 끝난 뒤 답을 확인하고 ‘Abgeben’을 누릅니다.']
+    ]);
+  }
+  function runTour(done) {
+    var steps = tourSteps().filter(function (s) { return $(s[0]); });
+    if ($('#help') && $('#help').offsetParent !== null) {
+      steps.splice(steps.length - 1, 0, ['#help', 'Mit „?“ können Sie dieses Tutorial während der Prüfung noch einmal ansehen.', '‘?’를 누르면 시험 중에도 이 튜토리얼을 다시 볼 수 있습니다.']);
+    }
+    var i = 0;
+    var block = document.createElement('div'); block.className = 'tipblock';
+    var hole = document.createElement('div'); hole.className = 'hole';
+    var tip = document.createElement('div'); tip.className = 'tip'; tip.setAttribute('role', 'dialog'); tip.setAttribute('aria-live', 'polite');
+    document.body.appendChild(block); document.body.appendChild(hole); document.body.appendChild(tip);
+    tourEls = [block, hole, tip];
+    function place() {
+      var el = $(steps[i][0]); if (!el) return;
+      try { el.scrollIntoView({ block: 'nearest' }); } catch (e) { /* ignore */ }
+      var r = el.getBoundingClientRect(), pad = 5;
+      var vw = window.innerWidth, vh = window.innerHeight;
+      var top = Math.max(4, r.top - pad), left = Math.max(4, r.left - pad);
+      var w = Math.min(vw - 8, r.width + pad * 2), hh = Math.min(vh - 8, r.height + pad * 2);
+      hole.style.top = top + 'px'; hole.style.left = left + 'px'; hole.style.width = w + 'px'; hole.style.height = hh + 'px';
+      tip.innerHTML = '<div class="stp">Tutorial · Schritt ' + (i + 1) + ' von ' + steps.length + '</div><p>' + esc(steps[i][1]) + '</p><p class="ko">' + esc(steps[i][2]) + '</p>' +
+        '<div class="tb"><button class="btn sm" type="button" id="tskip">Tutorial beenden</button><span style="display:flex;gap:6px">' +
+        (i > 0 ? '<button class="btn sm" type="button" id="tprev">Zurück</button>' : '') +
+        '<button class="btn sm pri" type="button" id="tnext">' + (i < steps.length - 1 ? 'Weiter' : 'Fertig') + '</button></span></div>';
+      var tw = tip.offsetWidth, th = tip.offsetHeight, gap = 14, tx, ty;
+      var clampX = function (x) { return Math.min(Math.max(8, x), vw - tw - 8); };
+      var clampY = function (y) { return Math.min(Math.max(8, y), vh - th - 8); };
+      if (top + hh + gap + th <= vh - 8) { ty = top + hh + gap; tx = clampX(left); }            // below
+      else if (top - gap - th >= 8) { ty = top - gap - th; tx = clampX(left); }                // above
+      else if (left - gap - tw >= 8) { tx = left - gap - tw; ty = clampY(top + hh / 2 - th / 2); }   // left
+      else if (left + w + gap + tw <= vw - 8) { tx = left + w + gap; ty = clampY(top + hh / 2 - th / 2); } // right
+      else { tx = clampX(left + w / 2 - tw / 2); ty = clampY(top + hh - th - 16); }              // inside, bottom
+      tip.style.top = ty + 'px'; tip.style.left = tx + 'px';
+      $('#tnext').addEventListener('click', function () { if (i < steps.length - 1) { i++; place(); } else end(); });
+      if ($('#tprev')) $('#tprev').addEventListener('click', function () { i--; place(); });
+      $('#tskip').addEventListener('click', end);
+      $('#tnext').focus();
+    }
+    function end() {
+      closeTour();
+      window.removeEventListener('resize', place);
+      if (!done) return;
+      modal('Prüfung starten', ['Das Tutorial ist beendet. Wenn Sie auf „Prüfung starten“ klicken, beginnt die Prüfungszeit' + (R.mod === 'hoeren' ? ' und der erste Hörtext wird abgespielt.' : '.'),
+        '‘Prüfung starten’을 누르면 시험 시간이 시작됩니다' + (R.mod === 'hoeren' ? '. 첫 음원도 바로 재생됩니다.' : '.')], [
+        { label: 'Prüfung starten', pri: true, fn: done }
+      ], true);
+    }
+    window.addEventListener('resize', place);
+    place();
+  }
+  function closeTour() { if (tourEls) { tourEls.forEach(function (e) { if (e.parentNode) e.parentNode.removeChild(e); }); tourEls = null; } }
+
+  /* ---------- go ---------- */
+  if (R.view === 'ergebnis') {
+    var rr = lsGet(RESULT_KEY);
+    if (rr) { showResult(rr); return; }
+  }
+  showStart();
+  window.__exam = {
+    model: M, data: T,
+    state: function () { return S; },
+    seekEnd: function (left) { var t = Math.max(0, (AUD.duration || 0) - (left || 1)); audioLastPos = t; AUD.currentTime = t; }
+  };
+})();
+</script>
+</body>
+</html>

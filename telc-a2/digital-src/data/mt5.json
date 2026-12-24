@@ -1,0 +1,792 @@
+{
+ "id": 5,
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören fünf Ansagen am Telefon. Zu jeder Ansage gibt es eine Notiz. Ergänzen Sie die Notizen 1–5. Sie hören jede Ansage zweimal.",
+   "example": {
+    "no": "0",
+    "head": "Waschanlage Glanzauto",
+    "pre": "Wieder geöffnet ab:",
+    "post": "",
+    "answer": "3. März"
+   },
+   "items": [
+    {
+     "no": "1",
+     "head": "Nisha kocht Suppe",
+     "pre": "Kartoffeln mitbringen:",
+     "post": "Kilo",
+     "answer": "3 (drei)",
+     "accept": [
+      "3",
+      "drei",
+      "3 Kilo",
+      "drei Kilo",
+      "3 kg",
+      "drei Kilogramm"
+     ],
+     "exact": true
+    },
+    {
+     "no": "2",
+     "head": "Zehn Kisten Wasser abholen",
+     "pre": "Der Fahrer steht am",
+     "post": "",
+     "answer": "Spielplatz",
+     "accept": [
+      "Spielplatz",
+      "am Spielplatz"
+     ],
+     "exact": false
+    },
+    {
+     "no": "3",
+     "head": "Kinderfahrrad gewonnen!",
+     "pre": "Abholen bis",
+     "post": "",
+     "answer": "Donnerstag",
+     "accept": [
+      "Donnerstag",
+      "am Donnerstag",
+      "nächsten Donnerstag"
+     ],
+     "exact": false
+    },
+    {
+     "no": "4",
+     "head": "Glaserei Vahl: Fenster mit Einbau",
+     "pre": "Alles zusammen:",
+     "post": "Euro",
+     "answer": "180",
+     "accept": [
+      "180",
+      "180 Euro",
+      "180,00",
+      "180,00 Euro",
+      "hundertachtzig",
+      "einhundertachtzig"
+     ],
+     "exact": true
+    },
+    {
+     "no": "5",
+     "head": "Wanderung auf den Hochkopf",
+     "pre": "Start morgen früh um",
+     "post": "Uhr",
+     "answer": "3.45 (Viertel vor vier)",
+     "accept": [
+      "3.45",
+      "3.45 Uhr",
+      "03.45",
+      "03.45 Uhr",
+      "Viertel vor vier",
+      "Viertel vor 4",
+      "drei Uhr fünfundvierzig",
+      "dreiviertel vier"
+     ],
+     "exact": true
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören fünf Informationen aus dem Radio. Zu jeder Information gibt es eine Aufgabe. Kreuzen Sie an: a, b oder c. Sie hören jede Information einmal.",
+   "example": {
+    "no": "0",
+    "stem": "Was soll man mit dem Salat machen?",
+    "options": {
+     "a": "Ihn schnell aufessen.",
+     "b": "Ihn im Kühlschrank lassen.",
+     "c": "Ihn ins Geschäft bringen."
+    },
+    "answer": "c"
+   },
+   "items": [
+    {
+     "no": "6",
+     "stem": "Wie ist der Verkehr in Thüringen?",
+     "options": {
+      "a": "Eine Autobahn ist gesperrt.",
+      "b": "Man kann überall gut fahren.",
+      "c": "Zum Feierabend wird es sehr voll."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "7",
+     "stem": "Wie sieht es heute in den Alpen aus?",
+     "options": {
+      "a": "Es ist neblig.",
+      "b": "Die Straßen sind trocken.",
+      "c": "Alles ist weiß."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "8",
+     "stem": "Warum sucht Frau Hoang den jungen Mann?",
+     "options": {
+      "a": "Er hat seine Mütze vergessen.",
+      "b": "Er hat ihr geholfen.",
+      "c": "Er hat ihren Koffer gestohlen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "9",
+     "stem": "Warum kommen die Eltern nicht zum Finale?",
+     "options": {
+      "a": "Ein Sohn wird danach traurig sein.",
+      "b": "Es gibt keine Karten mehr.",
+      "c": "Sie interessieren sich nicht für Tennis."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "10",
+     "stem": "Was bekommen die Gewinner?",
+     "options": {
+      "a": "Ein neues Auto.",
+      "b": "Eine Führung im Rathaus.",
+      "c": "Eine besondere Fahrt."
+     },
+     "answer": "c"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören ein Gespräch. Zu diesem Gespräch gibt es fünf Aufgaben. Ordnen Sie zu, und notieren Sie den Buchstaben. Sie hören das Gespräch zweimal.",
+   "lead": "Was haben die Gäste bei Silvio vergessen?",
+   "setting": "Silvio hat gestern eine Party gefeiert. Jetzt telefoniert er mit Elin.",
+   "options": {
+    "a": "den Autoschlüssel",
+    "b": "die Brille",
+    "c": "das Handy",
+    "d": "die Jacke",
+    "e": "die Kamera",
+    "f": "die Medikamente",
+    "g": "das Portemonnaie",
+    "h": "den Regenschirm",
+    "i": "die Schuhe"
+   },
+   "example": {
+    "no": "0",
+    "name": "Heiko",
+    "answer": "i"
+   },
+   "items": [
+    {
+     "no": "11",
+     "name": "Lindiwe",
+     "answer": "b"
+    },
+    {
+     "no": "12",
+     "name": "Friedhelm",
+     "answer": "g"
+    },
+    {
+     "no": "13",
+     "name": "Ebru",
+     "answer": "d"
+    },
+    {
+     "no": "14",
+     "name": "Quang",
+     "answer": "a"
+    },
+    {
+     "no": "15",
+     "name": "Traudel",
+     "answer": "c"
+    }
+   ]
+  }
+ },
+ "lesen": {
+  "t1": {
+   "instruction": "Sie sind in der Schule Ihrer Kinder. Lesen Sie die Aufgaben 1–5 und den Raumplan. In welchen Stock gehen Sie? Kreuzen Sie an: a, b oder c.",
+   "board": {
+    "title": "Gesamtschule am Stadtwald",
+    "sub": "Raumplan",
+    "rows": [
+     {
+      "floor": "3. Stock",
+      "items": [
+       "Kunst",
+       "Fotolabor",
+       "Musik",
+       "Theater und Tanz",
+       "Schülerzeitung",
+       "Dachgarten"
+      ]
+     },
+     {
+      "floor": "2. Stock",
+      "items": [
+       "Klassen 8 bis 10",
+       "Mathematik",
+       "Physik",
+       "Chemie",
+       "Biologie",
+       "Erdkunde",
+       "Geschichte",
+       "Englisch",
+       "Französisch",
+       "Spanisch",
+       "Latein",
+       "Religion und Ethik",
+       "Computerraum"
+      ]
+     },
+     {
+      "floor": "1. Stock",
+      "items": [
+       "Klassen 5 bis 7",
+       "Bibliothek",
+       "Hausaufgabenhilfe",
+       "Deutsch für Anfänger",
+       "Gruppenräume",
+       "Spielzimmer",
+       "Leseecke",
+       "Schulpsychologin",
+       "Berufsberatung",
+       "Elterncafé",
+       "Kopierraum"
+      ]
+     },
+     {
+      "floor": "Erdgeschoss",
+      "items": [
+       "Haupteingang",
+       "Sekretariat",
+       "Schulleitung",
+       "Lehrerzimmer",
+       "Hausmeister",
+       "Krankenzimmer",
+       "Aula",
+       "Mensa",
+       "Obst und Getränke",
+       "Kiosk"
+      ]
+     },
+     {
+      "floor": "Untergeschoss",
+      "items": [
+       "Sporthalle",
+       "Umkleideräume",
+       "Schwimmbecken",
+       "Lehrküche",
+       "Holzwerkstatt",
+       "Räder und Roller",
+       "Schließfächer"
+      ]
+     }
+    ]
+   },
+   "example": {
+    "no": "0",
+    "stem": "Sie suchen die Klassenlehrerin Ihres Sohnes.",
+    "options": {
+     "a": "Erdgeschoss",
+     "b": "2. Stock",
+     "c": "anderer Stock"
+    },
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "1",
+     "stem": "Ihre Tochter hat Fieber und muss nach Hause.",
+     "options": {
+      "a": "1. Stock",
+      "b": "2. Stock",
+      "c": "anderer Stock"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "2",
+     "stem": "Die Klasse Ihres Sohnes backt heute Pizza.",
+     "options": {
+      "a": "Untergeschoss",
+      "b": "Erdgeschoss",
+      "c": "anderer Stock"
+     },
+     "answer": "a"
+    },
+    {
+     "no": "3",
+     "stem": "Ihre Tochter weiß nicht, was sie werden möchte.",
+     "options": {
+      "a": "Erdgeschoss",
+      "b": "1. Stock",
+      "c": "anderer Stock"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "4",
+     "stem": "Ihr Sohn schreibt Artikel über das Schulleben.",
+     "options": {
+      "a": "1. Stock",
+      "b": "2. Stock",
+      "c": "anderer Stock"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "5",
+     "stem": "Sie möchten andere Mütter und Väter treffen.",
+     "options": {
+      "a": "1. Stock",
+      "b": "3. Stock",
+      "c": "anderer Stock"
+     },
+     "answer": "a"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 6–10. Sind die Aussagen richtig (+) oder falsch (–)? Kreuzen Sie an.",
+   "form": "Stadtteilzeitung",
+   "paper": "Rund um den Birkenweg",
+   "rubric": "Zeitung für unseren Stadtteil",
+   "title": "Der Mann am Fenster",
+   "paragraphs": [
+    "Jeden Morgen gegen halb acht laufen ungefähr achtzig Schulkinder durch den Birkenweg. Im ersten Stock von Hausnummer 14 steht dann ein freundlicher älterer Herr am geöffneten Fenster und winkt ihnen zu. Beinahe alle Kinder winken zurück, manche rufen sogar fröhlich seinen Namen.",
+    "Angefangen hat Herr Tepe damit vor drei Jahren, kurz nach dem Tod seiner Frau. Damals fühlte er sich schrecklich einsam und wusste morgens nicht, weshalb er überhaupt aufstehen sollte. Dann lachte ihn eines Morgens ein kleines Mädchen von der Straße aus an, und seitdem steht er bei jedem Wetter pünktlich an seinem Platz.",
+    "Im Januar blieb das Fenster plötzlich geschlossen. Einige Grundschüler machten sich große Sorgen und erzählten ihrer Klassenlehrerin davon. Herr Tepe lag mit einer schweren Grippe im Krankenhaus, und noch in derselben Woche bekam er von den Kindern hundertzwanzig selbst gemalte Bilder.",
+    "Inzwischen ist der 84-Jährige wieder vollkommen gesund. Die bunten Kunstwerke hängen im Treppenhaus, weil in seiner Wohnung nicht genügend Platz war."
+   ],
+   "image": "img/mt5-lesen2.webp",
+   "imageAlt": "Ein alter Mann mit Brille winkt aus einem offenen Fenster.",
+   "square": true,
+   "example": {
+    "no": "0",
+    "text": "Herr Tepe begrüßt morgens viele Schulkinder.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "6",
+     "text": "Die meisten Kinder reagieren auf Herrn Tepe.",
+     "answer": "R"
+    },
+    {
+     "no": "7",
+     "text": "Vor drei Jahren ging es Herrn Tepe nicht gut.",
+     "answer": "R"
+    },
+    {
+     "no": "8",
+     "text": "Bei Regen macht Herr Tepe sein Fenster nicht auf.",
+     "answer": "F"
+    },
+    {
+     "no": "9",
+     "text": "Niemand hat gemerkt, dass Herr Tepe nicht da war.",
+     "answer": "F"
+    },
+    {
+     "no": "10",
+     "text": "Für die vielen Bilder war die Wohnung zu klein.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Anzeigen a–h und die Aufgaben 11–15. Welche Anzeige passt zu welcher Situation? Für eine Aufgabe gibt es keine Lösung. Schreiben Sie dort ein x.",
+   "theme": "Lampen für jeden Zweck",
+   "look": "lampe",
+   "ads": [
+    {
+     "letter": "a",
+     "head": "Traumbär",
+     "tag": "Nachtlicht fürs Kinderzimmer",
+     "body": "Leuchtet sanft bis zum Morgen. Weiches Material, ungefährlich für Kleinkinder.",
+     "foot": "abwaschbar · 16,90 €",
+     "image": "img/mt5-a.webp"
+    },
+    {
+     "letter": "b",
+     "head": "Applaus",
+     "tag": "Wandlampe mit Geräuschsensor",
+     "body": "Zweimal kräftig klatschen, sofort wird es hell. Praktisch für Treppenhaus und Keller.",
+     "foot": "inklusive Schrauben · 24,50 €",
+     "image": "img/mt5-b.webp"
+    },
+    {
+     "letter": "c",
+     "head": "Großfamilie",
+     "tag": "Hängelampe für lange Esstische",
+     "body": "Naturholz, fünf Glühbirnen, einfache Montage. Auch in Schwarz erhältlich.",
+     "foot": "anderthalb Meter breit · 189,00 €",
+     "image": "img/mt5-c.webp"
+    },
+    {
+     "letter": "d",
+     "head": "Guten Morgen",
+     "tag": "Lichtwecker",
+     "body": "Wird bereits vor dem Aufstehen langsam heller. Zusätzlich auf Wunsch: Vogelstimmen.",
+     "foot": "59,00 €",
+     "image": "img/mt5-d.webp"
+    },
+    {
+     "letter": "e",
+     "head": "Kopfarbeit",
+     "tag": "Stirnlampe für draußen",
+     "body": "Wasserdicht und federleicht: für Jogger, Angler und Höhlenforscher.",
+     "foot": "mit Ersatzbatterien · 19,90 €",
+     "image": "img/mt5-e.webp"
+    },
+    {
+     "letter": "f",
+     "head": "Leseratte",
+     "tag": "Klemmlampe für Bücherfreunde",
+     "body": "Beleuchtet ausschließlich die aufgeschlagene Buchseite und stört niemanden.",
+     "foot": "verschiedene Farben · 12,90 €",
+     "image": "img/mt5-f.webp"
+    },
+    {
+     "letter": "g",
+     "head": "Chefsache",
+     "tag": "Schreibtischlampe",
+     "body": "Beweglicher Arm, einstellbare Helligkeit, angenehm für müde Augen.",
+     "foot": "fünf Jahre Garantie · 45,00 €",
+     "image": "img/mt5-g.webp"
+    },
+    {
+     "letter": "h",
+     "head": "Glühwürmchen",
+     "tag": "Lichterkette ohne Kabel",
+     "body": "Tankt tagsüber Sonnenenergie und leuchtet bis Mitternacht. Natürlich regenfest.",
+     "foot": "zehn Meter lang · 22,90 €",
+     "image": "img/mt5-h.webp"
+    }
+   ],
+   "example": {
+    "no": "0",
+    "text": "Ihr Sohn hat Angst, wenn es im Zimmer ganz dunkel ist.",
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "11",
+     "text": "Sie lesen abends gern noch im Bett, aber Ihr Partner möchte meistens schon schlafen.",
+     "answer": "f"
+    },
+    {
+     "no": "12",
+     "text": "Für Ihren Balkon wünschen Sie sich gemütliches Licht, aber dort fehlt eine Steckdose.",
+     "answer": "h"
+    },
+    {
+     "no": "13",
+     "text": "In den Wintermonaten kommen Sie morgens kaum aus dem Bett.",
+     "answer": "d"
+    },
+    {
+     "no": "14",
+     "text": "Abends finden Sie im dunklen Flur niemals den Lichtschalter.",
+     "answer": "b"
+    },
+    {
+     "no": "15",
+     "text": "Ihre alte Küchenlampe funktioniert nicht mehr, und Sie suchen jemanden, der sie noch einmal repariert.",
+     "answer": "x"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "t1": {
+   "intro": [
+    "Ihre Bekannte Blanka Svoboda hat seit Kurzem einen Hund. Sie muss ihn bei der Stadt anmelden.",
+    "Lesen Sie die Informationen, und schreiben Sie die fünf fehlenden Angaben in das Formular."
+   ],
+   "docs": {
+    "id": {
+     "title": "Ausweis",
+     "rows": [
+      [
+       "Familienname",
+       "Svoboda"
+      ],
+      [
+       "Vorname",
+       "Blanka"
+      ],
+      [
+       "Geburtsdatum",
+       "08.12.1979"
+      ],
+      [
+       "Geburtsort",
+       "Brünn"
+      ],
+      [
+       "Anschrift",
+       "Erlenweg 4\n59065 Hamm"
+      ]
+     ]
+    },
+    "photo": "img/mt5-pass.webp",
+    "card": {
+     "title": "Heimtierausweis",
+     "org": "Krümel",
+     "name": "Hund, braun und weiß",
+     "lines": [
+      "Geboren am: 14.02.2025",
+      "Chipnummer: 276 098 100 462 815",
+      "Tierärztin: Dr. Nyström"
+     ]
+    },
+    "text": "Am 5. Juni hat Frau Svoboda aus dem städtischen Tierheim einen Hund mitgebracht. Eigentlich wollte sie sogar zwei Tiere haben, doch dafür ist ihre Wohnung zu klein. Die Hundesteuer möchte sie nicht auf einmal bezahlen, sondern in vier kleineren Teilen über das Jahr verteilt.",
+    "photo2": "img/mt5-hund.webp"
+   },
+   "form": {
+    "title": "Stadtverwaltung",
+    "sub": "Anmeldung eines Hundes",
+    "fields": [
+     {
+      "label": "Familienname",
+      "value": "Svoboda"
+     },
+     {
+      "label": "Vorname",
+      "value": "Blanka",
+      "no": "0"
+     },
+     {
+      "label": "Geburtsdatum",
+      "value": "08.12.1979"
+     },
+     {
+      "label": "Straße, Hausnummer",
+      "value": "Erlenweg 4"
+     },
+     {
+      "label": "Postleitzahl, Wohnort",
+      "value": "59065 Hamm"
+     },
+     {
+      "label": "Name des Hundes",
+      "answer": "Krümel",
+      "accept": [
+       "Krümel"
+      ],
+      "exact": false,
+      "no": "1"
+     },
+     {
+      "label": "Geburtsdatum des Hundes",
+      "answer": "14.02.2025",
+      "accept": [
+       "14.02.2025",
+       "14.2.2025",
+       "14. Februar 2025",
+       "14.2.25",
+       "14.02.25"
+      ],
+      "exact": true,
+      "no": "2"
+     },
+     {
+      "label": "Im Haushalt seit",
+      "answer": "5. Juni",
+      "accept": [
+       "5. Juni",
+       "5.6.",
+       "05.06.",
+       "05. Juni",
+       "5. Juni 2027",
+       "5.6.2027",
+       "05.06.2027",
+       "fünften Juni",
+       "fünfter Juni"
+      ],
+      "exact": true,
+      "no": "3"
+     },
+     {
+      "label": "Zahl der Hunde",
+      "options": {
+       "a": "1",
+       "b": "2",
+       "c": "3 oder mehr"
+      },
+      "answer": "a",
+      "no": "4"
+     },
+     {
+      "label": "Bezahlung der Hundesteuer",
+      "options": {
+       "a": "einmal im Jahr",
+       "b": "alle drei Monate"
+      },
+      "answer": "b",
+      "no": "5"
+     }
+    ]
+   },
+   "notes": [
+    [
+     "1",
+     "Heimtierausweis: „Krümel“"
+    ],
+    [
+     "2",
+     "Heimtierausweis: „Geboren am: 14.02.2025“; der 08.12.1979 ist Frau Svobodas Geburtstag"
+    ],
+    [
+     "3",
+     "Text: „Am 5. Juni“"
+    ],
+    [
+     "4",
+     "Text: „einen Hund“; zwei Tiere wollte sie nur zuerst"
+    ],
+    [
+     "5",
+     "Text: „in vier kleineren Teilen“ = viermal im Jahr"
+    ]
+   ]
+  },
+  "t2": {
+   "lead": "Ihre Kollegin Wencke ist seit zwei Wochen krank. Heute hat sie Ihnen geschrieben: Es geht ihr schon besser, aber zu Hause ist ihr langweilig. Antworten Sie ihr.",
+   "instruction": [
+    "Wählen Sie drei von den vier Punkten aus.",
+    "Schreiben Sie zu jedem Punkt ein bis zwei Sätze (zusammen etwa 40 Wörter).",
+    "Vergessen Sie die Anrede und den Gruß nicht."
+   ],
+   "points": [
+    "gute Wünsche",
+    "Neues aus der Firma",
+    "Besuch",
+    "Hilfe beim Einkaufen"
+   ],
+   "model": {
+    "text": "Liebe Wencke,\n\nschön, dass es dir besser geht! Bei uns ist viel los, denn wir haben seit Montag eine neue Chefin. Sie ist sehr nett. Darf ich dich am Samstag besuchen? Ich kann auch für dich einkaufen. Schick mir einfach eine Liste.\n\nLiebe Grüße\nFatou",
+    "words": 45,
+    "notes": "Behandelte Punkte\n1 Neues: eine neue Chefin\n2 Besuch: am Samstag\n3 Einkaufen: Wencke schickt eine Liste\n\nForm: Anrede in der Du-Form (Liebe Wencke,) · auf Wenckes Nachricht reagieren · Gruß und Name\n\nTypische Fehler: „Es geht mir besser“ statt „Es geht dir besser“ · „Ich besuche dir“ statt „Ich besuche dich“ · Frage nach dem Besuch ohne Tag oder Uhrzeit."
+   }
+  }
+ },
+ "index": {
+  "hoeren": {
+   "t1": "Telefonansagen: Kartoffeln, Getränke, Kinderfahrrad, Badezimmerfenster, Wanderung",
+   "t2": "Radio: Nudelsalat, kein Stau, Schnee, Frau Hoang, zwei Brüder im Finale, Namen für Müllautos",
+   "t3": "Was haben die Gäste bei Silvio vergessen?"
+  },
+  "lesen": {
+   "t1": "Raumplan einer Gesamtschule",
+   "t2": "Der Mann am Fenster",
+   "t3": "Lampen für jeden Zweck"
+  },
+  "schreiben": [
+   "Formular: Anmeldung eines Hundes",
+   "E-Mail an Wencke: kranke Kollegin"
+  ],
+  "sprechen": {
+   "t2": "Schlüssel",
+   "t3": "Ein leerer Raum im Haus"
+  },
+  "short": "Der Mann am Fenster · Lampen für jeden Zweck · Was haben die Gäste bei Silvio vergessen?"
+ },
+ "skript": {
+  "t1": {
+   "0": "Guten Tag, hier ist die Waschanlage Glanzauto. Bei diesen Temperaturen können wir leider keine Autos waschen. Wir öffnen wieder am dritten März.",
+   "1": "Hallo Sizwe, hier ist Nisha. Für dreißig Teller Suppe brauche ich fünf Kilo Kartoffeln, aber ich habe nur zwei. Bring mir bitte drei mit.",
+   "2": "Guten Tag, Frau Kovacs, hier spricht Stolte vom Getränkemarkt. Ich habe Ihre zehn Kisten Mineralwasser im Lieferwagen, aber durch Ihre Straße fahren gerade zweihundert Radrennfahrer. Bis zu Ihrer Haustür komme ich deshalb nicht. Ich stehe jetzt mit den Getränken am Spielplatz gleich um die Ecke. Können Sie die Kisten dort abholen? Ich warte noch zwanzig Minuten.",
+   "3": "Herzlichen Glückwunsch, Frau Petkova! Hier ist Radio Elbe. Sie haben bei unserem Quiz ein Kinderfahrrad gewonnen. Holen Sie es bitte bis Donnerstag im Studio ab, denn am Freitag haben wir geschlossen.",
+   "4": "Guten Tag, Herr Nagy, hier ist die Glaserei Vahl. Das neue Fenster für Ihr Badezimmer kostet 130 Euro. Den Einbau machen wir für 50, zusammen bezahlen Sie also 180 Euro.",
+   "5": "Guten Abend, Herr Kang, hier spricht Thore, Ihr Bergführer. Morgen wandern wir zum Sonnenaufgang auf den Hochkopf. Um sechs Uhr möchte ich mit der Gruppe oben frühstücken. Deshalb gehen wir schon um Viertel vor vier an Ihrem Hotel los. Vergessen Sie Ihre Taschenlampe nicht!"
+  },
+  "t2": {
+   "0": "Im Nudelsalat vom Supermarkt Frischland hat eine Kundin Glasstücke gefunden. Bitte essen Sie ihn nicht, sondern geben Sie ihn an der Kasse zurück.",
+   "6": "Für alle, die jetzt Feierabend haben, gibt es gute Nachrichten. Auf allen Straßen in Thüringen haben wir im Moment keinen einzigen Stau.",
+   "7": "In den Alpen sind in der letzten Nacht vierzig Zentimeter Schnee gefallen. In vielen Dörfern sieht man weder Straßen noch Autos, und die Skilifte öffnen schon am Wochenende.",
+   "8": "Frau Hoang aus Aurich sucht einen jungen Mann mit blauer Mütze. Er hat gestern ihren schweren Koffer bis in den vierten Stock getragen, aber sie kennt leider seinen Namen nicht.",
+   "9": "Am Sonntag spielen im Tennisfinale von Cloppenburg zwei Brüder gegeneinander. Ihre Eltern haben Karten für die erste Reihe, bleiben aber lieber zu Hause. „Einer von beiden verliert auf jeden Fall, und das wollen wir nicht sehen“, sagt die Mutter.",
+   "10": "Unsere Stadt hat fünf neue Müllautos gekauft, und jedes soll einen eigenen Namen bekommen. Schicken Sie Ihre Vorschläge bitte bis Mittwoch an das Rathaus. Die lustigsten Namen stehen bald in großen Buchstaben auf den Autos, und wer gewinnt, darf einen ganzen Vormittag lang vorne neben dem Fahrer sitzen."
+  },
+  "t3": [
+   [
+    "Elin",
+    "Schön war es gestern, Silvio!"
+   ],
+   [
+    "Silvio",
+    "Danke, Elin! Aber meine Wohnung sieht aus wie ein Fundbüro. Weil ein schweres Gewitter kam, wollten alle ganz schnell nach Hause, und jeder hat etwas bei mir liegen lassen. Heiko zum Beispiel hat stundenlang barfuß getanzt. Gegangen ist er dann in meinen warmen Hausschuhen und hat es nicht einmal gemerkt."
+   ],
+   [
+    "Elin",
+    "Wirklich?"
+   ],
+   [
+    "Silvio",
+    "Ja! Seine eigenen stehen noch unter meinem Sofa, Größe 47."
+   ],
+   [
+    "Silvio",
+    "Lindiwe wollte heute früh gemütlich die Zeitung lesen, aber alle Buchstaben waren viel zu klein. Zuerst dachte sie, dass sie einfach noch müde ist. Dann hat sie mich angerufen, und ich habe das Ding neben meinem Radio gefunden."
+   ],
+   [
+    "Elin",
+    "Die Arme! Und Friedhelm?"
+   ],
+   [
+    "Silvio",
+    "Friedhelm hat es erst beim Bäcker gemerkt. Er hatte schon sechs Brötchen in der Hand, konnte sie aber nicht bezahlen. Sein Geld, sein Ausweis und seine Karten lagen zum Glück alle zusammen zwischen meinen Sofakissen."
+   ],
+   [
+    "Elin",
+    "Wie peinlich! Was fehlt Ebru?"
+   ],
+   [
+    "Silvio",
+    "Ebru ist mit dem Taxi gefahren, deshalb hat sie draußen überhaupt nicht gefroren. Ihren Regenschirm hat sie mitgenommen, aber ihr warmes rotes Lieblingsstück hängt noch in meinem Kleiderschrank."
+   ],
+   [
+    "Elin",
+    "Und Quang?"
+   ],
+   [
+    "Silvio",
+    "Quang hat den ganzen Abend fotografiert, und seine Kamera hat er auch wieder eingepackt. Zur Party ist er mit dem Bus gekommen, weil er Bier trinken wollte. Heute Mittag stand er dann zu Hause vor seinem Wagen und konnte nicht einsteigen."
+   ],
+   [
+    "Elin",
+    "Hat Traudel nichts vergessen?"
+   ],
+   [
+    "Silvio",
+    "Doch, natürlich! Um drei Uhr nachts bin ich aufgewacht, weil in der Küche plötzlich Musik spielte. Ihre Mutter wollte unbedingt mit ihr sprechen und hat es noch viermal versucht, bis ich endlich den Ton ausgeschaltet habe."
+   ],
+   [
+    "Elin",
+    "Du hast ja kaum geschlafen!"
+   ],
+   [
+    "Silvio",
+    "Nein, und jetzt muss ich auch noch alles zurückbringen."
+   ],
+   [
+    "Elin",
+    "Ich helfe dir. Um drei?"
+   ],
+   [
+    "Silvio",
+    "Gern! Dann machen wir zusammen eine kleine Rundfahrt durch die halbe Stadt."
+   ],
+   [
+    "Elin",
+    "Und was habe ich vergessen?"
+   ],
+   [
+    "Silvio",
+    "Nur dein Stück Apfelkuchen! Das steht noch in meinem Kühlschrank, aber vielleicht nicht mehr lange."
+   ]
+  ]
+ }
+}

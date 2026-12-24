@@ -3,7 +3,7 @@
 
 저장소 루트에서 실행합니다.
   python3 tools/add-paper-submit.py goethe-a2 goethe-b1 goethe-b2        (SODA-Goethe)
-  python3 tools/add-paper-submit.py telc-b1 telc-b2 telc-c1-hs           (SODA-TELC)
+  python3 tools/add-paper-submit.py telc-a2 telc-b1 telc-b2 telc-c1-hs   (SODA-TELC)
 
 - 종이 시험지에 푼 답안을 스캔·촬영해 PDF로 만든 학생이 PDF를 올려 제출합니다(소피아 독일어학원 수강생 전용 안내 포함).
 - PDF는 Google Apps Script 웹 앱(tools/제출 받기/Code.gs)이 선생님 메일에 첨부해 전달합니다.
@@ -19,6 +19,7 @@ APPS = {  # 폴더: (시험 이름, 말하기 연습 앱의 시험 id 앞부분,
     'goethe-a2': ('Goethe A2', 'goethe-a2'),
     'goethe-b1': ('Goethe B1', 'goethe-b1'),
     'goethe-b2': ('Goethe B2', 'goethe-b2'),
+    'telc-a2': ('telc A2', ''),
     'telc-b1': ('telc B1', 'telc-b1'),
     'telc-b2': ('telc B2', 'telc-b2'),
     'telc-c1-hs': ('telc C1 Hochschule', ''),

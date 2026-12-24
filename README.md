@@ -1,17 +1,18 @@
 # SODA Modelltest · telc Deutsch
 
-telc Deutsch B1, B2, C1 Hochschule 모의고사(Modelltest)입니다. 페이퍼 시험(PDF, 듣기 MP3)과 디지털 시험 화면을 함께 제공합니다. Sophia Deutsch Akademie의 SODA Lehrwerk 목차에서 열립니다.
+telc Deutsch A2, B1, B2, C1 Hochschule 모의고사(Modelltest)입니다. 페이퍼 시험(PDF, 듣기 MP3)과 디지털 시험 화면을 함께 제공합니다. Sophia Deutsch Akademie의 SODA Lehrwerk 목차에서 열립니다.
 
-용량 한도(GitHub Pages 1 GB) 때문에 Goethe와 telc는 저장소를 나눴습니다. Goethe 모의고사는 `SODA-Goethe` 저장소에 있습니다.
+용량 한도(GitHub Pages 1 GB) 때문에 Goethe와 telc는 저장소를 나눴습니다. Goethe 모의고사는 `SODA-Goethe` 저장소에 있습니다. 2026.12.24부터 새 듣기 음원은 음원만 두는 저장소 `SODA-TELC-AUDIO`에 올립니다(지금은 telc A2). 그 전에 올린 음원은 각 앱 폴더에 그대로 있습니다.
 
 | 폴더 | 내용 |
 |---|---|
+| `telc-a2/` | telc Deutsch A2(Start Deutsch 2), Modelltest 5개, 쓰기·말하기 시험 대비 가이드, 회차별 해설(`… 해설.html`). 듣기 음원은 `SODA-TELC-AUDIO` 저장소의 `telc-a2/`에 있습니다 |
 | `telc-b1/` | telc Deutsch B1, Modelltest 8개(9·10회는 작업 중), 쓰기·말하기 시험 대비 가이드 |
 | `telc-b2/` | telc Deutsch B2, Modelltest 7개(8–12회는 작업 중, 페이퍼·디지털 모두), 쓰기·말하기 시험 대비 가이드, Modelltest 1–5 작문 연습(`… 작문 연습.html`, B1 답안을 B2 표현으로 고쳐 쓰기) |
 | `telc-c1-hs/` | telc Deutsch C1 Hochschule, Modelltest 8개(9–20회는 작업 중, Mündlich는 PDF로만, 디지털 화면 없음), 쓰기·말하기 시험 대비 가이드, 회차별 해설(`… 해설.html`) |
 | `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py` |
 | `assets/` | 시작 페이지의 로고와 글꼴 |
-| `index.html` | 이 저장소의 시작 페이지 (세 앱 목록, Lehrwerk 목차로 가는 링크) |
+| `index.html` | 이 저장소의 시작 페이지 (네 앱 목록, Lehrwerk 목차로 가는 링크) |
 
 ## 웹 주소
 
@@ -56,11 +57,11 @@ digital-src/     digital.html과 index.html의 원본(데이터, 템플릿, 빌�
 
 ## 말하기 실전 연습 링크
 
-Modelltest 1~5(telc B1은 1~8)의 Sprechen(Mündlicher Ausdruck) 영역(페이퍼 페이지와 디지털 페이지 모두)에 「말하기 실전 연습」 줄이 있습니다. 누르면 SODA-Lehrwerk의 `sprechen/` 페이지가 새 탭으로 열리고, 그 시험이 맨 위에 놓인 로그인 화면이 보입니다. 소피아 독일어학원 수강생이 아이디와 비밀번호로 로그인해야 연습할 수 있습니다. `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-sprechen-links.py`를 한 번 실행하십시오(이미 들어 있으면 건너뜁니다). 페이퍼 시험 페이지(`m1`, `m2` …)의 「풀이 PDF 제출하기」(PDF 업로드 → 선생님 메일, 수강생 전용 안내 포함)도 `index.html`에 들어 있습니다. `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-paper-submit.py`도 한 번 실행하십시오(이미 들어 있으면 건너뜁니다).
+Modelltest 1~5(telc B1은 1~8)의 Sprechen(Mündlicher Ausdruck) 영역(페이퍼 페이지와 디지털 페이지 모두)에 「말하기 실전 연습」 줄이 있습니다. 누르면 SODA-Lehrwerk의 `sprechen/` 페이지가 새 탭으로 열리고, 그 시험이 맨 위에 놓인 로그인 화면이 보입니다. 소피아 독일어학원 수강생이 아이디와 비밀번호로 로그인해야 연습할 수 있습니다. `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-sprechen-links.py`를 한 번 실행하십시오(이미 들어 있으면 건너뜁니다). 페이퍼 시험 페이지(`m1`, `m2` …)의 「풀이 PDF 제출하기」(PDF 업로드 → 선생님 메일, 수강생 전용 안내 포함)도 `index.html`에 들어 있습니다. `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-paper-submit.py`도 한 번 실행하십시오(이미 들어 있으면 건너뜁니다). telc A2에는 이 줄이 없습니다. 말하기 실전 연습 서버에 telc A2 과제가 아직 없기 때문입니다.
 
 ## 같은 주소를 쓰는 저장 공간
 
-학생의 답과 결과는 학생 브라우저에만 저장되고 앱마다 저장 이름이 다릅니다(`sodaTelcB1.v1.`, `sodaTelcB2.v1.`, `sodaTelcC1HS.v1.`). 다크 모드 선택(`soda-theme`)은 Lehrwerk의 모든 앱이 함께 씁니다. Lehrwerk와 이 저장소는 같은 `sophiadeutschakademie.github.io` 주소 아래에 있어서 저장된 답과 다크 모드 선택이 그대로 이어집니다. 사용자 지정 도메인으로 바꾸면 이 연결이 끊어질 수 있어요.
+학생의 답과 결과는 학생 브라우저에만 저장되고 앱마다 저장 이름이 다릅니다(`sodaTelcA2.v1.`, `sodaTelcB1.v1.`, `sodaTelcB2.v1.`, `sodaTelcC1HS.v1.`). 다크 모드 선택(`soda-theme`)은 Lehrwerk의 모든 앱이 함께 씁니다. Lehrwerk와 이 저장소는 같은 `sophiadeutschakademie.github.io` 주소 아래에 있어서 저장된 답과 다크 모드 선택이 그대로 이어집니다. 사용자 지정 도메인으로 바꾸면 이 연결이 끊어질 수 있어요.
 
 ## 학습 저장(다른 기기에서 이어 풀기)
 
@@ -78,7 +79,7 @@ python3 tools/soda-theme.py telc-b1/index.html --kind index
 
 디지털 시험 결과 화면의 「선생님께 제출하기」는 소피아 독일어학원 수강생 전용입니다. 필기 결과와, 같은 브라우저에서 한 말하기 실전 연습 기록(telc B1·B2)을 한 통으로 Google Apps Script 웹 앱에 보내고, 웹 앱이 선생님 메일로 전달합니다. 스크립트와 설정 방법은 SODA-Goethe 저장소의 `tools/제출 받기/`에 있고, 이 저장소의 시험 화면도 같은 웹 앱 주소를 씁니다. 주소는 `python3 tools/set-submit-url.py "<웹 앱 URL>"`로 한 번에 넣습니다. telc B2 작문 연습(`telc-b2/telc B2 Modelltest N 작문 연습.html`)의 「선생님께 제출하기」도 같은 주소로 보냅니다. 학습 기록 형식(`app: 'lehrwerk'`)이라 메일 제목은 「[SODA 학습 기록] telc B2 Modelltest N 작문 연습 · 이름」이고, `set-submit-url.py`가 이 페이지들의 주소도 함께 바꿉니다. 새 앱 폴더에는 `python3 tools/add-submit.py <폴더>`로 기능을 넣습니다(지금 template.html에는 이미 들어 있습니다).
 
-디지털 시험은 끝나면(Abgeben을 누르거나 시간이 다 되면) 결과가 선생님께 자동으로 제출됩니다. 학습 포탈에 로그인하지 않은 브라우저에서는 자동 제출하지 않고 안내만 보입니다. 결과 화면의 「선생님께 제출하기」는 로그인한 뒤 제출하거나 Hören Teil 3 ✓/✗를 바꾼 뒤 다시 제출하는 용도입니다. 새 앱 폴더에는 `python3 tools/add-auto-submit.py <폴더>`로 넣습니다(add-submit.py 다음에 실행).
+디지털 시험은 끝나면(Abgeben을 누르거나 시간이 다 되면) 결과가 선생님께 자동으로 제출됩니다. 학습 포탈에 로그인하지 않은 브라우저에서는 자동 제출하지 않고 안내만 보입니다. 결과 화면의 「선생님께 제출하기」는 로그인한 뒤 제출하거나 Hören Teil 3 ✓/✗를 바꾼 뒤 다시 제출하는 용도입니다(telc A2는 Hören Teil 1과 Schreiben Teil 1의 ✓/✗). 새 앱 폴더에는 `python3 tools/add-auto-submit.py <폴더>`로 넣습니다(add-submit.py 다음에 실행).
 
 ### 학습 포탈 로그인 (2026.11.30)
 

@@ -1,0 +1,810 @@
+{
+ "id": 1,
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören fünf Ansagen am Telefon. Zu jeder Ansage gibt es eine Notiz. Ergänzen Sie die Notizen 1–5. Sie hören jede Ansage zweimal.",
+   "example": {
+    "no": "0",
+    "head": "Schreinerei Stamm",
+    "pre": "Neue Nummer: 069 /",
+    "post": "",
+    "answer": "90 00 92 48"
+   },
+   "items": [
+    {
+     "no": "1",
+     "head": "Gartenparty bei Nuno",
+     "pre": "Mitbringen: vier",
+     "post": "",
+     "answer": "Stühle",
+     "accept": [
+      "Stühle",
+      "vier Stühle",
+      "4 Stühle",
+      "Stuhle"
+     ],
+     "exact": false
+    },
+    {
+     "no": "2",
+     "head": "Tauchkurs morgen",
+     "pre": "Neue Uhrzeit:",
+     "post": "Uhr",
+     "answer": "18.30 (halb sieben)",
+     "accept": [
+      "18.30",
+      "18.30 Uhr",
+      "6.30",
+      "6.30 Uhr",
+      "halb sieben",
+      "halb 7",
+      "um halb sieben",
+      "halb sieben Uhr",
+      "abends halb sieben"
+     ],
+     "exact": true
+    },
+    {
+     "no": "3",
+     "head": "Kindergarten: Waldtag",
+     "pre": "Hana morgen bringen zum",
+     "post": "",
+     "answer": "Parkplatz (hinter dem Krankenhaus)",
+     "accept": [
+      "Parkplatz",
+      "zum Parkplatz",
+      "Parkplatz hinter dem Krankenhaus",
+      "Parkplatz hinter Krankenhaus",
+      "Parkplatz am Krankenhaus",
+      "Parkplatz Krankenhaus",
+      "Parkplatz vom Krankenhaus",
+      "Krankenhausparkplatz",
+      "Krankenhaus Parkplatz"
+     ],
+     "exact": false
+    },
+    {
+     "no": "4",
+     "head": "Firma Lohse: Holz selbst abholen",
+     "pre": "Preis:",
+     "post": "Euro",
+     "answer": "115",
+     "accept": [
+      "115",
+      "115 Euro",
+      "115,00",
+      "115,00 Euro",
+      "hundertfünfzehn",
+      "einhundertfünfzehn"
+     ],
+     "exact": true
+    },
+    {
+     "no": "5",
+     "head": "Küchenstudio Barth",
+     "pre": "Die neue Küche kommt am",
+     "post": "",
+     "answer": "16. Juni (16.6.)",
+     "accept": [
+      "16. Juni",
+      "16.6.",
+      "16.06.",
+      "16.6.2027",
+      "16.06.2027",
+      "16. Juni 2027",
+      "16ten Juni",
+      "sechzehnten Juni",
+      "sechzehnter Juni",
+      "Mittwoch, 16. Juni"
+     ],
+     "exact": true
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören fünf Informationen aus dem Radio. Zu jeder Information gibt es eine Aufgabe. Kreuzen Sie an: a, b oder c. Sie hören jede Information einmal.",
+   "example": {
+    "no": "0",
+    "stem": "Was kommt nach den Nachrichten?",
+    "options": {
+     "a": "Eine Geschichte für Kinder.",
+     "b": "Eine Sendung über Sport.",
+     "c": "Ein Konzert mit alten Liedern."
+    },
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "6",
+     "stem": "Warum sollen die Autofahrer aufpassen?",
+     "options": {
+      "a": "Dort ist eine Baustelle.",
+      "b": "Ein Möbelstück ist im Weg.",
+      "c": "Rechts steht ein kaputtes Auto."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "7",
+     "stem": "Wie wird das Wetter morgen?",
+     "options": {
+      "a": "Schön und trocken.",
+      "b": "Nass wie heute.",
+      "c": "Warm, aber sehr windig."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "8",
+     "stem": "Warum bekommt Frau Möbius heute ein Lied?",
+     "options": {
+      "a": "Sie hat Geburtstag.",
+      "b": "Sie hat ein Paket bekommen.",
+      "c": "Sie geht jetzt in Rente."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "9",
+     "stem": "Was sollen die Hörer schicken?",
+     "options": {
+      "a": "Ein Foto.",
+      "b": "Hundefutter.",
+      "c": "Eine Zahl."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "10",
+     "stem": "Wie verkauft der Flughafen die Koffer?",
+     "options": {
+      "a": "Geschlossen.",
+      "b": "Im Internet.",
+      "c": "Leer und billig."
+     },
+     "answer": "a"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören ein Gespräch. Zu diesem Gespräch gibt es fünf Aufgaben. Ordnen Sie zu, und notieren Sie den Buchstaben. Sie hören das Gespräch zweimal.",
+   "lead": "Wie kommen die Freunde zum Treffen?",
+   "setting": "Catarina und Ravi sprechen über das Treffen ihrer alten Wohngemeinschaft (WG).",
+   "options": {
+    "a": "mit dem Auto",
+    "b": "mit dem Bus",
+    "c": "mit dem Fahrrad",
+    "d": "mit dem Flugzeug",
+    "e": "mit dem Motorrad",
+    "f": "mit dem Schiff",
+    "g": "mit dem Taxi",
+    "h": "zu Fuß",
+    "i": "mit dem Zug"
+   },
+   "example": {
+    "no": "0",
+    "name": "Bojan",
+    "answer": "h"
+   },
+   "items": [
+    {
+     "no": "11",
+     "name": "Judit",
+     "answer": "i"
+    },
+    {
+     "no": "12",
+     "name": "Taras",
+     "answer": "e"
+    },
+    {
+     "no": "13",
+     "name": "Freja",
+     "answer": "f"
+    },
+    {
+     "no": "14",
+     "name": "Minji",
+     "answer": "a"
+    },
+    {
+     "no": "15",
+     "name": "Paolo",
+     "answer": "c"
+    }
+   ]
+  }
+ },
+ "lesen": {
+  "t1": {
+   "instruction": "Sie sind im Technikmuseum. Lesen Sie die Aufgaben 1–5 und den Wegweiser. In welchen Stock gehen Sie? Kreuzen Sie an: a, b oder c.",
+   "board": {
+    "title": "Technikmuseum am Hafen",
+    "sub": "Wegweiser",
+    "rows": [
+     {
+      "floor": "4. Stock",
+      "items": [
+       "Dachterrasse",
+       "Flugzeuge",
+       "Raketen",
+       "Fernrohre",
+       "Globen und Karten",
+       "Wetterstation"
+      ]
+     },
+     {
+      "floor": "3. Stock",
+      "items": [
+       "Telefone und Handys",
+       "Radios",
+       "Fernseher",
+       "Plattenspieler",
+       "Fotoapparate",
+       "Filme",
+       "Schreibmaschinen",
+       "Taschenrechner",
+       "Computer",
+       "Roboter",
+       "Videospiele",
+       "Vortragssaal",
+       "Bibliothek"
+      ]
+     },
+     {
+      "floor": "2. Stock",
+      "items": [
+       "Herde und Öfen",
+       "Kühlschränke",
+       "Waschmaschinen",
+       "Nähmaschinen",
+       "Staubsauger",
+       "Lampen",
+       "Uhren",
+       "Klaviere",
+       "Puppenhäuser",
+       "Modelleisenbahnen",
+       "Bastelwerkstatt"
+      ]
+     },
+     {
+      "floor": "1. Stock",
+      "items": [
+       "Kutschen",
+       "Fahrräder",
+       "Motorräder",
+       "Oldtimer",
+       "Feuerwehr",
+       "Busse",
+       "Straßenbahnen",
+       "Schiffe",
+       "Fahrsimulator",
+       "Verkehrsschule für Kinder"
+      ]
+     },
+     {
+      "floor": "Erdgeschoss",
+      "items": [
+       "Kasse und Information",
+       "Garderobe",
+       "Schließfächer",
+       "Museumsladen",
+       "Restaurant",
+       "Erste Hilfe",
+       "Toiletten und Wickelraum"
+      ]
+     }
+    ]
+   },
+   "example": {
+    "no": "0",
+    "stem": "Sie möchten Ihre nasse Jacke nicht mitnehmen.",
+    "options": {
+     "a": "Erdgeschoss",
+     "b": "2. Stock",
+     "c": "anderer Stock"
+    },
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "1",
+     "stem": "Sie möchten sehen, wie man früher Briefe schrieb.",
+     "options": {
+      "a": "1. Stock",
+      "b": "2. Stock",
+      "c": "anderer Stock"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "2",
+     "stem": "Ihre Tochter hat sich in den Finger geschnitten.",
+     "options": {
+      "a": "Erdgeschoss",
+      "b": "3. Stock",
+      "c": "anderer Stock"
+     },
+     "answer": "a"
+    },
+    {
+     "no": "3",
+     "stem": "Sie möchten die Stadt von oben sehen.",
+     "options": {
+      "a": "3. Stock",
+      "b": "4. Stock",
+      "c": "anderer Stock"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "4",
+     "stem": "Sie interessieren sich für Küchen von früher.",
+     "options": {
+      "a": "1. Stock",
+      "b": "2. Stock",
+      "c": "anderer Stock"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "5",
+     "stem": "Ihr Sohn möchte selbst einmal am Steuer sitzen.",
+     "options": {
+      "a": "Erdgeschoss",
+      "b": "2. Stock",
+      "c": "anderer Stock"
+     },
+     "answer": "c"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 6–10. Sind die Aussagen richtig (+) oder falsch (–)? Kreuzen Sie an.",
+   "form": "Zeitungsbericht",
+   "paper": "Tageblatt am Rhein",
+   "rubric": "Aus der Region",
+   "title": "Aus Kolleginnen werden Schwestern",
+   "paragraphs": [
+    "Seit neun Jahren arbeiten Dorota Wenger und Renata Hoppe in derselben Großbäckerei in Worms. Die Frühstückspause verbringen sie meistens gemeinsam, und neue Mitarbeiter fragen regelmäßig, ob die beiden verwandt sind. Bisher antworteten sie jedes Mal lachend, dass sie nur gute Freundinnen sind.",
+    "Im Februar brachte Dorota zu ihrem vierzigsten Geburtstag alte Familienfotos mit. Auf einem Bild stand ihr Vater stolz neben seinem knallgelben Lieferwagen. Renata wurde plötzlich ganz still, denn dieselbe Aufnahme hängt seit ihrer Kindheit in der Küche ihrer Mutter.",
+    "Noch am selben Abend telefonierten beide Frauen stundenlang mit ihren Müttern, und danach war alles klar. Der Mann mit dem Lieferwagen hatte zuerst mit Dorotas Mutter zusammengelebt und einige Jahre später mit Renatas Mutter. Persönlich fragen können die Schwestern ihren Vater leider nicht mehr, denn er ist vor zwölf Jahren gestorben.",
+    "Im Sommer verreisen die beiden zum ersten Mal gemeinsam. An ihrem Arbeitsplatz verändert sich dagegen nichts, denn dort ist Dorota weiterhin Renatas Chefin."
+   ],
+   "image": "img/mt1-lesen2.webp",
+   "imageAlt": "Zwei Frauen in einer Bäckerei schauen sich zusammen ein altes Foto an.",
+   "square": true,
+   "example": {
+    "no": "0",
+    "text": "Dorota und Renata kennen sich von der Arbeit.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "6",
+     "text": "Die beiden Frauen machen selten gemeinsam Pause.",
+     "answer": "F"
+    },
+    {
+     "no": "7",
+     "text": "Renata hatte das Foto schon oft gesehen.",
+     "answer": "R"
+    },
+    {
+     "no": "8",
+     "text": "Von ihren Müttern haben die Frauen nichts erfahren.",
+     "answer": "F"
+    },
+    {
+     "no": "9",
+     "text": "Dorota und Renata waren schon öfter zusammen im Urlaub.",
+     "answer": "F"
+    },
+    {
+     "no": "10",
+     "text": "Bei der Arbeit sagt Dorota, was Renata machen soll.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Anzeigen a–h und die Aufgaben 11–15. Welche Anzeige passt zu welcher Situation? Für eine Aufgabe gibt es keine Lösung. Schreiben Sie dort ein x.",
+   "theme": "Zeitschriften im Abonnement",
+   "look": "mag",
+   "ads": [
+    {
+     "letter": "a",
+     "head": "Balkonglück",
+     "tag": "Das Pflanzenmagazin",
+     "body": "Gemüse, Kräuter und Blumen auf vier Quadratmetern. Praktischer Pflanzkalender inklusive.",
+     "foot": "zweimonatlich · 4,50 €",
+     "image": "img/mt1-a.webp"
+    },
+    {
+     "letter": "b",
+     "head": "Kleine Eule",
+     "tag": "Für Vorschulkinder",
+     "body": "Vorlesegeschichten, Bilderrätsel und Bastelideen für neugierige Köpfe. In jedem Heft eine Überraschung!",
+     "foot": "monatlich · 3,90 €",
+     "image": "img/mt1-b.webp"
+    },
+    {
+     "letter": "c",
+     "head": "Auto heute",
+     "tag": "Große Testberichte",
+     "body": "Gebrauchtwagen im Vergleich: Worauf müssen Käufer unbedingt achten? Mit aktuellen Preislisten.",
+     "foot": "monatlich · 5,20 €",
+     "image": "img/mt1-c.webp"
+    },
+    {
+     "letter": "d",
+     "head": "Leicht gesagt",
+     "tag": "Nachrichten für Deutschlernende",
+     "body": "Kurze Artikel mit Worterklärungen, jeden Morgen in Ihrem Briefkasten. Kostenlose Hörversion!",
+     "foot": "täglich · 1,20 €",
+     "image": "img/mt1-d.webp"
+    },
+    {
+     "letter": "e",
+     "head": "Nadel und Faden",
+     "tag": "Mode selbst genäht",
+     "body": "Röcke, Hemden, Kinderkleidung: verständliche Anleitungen für Anfänger und Fortgeschrittene.",
+     "foot": "vierteljährlich · 8,50 €",
+     "image": "img/mt1-e.webp"
+    },
+    {
+     "letter": "f",
+     "head": "Günstig unterwegs",
+     "tag": "Das Reisemagazin",
+     "body": "Jugendherbergen, Campingplätze, Busreisen: unvergessliche Reiseziele für den kleinen Geldbeutel.",
+     "foot": "monatlich · 4,80 €",
+     "image": "img/mt1-f.webp"
+    },
+    {
+     "letter": "g",
+     "head": "Selbst repariert",
+     "tag": "Das Heimwerkermagazin",
+     "body": "Tropfender Wasserhahn, wackelndes Regal? Unsere Fotoanleitungen erklären jeden einzelnen Handgriff.",
+     "foot": "monatlich · 3,50 €",
+     "image": "img/mt1-g.webp"
+    },
+    {
+     "letter": "h",
+     "head": "Denksport",
+     "tag": "Kreuzworträtsel und Zahlenspiele",
+     "body": "Besonders große Buchstaben, dreißig Gewinnspiele, sämtliche Lösungen am Ende.",
+     "foot": "wöchentlich · 2,20 €",
+     "image": "img/mt1-h.webp"
+    }
+   ],
+   "example": {
+    "no": "0",
+    "text": "Ihre Freundin aus Brasilien möchte jeden Tag etwas Einfaches auf Deutsch lesen.",
+    "answer": "d"
+   },
+   "items": [
+    {
+     "no": "11",
+     "text": "In Ihrer Wohnung ist oft etwas kaputt, aber Handwerker sind Ihnen zu teuer.",
+     "answer": "g"
+    },
+    {
+     "no": "12",
+     "text": "Ihr fünfjähriger Neffe hat bald Geburtstag, und Sie suchen noch ein passendes Geschenk.",
+     "answer": "b"
+    },
+    {
+     "no": "13",
+     "text": "Ihr Bruder braucht einen Computer und vergleicht Preise.",
+     "answer": "x"
+    },
+    {
+     "no": "14",
+     "text": "Sie haben keinen Garten, möchten aber trotzdem eigene Tomaten essen.",
+     "answer": "a"
+    },
+    {
+     "no": "15",
+     "text": "In den nächsten Ferien möchten Sie mit Ihren Kindern viel sehen, aber nur wenig Geld ausgeben.",
+     "answer": "f"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "t1": {
+   "intro": [
+    "Ihr Freund Bohdan Lysenko fährt jetzt jeden Tag mit dem Bus zur Arbeit. Er möchte eine Monatskarte bestellen.",
+    "Lesen Sie die Informationen, und schreiben Sie die fünf fehlenden Angaben in das Formular."
+   ],
+   "docs": {
+    "id": {
+     "title": "Ausweis",
+     "rows": [
+      [
+       "Familienname",
+       "Lysenko"
+      ],
+      [
+       "Vorname",
+       "Bohdan"
+      ],
+      [
+       "Geburtsdatum",
+       "17.09.1991"
+      ],
+      [
+       "Geburtsort",
+       "Lwiw"
+      ],
+      [
+       "Anschrift",
+       "Fasanenweg 12\n32423 Minden"
+      ]
+     ]
+    },
+    "photo": "img/mt1-pass.webp",
+    "card": {
+     "title": "Mitarbeiterausweis",
+     "org": "Elektro Immel GmbH",
+     "name": "Bohdan Lysenko",
+     "lines": [
+      "Abteilung: Lager",
+      "Personalnummer: 2087"
+     ]
+    },
+    "text": "Herr Lysenko hat seit März eine neue Arbeitsstelle. Morgens steigt er an der Haltestelle Fasanenweg ein und fährt bis zum Nordpark. Ab April braucht er deshalb eine Monatskarte, die er zugeschickt bekommen möchte. Das Geld soll jeden Monat von seinem Konto abgebucht werden."
+   },
+   "form": {
+    "title": "Stadtverkehr",
+    "sub": "Bestellung einer Monatskarte",
+    "fields": [
+     {
+      "label": "Familienname",
+      "value": "Lysenko"
+     },
+     {
+      "label": "Vorname",
+      "value": "Bohdan",
+      "no": "0"
+     },
+     {
+      "label": "Geburtsdatum",
+      "value": "17.09.1991"
+     },
+     {
+      "label": "Straße, Hausnummer",
+      "value": "Fasanenweg 12"
+     },
+     {
+      "label": "Postleitzahl, Wohnort",
+      "value": "32423 Minden"
+     },
+     {
+      "label": "Name des Arbeitgebers",
+      "answer": "Elektro Immel (GmbH)",
+      "accept": [
+       "Elektro Immel",
+       "Elektro Immel GmbH",
+       "Firma Elektro Immel",
+       "Firma Elektro Immel GmbH"
+      ],
+      "exact": false,
+      "no": "1"
+     },
+     {
+      "label": "Einstieg (Haltestelle)",
+      "value": "Fasanenweg"
+     },
+     {
+      "label": "Ausstieg (Haltestelle)",
+      "answer": "Nordpark",
+      "accept": [
+       "Nordpark",
+       "Haltestelle Nordpark",
+       "zum Nordpark"
+      ],
+      "exact": false,
+      "no": "2"
+     },
+     {
+      "label": "Karte gültig ab",
+      "answer": "(1.) April",
+      "accept": [
+       "April",
+       "1. April",
+       "1.4.",
+       "01.04.",
+       "1. April 2027",
+       "1.4.2027",
+       "01.04.2027",
+       "ab April",
+       "ab 1. April",
+       "April 2027",
+       "Anfang April"
+      ],
+      "exact": true,
+      "no": "3"
+     },
+     {
+      "label": "Zahlung",
+      "options": {
+       "a": "bar",
+       "b": "mit Kreditkarte",
+       "c": "vom Konto"
+      },
+      "answer": "c",
+      "no": "4"
+     },
+     {
+      "label": "So bekomme ich die Karte",
+      "options": {
+       "a": "am Schalter",
+       "b": "per Post"
+      },
+      "answer": "b",
+      "no": "5"
+     }
+    ]
+   },
+   "notes": [
+    [
+     "1",
+     "Mitarbeiterausweis: „Elektro Immel GmbH“"
+    ],
+    [
+     "2",
+     "Text: „fährt bis zum Nordpark“"
+    ],
+    [
+     "3",
+     "Text: „Ab April“"
+    ],
+    [
+     "4",
+     "Text: „von seinem Konto abgebucht“"
+    ],
+    [
+     "5",
+     "Text: „zugeschickt bekommen“ = per Post"
+    ]
+   ]
+  },
+  "t2": {
+   "lead": "Am Freitag besucht Sie Ihr Freund Nikos aus Salzburg. Sein Zug kommt schon um 15 Uhr an, aber Sie müssen bis 19 Uhr arbeiten. Schreiben Sie ihm eine E-Mail.",
+   "instruction": [
+    "Wählen Sie drei von den vier Punkten aus.",
+    "Schreiben Sie zu jedem Punkt ein bis zwei Sätze (zusammen etwa 40 Wörter).",
+    "Vergessen Sie die Anrede und den Gruß nicht."
+   ],
+   "points": [
+    "Weg vom Bahnhof zur Wohnung",
+    "Wohnungsschlüssel",
+    "etwas zu essen",
+    "gemeinsamer Abend"
+   ],
+   "model": {
+    "text": "Lieber Nikos,\n\nam Freitag muss ich leider bis sieben Uhr arbeiten. Vom Bahnhof nimmst du am besten den Bus 4 bis zum Stadtpark. Den Schlüssel bekommst du bei meiner Nachbarin, Frau Fromm. Im Kühlschrank steht eine Suppe für dich.\n\nIch freue mich auf dich!\nLiebe Grüße\nThandi",
+    "words": 47,
+    "notes": "Behandelte Punkte\n1 Weg: Bus 4 bis zum Stadtpark\n2 Schlüssel: bei der Nachbarin\n3 Essen: Suppe im Kühlschrank\n\nForm: Anrede in der Du-Form (Lieber Nikos,) · ein Satz zum Schluss · Gruß und Name\n\nTypische Fehler: über den Punkt „Weg“ schreiben, aber keine Buslinie oder Straße nennen · „Sie“ statt „du“, obwohl Nikos ein Freund ist · Gruß oder Name vergessen."
+   }
+  }
+ },
+ "index": {
+  "hoeren": {
+   "t1": "Telefonansagen: Gartenparty, Tauchkurs, Waldtag, Kaminholz, neue Küche",
+   "t2": "Radio: Sofa auf der Autobahn, Wäsche, Lied für Erna, Wettbewerb für große Hunde, Koffer vom Flughafen",
+   "t3": "Wie kommen die Freunde zum WG-Treffen?"
+  },
+  "lesen": {
+   "t1": "Wegweiser im Technikmuseum",
+   "t2": "Aus Kolleginnen werden Schwestern",
+   "t3": "Zeitschriften im Abonnement"
+  },
+  "schreiben": [
+   "Formular: Monatskarte für den Bus",
+   "E-Mail an Nikos: Besuch am Freitag"
+  ],
+  "sprechen": {
+   "t2": "Als Kind",
+   "t3": "Ein Samstag im Regen"
+  },
+  "short": "Aus Kolleginnen werden Schwestern · Zeitschriften im Abonnement · Treffen der alten WG"
+ },
+ "skript": {
+  "t1": {
+   "0": "Guten Tag. Die Telefonnummer der Schreinerei Stamm hat sich geändert. Bitte wählen Sie ab sofort die Vorwahl 069 und danach die 90 00 92 48.",
+   "1": "Hallo Basma, hier ist Nuno. Getränke haben wir für die Gartenparty genug, aber es fehlen noch Sitzplätze. Kannst du morgen vier Stühle mitbringen?",
+   "2": "Guten Tag, Frau Duarte, hier spricht Dettmer von der Tauchschule Seestern. Morgen Abend beginnt Ihr Anfängerkurs. Im Hallenbad ist um fünf Uhr leider noch Kinderschwimmen, deshalb treffen wir uns erst um halb sieben. Die komplette Ausrüstung bekommen Sie von uns. Sie brauchen also nur Ihre Badesachen, ein großes Handtuch und natürlich gute Laune.",
+   "3": "Guten Tag, hier ist der Kindergarten Regenbogen. Morgen haben wir unseren Waldtag. Bringen Sie Hana also bitte nicht zu uns, sondern direkt zum Parkplatz hinter dem Krankenhaus. Wir gehen pünktlich um neun los.",
+   "4": "Guten Tag, Herr Radu, hier ist die Firma Lohse. Ihr Kaminholz ist angekommen. Mit Lieferung nach Hause kostet es 140 Euro. Wenn Sie es selbst bei uns abholen, bezahlen Sie nur 115.",
+   "5": "Guten Tag, Frau Reimann, hier ist das Küchenstudio Barth. Am nächsten Montag kommt unser Mitarbeiter zu Ihnen und misst die Küche aus. Danach bestellen wir die Schränke. Am sechzehnten Juni bringen wir Ihnen dann alles und bauen es an einem einzigen Tag auf."
+  },
+  "t2": {
+   "0": "Es ist achtzehn Uhr. Nach den Nachrichten senden wir heute nicht das Sportmagazin, sondern den zweiten Teil unseres spannenden Hörspiels für Kinder.",
+   "6": "Achtung auf der A 9: Zwischen Bayreuth und Nürnberg liegt ein Sofa auf der rechten Spur. Überholen Sie dort bitte nicht, und fahren Sie besonders vorsichtig.",
+   "7": "Heute regnet es in ganz Niedersachsen. Wer seine Wäsche draußen trocknen möchte, sollte deshalb lieber bis morgen warten, denn dann scheint von früh bis spät die Sonne.",
+   "8": "Unser nächstes Lied ist für Erna Möbius. Einundvierzig Jahre lang hat sie bei der Post Briefe und Pakete sortiert. Heute ist ihr letzter Arbeitstag, und ihre Kolleginnen wünschen ihr damit alles Gute.",
+   "9": "Haben Sie einen besonders großen Hund? Dann machen Sie bei unserem Wettbewerb mit! Messen Sie Ihr Tier ganz genau, und schicken Sie uns das Ergebnis bis Ende Juni per Nachricht. Als Preis gibt es kostenloses Hundefutter für ein Jahr.",
+   "10": "Jedes Jahr bleiben am Flughafen fast dreihundert Koffer stehen, die niemand abholt. Am kommenden Samstag verkauft der Flughafen diese Gepäckstücke in Halle 2 für jeweils 40 Euro. Öffnen dürfen Sie Ihren Koffer aber erst zu Hause. Vorher wissen Sie also nicht, was Sie bekommen haben."
+  },
+  "t3": [
+   [
+    "Ravi",
+    "Na, Catarina, kommen alle?"
+   ],
+   [
+    "Catarina",
+    "Ja, stell dir vor, Ravi! Am Samstag sehen wir nach sechs Jahren endlich unsere ganze Wohngemeinschaft wieder. Jeder reist anders an, das ist wirklich lustig. Bojan zum Beispiel wohnt inzwischen gleich um die Ecke. Trotzdem wollte er mit dem Auto kommen. Für die paar Meter brauchst du doch keinen Wagen, habe ich gesagt."
+   ],
+   [
+    "Ravi",
+    "Und jetzt?"
+   ],
+   [
+    "Catarina",
+    "Jetzt läuft er natürlich. Das dauert höchstens fünf Minuten."
+   ],
+   [
+    "Catarina",
+    "Weiter weg wohnt Judit, nämlich in Wien. Ihr Flugticket hatte sie schon, aber der Flug fällt leider aus. Jetzt steigt sie am Freitagabend in Wien ein, schläft im Liegewagen und steht am Samstag um halb acht am Hauptbahnhof."
+   ],
+   [
+    "Ravi",
+    "Das klingt gemütlich. Kommt Taras auch?"
+   ],
+   [
+    "Catarina",
+    "Natürlich. Früher hat er immer den Fernbus genommen, weil die Fahrkarten so günstig sind. Aber im Mai hat er sich ein Motorrad gekauft, und das möchte er uns gern zeigen. Hoffentlich regnet es am Samstag nicht!"
+   ],
+   [
+    "Ravi",
+    "Und unsere Freja?"
+   ],
+   [
+    "Catarina",
+    "Freja arbeitet zurzeit in Norwegen. Fliegen würde nur zwei Stunden dauern, aber das findet sie langweilig. Sie hat lieber eine Kabine reserviert und fährt eine ganze Nacht über das Meer."
+   ],
+   [
+    "Ravi",
+    "Toll! Und Minji mit den Kindern?"
+   ],
+   [
+    "Catarina",
+    "Mit zwei kleinen Kindern ist Bahnfahren ziemlich anstrengend, sagt sie: Kinderwagen, Taschen, Spielzeug. Da packt sie zu Hause lieber alles in den Kofferraum und macht unterwegs Pause, wann sie möchte."
+   ],
+   [
+    "Ravi",
+    "Das verstehe ich gut."
+   ],
+   [
+    "Catarina",
+    "Bleibt noch Paolo. Erinnerst du dich? Letztes Mal wollte er die neunzig Kilometer unbedingt mit dem Fahrrad schaffen, und dann kam er um Mitternacht müde im Taxi an."
+   ],
+   [
+    "Ravi",
+    "Versucht er es noch einmal?"
+   ],
+   [
+    "Catarina",
+    "Ja! Er hat den ganzen Sommer trainiert und startet diesmal schon am Donnerstag. Wenn er wieder ins Taxi steigt, muss er am Samstag für alle kochen."
+   ],
+   [
+    "Ravi",
+    "Soll ich etwas mitbringen?"
+   ],
+   [
+    "Catarina",
+    "Bring bitte deine Gitarre mit, dann singen wir wieder wie früher. Um die Getränke kümmern sich Bojan und ich."
+   ],
+   [
+    "Ravi",
+    "Gern. Bis Samstag!"
+   ],
+   [
+    "Catarina",
+    "Bis dann, ich freue mich!"
+   ]
+  ]
+ }
+}

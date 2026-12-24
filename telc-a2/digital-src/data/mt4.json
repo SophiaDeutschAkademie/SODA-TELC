@@ -1,0 +1,849 @@
+{
+ "id": 4,
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören fünf Ansagen am Telefon. Zu jeder Ansage gibt es eine Notiz. Ergänzen Sie die Notizen 1–5. Sie hören jede Ansage zweimal.",
+   "example": {
+    "no": "0",
+    "head": "Burg Falkenstein: Führung um elf",
+    "pre": "Treffpunkt: am großen",
+    "post": "",
+    "answer": "Tor"
+   },
+   "items": [
+    {
+     "no": "1",
+     "head": "Samstag: Kochen mit Volkan",
+     "pre": "Klingeln bei:",
+     "post": "",
+     "answer": "Quast",
+     "accept": [
+      "Quast",
+      "bei Quast"
+     ],
+     "exact": true
+    },
+    {
+     "no": "2",
+     "head": "Malerfirma Evers: Wohnzimmer am Montag",
+     "pre": "Neue Farbe:",
+     "post": "",
+     "answer": "Hellgrün",
+     "accept": [
+      "hellgrün",
+      "hell grün",
+      "helles Grün"
+     ],
+     "exact": false
+    },
+    {
+     "no": "3",
+     "head": "Taxi zum Flughafen",
+     "pre": "Abfahrt morgen um",
+     "post": "Uhr",
+     "answer": "5.40 (zwanzig vor sechs)",
+     "accept": [
+      "5.40",
+      "5.40 Uhr",
+      "05.40",
+      "05.40 Uhr",
+      "zwanzig vor sechs",
+      "20 vor 6",
+      "20 vor sechs",
+      "fünf Uhr vierzig"
+     ],
+     "exact": true
+    },
+    {
+     "no": "4",
+     "head": "Elektrogeschäft Haase",
+     "pre": "Gebrauchter Fernseher:",
+     "post": "Euro",
+     "answer": "95",
+     "accept": [
+      "95",
+      "95 Euro",
+      "95,00",
+      "95,00 Euro",
+      "fünfundneunzig"
+     ],
+     "exact": true
+    },
+    {
+     "no": "5",
+     "head": "Geigenkonzert",
+     "pre": "Neuer Termin:",
+     "post": "",
+     "answer": "23. Mai (23.5.)",
+     "accept": [
+      "23. Mai",
+      "23.5.",
+      "23.05.",
+      "23.5.2027",
+      "23.05.2027",
+      "23. Mai 2027",
+      "23ten Mai",
+      "dreiundzwanzigsten Mai",
+      "dreiundzwanzigster Mai",
+      "Sonntag, 23. Mai"
+     ],
+     "exact": true
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören fünf Informationen aus dem Radio. Zu jeder Information gibt es eine Aufgabe. Kreuzen Sie an: a, b oder c. Sie hören jede Information einmal.",
+   "example": {
+    "no": "0",
+    "stem": "Was ist heute in den Schulen anders?",
+    "options": {
+     "a": "Die Kinder haben früher frei.",
+     "b": "Die Schulen bleiben geschlossen.",
+     "c": "Der Unterricht findet im Freibad statt."
+    },
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "6",
+     "stem": "Was ist heute bei der Straßenbahn besonders?",
+     "options": {
+      "a": "Sie fährt zum ersten Mal.",
+      "b": "Alle fahren kostenlos mit.",
+      "c": "Fahrkarten gibt es nur beim Fahrer."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "7",
+     "stem": "Warum soll man keinen Schirm mitnehmen?",
+     "options": {
+      "a": "Er geht ganz schnell kaputt.",
+      "b": "Es bleibt heute trocken.",
+      "c": "Es regnet nur zwei Minuten lang."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "8",
+     "stem": "Was ist bei Herrn Polat passiert?",
+     "options": {
+      "a": "Er hat Besuch bekommen.",
+      "b": "Er hat drei Kilo abgenommen.",
+      "c": "Er ist Vater geworden."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "9",
+     "stem": "Was hat der Busfahrer gestern gemacht?",
+     "options": {
+      "a": "Er hat die Kranken abgeholt.",
+      "b": "Er hat beim Spiel im Tor gestanden.",
+      "c": "Er hat Handschuhe für die Spieler gekauft."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "10",
+     "stem": "Was müssen die Gäste mitbringen?",
+     "options": {
+      "a": "Heißen Kaffee.",
+      "b": "Einen Tisch und eine Bank.",
+      "c": "Essen und Geschirr."
+     },
+     "answer": "c"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören ein Gespräch. Zu diesem Gespräch gibt es fünf Aufgaben. Ordnen Sie zu, und notieren Sie den Buchstaben. Sie hören das Gespräch zweimal.",
+   "lead": "Was stört die Kollegen im neuen Büro?",
+   "setting": "Die Firma hat ein neues Büro. Anjali war im Urlaub, und Ulf erzählt ihr davon.",
+   "options": {
+    "a": "die Farbe der Wände",
+    "b": "die Fenster",
+    "c": "das Internet",
+    "d": "der Kaffee",
+    "e": "der Lärm",
+    "f": "das Licht",
+    "g": "der Parkplatz",
+    "h": "der Stuhl",
+    "i": "der Weg zur Arbeit"
+   },
+   "example": {
+    "no": "0",
+    "name": "Frau Timmermann",
+    "answer": "d"
+   },
+   "items": [
+    {
+     "no": "11",
+     "name": "Gábor",
+     "answer": "h"
+    },
+    {
+     "no": "12",
+     "name": "Frau Mattes",
+     "answer": "i"
+    },
+    {
+     "no": "13",
+     "name": "Tjark",
+     "answer": "a"
+    },
+    {
+     "no": "14",
+     "name": "Berfin",
+     "answer": "e"
+    },
+    {
+     "no": "15",
+     "name": "Herrn Niemann",
+     "answer": "f"
+    }
+   ]
+  }
+ },
+ "lesen": {
+  "t1": {
+   "instruction": "Sie haben ein Buch über den Haushalt. Lesen Sie die Aufgaben 1–5 und die Kapitel. In welchem Kapitel lesen Sie? Kreuzen Sie an: a, b oder c.",
+   "board": {
+    "title": "Haushalt leicht gemacht",
+    "sub": "Inhalt",
+    "rows": [
+     {
+      "floor": "Kapitel 1",
+      "items": [
+       "Haushaltskasse",
+       "Mietvertrag",
+       "Versicherungen",
+       "Heizkosten",
+       "Strom sparen",
+       "Rechnungen"
+      ],
+      "pages": [
+       8,
+       12,
+       15,
+       19,
+       22,
+       26
+      ]
+     },
+     {
+      "floor": "Kapitel 2",
+      "items": [
+       "Einkaufsliste",
+       "Kaffee",
+       "Kühlschrank",
+       "Kochzeiten",
+       "Backen",
+       "Gewürze",
+       "Suppen",
+       "Soßen",
+       "Reste einfrieren",
+       "Töpfe und Pfannen",
+       "Geschirrspüler",
+       "Babynahrung",
+       "Essen für Gäste"
+      ],
+      "pages": [
+       30,
+       33,
+       36,
+       39,
+       42,
+       45,
+       48,
+       51,
+       54,
+       57,
+       60,
+       62,
+       65
+      ]
+     },
+     {
+      "floor": "Kapitel 3",
+      "items": [
+       "Waschprogramme",
+       "Handwäsche",
+       "Flecken",
+       "Trocknen",
+       "Bügeln",
+       "Knöpfe annähen",
+       "Bettwäsche",
+       "Kleiderschrank",
+       "Schuhe",
+       "Leder",
+       "Motten"
+      ],
+      "pages": [
+       70,
+       73,
+       76,
+       79,
+       81,
+       84,
+       87,
+       90,
+       93,
+       96,
+       98
+      ]
+     },
+     {
+      "floor": "Kapitel 4",
+      "items": [
+       "Werkzeugkasten",
+       "Löcher bohren",
+       "Abfluss verstopft",
+       "Wasserhähne",
+       "Glühbirnen",
+       "Sicherungen",
+       "Türschlösser",
+       "Wände streichen",
+       "Regale",
+       "Teppichboden"
+      ],
+      "pages": [
+       102,
+       105,
+       109,
+       112,
+       115,
+       118,
+       121,
+       125,
+       130,
+       134
+      ]
+     },
+     {
+      "floor": "Kapitel 5",
+      "items": [
+       "Mülltrennung",
+       "Altglas und Altpapier",
+       "Balkon",
+       "Rasenmähen",
+       "Schneeräumen",
+       "Haustiere",
+       "Treppenhaus"
+      ],
+      "pages": [
+       140,
+       144,
+       147,
+       151,
+       154,
+       157,
+       161
+      ]
+     }
+    ]
+   },
+   "example": {
+    "no": "0",
+    "stem": "Am Samstag kommen sechs Freunde zum Essen.",
+    "options": {
+     "a": "Kapitel 2",
+     "b": "Kapitel 5",
+     "c": "anderes Kapitel"
+    },
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "1",
+     "stem": "Ihre Nudeln werden immer zu weich.",
+     "options": {
+      "a": "Kapitel 2",
+      "b": "Kapitel 3",
+      "c": "anderes Kapitel"
+     },
+     "answer": "a"
+    },
+    {
+     "no": "2",
+     "stem": "In der Dusche läuft das Wasser nicht ab.",
+     "options": {
+      "a": "Kapitel 3",
+      "b": "Kapitel 4",
+      "c": "anderes Kapitel"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "3",
+     "stem": "Sie möchten weniger für warme Zimmer bezahlen.",
+     "options": {
+      "a": "Kapitel 2",
+      "b": "Kapitel 4",
+      "c": "anderes Kapitel"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "4",
+     "stem": "Sie möchten leere Flaschen und alte Zeitungen wegwerfen.",
+     "options": {
+      "a": "Kapitel 1",
+      "b": "Kapitel 5",
+      "c": "anderes Kapitel"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "5",
+     "stem": "Auf Ihrem weißen Hemd ist Rotwein.",
+     "options": {
+      "a": "Kapitel 2",
+      "b": "Kapitel 4",
+      "c": "anderes Kapitel"
+     },
+     "answer": "c"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 6–10. Sind die Aussagen richtig (+) oder falsch (–)? Kreuzen Sie an.",
+   "form": "Blog",
+   "paper": "Bei uns zu Hause",
+   "rubric": "Vesnas Familienblog",
+   "title": "Vier Gäste mit Federn",
+   "paragraphs": [
+    "Seit zwei Wochen wohnen in unserem Garten vier Hühner. Gekauft haben wir sie nicht, denn meine Töchter wünschen sich fast jeden Monat ein anderes Haustier. Deshalb haben wir die Tiere einfach gemietet, und zwar zusammen mit Futter, Zaun und Stall.",
+    "Ein Landwirt aus dem Nachbardorf hat alles in einer halben Stunde aufgebaut. Seitdem muss ich meine Töchter morgens nicht mehr wecken, denn sie laufen freiwillig im Schlafanzug nach draußen und suchen die Frühstückseier.",
+    "Am meisten überraschen mich allerdings die Nachbarn. Früher haben wir uns höchstens kurz gegrüßt, jetzt stehen beinahe jeden Abend mehrere Leute an unserem Zaun und unterhalten sich. Sogar Herr Gebhard, der sich normalerweise über jedes Geräusch beschwert, hat den Hühnern schon zweimal frischen Salat mitgebracht.",
+    "Am Freitag holt der Landwirt die vier Hühner leider wieder ab. Meine jüngere Tochter hat gestern schon geweint. Die ältere plant dagegen den nächsten Besuch und möchte im Herbst zwei Schafe mieten."
+   ],
+   "image": "img/mt4-lesen2.webp",
+   "imageAlt": "Vier Hühner vor einem Zaun, daneben ein kleiner Hühnerstall.",
+   "square": false,
+   "example": {
+    "no": "0",
+    "text": "Die Hühner gehören der Familie nicht.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "6",
+     "text": "Die Familie musste für die Hühner einen Stall bauen.",
+     "answer": "F"
+    },
+    {
+     "no": "7",
+     "text": "Die Töchter stehen morgens jetzt gern auf.",
+     "answer": "R"
+    },
+    {
+     "no": "8",
+     "text": "Herr Gebhard findet die Hühner zu laut.",
+     "answer": "F"
+    },
+    {
+     "no": "9",
+     "text": "Die Nachbarn reden jetzt öfter miteinander als früher.",
+     "answer": "R"
+    },
+    {
+     "no": "10",
+     "text": "Die Hühner bleiben noch bis zum Herbst.",
+     "answer": "F"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Anzeigen a–h und die Aufgaben 11–15. Welche Anzeige passt zu welcher Situation? Für eine Aufgabe gibt es keine Lösung. Schreiben Sie dort ein x.",
+   "theme": "Grußkarten im Online-Shop",
+   "look": "karte",
+   "ads": [
+    {
+     "letter": "a",
+     "head": "Wir feiern!",
+     "tag": "Einladungskarten",
+     "body": "Geburtstag, Gartenparty, Familientreffen? Datum, Uhrzeit und Adresse einfach eintragen.",
+     "foot": "zwölf Stück · 8,90 €",
+     "image": "img/mt4-a.webp"
+    },
+    {
+     "letter": "b",
+     "head": "Für deine Wünsche",
+     "tag": "Geschenkkarte",
+     "body": "Praktische Innentasche für Geldscheine, passend für Jugendliche und Erwachsene.",
+     "foot": "handgemacht · 4,50 €",
+     "image": "img/mt4-b.webp"
+    },
+    {
+     "letter": "c",
+     "head": "Mach’s gut!",
+     "tag": "Abschiedskarte",
+     "body": "Riesenformat mit genügend Platz für persönliche Grüße der gesamten Abteilung.",
+     "foot": "40 Zentimeter breit · 5,90 €",
+     "image": "img/mt4-c.webp"
+    },
+    {
+     "letter": "d",
+     "head": "Freie Fahrt!",
+     "tag": "Glückwunschkarte",
+     "body": "Endlich den Führerschein geschafft! Ein lustiges Verkehrszeichen wünscht unfallfreie Kilometer.",
+     "foot": "mit Umschlag · 3,20 €",
+     "image": "img/mt4-d.webp"
+    },
+    {
+     "letter": "e",
+     "head": "Frohes Fest",
+     "tag": "Weihnachtskarten",
+     "body": "Zwanzig winterliche Landschaften, gedruckt auf Recyclingpapier. Umschläge inklusive.",
+     "foot": "im Karton · 14,90 €",
+     "image": "img/mt4-e.webp"
+    },
+    {
+     "letter": "f",
+     "head": "Klapp mich auf!",
+     "tag": "Musikkarte",
+     "body": "Ein tanzender Elefant singt lautstark ein Geburtstagslied. Batterien inklusive.",
+     "foot": "mit Umschlag · 6,90 €",
+     "image": "img/mt4-f.webp"
+    },
+    {
+     "letter": "g",
+     "head": "Du bist ein Schatz!",
+     "tag": "Dankeskarte",
+     "body": "Für hilfsbereite Freundinnen, Kollegen und Bekannte. Innenseite unbedruckt.",
+     "foot": "ohne Umschlag · 2,40 €",
+     "image": "img/mt4-g.webp"
+    },
+    {
+     "letter": "h",
+     "head": "Besser spät als nie",
+     "tag": "Nachträgliche Glückwünsche",
+     "body": "Eine Schnecke überreicht Blumen und bittet höflich um Entschuldigung.",
+     "foot": "2,90 €",
+     "image": "img/mt4-h.webp"
+    }
+   ],
+   "example": {
+    "no": "0",
+    "text": "Ihre Freundin hat Ihnen in den letzten Wochen sehr geholfen.",
+    "answer": "g"
+   },
+   "items": [
+    {
+     "no": "11",
+     "text": "Ihr Nachbar ist von der Leiter gefallen und liegt seit Montag im Krankenhaus.",
+     "answer": "x"
+    },
+    {
+     "no": "12",
+     "text": "Letzte Woche hatte Ihre Schwester Geburtstag, aber Sie haben es leider ganz vergessen.",
+     "answer": "h"
+    },
+    {
+     "no": "13",
+     "text": "Ihre Nichte wird vier und kann noch nicht lesen.",
+     "answer": "f"
+    },
+    {
+     "no": "14",
+     "text": "Herr Rieger verlässt die Firma, und alle Kollegen möchten unterschreiben.",
+     "answer": "c"
+    },
+    {
+     "no": "15",
+     "text": "Ihr Enkel spart für eine elektrische Gitarre, und zum Geburtstag möchten Sie ihm etwas dazugeben.",
+     "answer": "b"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "t1": {
+   "intro": [
+    "Ihr Kollege Omid Hashemi zieht um. Seine Post soll auch nach dem Umzug bei ihm ankommen. Dafür füllt er einen Nachsendeauftrag aus.",
+    "Lesen Sie die Informationen, und schreiben Sie die fünf fehlenden Angaben in das Formular."
+   ],
+   "docs": {
+    "id": {
+     "title": "Ausweis",
+     "rows": [
+      [
+       "Familienname",
+       "Hashemi"
+      ],
+      [
+       "Vorname",
+       "Omid"
+      ],
+      [
+       "Geburtsdatum",
+       "30.01.1985"
+      ],
+      [
+       "Geburtsort",
+       "Täbris"
+      ],
+      [
+       "Anschrift",
+       "Ulmenweg 19\n31582 Nienburg"
+      ]
+     ]
+    },
+    "photo": "img/mt4-pass.webp",
+    "card": {
+     "title": "Mietvertrag",
+     "org": "Pappelallee 3, 27283 Verden",
+     "name": "Mieter: Omid Hashemi",
+     "lines": [
+      "Vermieterin: Frau Pagel",
+      "Größe: 96 m²",
+      "Mietbeginn: 1. August 2027"
+     ]
+    },
+    "text": "Seit Jahren sucht Herr Hashemi eine größere Wohnung, und in Verden hat er endlich eine gefunden. Seine Frau und die beiden Kinder kommen natürlich mit. Damit kein wichtiger Brief verloren geht, soll die Post ein ganzes Jahr lang alles an die neue Adresse schicken."
+   },
+   "form": {
+    "title": "Nachsendeauftrag",
+    "sub": "Wir bringen Ihre Briefe an die neue Adresse.",
+    "fields": [
+     {
+      "label": "Familienname",
+      "value": "Hashemi"
+     },
+     {
+      "label": "Vorname",
+      "value": "Omid",
+      "no": "0"
+     },
+     {
+      "label": "Geburtsdatum",
+      "value": "30.01.1985"
+     },
+     {
+      "label": "Alte Straße, Hausnummer",
+      "value": "Ulmenweg 19"
+     },
+     {
+      "label": "Alte Postleitzahl, Wohnort",
+      "value": "31582 Nienburg"
+     },
+     {
+      "label": "Neue Straße, Hausnummer",
+      "answer": "Pappelallee 3",
+      "accept": [
+       "Pappelallee 3"
+      ],
+      "exact": false,
+      "no": "1"
+     },
+     {
+      "label": "Neue Postleitzahl, Wohnort",
+      "answer": "27283 Verden",
+      "accept": [
+       "27283 Verden"
+      ],
+      "exact": false,
+      "no": "2"
+     },
+     {
+      "label": "Auftrag gültig ab",
+      "answer": "1. August 2027",
+      "accept": [
+       "1. August 2027",
+       "01. August 2027",
+       "01.08.2027",
+       "1.8.2027",
+       "1.8.27",
+       "01.08.27",
+       "1. August",
+       "1.8.",
+       "01.08.",
+       "August 2027",
+       "ab 1. August 2027"
+      ],
+      "exact": true,
+      "no": "3"
+     },
+     {
+      "label": "Dauer",
+      "options": {
+       "a": "6 Monate",
+       "b": "12 Monate",
+       "c": "24 Monate"
+      },
+      "answer": "b",
+      "no": "4"
+     },
+     {
+      "label": "Der Auftrag gilt für",
+      "options": {
+       "a": "nur eine Person",
+       "b": "die ganze Familie"
+      },
+      "answer": "b",
+      "no": "5"
+     }
+    ]
+   },
+   "notes": [
+    [
+     "1",
+     "Mietvertrag: „Pappelallee 3“"
+    ],
+    [
+     "2",
+     "Mietvertrag: „27283 Verden“"
+    ],
+    [
+     "3",
+     "Mietvertrag: „Mietbeginn: 1. August 2027“"
+    ],
+    [
+     "4",
+     "Text: „ein ganzes Jahr lang“ = 12 Monate"
+    ],
+    [
+     "5",
+     "Text: „Seine Frau und die beiden Kinder kommen natürlich mit“"
+    ]
+   ]
+  },
+  "t2": {
+   "lead": "Im Zug nach Dessau haben Sie neben Frau Wübben gesessen. Zu Hause merken Sie, dass Sie ihre Tasche mitgenommen haben. Zum Glück steht ihre E-Mail-Adresse darin. Schreiben Sie ihr eine Nachricht.",
+   "instruction": [
+    "Wählen Sie drei von den vier Punkten aus.",
+    "Schreiben Sie zu jedem Punkt ein bis zwei Sätze (zusammen etwa 40 Wörter).",
+    "Vergessen Sie die Anrede und den Gruß nicht."
+   ],
+   "points": [
+    "Entschuldigung",
+    "Ihre eigene Tasche",
+    "Treffpunkt",
+    "Telefonnummer"
+   ],
+   "model": {
+    "text": "Sehr geehrte Frau Wübben,\n\nleider habe ich gestern im Zug Ihre Tasche mitgenommen. Das tut mir sehr leid! Meine Tasche ist auch schwarz, aber sie hat einen roten Griff. Können wir uns morgen um sechs Uhr am Hauptbahnhof treffen? Ich warte am Informationsschalter.\n\nFreundliche Grüße\nAyo Adebayo",
+    "words": 47,
+    "notes": "Behandelte Punkte\n1 Entschuldigung: falsche Tasche\n2 Eigene Tasche: schwarz, roter Griff\n3 Treffpunkt: Hauptbahnhof, sechs Uhr\n\nForm: Anrede in der Sie-Form (Sehr geehrte Frau Wübben,) · Freundliche Grüße · Vorname und Familienname\n\nTypische Fehler: „du“ statt „Sie“, obwohl man Frau Wübben kaum kennt · „ihre“ statt „Ihre“ (Ihre Tasche = die Tasche von Frau Wübben) · beim Treffpunkt fehlt die Uhrzeit."
+   }
+  }
+ },
+ "index": {
+  "hoeren": {
+   "t1": "Telefonansagen: Klingelschild, Wandfarbe, Taxi, Fernseher, Geigenkonzert",
+   "t2": "Radio: Hitzefrei, Straßenbahn wird 100, Sturm, Familie Polat, Busfahrer im Tor, Frühstück auf der Brücke",
+   "t3": "Was stört die Kollegen im neuen Büro?"
+  },
+  "lesen": {
+   "t1": "Inhaltsverzeichnis eines Haushaltsbuchs",
+   "t2": "Vier Gäste mit Federn",
+   "t3": "Grußkarten im Online-Shop"
+  },
+  "schreiben": [
+   "Formular: Nachsendeauftrag",
+   "E-Mail an Frau Wübben: die falsche Tasche"
+  ],
+  "sprechen": {
+   "t2": "Namen",
+   "t3": "80 Euro gewonnen"
+  },
+  "short": "Vier Gäste mit Federn · Grußkarten im Online-Shop · Was stört die Kollegen im neuen Büro?"
+ },
+ "skript": {
+  "t1": {
+   "0": "Guten Tag, hier ist die Burg Falkenstein. Die nächste Führung beginnt um elf Uhr. Treffpunkt ist nicht die Kasse, sondern das große Tor.",
+   "1": "Hallo Thao, hier ist Volkan. Am Samstag kochen wir in der Wohnung meiner Tante. Klingle dort bitte bei Quast: Q, U, A, S, T.",
+   "2": "Guten Tag, Herr Horak, hier spricht Evers von der Malerfirma Evers und Sohn. Am Montag streichen wir Ihr Wohnzimmer. Das helle Gelb aus unserem Katalog bekommen wir zurzeit aber nirgends. Ihre Frau war vorhin bei uns im Geschäft und hat Hellgrün ausgesucht. Schieben Sie bitte am Sonntagabend alle Möbel in die Mitte des Zimmers.",
+   "3": "Guten Tag, Frau Oliveira, hier ist die Taxizentrale. Auf dem Weg zum Flughafen wird zurzeit gebaut. Ihr Taxi kommt deshalb morgen früh nicht um sechs, sondern schon um zwanzig vor sechs.",
+   "4": "Guten Tag, Herr Jović, hier ist das Elektrogeschäft Haase. Die Reparatur von Ihrem Fernseher lohnt sich leider nicht, denn sie kostet 180 Euro. Gebrauchte Geräte verkaufen wir schon für 95.",
+   "5": "Guten Tag, Frau Eklund, hier ist das Konzerthaus Speicher. Sie haben Karten für das Geigenkonzert am nächsten Freitag gekauft. Unsere Geigerin hat sich aber die Hand gebrochen und darf nicht spielen. Das Konzert findet deshalb erst am dreiundzwanzigsten Mai statt. Werfen Sie Ihre Karten also nicht weg!"
+  },
+  "t2": {
+   "0": "In Frankfurt steigen die Temperaturen heute auf 36 Grad. Deshalb endet der Unterricht in allen Schulen schon um elf Uhr, und das Freibad bleibt länger geöffnet.",
+   "6": "Unsere Straßenbahn feiert heute ihren hundertsten Geburtstag. Bis Mitternacht dürfen deshalb alle Fahrgäste in jede Linie einsteigen, ohne vorher eine Fahrkarte zu kaufen.",
+   "7": "An der Nordsee wird es heute nass und stürmisch. Lassen Sie Ihren Regenschirm aber lieber zu Hause, denn bei diesem Wind hält er höchstens zwei Minuten.",
+   "8": "Herr Polat aus Remscheid hat heute Nacht nicht geschlafen. Bis gestern waren er und seine Frau noch zu zweit, jetzt sind sie zu viert. Beide Mädchen wiegen fast drei Kilo.",
+   "9": "Die Fußballer aus Nordhausen hatten gestern Pech, denn beide Torhüter waren krank. Da fragte der Trainer den Busfahrer. Der 52-Jährige hat früher selbst im Verein gespielt. Er zog schnell Handschuhe an und hielt jeden einzigen Ball.",
+   "10": "Am Sonntag gehört die alte Rheinbrücke nicht den Autos, sondern den Frühstücksgästen. Um Tische, Bänke und heißen Kaffee für vierhundert Personen kümmert sich die Stadt. Brötchen, Käse und Marmelade packen Sie bitte selbst ein, außerdem Teller und Tassen. Beginn ist um neun Uhr."
+  },
+  "t3": [
+   [
+    "Anjali",
+    "Na, Ulf, alles gut?"
+   ],
+   [
+    "Ulf",
+    "Fast alles, Anjali. Unser neues Büro ist hell und modern, aber jeder beschwert sich über etwas anderes. Während du im Urlaub warst, habe ich eine lange Liste geschrieben. Frau Timmermann zum Beispiel muss jetzt zwei Treppen steigen, aber das stört sie gar nicht. Ihr fehlt allerdings die alte Maschine aus unserer Küche."
+   ],
+   [
+    "Anjali",
+    "Und der Automat?"
+   ],
+   [
+    "Ulf",
+    "Da kommt nur braunes Wasser heraus, sagt sie."
+   ],
+   [
+    "Ulf",
+    "Gábor findet die großen Fenster herrlich, weil er morgens die Sonne aufgehen sieht. Aber seit Montag hat er schreckliche Rückenschmerzen. Er sitzt nämlich viel zu tief, und weil man nichts verstellen kann, legt er sich immer zwei dicke Kissen unter."
+   ],
+   [
+    "Anjali",
+    "Der Arme! Und Frau Mattes?"
+   ],
+   [
+    "Ulf",
+    "Frau Mattes ist früher immer zu Fuß gekommen, doch jetzt braucht sie über eine Stunde und muss zweimal umsteigen. Unser großer Parkplatz hilft ihr leider nicht, denn sie hat gar keinen Führerschein."
+   ],
+   [
+    "Anjali",
+    "Stimmt. Was sagt Tjark?"
+   ],
+   [
+    "Ulf",
+    "Tjark ist am ersten Tag richtig erschrocken. Alles ist orange, von der Eingangstür bis in die letzte Ecke. Nach zwei Stunden am Computer bekommt er davon Kopfschmerzen. Am Wochenende möchte er mit einem großen Eimer Weiß wiederkommen."
+   ],
+   [
+    "Anjali",
+    "Das glaube ich sofort!"
+   ],
+   [
+    "Ulf",
+    "Berfin wollte unbedingt am Fenster sitzen, und das hat auch geklappt. Leider liegt genau darunter ein Schulhof, und in jeder Pause schreien dort dreihundert Kinder. Dann versteht sie am Telefon kein einziges Wort mehr."
+   ],
+   [
+    "Anjali",
+    "Oje! Und unser Chef?"
+   ],
+   [
+    "Ulf",
+    "Bei Herrn Niemann ist es besonders lustig. Die Lampen gehen automatisch aus, sobald sich niemand mehr bewegt. Wenn er lange Berichte liest, sitzt er plötzlich im Dunkeln und winkt mit beiden Armen, bis er wieder etwas sieht."
+   ],
+   [
+    "Anjali",
+    "Und du, Ulf?"
+   ],
+   [
+    "Ulf",
+    "Mich stört überhaupt nichts. Ich habe das schnellste Internet im ganzen Haus und sitze direkt neben der Kantine."
+   ],
+   [
+    "Anjali",
+    "Dann freue ich mich auf Montag."
+   ],
+   [
+    "Ulf",
+    "Bring dir aber am besten eine Thermoskanne mit!"
+   ],
+   [
+    "Anjali",
+    "Und eine Sonnenbrille?"
+   ],
+   [
+    "Ulf",
+    "Gute Idee, die brauchen hier alle!"
+   ]
+  ]
+ }
+}

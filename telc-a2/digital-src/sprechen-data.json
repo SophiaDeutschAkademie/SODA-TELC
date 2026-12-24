@@ -1,0 +1,907 @@
+{
+ "title": "말하기 시험 대비 가이드",
+ "eyebrow": "telc Deutsch A2 · Sprechen",
+ "lead": "말하기는 짝과 함께 보는 약 15분짜리 시험입니다. 자기소개, 서로 묻고 답하기, 함께 계획하기로 이루어집니다. 진행 순서와 채점 방식, 외워 둘 표현, 주제별 질문과 대답, 모범 대화를 정리했습니다.",
+ "closing": "Langsam sprechen, nachfragen, reagieren – viel Erfolg!",
+ "sources_title": "공식 근거",
+ "sources": [
+  [
+   "telc Deutsch A2 (Start Deutsch 2), Übungstest 1 (Aufgaben, Bewertungskriterien, Punkte)",
+   "https://shop.telc.net/media/catalog/product/file/t/e/telc_deutsch_a2_uebungstest_1-1_20241212_5090-b00-010107.pdf"
+  ],
+  [
+   "Start Deutsch 1 · 2, Prüfungsziele und Testbeschreibung (Goethe-Institut, telc)",
+   "https://goethe.de/resources/files/pdf29/Pruefungsziele_Testbeschreibung_A2_SD2.pdf"
+  ]
+ ],
+ "overview": {
+  "id": "uebersicht",
+  "title": "시험 한눈에 보기",
+  "rows": [
+   [
+    "형식",
+    "응시자 두 명과 시험관 두 명이 함께합니다. 모두 15분쯤 걸리고 준비 시간은 없습니다. 신청한 사람이 한 명뿐이면 시험관이 짝이 되어 줍니다."
+   ],
+   [
+    "Teil 1",
+    "단어 카드를 보고 자기소개를 합니다. 그다음 시험관이 질문 두 개를 더 합니다. 이름의 철자나 전화번호를 묻는 일이 많습니다."
+   ],
+   [
+    "Teil 2",
+    "정해진 주제에 대해 짝과 묻고 답합니다. 카드를 세 장 뽑아 질문 세 개를 하고, 짝의 질문 세 개에 대답합니다."
+   ],
+   [
+    "Teil 3",
+    "짝과 함께 할 일을 정합니다. 카드에 있는 제안을 말하고, 짝의 제안에 의견을 말하고, 마지막에 두 가지를 정합니다."
+   ],
+   [
+    "배점",
+    "15점입니다(Teil 1 3점, Teil 2 6점, Teil 3 6점)."
+   ],
+   [
+    "주의",
+    "사전과 휴대폰은 쓸 수 없습니다."
+   ]
+  ],
+  "ablauf_title": "진행 순서",
+  "ablauf_head": [
+   "순서",
+   "시간",
+   "하는 일"
+  ],
+  "ablauf": [
+   [
+    "Teil 1",
+    "약 3분",
+    "시험관이 먼저 자기소개를 보여 줍니다. A가 소개하고 추가 질문 두 개에 답한 다음, B가 같은 순서로 합니다."
+   ],
+   [
+    "Teil 2",
+    "약 4분",
+    "시험관이 주제를 말하고 카드 여섯 장을 펼쳐 놓습니다. 각자 세 장을 고르는데, 그 가운데 한 장은 물음표만 있는 카드입니다. 예시 질문을 하나 들은 뒤 A와 B가 번갈아 묻고 답합니다."
+   ],
+   [
+    "Teil 3",
+    "약 4분",
+    "상황과 제안이 적힌 카드를 받습니다. 두 가지를 정하고, 언제 어디에서 할지 이야기합니다. 너무 빨리 끝나면 시험관이 다른 활동을 하나 더 정하라고 합니다."
+   ],
+   [
+    "채점",
+    "약 4분",
+    "응시자가 나간 뒤 시험관 두 명이 점수를 의논해서 정합니다."
+   ]
+  ]
+ },
+ "scoring": {
+  "id": "bewertung",
+  "title": "채점 방식",
+  "intro": "시험관 두 명이 각자 점수를 적고 마지막에 의논해서 점수를 정합니다. 점수는 telc 공식 Übungstest를 따릅니다.",
+  "head": [
+   "과제",
+   "점수",
+   "보는 것"
+  ],
+  "rows": [
+   [
+    "Teil 1 · 자기소개",
+    "1점 · 0.5점 · 0점",
+    "완전한 문장으로 자기를 소개하는지 봅니다."
+   ],
+   [
+    "Teil 1 · 추가 질문 두 개",
+    "2점 · 1점 · 0점",
+    "철자나 숫자를 분명하게 말하는지, 질문에 맞게 답하는지 봅니다."
+   ],
+   [
+    "Teil 2 · 질문 세 개",
+    "하나에 1점 · 0.5점 · 0점",
+    "카드와 주제에 맞는 질문인지 봅니다."
+   ],
+   [
+    "Teil 2 · 대답 세 개",
+    "하나에 1점 · 0.5점 · 0점",
+    "짝의 질문에 맞는 대답인지 봅니다."
+   ],
+   [
+    "Teil 3 · 과제 수행",
+    "3점 · 1.5점 · 0점",
+    "제안하고, 의견을 말하고, 두 가지를 정했는지 봅니다."
+   ],
+   [
+    "Teil 3 · 언어",
+    "3점 · 1.5점 · 0점",
+    "짝이 알아들을 수 있게 말하는지 봅니다."
+   ]
+  ],
+  "warn_title": "점수를 받는 기준",
+  "warn": "과제를 다 했고 알아들을 수 있으면 만점, 일부만 했으면 절반, 하지 않았거나 알아들을 수 없으면 0점입니다. 문법이 조금 틀려도 뜻이 통하면 만점을 받을 수 있습니다."
+ },
+ "teil1": {
+  "id": "teil1",
+  "no": "Teil 1",
+  "title": "자기소개",
+  "lead": "카드에는 Name? · Alter? · Land? · Wohnort? · Sprachen? · Beruf? · Hobby? 일곱 단어가 있습니다. 단어 하나를 한 문장으로 만들면 됩니다. 카드에 없는 이야기를 해도 됩니다.",
+  "frame_title": "문장 틀",
+  "frame_head": [
+   "카드",
+   "문장 틀",
+   "예"
+  ],
+  "frame": [
+   [
+    "Name?",
+    "Ich heiße … / Mein Name ist …",
+    "Mein Name ist Minjun Kim."
+   ],
+   [
+    "Alter?",
+    "Ich bin … Jahre alt.",
+    "Ich bin neunundzwanzig Jahre alt."
+   ],
+   [
+    "Land?",
+    "Ich komme aus …",
+    "Ich komme aus Südkorea, aus Busan."
+   ],
+   [
+    "Wohnort?",
+    "Seit … wohne ich in …",
+    "Seit zwei Jahren wohne ich in Kassel."
+   ],
+   [
+    "Sprachen?",
+    "Ich spreche … und ein bisschen …",
+    "Ich spreche Koreanisch, Englisch und ein bisschen Deutsch."
+   ],
+   [
+    "Beruf?",
+    "Ich arbeite als … / Ich studiere …",
+    "Ich arbeite als Koch in einem Hotel."
+   ],
+   [
+    "Hobby?",
+    "In meiner Freizeit … ich gern …",
+    "In meiner Freizeit spiele ich gern Tischtennis."
+   ]
+  ],
+  "sample_title": "자기소개 예 3편",
+  "samples": [
+   {
+    "title": "직장인",
+    "body": "Guten Tag, mein Name ist Minjun Kim. Ich bin neunundzwanzig Jahre alt und komme aus Südkorea, aus Busan. Seit zwei Jahren wohne ich in Kassel. Ich spreche Koreanisch, Englisch und ein bisschen Deutsch. Ich arbeite als Koch in einem Hotel, und in meiner Freizeit spiele ich gern Tischtennis."
+   },
+   {
+    "title": "대학생",
+    "body": "Hallo, ich heiße Seoyeon Lee. Ich bin zweiundzwanzig und komme aus Korea. Jetzt wohne ich in Leipzig, in einer Wohngemeinschaft mit drei anderen Studentinnen. Meine Muttersprache ist Koreanisch, außerdem spreche ich gut Englisch und Deutsch. Ich studiere Musik. Am Wochenende gehe ich gern ins Konzert oder koche mit Freunden."
+   },
+   {
+    "title": "아이를 키우는 사람",
+    "body": "Guten Tag, ich heiße Eunji Park. Ich bin sechsunddreißig Jahre alt und komme aus Südkorea. Seit fünf Jahren lebe ich mit meiner Familie in Mainz. Wir haben zwei Kinder, vier und sieben Jahre alt. Ich spreche Koreanisch und jeden Tag ein bisschen mehr Deutsch. Zurzeit arbeite ich nicht, aber früher habe ich in einer Apotheke gearbeitet. In meiner Freizeit lese ich gern, und im Sommer schwimme ich oft."
+   }
+  ],
+  "extra_title": "시험관이 자주 묻는 질문",
+  "extra_head": [
+   "질문",
+   "대답"
+  ],
+  "extra": [
+   [
+    "Wie schreibt man Ihren Familiennamen?",
+    "K, I, M."
+   ],
+   [
+    "Buchstabieren Sie bitte Ihren Vornamen.",
+    "M, I, N, J, U, N."
+   ],
+   [
+    "Wie ist Ihre Telefonnummer?",
+    "Null eins sieben eins, drei neun zwei, null null, vierundvierzig."
+   ],
+   [
+    "Wie ist Ihre Postleitzahl?",
+    "Drei, vier, eins, eins, sieben."
+   ],
+   [
+    "Seit wann lernen Sie Deutsch?",
+    "Seit einem Jahr. Ich lerne jeden Abend eine Stunde."
+   ],
+   [
+    "Wie kommen Sie zum Deutschkurs?",
+    "Mit der Straßenbahn. Das dauert zwanzig Minuten."
+   ],
+   [
+    "Wohnen Sie allein?",
+    "Nein, ich wohne mit meiner Schwester zusammen."
+   ],
+   [
+    "Was machen Sie am Wochenende?",
+    "Am Samstag kaufe ich ein, und am Sonntag schlafe ich lange."
+   ],
+   [
+    "Was kochen Sie gern?",
+    "Am liebsten Suppe. Meine Freunde mögen sie sehr."
+   ],
+   [
+    "Was gefällt Ihnen an Ihrer Stadt?",
+    "Der große Park. Dort laufe ich jeden Morgen."
+   ]
+  ],
+  "abc_title": "헷갈리는 알파벳",
+  "abc_head": [
+   "글자",
+   "읽는 법",
+   "단어로 연습"
+  ],
+  "abc": [
+   [
+    "E · I",
+    "에 · 이",
+    "L, E, E – K, I, M"
+   ],
+   [
+    "J",
+    "요트",
+    "J, U, N"
+   ],
+   [
+    "G · K",
+    "게 · 카",
+    "K, A, N, G"
+   ],
+   [
+    "V · W",
+    "파우 · 베",
+    "V, O, L, K · W, O, N"
+   ],
+   [
+    "Y",
+    "윕실론",
+    "Y, U, N, A"
+   ],
+   [
+    "Z",
+    "체트",
+    "Z, O, O"
+   ],
+   [
+    "S · ß",
+    "에스 · 에스체트",
+    "S, T, R, A, ß, E"
+   ],
+   [
+    "ä · ö · ü",
+    "에 · 외 · 위 (또는 A-Umlaut · O-Umlaut · U-Umlaut)",
+    "M, Ü, L, L, E, R"
+   ]
+  ],
+  "abc_note": "같은 글자가 두 번 이어지면 두 번 읽거나 Doppel-를 붙입니다: L, E, E 또는 L, Doppel-E."
+ },
+ "teil2": {
+  "id": "teil2",
+  "no": "Teil 2",
+  "title": "서로 묻고 답하기",
+  "lead": "카드에는 주제와 의문사가 적혀 있습니다. 의문사로 질문을 만들고, 짝의 질문에는 한두 문장으로 대답합니다. 물음표만 있는 카드를 뽑으면 주제에 맞는 질문을 자유롭게 하면 됩니다.",
+  "w_title": "의문사와 질문 만들기",
+  "w_head": [
+   "카드",
+   "묻는 것",
+   "질문 예 (주제: Einkaufen)"
+  ],
+  "w": [
+   [
+    "Was …?",
+    "무엇",
+    "Was kaufen Sie jeden Tag?"
+   ],
+   [
+    "Wo …?",
+    "어디에서",
+    "Wo kaufen Sie Obst und Gemüse?"
+   ],
+   [
+    "Wohin …?",
+    "어디로",
+    "Wohin fahren Sie zum Einkaufen?"
+   ],
+   [
+    "Wann …?",
+    "언제",
+    "Wann gehen Sie einkaufen?"
+   ],
+   [
+    "Wer …?",
+    "누가",
+    "Wer kauft bei Ihnen zu Hause ein?"
+   ],
+   [
+    "Wem …?",
+    "누구에게",
+    "Wem kaufen Sie manchmal etwas Schönes?"
+   ],
+   [
+    "Mit wem …?",
+    "누구와",
+    "Mit wem gehen Sie gern einkaufen?"
+   ],
+   [
+    "Wie oft …?",
+    "얼마나 자주",
+    "Wie oft kaufen Sie im Internet ein?"
+   ],
+   [
+    "Wie lange …?",
+    "얼마 동안",
+    "Wie lange haben die Geschäfte in Ihrem Land offen?"
+   ],
+   [
+    "Wie viel … / Wie viele …?",
+    "얼마나, 몇 개",
+    "Wie viel Geld geben Sie im Monat für Essen aus?"
+   ],
+   [
+    "Welche …?",
+    "어떤",
+    "Welche Kleidung kaufen Sie am liebsten?"
+   ],
+   [
+    "Warum …?",
+    "왜",
+    "Warum kaufen Sie gern auf dem Markt ein?"
+   ],
+   [
+    "…?",
+    "자유 질문",
+    "Haben Sie schon einmal etwas Falsches gekauft?"
+   ]
+  ],
+  "tipps_title": "점수를 받는 방법",
+  "tipps": [
+   "질문은 주제에 맞아야 합니다. 주제가 „Einkaufen“인데 Wann sind Sie geboren?처럼 주제와 상관없는 질문을 하면 점수를 잃습니다.",
+   "의문사 바로 뒤에 동사가 옵니다: Wo kaufen Sie …? 자유 카드에서는 동사로 시작합니다: Haben Sie …? Kochen Sie …?",
+   "대답에는 정보를 하나 더 붙입니다: Im Supermarkt. Der ist direkt neben meiner Wohnung.",
+   "짝의 말을 못 들었으면 다시 물어도 됩니다: Wie bitte? Können Sie das noch einmal sagen?",
+   "짝에게는 Sie를 쓰는 것이 안전합니다. du를 쓰기로 했으면 끝까지 du를 씁니다."
+  ],
+  "themes_title": "주제별 질문과 대답 8세트",
+  "themes_note": "주제마다 질문과 대답이 네 개씩 있습니다. 대답을 가리고 스스로 먼저 말해 보십시오.",
+  "themes": [
+   {
+    "title": "Essen und Trinken",
+    "qa": [
+     [
+      "Was …?",
+      "Was essen Sie zum Frühstück?",
+      "Meistens Brot mit Käse. Dazu trinke ich einen Kaffee."
+     ],
+     [
+      "Wer …?",
+      "Wer kocht bei Ihnen zu Hause?",
+      "Mein Mann. Ich spüle danach das Geschirr."
+     ],
+     [
+      "Wie oft …?",
+      "Wie oft gehen Sie ins Restaurant?",
+      "Einmal im Monat, meistens am Freitagabend."
+     ],
+     [
+      "…?",
+      "Essen Sie gern scharf?",
+      "Ja, sehr gern. In Korea ist das Essen oft scharf."
+     ]
+    ]
+   },
+   {
+    "title": "Wohnen",
+    "qa": [
+     [
+      "Wo …?",
+      "Wo wohnen Sie?",
+      "In der Nähe vom Bahnhof, im dritten Stock."
+     ],
+     [
+      "Wie viele …?",
+      "Wie viele Zimmer hat Ihre Wohnung?",
+      "Zwei Zimmer, eine Küche und ein kleines Bad."
+     ],
+     [
+      "Wie lange …?",
+      "Wie lange wohnen Sie schon dort?",
+      "Seit drei Jahren. Vorher habe ich in Bonn gewohnt."
+     ],
+     [
+      "…?",
+      "Haben Sie einen Balkon?",
+      "Nein, leider nicht. Aber hinter dem Haus ist ein Garten."
+     ]
+    ]
+   },
+   {
+    "title": "Arbeit und Schule",
+    "qa": [
+     [
+      "Wann …?",
+      "Wann fangen Sie morgens an?",
+      "Um acht. Ich stehe aber schon um sechs auf."
+     ],
+     [
+      "Wie …?",
+      "Wie kommen Sie zur Arbeit?",
+      "Mit dem Fahrrad. Bei Regen nehme ich den Bus."
+     ],
+     [
+      "Was …?",
+      "Was gefällt Ihnen an Ihrer Arbeit?",
+      "Meine Kollegen sind nett, und ich bin viel draußen."
+     ],
+     [
+      "…?",
+      "Müssen Sie auch am Wochenende arbeiten?",
+      "Manchmal am Samstag, aber nie am Sonntag."
+     ]
+    ]
+   },
+   {
+    "title": "Urlaub",
+    "qa": [
+     [
+      "Wohin …?",
+      "Wohin fahren Sie gern in den Urlaub?",
+      "Ans Meer. Dort kann ich schwimmen und lesen."
+     ],
+     [
+      "Mit wem …?",
+      "Mit wem verreisen Sie?",
+      "Mit meiner Freundin. Wir planen alles zusammen."
+     ],
+     [
+      "Wie lange …?",
+      "Wie lange war Ihr letzter Urlaub?",
+      "Nur fünf Tage, aber es war sehr schön."
+     ],
+     [
+      "…?",
+      "Fliegen Sie gern?",
+      "Nein, ich fahre lieber mit dem Zug."
+     ]
+    ]
+   },
+   {
+    "title": "Gesundheit",
+    "qa": [
+     [
+      "Wie oft …?",
+      "Wie oft machen Sie Sport?",
+      "Zweimal in der Woche. Ich gehe ins Schwimmbad."
+     ],
+     [
+      "Was …?",
+      "Was machen Sie bei Kopfschmerzen?",
+      "Ich trinke viel Wasser und lege mich hin."
+     ],
+     [
+      "Wann …?",
+      "Wann waren Sie zuletzt beim Zahnarzt?",
+      "Im Mai. Zum Glück war alles in Ordnung."
+     ],
+     [
+      "…?",
+      "Schlafen Sie genug?",
+      "Nicht immer. Vor Prüfungen schlafe ich schlecht."
+     ]
+    ]
+   },
+   {
+    "title": "Handy und Computer",
+    "qa": [
+     [
+      "Wie oft …?",
+      "Wie oft sehen Sie auf Ihr Handy?",
+      "Sehr oft, vielleicht fünfzigmal am Tag."
+     ],
+     [
+      "Wem …?",
+      "Wem schreiben Sie die meisten Nachrichten?",
+      "Meiner Mutter. Sie wohnt in Seoul."
+     ],
+     [
+      "Wo …?",
+      "Wo benutzen Sie Ihr Handy nie?",
+      "Im Schlafzimmer. Dort möchte ich Ruhe haben."
+     ],
+     [
+      "…?",
+      "Haben Sie Ihr Handy schon einmal verloren?",
+      "Ja, einmal im Zug. Ein Mann hat es gefunden und mich angerufen."
+     ]
+    ]
+   },
+   {
+    "title": "Geburtstag",
+    "qa": [
+     [
+      "Wann …?",
+      "Wann haben Sie Geburtstag?",
+      "Am dritten Oktober. An diesem Tag habe ich immer frei."
+     ],
+     [
+      "Wen …?",
+      "Wen laden Sie zum Geburtstag ein?",
+      "Nur meine besten Freunde und meinen Bruder."
+     ],
+     [
+      "Was …?",
+      "Was wünschen Sie sich in diesem Jahr?",
+      "Ein neues Fahrrad. Mein altes ist kaputt."
+     ],
+     [
+      "…?",
+      "Backen Sie selbst einen Kuchen?",
+      "Nein, das macht meine Schwester. Sie kann das besser."
+     ]
+    ]
+   },
+   {
+    "title": "Wetter und Jahreszeiten",
+    "qa": [
+     [
+      "Welche …?",
+      "Welche Jahreszeit mögen Sie am liebsten?",
+      "Den Herbst. Dann ist es nicht so heiß."
+     ],
+     [
+      "Was …?",
+      "Was machen Sie bei Regen?",
+      "Ich bleibe zu Hause und sehe einen Film."
+     ],
+     [
+      "Wie …?",
+      "Wie ist der Winter in Ihrem Land?",
+      "Kalt und trocken. In den Bergen liegt viel Schnee."
+     ],
+     [
+      "…?",
+      "Haben Sie immer einen Regenschirm dabei?",
+      "Nein, den vergesse ich fast jedes Mal."
+     ]
+    ]
+   }
+  ]
+ },
+ "teil3": {
+  "id": "teil3",
+  "no": "Teil 3",
+  "title": "함께 계획하기",
+  "lead": "두 사람은 같은 상황과 서로 다른 제안 카드를 받습니다. 카드의 제안을 하나씩 말하고, 짝의 제안에 의견을 말하고, 마지막에 두 가지를 정합니다. 물음표가 있는 칸에는 자기 생각을 넣어도 됩니다.",
+  "flow_title": "대화의 순서",
+  "flow_head": [
+   "순서",
+   "하는 일",
+   "표현"
+  ],
+  "flow": [
+   [
+    "①",
+    "상황을 말하며 시작하기",
+    "Also, am Samstag haben wir beide frei. Was machen wir?"
+   ],
+   [
+    "②",
+    "제안하기",
+    "Wollen wir ins Kino gehen? / Wie wäre es mit einem Picknick?"
+   ],
+   [
+    "③",
+    "이유를 붙여 거절하기",
+    "Lieber nicht, das ist mir zu teuer."
+   ],
+   [
+    "④",
+    "다른 제안 하기",
+    "Wir können auch bei mir kochen."
+   ],
+   [
+    "⑤",
+    "찬성하고 자세히 정하기",
+    "Gute Idee! Wann treffen wir uns?"
+   ],
+   [
+    "⑥",
+    "정한 것 두 가지 확인하기",
+    "Also, zuerst gehen wir einkaufen, und danach kochen wir zusammen."
+   ]
+  ],
+  "phr_title": "외워 둘 표현",
+  "phr_head": [
+   "할 말",
+   "표현"
+  ],
+  "phr": [
+   [
+    "제안",
+    "Wollen wir …? · Wie wäre es mit …? · Wir können auch … · Ich schlage … vor."
+   ],
+   [
+    "찬성",
+    "Gute Idee! · Ja, gern. · Einverstanden. · Das finde ich auch schön."
+   ],
+   [
+    "거절",
+    "Lieber nicht. · Das finde ich nicht so gut. · Das ist mir zu weit. · Dazu habe ich keine Lust."
+   ],
+   [
+    "이유",
+    "Das ist zu teuer. · Dann haben wir keine Zeit mehr. · Ich mag keinen Fisch. · Dort war ich erst letzte Woche."
+   ],
+   [
+    "묻기",
+    "Was meinst du? · Hast du eine andere Idee? · Wie findest du das?"
+   ],
+   [
+    "정하기",
+    "Dann machen wir das so. · Wir treffen uns um … am … · Ich bringe … mit."
+   ]
+  ],
+  "dialogs_title": "모범 대화 5편",
+  "dialogs_note": "A는 A의 카드, B는 B의 카드에 있는 것을 제안합니다. 친구와 계획하는 상황이므로 du를 썼습니다.",
+  "dialogs": [
+   {
+    "title": "Abschied von der Lehrerin",
+    "aufgabe": "Ihr Deutschkurs ist bald zu Ende. Sie beide sollen für den letzten Tag etwas planen.",
+    "a": [
+     "Kuchen backen",
+     "ein Lied singen",
+     "Blumen kaufen",
+     "Fotos zeigen"
+    ],
+    "b": [
+     "Karte schreiben",
+     "essen gehen",
+     "Spiele machen",
+     "Musik hören"
+    ],
+    "lines": [
+     "A: Am Freitag ist der letzte Kurstag. Was machen wir für unsere Lehrerin?",
+     "B: Wollen wir alle zusammen essen gehen?",
+     "A: Lieber nicht, das ist für manche zu teuer. Wir können doch Kuchen backen.",
+     "B: Gute Idee! Ich backe einen Apfelkuchen. Und was machst du?",
+     "A: Ich mache einen Schokoladenkuchen. Brauchen wir auch ein Geschenk?",
+     "B: Vielleicht schreiben wir eine große Karte, und jeder unterschreibt sie.",
+     "A: Das finde ich schön. Kaufst du die Karte?",
+     "B: Ja, gleich morgen. Dann können am Donnerstag alle unterschreiben."
+    ],
+    "result": [
+     "Kuchen backen",
+     "Karte schreiben"
+    ]
+   },
+   {
+    "title": "Besuch aus Korea",
+    "aufgabe": "Eine gemeinsame Freundin aus Korea besucht Sie am Wochenende. Sie möchten ihr die Stadt zeigen.",
+    "a": [
+     "mit dem Schiff fahren",
+     "auf den Turm steigen",
+     "Kuchen essen",
+     "in den Zoo gehen"
+    ],
+    "b": [
+     "Altstadt ansehen",
+     "einkaufen gehen",
+     "deutsch kochen",
+     "ins Theater gehen"
+    ],
+    "lines": [
+     "A: Jisu kommt am Samstag. Was wollen wir ihr zeigen?",
+     "B: Zuerst die Altstadt. Sie fotografiert so gern alte Häuser.",
+     "A: Einverstanden. Und danach steigen wir auf den Turm, ja?",
+     "B: Das sind dreihundert Stufen! Das ist mir zu anstrengend.",
+     "A: Na gut. Dann fahren wir mit dem Schiff. Da können wir sitzen.",
+     "B: Ja, gern. Weißt du, wann die Schiffe fahren?",
+     "A: Jede Stunde, glaube ich. Ich sehe heute Abend im Internet nach.",
+     "B: Prima. Dann treffen wir uns um zehn Uhr am Rathaus und gehen zuerst in die Altstadt."
+    ],
+    "result": [
+     "Altstadt ansehen",
+     "mit dem Schiff fahren"
+    ]
+   },
+   {
+    "title": "Ein Geschenk für die Nachbarn",
+    "aufgabe": "Ihre Nachbarn ziehen in ein neues Haus und haben Sie beide eingeladen. Sie möchten zusammen etwas mitbringen.",
+    "a": [
+     "Pflanze",
+     "Brot und Salz",
+     "Lampe",
+     "Wein"
+    ],
+    "b": [
+     "Gutschein",
+     "Kochbuch",
+     "Tassen",
+     "selbst gemachte Marmelade"
+    ],
+    "lines": [
+     "A: Am Sonntag sind wir bei Familie Lorenz eingeladen. Was bringen wir mit?",
+     "B: Wie wäre es mit einem Gutschein vom Möbelhaus?",
+     "A: Das finde ich ein bisschen langweilig. Sie haben jetzt einen Garten. Wollen wir ihnen eine Pflanze schenken?",
+     "B: Ja, das passt gut. Vielleicht einen kleinen Apfelbaum?",
+     "A: Super! Aber wie transportieren wir den Baum?",
+     "B: Mein Bruder hat ein großes Auto. Ich frage ihn heute noch.",
+     "A: Sehr gut. Und in Deutschland schenkt man auch oft Brot und Salz.",
+     "B: Stimmt, das ist eine schöne Idee. Das Brot kaufen wir am Sonntag ganz frisch beim Bäcker."
+    ],
+    "result": [
+     "Pflanze",
+     "Brot und Salz"
+    ]
+   },
+   {
+    "title": "Gesund leben",
+    "aufgabe": "Sie beide sitzen den ganzen Tag im Büro und möchten mehr für Ihre Gesundheit tun.",
+    "a": [
+     "zusammen joggen",
+     "mittags Salat essen",
+     "Tanzkurs machen",
+     "mehr Wasser trinken"
+    ],
+    "b": [
+     "ins Schwimmbad gehen",
+     "mit dem Rad fahren",
+     "früher schlafen",
+     "weniger Kaffee trinken"
+    ],
+    "lines": [
+     "A: Ich bin immer so müde. Wir müssen mehr Sport machen!",
+     "B: Da hast du recht. Wollen wir einmal in der Woche ins Schwimmbad gehen?",
+     "A: Ich kann leider nicht gut schwimmen. Wie findest du einen Tanzkurs?",
+     "B: Lustig! Aber was kostet so ein Kurs?",
+     "A: Ungefähr achtzig Euro für zehn Abende.",
+     "B: Das geht. Und wir können auch mit dem Rad zur Arbeit fahren. Das kostet gar nichts.",
+     "A: Einverstanden, aber nur bei gutem Wetter.",
+     "B: Abgemacht! Am Montag fangen wir an, und für den Tanzkurs melde ich uns heute an."
+    ],
+    "result": [
+     "Tanzkurs machen",
+     "mit dem Rad fahren"
+    ]
+   },
+   {
+    "title": "Eine lange Zugfahrt",
+    "aufgabe": "Sie fahren morgen zusammen acht Stunden mit dem Zug nach Wien und möchten sich nicht langweilen.",
+    "a": [
+     "Karten spielen",
+     "Film ansehen",
+     "Deutsch lernen",
+     "viel schlafen"
+    ],
+    "b": [
+     "Musik hören",
+     "Essen mitnehmen",
+     "Bücher lesen",
+     "mit Leuten sprechen"
+    ],
+    "lines": [
+     "A: Acht Stunden im Zug! Was machen wir so lange?",
+     "B: Ich nehme zwei Bücher mit. Möchtest du auch eins?",
+     "A: Nein, danke. Beim Lesen wird mir im Zug immer schlecht. Wollen wir Karten spielen?",
+     "B: Ja, gern! Hast du Karten?",
+     "A: Ja, die liegen schon im Rucksack. Und was essen wir?",
+     "B: Das Essen im Zug ist teuer. Wir nehmen besser etwas mit.",
+     "A: Gut, dann mache ich heute Abend belegte Brote.",
+     "B: Und ich kaufe Obst und Wasser. Wir treffen uns um halb sieben am Gleis."
+    ],
+    "result": [
+     "Karten spielen",
+     "Essen mitnehmen"
+    ]
+   }
+  ]
+ },
+ "mistakes": {
+  "id": "fehler",
+  "title": "자주 하는 실수",
+  "head": [
+   "✗ 실수",
+   "✓ 올바른 표현",
+   "설명"
+  ],
+  "rows": [
+   [
+    "Minjun Kim. Neunundzwanzig. Korea.",
+    "Ich heiße Minjun Kim. Ich bin neunundzwanzig Jahre alt.",
+    "단어만 말하면 점수를 다 받지 못합니다. 문장으로 말합니다."
+   ],
+   [
+    "Ich komme aus Koreanisch.",
+    "Ich komme aus Südkorea. / Ich spreche Koreanisch.",
+    "나라 이름과 언어 이름을 구별합니다."
+   ],
+   [
+    "Wo Sie kaufen Brot?",
+    "Wo kaufen Sie Brot?",
+    "의문사 바로 뒤에 동사가 옵니다."
+   ],
+   [
+    "Wie oft Sie gehen ins Kino?",
+    "Wie oft gehen Sie ins Kino?",
+    "wie oft, wie lange, wie viele Zimmer 뒤에도 동사가 옵니다."
+   ],
+   [
+    "Ja. / Nein.",
+    "Ja, sehr gern. Am liebsten …",
+    "대답이 한 단어로 끝나면 이야기가 이어지지 않습니다. 한 문장을 더 말합니다."
+   ],
+   [
+    "Teil 3에서 Ja, gut만 말함",
+    "Ja, gut. Und wann treffen wir uns?",
+    "찬성한 뒤에 시간, 장소, 준비물을 정해야 대화가 이어집니다."
+   ],
+   [
+    "Nein, das ist schlecht.",
+    "Lieber nicht, das ist mir zu teuer.",
+    "거절할 때는 이유를 붙이고 부드럽게 말합니다."
+   ],
+   [
+    "두 가지를 정하지 않고 끝냄",
+    "Also, wir backen Kuchen und schreiben eine Karte.",
+    "마지막 문장에서 정한 것 두 가지를 다시 말합니다."
+   ]
+  ]
+ },
+ "repair": {
+  "id": "nachfragen",
+  "title": "못 알아들었을 때",
+  "intro": "다시 물어봐도 감점되지 않습니다. 아무 말도 하지 않는 것보다 훨씬 낫습니다.",
+  "head": [
+   "표현",
+   "한국어"
+  ],
+  "rows": [
+   [
+    "Wie bitte?",
+    "네? 뭐라고 하셨어요?"
+   ],
+   [
+    "Können Sie das bitte noch einmal sagen?",
+    "다시 한번 말씀해 주시겠어요?"
+   ],
+   [
+    "Können Sie bitte langsamer sprechen?",
+    "조금 천천히 말씀해 주시겠어요?"
+   ],
+   [
+    "Was bedeutet das Wort …?",
+    "…는 무슨 뜻이에요?"
+   ],
+   [
+    "Einen Moment, bitte.",
+    "잠깐만요."
+   ]
+  ]
+ },
+ "steps": {
+  "id": "schritte",
+  "title": "준비 순서",
+  "rows": [
+   [
+    "1",
+    "자기소개를 써서 외웁니다. 이름, 전화번호, 우편번호, 거리 이름을 독일어 알파벳과 숫자로 말하는 연습도 합니다."
+   ],
+   [
+    "2",
+    "의문사 열두 개로 질문을 만듭니다. 주제 하나를 정하고 질문 네 개를 1분 안에 말해 봅니다."
+   ],
+   [
+    "3",
+    "Teil 3의 표현을 외웁니다. 제안, 찬성, 거절, 정하기에서 두 개씩이면 충분합니다."
+   ],
+   [
+    "4",
+    "모범 대화를 짝과 읽고, 그다음 카드만 보고 다시 해 봅니다. 혼자라면 A와 B를 번갈아 말합니다."
+   ],
+   [
+    "5",
+    "모의고사 페이지의 말하기 과제로 15분을 재면서 연습하고, 녹음해서 들어 봅니다."
+   ]
+  ]
+ }
+}

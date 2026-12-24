@@ -1,0 +1,49 @@
+"""듣기 음원의 주소와 길이.
+
+음원(MP3)은 이 저장소가 아니라 SODA-TELC-AUDIO 저장소의 telc-a2/ 폴더에 있습니다(GitHub Pages 1 GB 한도).
+길이는 audio.json에 적어 둡니다. 음원 저장소를 이 저장소 옆(../../../soda-telc-audio)이나 환경 변수 SODA_TELC_AUDIO에 두고
+빌드하면 ffprobe로 다시 재서 audio.json을 고칩니다.
+"""
+import json
+import os
+import subprocess
+from urllib.parse import quote
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+URL = "https://sophiadeutschakademie.github.io/SODA-TELC-AUDIO/telc-a2/"
+JSON = os.path.join(HERE, "audio.json")
+
+
+def name(n, k):
+    return f"telc A2 Modelltest {n}.{k}.mp3"
+
+
+def src(n, k):
+    return URL + quote(name(n, k))
+
+
+def folder():
+    cands = [os.environ.get("SODA_TELC_AUDIO", ""), os.path.join(HERE, "..", "..", "..", "soda-telc-audio")]
+    for c in cands:
+        p = os.path.join(c, "telc-a2") if c else ""
+        if p and os.path.isdir(p):
+            return p
+    return ""
+
+
+def durations(n):
+    """Teil 1–3의 길이(초)."""
+    known = json.load(open(JSON, encoding="utf-8")) if os.path.exists(JSON) else {}
+    d = folder()
+    if d and all(os.path.exists(os.path.join(d, name(n, k))) for k in (1, 2, 3)):
+        val = []
+        for k in (1, 2, 3):
+            out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", os.path.join(d, name(n, k))],
+                                 capture_output=True, text=True, check=True).stdout.strip()
+            val.append(round(float(out), 2))
+        if known.get(str(n)) != val:
+            known[str(n)] = val
+            json.dump(dict(sorted(known.items(), key=lambda x: int(x[0]))), open(JSON, "w", encoding="utf-8"), indent=1)
+    if str(n) not in known:
+        raise SystemExit(f"음원 길이를 알 수 없습니다: Modelltest {n} (audio.json에 없고 음원 저장소도 찾지 못함)")
+    return known[str(n)]

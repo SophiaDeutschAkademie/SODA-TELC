@@ -1,0 +1,798 @@
+{
+ "id": 3,
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören fünf Ansagen am Telefon. Zu jeder Ansage gibt es eine Notiz. Ergänzen Sie die Notizen 1–5. Sie hören jede Ansage zweimal.",
+   "example": {
+    "no": "0",
+    "head": "Hutgeschäft Mertins",
+    "pre": "Jetzt über dem",
+    "post": "",
+    "answer": "Blumenladen"
+   },
+   "items": [
+    {
+     "no": "1",
+     "head": "Spiegel mit Catalina abholen",
+     "pre": "Mitbringen: eine dicke",
+     "post": "",
+     "answer": "Decke",
+     "accept": [
+      "Decke",
+      "eine Decke",
+      "dicke Decke",
+      "eine dicke Decke",
+      "Wolldecke",
+      "Deke",
+      "Dekke"
+     ],
+     "exact": false
+    },
+    {
+     "no": "2",
+     "head": "Morgen kommt der Klavierstimmer",
+     "pre": "Neue Zeit:",
+     "post": "Uhr",
+     "answer": "16.15 (Viertel nach vier)",
+     "accept": [
+      "16.15",
+      "16.15 Uhr",
+      "4.15",
+      "4.15 Uhr",
+      "Viertel nach vier",
+      "Viertel nach 4",
+      "viertel nach vier Uhr"
+     ],
+     "exact": true
+    },
+    {
+     "no": "3",
+     "head": "Piratenkostüm für eine ganze Woche",
+     "pre": "Preis:",
+     "post": "Euro",
+     "answer": "40",
+     "accept": [
+      "40",
+      "40 Euro",
+      "40,00",
+      "40,00 Euro",
+      "vierzig"
+     ],
+     "exact": true
+    },
+    {
+     "no": "4",
+     "head": "Training in der Turnhalle",
+     "pre": "Der Schlüssel ist in der",
+     "post": "",
+     "answer": "Pizzeria (gegenüber)",
+     "accept": [
+      "Pizzeria",
+      "der Pizzeria",
+      "Pizzeria gegenüber",
+      "Pizzaria"
+     ],
+     "exact": false
+    },
+    {
+     "no": "5",
+     "head": "Prüfung bestanden!",
+     "pre": "Zertifikat abholen ab:",
+     "post": "",
+     "answer": "12. November (12.11.)",
+     "accept": [
+      "12. November",
+      "12.11.",
+      "12.11.2027",
+      "12. November 2027",
+      "12ten November",
+      "zwölften November",
+      "zwölfter November",
+      "12. Nov.",
+      "ab 12. November"
+     ],
+     "exact": true
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören fünf Informationen aus dem Radio. Zu jeder Information gibt es eine Aufgabe. Kreuzen Sie an: a, b oder c. Sie hören jede Information einmal.",
+   "example": {
+    "no": "0",
+    "stem": "Warum hört man jetzt nur Musik?",
+    "options": {
+     "a": "Der Moderator fehlt noch.",
+     "b": "Heute ist ein Feiertag.",
+     "c": "Eine Band spielt live im Studio."
+    },
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "6",
+     "stem": "Was funktioniert heute nicht?",
+     "options": {
+      "a": "Die Straßenbahnen.",
+      "b": "Das Licht in den Häusern.",
+      "c": "Die Ampeln im Zentrum."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "7",
+     "stem": "Wo ist das Wetter heute schön?",
+     "options": {
+      "a": "Hoch in den Bergen.",
+      "b": "In ganz Bayern.",
+      "c": "Nirgendwo in Bayern."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "8",
+     "stem": "Was braucht man für die Übungen?",
+     "options": {
+      "a": "Bequeme Schuhe.",
+      "b": "Einen Sitzplatz.",
+      "c": "Viel Platz in der Küche."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "9",
+     "stem": "Wer fährt am Sonntag kostenlos mit?",
+     "options": {
+      "a": "Kinder ohne Ausweis.",
+      "b": "Frauen mit dem richtigen Namen.",
+      "c": "Die ersten Frauen auf dem neuen Schiff."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "10",
+     "stem": "Was ist neu im Rathaus?",
+     "options": {
+      "a": "Man kann dort Kleidung leihen.",
+      "b": "Man kann dort alte Kleidung abgeben.",
+      "c": "Man kann dort für ein Gespräch üben."
+     },
+     "answer": "a"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören ein Gespräch. Zu diesem Gespräch gibt es fünf Aufgaben. Ordnen Sie zu, und notieren Sie den Buchstaben. Sie hören das Gespräch zweimal.",
+   "lead": "Wo schlafen die Gäste?",
+   "setting": "Dörthe spricht mit ihrem Nachbarn Zoran über das nächste Wochenende.",
+   "options": {
+    "a": "auf dem Boden",
+    "b": "auf dem Sofa",
+    "c": "bei den Nachbarn",
+    "d": "im Arbeitszimmer",
+    "e": "im Auto",
+    "f": "im Hotel",
+    "g": "im Kinderzimmer",
+    "h": "im Schlafzimmer",
+    "i": "im Zelt"
+   },
+   "example": {
+    "no": "0",
+    "name": "Fritzi",
+    "answer": "i"
+   },
+   "items": [
+    {
+     "no": "11",
+     "name": "Onkel Eberhard",
+     "answer": "h"
+    },
+    {
+     "no": "12",
+     "name": "Juna",
+     "answer": "g"
+    },
+    {
+     "no": "13",
+     "name": "Moussa",
+     "answer": "d"
+    },
+    {
+     "no": "14",
+     "name": "Katalin",
+     "answer": "e"
+    },
+    {
+     "no": "15",
+     "name": "Ronald",
+     "answer": "c"
+    }
+   ]
+  }
+ },
+ "lesen": {
+  "t1": {
+   "instruction": "Sie sind im Gewerbehof „Alte Spinnerei“. Lesen Sie die Aufgaben 1–5 und die Tafel. In welches Haus gehen Sie? Kreuzen Sie an: a, b oder c.",
+   "board": {
+    "title": "Gewerbehof Alte Spinnerei",
+    "sub": "Firmen und Werkstätten",
+    "rows": [
+     {
+      "floor": "Haus A",
+      "items": [
+       "Anmeldung",
+       "Hausverwaltung",
+       "Kantine",
+       "Konferenzräume",
+       "Fahrradgarage",
+       "Toiletten"
+      ]
+     },
+     {
+      "floor": "Haus B",
+      "items": [
+       "Schreinerei",
+       "Polsterei",
+       "Schneiderei",
+       "Goldschmiede",
+       "Uhren",
+       "Buchbinderei",
+       "Geigen",
+       "Töpferei",
+       "Glasmalerei",
+       "Kerzen und Seifen",
+       "Siebdruck",
+       "Fahrradwerkstatt",
+       "Schuhe nach Maß"
+      ]
+     },
+     {
+      "floor": "Haus C",
+      "items": [
+       "Steuerberatung",
+       "Rechtsanwältin",
+       "Übersetzungsbüro",
+       "Werbeagentur",
+       "Architekten",
+       "Reisebüro",
+       "Versicherungen",
+       "Zeitarbeit",
+       "Fotostudio",
+       "Druckerei",
+       "Computerservice"
+      ]
+     },
+     {
+      "floor": "Haus D",
+      "items": [
+       "Musikschule",
+       "Nachhilfe",
+       "Fahrschule",
+       "Tanzstudio",
+       "Judo",
+       "Sprachkurse",
+       "Kletterhalle",
+       "Malen und Zeichnen",
+       "Theaterkurse",
+       "Yoga"
+      ]
+     },
+     {
+      "floor": "Haus E",
+      "items": [
+       "Krankengymnastik",
+       "Zahntechnik",
+       "Tierärztin",
+       "Kosmetik",
+       "Friseur",
+       "Optiker",
+       "Hörgeräte"
+      ]
+     }
+    ]
+   },
+   "example": {
+    "no": "0",
+    "stem": "Sie möchten zu Mittag essen.",
+    "options": {
+     "a": "Haus A",
+     "b": "Haus D",
+     "c": "anderes Haus"
+    },
+    "answer": "a"
+   },
+   "items": [
+    {
+     "no": "1",
+     "stem": "Sie brauchen ein Bild für Ihren neuen Ausweis.",
+     "options": {
+      "a": "Haus C",
+      "b": "Haus E",
+      "c": "anderes Haus"
+     },
+     "answer": "a"
+    },
+    {
+     "no": "2",
+     "stem": "Ihre Tochter versteht die Matheaufgaben nicht.",
+     "options": {
+      "a": "Haus B",
+      "b": "Haus D",
+      "c": "anderes Haus"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "3",
+     "stem": "Ihre neue Hose ist ein bisschen zu lang.",
+     "options": {
+      "a": "Haus C",
+      "b": "Haus E",
+      "c": "anderes Haus"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "4",
+     "stem": "Ihr Kaninchen frisst seit gestern nichts mehr.",
+     "options": {
+      "a": "Haus A",
+      "b": "Haus C",
+      "c": "anderes Haus"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "5",
+     "stem": "Sie verstehen einen Brief aus Spanien nicht.",
+     "options": {
+      "a": "Haus C",
+      "b": "Haus D",
+      "c": "anderes Haus"
+     },
+     "answer": "a"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 6–10. Sind die Aussagen richtig (+) oder falsch (–)? Kreuzen Sie an.",
+   "form": "Zeitungsbericht",
+   "paper": "Rundschau am Morgen",
+   "rubric": "Menschen und Tiere",
+   "title": "Der Fahrgast mit vier Pfoten",
+   "paragraphs": [
+    "Fast jeden Morgen um Viertel nach acht steigt in Ansbach ein ungewöhnlicher Fahrgast in die Linie 5. Kater Momo setzt sich immer auf denselben Fensterplatz und schaut zufrieden nach draußen. Vier Haltestellen später springt er am Marktplatz wieder hinaus, denn dort verkauft Adelheid Berglund frischen Fisch.",
+    "Seine Besitzer, das Ehepaar Jahnke, wussten davon monatelang nichts und dachten, dass Momo vormittags in den Nachbargärten Mäuse fängt. Erst im Herbst zeigte ihnen eine Bekannte ein Foto, das sie im Bus gemacht hatte.",
+    "Inzwischen kennt in Ansbach fast jeder den schwarzen Kater. Weil besorgte Fahrgäste ihn mehrmals zur Polizei gebracht haben, trägt er jetzt ein rotes Halsband mit der Aufschrift „Ich habe mich nicht verlaufen“. Die Verkehrsbetriebe haben ihm sogar eine Jahreskarte mit Foto geschenkt.",
+    "Nur sonntags ist Momo unglücklich. Dann wartet er pünktlich an der Haltestelle, aber die Linie 5 fährt nicht. Herr Jahnke holt ihn dort ab und trägt ihn nach Hause."
+   ],
+   "image": "img/mt3-lesen2.webp",
+   "imageAlt": "Eine schwarze Katze sitzt am Fenster in einem Bus der Linie 5.",
+   "square": false,
+   "example": {
+    "no": "0",
+    "text": "Momo fährt regelmäßig mit dem Bus.",
+    "answer": "R"
+   },
+   "items": [
+    {
+     "no": "6",
+     "text": "Im Bus sitzt Momo jeden Tag woanders.",
+     "answer": "F"
+    },
+    {
+     "no": "7",
+     "text": "Momos Besitzer haben zuerst etwas Falsches geglaubt.",
+     "answer": "R"
+    },
+    {
+     "no": "8",
+     "text": "Manche Leute dachten, dass Momo Hilfe braucht.",
+     "answer": "R"
+    },
+    {
+     "no": "9",
+     "text": "Die Jahnkes bezahlen jeden Monat für Momos Busfahrten.",
+     "answer": "F"
+    },
+    {
+     "no": "10",
+     "text": "Auch am Sonntag kommt Momo bis zum Marktplatz.",
+     "answer": "F"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Anzeigen a–h und die Aufgaben 11–15. Welche Anzeige passt zu welcher Situation? Für eine Aufgabe gibt es keine Lösung. Schreiben Sie dort ein x.",
+   "theme": "Acht neue Podcasts",
+   "look": "cast",
+   "ads": [
+    {
+     "letter": "a",
+     "head": "Anpfiff",
+     "tag": "Fußball zum Zuhören",
+     "body": "Trainer, Torhüter und Schiedsrichter besprechen die Spiele vom Wochenende.",
+     "foot": "montags · 40 Minuten",
+     "image": "img/mt3-a.webp"
+    },
+    {
+     "letter": "b",
+     "head": "Gutes Recht",
+     "tag": "Eine Rechtsanwältin antwortet",
+     "body": "Wohnung, Arbeitsplatz, Verträge: klare Antworten auf Ihre wichtigsten Fragen.",
+     "foot": "monatlich · 25 Minuten",
+     "image": "img/mt3-b.webp"
+    },
+    {
+     "letter": "c",
+     "head": "Fünf vor acht",
+     "tag": "Nachrichten zum Frühstück",
+     "body": "Das Wichtigste aus Deutschland und dem Ausland, kurz zusammengefasst.",
+     "foot": "täglich · 5 Minuten",
+     "image": "img/mt3-c.webp"
+    },
+    {
+     "letter": "d",
+     "head": "Verdächtig!",
+     "tag": "Echte Kriminalfälle",
+     "body": "Polizistinnen berichten von ihren schwierigsten Fällen. Nichts für ängstliche Menschen!",
+     "foot": "monatlich · 50 Minuten",
+     "image": "img/mt3-d.webp"
+    },
+    {
+     "letter": "e",
+     "head": "Darum!",
+     "tag": "Wissen für Kinder",
+     "body": "Weshalb schwimmt ein Schiff? Wohin fliegen Vögel? Forscherinnen erklären die Welt.",
+     "foot": "wöchentlich · 15 Minuten",
+     "image": "img/mt3-e.webp"
+    },
+    {
+     "letter": "f",
+     "head": "Kapitel eins",
+     "tag": "Die Büchersendung",
+     "body": "Schauspieler lesen den Anfang neuer Romane, anschließend diskutieren Zuhörer.",
+     "foot": "donnerstags · 45 Minuten",
+     "image": "img/mt3-f.webp"
+    },
+    {
+     "letter": "g",
+     "head": "Sprechstunde Smartphone",
+     "tag": "Technik für Ältere",
+     "body": "Nachrichten verschicken, Bilder speichern, Videoanrufe: geduldig Schritt für Schritt erklärt.",
+     "foot": "dienstags · 20 Minuten",
+     "image": "img/mt3-g.webp"
+    },
+    {
+     "letter": "h",
+     "head": "Laufschritt",
+     "tag": "Motivation beim Training",
+     "body": "Eine Trainerin läuft mit: Atemtechnik, Tempowechsel, gute Laune.",
+     "foot": "mittwochs · 30 Minuten",
+     "image": "img/mt3-h.webp"
+    }
+   ],
+   "example": {
+    "no": "0",
+    "text": "Ihr Sohn fragt den ganzen Tag, warum etwas so ist.",
+    "answer": "e"
+   },
+   "items": [
+    {
+     "no": "11",
+     "text": "Ihr Vermieter verlangt plötzlich mehr Miete, und Sie wissen nicht, ob er das darf.",
+     "answer": "b"
+    },
+    {
+     "no": "12",
+     "text": "Ihre Großeltern besitzen zum ersten Mal ein eigenes Handy und haben viele Fragen.",
+     "answer": "g"
+    },
+    {
+     "no": "13",
+     "text": "Beim Joggen möchten Sie nicht ganz allein unterwegs sein.",
+     "answer": "h"
+    },
+    {
+     "no": "14",
+     "text": "Für ein schnelles Abendessen mit Freunden suchen Sie neue Rezepte.",
+     "answer": "x"
+    },
+    {
+     "no": "15",
+     "text": "Sie müssen morgens früh das Haus verlassen, wollen aber trotzdem wissen, was in der Welt passiert.",
+     "answer": "c"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "t1": {
+   "intro": [
+    "Ihre Nachbarin Zahra Rezaei hat ein neues Fahrrad gekauft. Bei der Polizei möchte sie dafür einen Fahrradpass beantragen.",
+    "Lesen Sie die Informationen, und schreiben Sie die fünf fehlenden Angaben in das Formular."
+   ],
+   "docs": {
+    "id": {
+     "title": "Ausweis",
+     "rows": [
+      [
+       "Familienname",
+       "Rezaei"
+      ],
+      [
+       "Vorname",
+       "Zahra"
+      ],
+      [
+       "Geburtsdatum",
+       "23.11.1988"
+      ],
+      [
+       "Geburtsort",
+       "Schiras"
+      ],
+      [
+       "Anschrift",
+       "Haselweg 7\n55411 Bingen"
+      ]
+     ]
+    },
+    "photo": "img/mt3-pass.webp",
+    "card": {
+     "title": "Rechnung",
+     "org": "Zweirad Kniep",
+     "name": "Damenrad, Marke Windspiel",
+     "lines": [
+      "Rahmennummer: WS 40 718 265",
+      "Kaufdatum: 02.04.2027",
+      "Preis: 2.349,00 €"
+     ]
+    },
+    "text": "Frau Rezaei fährt täglich mit dem Fahrrad zur Arbeit ins Krankenhaus. Ihr altes Rad war blau und stand immer vor der Haustür, bis es im Februar jemand gestohlen hat. Das neue ist dunkelgrün, hat einen Elektromotor und steht nachts immer im abgeschlossenen Fahrradkeller."
+   },
+   "form": {
+    "title": "Fahrradpass",
+    "sub": "Antrag bei der Polizei",
+    "fields": [
+     {
+      "label": "Familienname",
+      "value": "Rezaei"
+     },
+     {
+      "label": "Vorname",
+      "value": "Zahra",
+      "no": "0"
+     },
+     {
+      "label": "Geburtsdatum",
+      "value": "23.11.1988"
+     },
+     {
+      "label": "Straße, Hausnummer",
+      "value": "Haselweg 7"
+     },
+     {
+      "label": "Postleitzahl, Wohnort",
+      "value": "55411 Bingen"
+     },
+     {
+      "label": "Marke des Fahrrads",
+      "answer": "Windspiel",
+      "accept": [
+       "Windspiel",
+       "Marke Windspiel"
+      ],
+      "exact": false,
+      "no": "1"
+     },
+     {
+      "label": "Rahmennummer",
+      "value": "WS 40 718 265"
+     },
+     {
+      "label": "Gekauft am",
+      "answer": "02.04.2027 (2. April 2027)",
+      "accept": [
+       "02.04.2027",
+       "2.4.2027",
+       "2.4.27",
+       "02.04.27",
+       "2. April 2027",
+       "02. April 2027"
+      ],
+      "exact": true,
+      "no": "2"
+     },
+     {
+      "label": "Farbe",
+      "answer": "dunkelgrün",
+      "accept": [
+       "dunkelgrün",
+       "dunkel grün",
+       "dunkles Grün"
+      ],
+      "exact": false,
+      "no": "3"
+     },
+     {
+      "label": "Art des Fahrrads",
+      "options": {
+       "a": "normales Fahrrad",
+       "b": "Elektrofahrrad"
+      },
+      "answer": "b",
+      "no": "4"
+     },
+     {
+      "label": "Wo steht das Fahrrad nachts?",
+      "options": {
+       "a": "auf der Straße",
+       "b": "im Haus",
+       "c": "in einer Garage"
+      },
+      "answer": "b",
+      "no": "5"
+     }
+    ]
+   },
+   "notes": [
+    [
+     "1",
+     "Rechnung: „Marke Windspiel“"
+    ],
+    [
+     "2",
+     "Rechnung: „Kaufdatum: 02.04.2027“"
+    ],
+    [
+     "3",
+     "Text: „Das neue ist dunkelgrün“; blau war das alte Rad"
+    ],
+    [
+     "4",
+     "Text: „hat einen Elektromotor“"
+    ],
+    [
+     "5",
+     "Text: „im abgeschlossenen Fahrradkeller“ = im Haus"
+    ]
+   ]
+  },
+  "t2": {
+   "lead": "Sie haben eine neue Waschmaschine bekommen, aber die alte funktioniert noch gut. Ihr Freund Boran hat jetzt seine erste eigene Wohnung und braucht noch eine Maschine. Schreiben Sie ihm eine E-Mail.",
+   "instruction": [
+    "Wählen Sie drei von den vier Punkten aus.",
+    "Schreiben Sie zu jedem Punkt ein bis zwei Sätze (zusammen etwa 40 Wörter).",
+    "Vergessen Sie die Anrede und den Gruß nicht."
+   ],
+   "points": [
+    "Alter und Größe",
+    "Preis",
+    "Abholung",
+    "Hilfe beim Tragen"
+   ],
+   "model": {
+    "text": "Lieber Boran,\n\nich habe eine neue Waschmaschine und möchte dir meine alte schenken. Du musst also nichts bezahlen. Kannst du sie am Samstag um elf Uhr abholen? Bring bitte einen starken Freund mit, denn ich wohne im dritten Stock.\n\nViele Grüße\nMeera",
+    "words": 42,
+    "notes": "Behandelte Punkte\n1 Preis: geschenkt, nichts bezahlen\n2 Abholung: Samstag, elf Uhr\n3 Tragen: ein starker Freund kommt mit\n\nForm: Anrede in der Du-Form (Lieber Boran,) · Gruß und Name in zwei Zeilen\n\nTypische Fehler: „kaufen“ und „verkaufen“ verwechseln · beim Punkt „Abholung“ fehlt der Tag oder die Uhrzeit · „mir“ statt „dir“ (Ich möchte dir … schenken)."
+   }
+  }
+ },
+ "index": {
+  "hoeren": {
+   "t1": "Telefonansagen: Spiegel, Klavierstimmer, Piratenkostüm, Turnhalle, Zertifikat",
+   "t2": "Radio: dunkle Ampeln, Nebel, Radiogymnastik, Schiff Helene, Kleidung aus dem Rathaus",
+   "t3": "Wo schlafen die Gäste?"
+  },
+  "lesen": {
+   "t1": "Tafel im Gewerbehof",
+   "t2": "Der Fahrgast mit vier Pfoten",
+   "t3": "Acht neue Podcasts"
+  },
+  "schreiben": [
+   "Formular: Antrag auf einen Fahrradpass",
+   "E-Mail an Boran: die alte Waschmaschine"
+  ],
+  "sprechen": {
+   "t2": "Schuhe",
+   "t3": "Ein Abend ohne Strom"
+  },
+  "short": "Der Fahrgast mit vier Pfoten · Acht neue Podcasts · Wo schlafen die Gäste?"
+ },
+ "skript": {
+  "t1": {
+   "0": "Guten Tag, hier ist das Hutgeschäft Mertins. Wir sind umgezogen. Sie finden uns jetzt im ersten Stock über dem Blumenladen.",
+   "1": "Hallo Rui, hier ist Catalina. Morgen holen wir meinen neuen Spiegel ab. Bring für den Transport bitte eine dicke Decke mit, sonst geht er kaputt.",
+   "2": "Guten Tag, Frau Kobayashi, hier spricht Ossenkopp, Ihr Klavierstimmer. Eigentlich wollte ich morgen um zwei Uhr bei Ihnen sein. In der Musikschule warten aber gleich vier Instrumente auf mich, und das dauert länger als gedacht. Ich komme deshalb erst um Viertel nach vier. Schließen Sie dann bitte alle Fenster, denn bei Straßenlärm höre ich die leisen Töne nicht.",
+   "3": "Guten Tag, Herr Alves, hier ist der Kostümverleih Maskerade. Ihr Piratenkostüm liegt bereit. Für das Wochenende bezahlen Sie 25 Euro. Wenn Sie es die ganze Woche behalten möchten, kostet es 40.",
+   "4": "Guten Tag, Frau Vidal, hier spricht Dittrich, der Hausmeister. Ihre Gruppe trainiert heute Abend in unserer Turnhalle, aber ich habe schon um fünf Feierabend. Den Schlüssel bekommen Sie gegenüber in der Pizzeria.",
+   "5": "Guten Tag, Frau Danso, hier ist das Prüfungszentrum am Hafen. Herzlichen Glückwunsch, Sie haben die Deutschprüfung bestanden! Das genaue Ergebnis schicken wir Ihnen am Montag per E-Mail. Ihr Zertifikat ist etwas später fertig. Abholen können Sie es ab dem zwölften November in unserem Büro."
+  },
+  "t2": {
+   "0": "Unser Moderator Björn hat heute verschlafen und ist deshalb noch nicht im Studio. Bis er endlich kommt, hören Sie bei uns einfach Musik.",
+   "6": "Kein Rot, kein Gelb, kein Grün – in der Innenstadt bleiben heute alle Lichter aus. Fahren Sie langsam, und achten Sie an Kreuzungen auf die Polizisten.",
+   "7": "Wer heute in Bayern Sonnenschein möchte, muss mit der Seilbahn nach oben fahren. Überall sonst bleibt es grau, denn der dichte Nebel verschwindet erst morgen.",
+   "8": "In fünf Minuten beginnt unsere Radiogymnastik, und heute machen wir alle Übungen im Sitzen. Sportschuhe brauchen Sie dafür nicht, aber holen Sie bitte noch einen festen Stuhl aus der Küche.",
+   "9": "Am Sonntag startet in Dresden ein neues Ausflugsschiff, das Helene heißt. Zur Feier des Tages bezahlen deshalb alle Frauen nichts, die genauso heißen. Bringen Sie aber unbedingt Ihren Ausweis mit, sonst kostet die Fahrt 19 Euro.",
+   "10": "Morgen haben Sie ein Vorstellungsgespräch, aber in Ihrem Kleiderschrank hängt nichts Passendes? Im Rathaus steht ab sofort ein großer Schrank mit Krawatten, Blusen und Jacken für alle Einwohner. Zwei Wochen lang dürfen Sie die Sachen kostenlos behalten, und danach werden sie dort sogar gewaschen."
+  },
+  "t3": [
+   [
+    "Zoran",
+    "Alles fertig, Dörthe?"
+   ],
+   [
+    "Dörthe",
+    "Fast, Zoran! Am Samstag feiern wir endlich in unserem neuen Haus, und sechs Gäste bleiben über Nacht. So viele Betten haben wir natürlich gar nicht. Meine Freundin Fritzi wollte zuerst ins Hotel gehen, aber in der ganzen Stadt ist kein einziges Zimmer mehr frei. Zum Glück hat sie noch ihre alten Campingsachen."
+   ],
+   [
+    "Zoran",
+    "Wo schläft sie?"
+   ],
+   [
+    "Dörthe",
+    "Draußen zwischen unseren Apfelbäumen. Hoffentlich regnet es nicht!"
+   ],
+   [
+    "Dörthe",
+    "Mein Onkel Eberhard ist so groß, dass unser Sofa für ihn viel zu kurz ist. Er bekommt deshalb unser eigenes Bett, und mein Mann und ich machen es uns im Wohnzimmer bequem."
+   ],
+   [
+    "Zoran",
+    "Das ist aber nett von euch."
+   ],
+   [
+    "Dörthe",
+    "Meine Kollegin Radka bringt ihre Tochter Juna mit. Die Kleine ist genauso alt wie unsere Enna, und die beiden möchten unbedingt nebeneinander schlafen, zwischen Puppen und Spielzeugautos. Radka selbst fährt nach der Feier wieder nach Hause."
+   ],
+   [
+    "Zoran",
+    "Und Moussa?"
+   ],
+   [
+    "Dörthe",
+    "Moussa muss leider am Sonntag arbeiten, und zwar schon ab sechs Uhr. Für ihn haben wir das Klappbett neben meinen Schreibtisch gestellt. Dort stört ihn niemand, und Internet und Drucker hat er auch."
+   ],
+   [
+    "Zoran",
+    "Praktisch! Kommt Katalin auch?"
+   ],
+   [
+    "Dörthe",
+    "Natürlich. Katalin reist seit Monaten quer durch Europa. In ihrem alten Lieferwagen hat sie hinten ein Bett und sogar eine kleine Küche eingebaut. Ich habe ihr trotzdem einen Platz im Haus angeboten, aber sie bleibt lieber bei ihren eigenen Sachen und parkt einfach vor unserer Garage."
+   ],
+   [
+    "Zoran",
+    "Dann fehlt nur noch dein Bruder."
+   ],
+   [
+    "Dörthe",
+    "Ja, Ronald. Er wollte zuerst auf dem Boden im Flur schlafen. Aber er geht schon um neun Uhr ins Bett und braucht absolute Ruhe, und bei uns läuft die Musik bis Mitternacht. Deshalb bin ich eigentlich hier, lieber Zoran."
+   ],
+   [
+    "Zoran",
+    "Ach so! Du brauchst unser Gästebett?"
+   ],
+   [
+    "Dörthe",
+    "Genau, aber nur für eine einzige Nacht. Bei euch ist es immer so herrlich still."
+   ],
+   [
+    "Zoran",
+    "Einverstanden. Dafür bringt er Brötchen mit!"
+   ],
+   [
+    "Dörthe",
+    "Das verspreche ich dir."
+   ],
+   [
+    "Zoran",
+    "Dann bis Samstag!"
+   ],
+   [
+    "Dörthe",
+    "Danke, du bist der beste Nachbar der Welt!"
+   ]
+  ]
+ }
+}
