@@ -7,7 +7,7 @@ telc Deutsch B1, B2, C1 Hochschule 모의고사(Modelltest)입니다. 페이퍼 
 | 폴더 | 내용 |
 |---|---|
 | `telc-b1/` | telc Deutsch B1, Modelltest 8개(9·10회는 작업 중), 쓰기·말하기 시험 대비 가이드 |
-| `telc-b2/` | telc Deutsch B2, Modelltest 7개(8–10회는 작업 중, 페이퍼·디지털 모두), 쓰기·말하기 시험 대비 가이드, Modelltest 1–5 작문 연습(`… 작문 연습.html`, B1 답안을 B2 표현으로 고쳐 쓰기) |
+| `telc-b2/` | telc Deutsch B2, Modelltest 7개(8–11회는 작업 중, 페이퍼·디지털 모두), 쓰기·말하기 시험 대비 가이드, Modelltest 1–5 작문 연습(`… 작문 연습.html`, B1 답안을 B2 표현으로 고쳐 쓰기) |
 | `telc-c1-hs/` | telc Deutsch C1 Hochschule, Modelltest 8개(9–20회는 작업 중, Mündlich는 PDF로만, 디지털 화면 없음), 쓰기·말하기 시험 대비 가이드, 회차별 해설(`… 해설.html`) |
 | `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py` |
 | `assets/` | 시작 페이지의 로고와 글꼴 |
@@ -40,7 +40,7 @@ digital-src/     digital.html과 index.html의 원본(데이터, 템플릿, 빌�
 
 ## 작업 중인 Modelltest (2026.12.24)
 
-음원이 아직 없는 Modelltest는 목록에 「작업 중」으로만 보이고 열리지 않습니다. 목록에서는 링크가 없는 줄 `<div class="tocl soon" aria-disabled="true">`로 넣고, PDF와 데이터는 앱 폴더가 아니라 `digital-src/in-arbeit/`에 둡니다. 지금은 telc B1 9·10회, telc B2 8–10회, telc C1 Hochschule 9–20회가 그렇습니다. 여는 방법은 각 앱의 `digital-src/in-arbeit/README.md`에 있습니다.
+음원이 아직 없는 Modelltest는 목록에 「작업 중」으로만 보이고 열리지 않습니다. 목록에서는 링크가 없는 줄 `<div class="tocl soon" aria-disabled="true">`로 넣고, PDF와 데이터는 앱 폴더가 아니라 `digital-src/in-arbeit/`에 둡니다. 지금은 telc B1 9·10회, telc B2 8–11회, telc C1 Hochschule 9–20회가 그렇습니다. 여는 방법은 각 앱의 `digital-src/in-arbeit/README.md`에 있습니다.
 
 ## 링크 이름 (2026.12.24)
 

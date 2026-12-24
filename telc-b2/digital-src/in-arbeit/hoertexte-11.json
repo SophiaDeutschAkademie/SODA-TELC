@@ -1,0 +1,206 @@
+{
+  "modelltest": 11,
+  "teil1": [
+    {
+      "no": "",
+      "text": "Radio Südsachsen, siebzehn Uhr, mit den Nachrichten begrüßt Sie Peggy Auerswald."
+    },
+    {
+      "no": "41",
+      "text": "Wer in der Chemnitzer Innenstadt nur schnell etwas abholen möchte, kann sein Auto ab dem ersten März zwanzig Minuten lang kostenlos abstellen. An den Automaten gibt es dafür einen zusätzlichen Knopf, im Volksmund auch Brötchentaste genannt. Einen Parkschein muss man allerdings auch in diesem Fall ziehen und gut sichtbar hinter die Windschutzscheibe legen. Andernfalls droht nach Angaben der Stadt ein Verwarnungsgeld von zwanzig Euro."
+    },
+    {
+      "no": "42",
+      "text": "Samstags können sich Paare in Steinbrück vorerst nicht mehr trauen lassen. Für die Zeit ab April vergibt das Rathaus am Wochenende keine neuen Termine mehr. An mangelndem Interesse liegt das nicht, denn für den kommenden Sommer gab es bereits mehr als vierzig Anfragen. Zwei der drei Standesbeamtinnen sind jedoch in den Ruhestand gegangen, und Nachfolger wurden bislang nicht gefunden. Fest zugesagte Eheschließungen finden wie geplant statt."
+    },
+    {
+      "no": "43",
+      "text": "In einer Spielwarenfabrik in Erlengrund ist in der vergangenen Nacht ein Feuer ausgebrochen. Verletzt wurde niemand, der Schaden beträgt nach ersten Schätzungen 300.000 Euro. Dass jemand den Brand absichtlich gelegt hat, schließt die Polizei inzwischen aus. Die Ermittler vermuten stattdessen einen technischen Defekt an einer Trocknungsanlage. Voraussichtlich kann die Produktion am Montag teilweise wieder aufgenommen werden."
+    },
+    {
+      "no": "",
+      "text": "Mit 52 Jahren Verspätung ist ein ausgeliehenes Kochbuch in die Stadtbibliothek Zwickau zurückgekehrt. Eine Rentnerin hatte es beim Aufräumen ihres Dachbodens entdeckt und persönlich vorbeigebracht. Nach heutigen Gebühren hätte sie dafür mehrere Tausend Euro bezahlen müssen. Die Bibliothek verzichtet jedoch auf das Geld und hat sich stattdessen einen selbst gebackenen Kuchen gewünscht."
+    },
+    {
+      "no": "44",
+      "text": "Die Polizei verstärkt in dieser Woche ihre Geschwindigkeitskontrollen, vor allem in der Umgebung von Schulen und Kindergärten. Überraschen will sie die Autofahrer damit allerdings nicht. Sämtliche Messstellen wurden bereits gestern im Internet veröffentlicht, und wir nennen sie Ihnen zusätzlich im Anschluss an die Verkehrsmeldungen. Auf diese Weise möchten die Beamten erreichen, dass möglichst viele freiwillig den Fuß vom Gas nehmen."
+    },
+    {
+      "no": "45",
+      "text": "Und nun zum Wetter. In der Nacht zieht von Westen Regen auf, der oberhalb von etwa siebenhundert Metern in Schnee übergeht. Auf dem Fichtelberg werden bis morgen Mittag fünfzehn Zentimeter Neuschnee erwartet. In Chemnitz und Umgebung bleibt es dagegen bei Höchsttemperaturen um sechs Grad nass und grau. Erst am Wochenende lässt sich in der gesamten Region wieder die Sonne blicken."
+    },
+    {
+      "no": "",
+      "text": "So weit die wichtigsten Nachrichten, es folgen die Verkehrsmeldungen, und um achtzehn Uhr hören Sie die nächste Ausgabe."
+    }
+  ],
+  "teil2": {
+    "speakers": {
+      "M": "Moderatorin",
+      "R": "Götz Reinwald, Erbenermittler aus Chemnitz"
+    },
+    "turns": [
+      {
+        "who": "Moderatorin",
+        "text": "Herzlich willkommen beim Verbrauchermagazin „Das Kleingedruckte“ auf Radio Südsachsen. Stellen Sie sich vor, Sie öffnen den Briefkasten und erfahren aus einem Schreiben, dass Ihnen ein unbekannter Verwandter Geld hinterlassen hat. Solche Briefe verschickt Götz Reinwald aus Chemnitz, der beruflich nach verschollenen Erben sucht. Herr Reinwald, da jubelt vermutlich jeder Empfänger?"
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Das wäre schön, aber die meisten halten uns zunächst für Betrüger, werfen den Brief weg oder rufen sogar die Polizei an. Das nehme ich übrigens niemandem übel, denn ein bisschen Vorsicht hat noch keinem geschadet."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Dann klären wir am besten gleich, woran man einen seriösen Ermittler erkennt. Gibt es für Ihren Beruf eine staatliche Abschlussprüfung oder wenigstens eine gesetzlich geschützte Bezeichnung?"
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Leider nicht, so nennen darf sich im Grunde jeder. Ich selbst bin Historiker, während manche Kollegen früher als Juristen oder Privatdetektive gearbeitet haben. Umso gründlicher sollte man sich informieren, bevor man irgendetwas unterschreibt."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Und woher stammen Ihre Fälle? Ich vermute, dass Sie von einem Gericht beauftragt werden und anschließend die Staatskasse Ihre Rechnung bezahlt."
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Das kommt vor, ist aber die Ausnahme. Normalerweise lesen wir die öffentlichen Bekanntmachungen, in denen Gerichte nach Erben suchen, und beginnen auf eigenes Risiko mit der Arbeit. Ohne Ergebnis bleiben wir auf sämtlichen Kosten sitzen."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Wie findet man denn überhaupt Menschen, die selbst nicht wissen, dass sie gesucht werden, und die möglicherweise am anderen Ende der Welt leben?"
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Mit unendlich viel Geduld, denn wir durchsuchen Geburtsregister, alte Kirchenbücher und manchmal auch Friedhöfe. Einmal hat uns eine Postkarte aus dem Jahr 1931, die zufällig aus einem Roman gefallen war, zu einer Familie in Argentinien geführt."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Das klingt nach monatelanger Kleinarbeit. Wie viel Zeit vergeht normalerweise, bis Sie einen solchen Fall abschließen und den Erben gratulieren können?"
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Das ist sehr unterschiedlich, denn manchmal genügen zwei Telefonate, während wir für den schwierigsten Fall elf Jahre gebraucht haben. Gelegentlich müssen wir auch aufgeben, beispielsweise weil wichtige Unterlagen im Krieg verbrannt sind."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Nehmen wir an, ich finde tatsächlich ein Schreiben von Ihnen in meinem Briefkasten. Wahrscheinlich steht darin ganz genau, wer gestorben ist und welche Summe mich erwartet."
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Nein, und das ärgert viele Empfänger. Würden wir den Namen sofort verraten, könnten sie sich das Geld selbst beim Gericht holen, und wir hätten umsonst gearbeitet. Genaueres erfährt man deshalb erst, nachdem man unseren Vertrag unterschrieben hat."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Und was kostet mich Ihre Unterstützung? Unsere Hörerinnen und Hörer möchten bestimmt wissen, wie viel ihnen am Ende tatsächlich übrig bleibt."
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Üblich sind zwischen zehn und dreißig Prozent der Summe, wobei das Honorar erst fällig wird, wenn das Geld auf Ihrem Konto angekommen ist. Verlangt jemand vorher eine Gebühr, gehört der Brief in den Papierkorb."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Über den Prozentsatz lässt sich vermutlich nicht verhandeln, schließlich besitzen Sie die entscheidenden Informationen, und ich weiß überhaupt nichts."
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Doch, unbedingt sogar! Bei größeren Summen kommen wir den Erben fast immer entgegen, man muss lediglich danach fragen. Außerdem arbeiten häufig mehrere Büros gleichzeitig am selben Fall, sodass man verschiedene Angebote vergleichen kann."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Viele befürchten allerdings, dass ihnen der unbekannte Großonkel ausschließlich Schulden hinterlassen hat. Wer Ihren Vertrag unterschrieben hat, muss die Erbschaft dann wahrscheinlich trotzdem annehmen?"
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Nein, dazu verpflichtet unser Vertrag niemanden. Eine Erbschaft kann man beim Gericht noch sechs Wochen lang ablehnen, nachdem man davon erfahren hat. Ob Schulden vorhanden sind, überprüfen wir sowieso vorher, denn daran würden auch wir nichts verdienen."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Was geschieht eigentlich mit dem Vermögen, wenn Sie und Ihre Kollegen trotz aller Bemühungen keine Angehörigen finden?"
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Dann erbt der Staat, genauer gesagt das Bundesland, in dem der Verstorbene zuletzt gewohnt hat. Das klingt nach einem lohnenden Geschäft, aber häufig handelt es sich um verfallene Häuser, die niemand haben möchte."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Sie machen diese Arbeit inzwischen seit mehr als zwanzig Jahren, da gibt es doch bestimmt einen Fall, den Sie niemals vergessen werden?"
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Ja, den von zwei Schwestern, die jahrzehntelang in derselben Stadt gewohnt hatten, ohne voneinander zu wissen. Geerbt haben sie am Ende nur 4.000 Euro, aber seitdem feiern sie jedes Weihnachten zusammen."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Und was raten Sie Menschen, die Ihnen und Ihren Kollegen diese ganze Arbeit von vornherein ersparen möchten?"
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Schreiben Sie ein Testament, und zwar handschriftlich, mit Datum und Unterschrift. Verraten Sie anschließend jemandem, wo es liegt, denn was keiner findet, nützt auch keinem."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Haben Sie Ihre eigene Familie denn auch schon nach einem wohlhabenden Großonkel durchsucht?"
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Selbstverständlich, gleich in meinem ersten Berufsjahr! Herausgekommen ist dabei jedoch lediglich eine Kaffeekanne, und die tropft."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Dann hoffen wir, dass Ihnen die Arbeit trotzdem noch lange Freude macht, und bedanken uns herzlich, dass Sie heute zu uns ins Studio gekommen sind."
+      },
+      {
+        "who": "Götz Reinwald",
+        "text": "Sehr gern, und schauen Sie ruhig etwas genauer hin, bevor Sie Ihre nächste Post ins Altpapier werfen."
+      },
+      {
+        "who": "Moderatorin",
+        "text": "Das war „Das Kleingedruckte“ mit Götz Reinwald. Eine Liste mit den wichtigsten Fragen, die Sie vor einer Unterschrift stellen sollten, finden Sie auf unserer Internetseite. In der kommenden Woche sprechen wir über Handyverträge, die man nicht mehr loswird."
+      }
+    ]
+  },
+  "teil3": [
+    {
+      "no": "56",
+      "situation": "Sie hören im Radio einen Veranstaltungstipp:",
+      "text": "Am kommenden Samstag wissen nicht einmal die Musikerinnen und Musiker, was sie spielen werden. Auf jedem Stuhl in der Chemnitzer Stadthalle liegt nämlich eine Speisekarte, auf der allerdings keine Gerichte stehen, sondern 120 Musiktitel von der Filmmelodie bis zum Walzer. Nach jedem Stück stimmt das Publikum per Handzeichen ab, womit das Erzgebirgische Tanzorchester weitermacht. Beginn ist um zwanzig Uhr, und wer in der Pause hungrig wird, bekommt am Buffet übrigens auch richtiges Essen. Eintrittskarten kosten im Vorverkauf 24 Euro, an der Abendkasse sind sie drei Euro teurer."
+    },
+    {
+      "no": "57",
+      "situation": "Sie hören eine Nachricht auf Ihrer Mailbox:",
+      "text": "Guten Tag, hier ist die Tischlerei Günnel, es geht um Ihre beschädigte Haustür. Mein Kollege kommt am Donnerstag zwischen acht und zehn Uhr zu Ihnen, um alles sorgfältig auszumessen. Die Herstellung der neuen Tür dauert danach ungefähr zwei Wochen. Den Termin für den Einbau vereinbaren wir anschließend telefonisch. Auf Wiederhören!"
+    },
+    {
+      "no": "58",
+      "situation": "Sie hören eine Werbung im Radio:",
+      "text": "Was geschieht eigentlich in Ihrer unmittelbaren Nachbarschaft? Lesen Sie den „Südsachsen-Kurier“ vier Wochen lang zum Kennenlernpreis von neun Euro neunzig, entweder gedruckt oder auf dem Tablet. Versteckte Bedingungen gibt es nicht, denn nach achtundzwanzig Tagen endet die Lieferung automatisch, und nur wenn Sie danach weiterlesen möchten, melden Sie sich bei uns. Als Dankeschön für Ihr Interesse erhalten Sie einen Kalender mit den schönsten Wanderwegen der Region."
+    },
+    {
+      "no": "59",
+      "situation": "Sie nehmen an einem Radrennen teil und hören eine Durchsage:",
+      "text": "Liebe Radfahrerinnen und Radfahrer, herzlich willkommen beim zehnten Erzgebirgsrennen für jedermann! In wenigen Minuten fällt der Startschuss. Weil heute fast dreitausend Personen mitfahren, wird es ungefähr eine Viertelstunde dauern, bis auch die Letzten losfahren können. Bitte drängeln Sie trotzdem nicht nach vorn, denn Ihre persönliche Zeit läuft erst, wenn Sie die blaue Matte überqueren. Getränke und Bananen bekommen Sie nach dreißig und nach sechzig Kilometern. Sollten Sie eine Panne haben, stellen Sie sich an den rechten Straßenrand und warten Sie dort auf unseren Werkstattwagen. Wir wünschen Ihnen viel Erfolg!"
+    },
+    {
+      "no": "60",
+      "situation": "Sie rufen bei einer Versicherung an und hören eine Ansage:",
+      "text": "Willkommen bei der Muldental-Versicherung. Um unseren Service zu verbessern, zeichnen wir einzelne Telefongespräche auf. Sollten Sie damit nicht einverstanden sein, teilen Sie das bitte gleich zu Beginn des Gesprächs mit, dann verzichten wir auf die Aufnahme. Halten Sie außerdem Ihre Versicherungsnummer bereit. Einen kleinen Moment noch, Sie werden verbunden."
+    }
+  ],
+  "aufnahmehinweise": {
+    "allgemein": "Alle Hörtexte laufen nur einmal; natürliches Sprechtempo ohne Verlangsamung. Alle Pausen zum Lesen und Markieren sind auf der Aufnahme; die Wiedergabe wird nicht angehalten. Ablauf, Stimmenwahl und Pegel nach Leitfaden Abschnitt 6 (Anweisungen mit derselben Stimme wie in allen telc-Modelltests).",
+    "teil1": "Eine Nachrichtensprecherin (in MT X ein Sprecher), sachlich und zügig; zwischen den Meldungen ein kurzer Absatz. Die Meldung ohne Aufgabe (Kochbuch nach 52 Jahren) steht an vierter Stelle nach Meldung 43.",
+    "teil2": "Moderatorin und Gast Götz Reinwald (männlich, um die 50, ruhig, trockener Humor, leichte sächsische Färbung möglich); Sendungsjingle vor und nach dem Gespräch.",
+    "teil3": {
+      "56": "Radiomoderator mit leisem Musikbett (Tanzorchester, eigene Melodie), unter der Stimme abgesenkt.",
+      "57": "Signalton der Mailbox, Frauenstimme mit Telefonklang, im Hintergrund leise Werkstattgeräusche (Hobel, Säge entfernt).",
+      "58": "Radiowerbung mit frischer Frauenstimme und kurzer, eigener Melodie.",
+      "59": "Durchsage im Freien über Lautsprecher, Stimmengewirr, Fahrradklingeln und Freilaufgeräusche, leichter Hall, Männerstimme.",
+      "60": "Freizeichen, danach automatische Telefonansage mit ruhiger Frauenstimme und Telefonfilter."
+    },
+    "umsetzung": {
+      "status": "Audio noch nicht erzeugt. Vorgehen wie bei Modelltest VII (Leitfaden Abschnitt 6).",
+      "sprachmodell": "ElevenLabs eleven_v3 (wie für MT VII und VIII gewünscht), vor der Erzeugung bestätigen",
+      "stimmen": "Anweisungen: Anneke – German Non-Fiction Educational. Alle übrigen Rollen mit Stimmen besetzen, die in MT VI bis MT X noch nicht vorkamen; Moderatorin weiblich, Gast männlich, Nachrichten weiblich.",
+      "aussprache": "Im Sprachskript: „300.000“ als „dreihunderttausend“; „52“ als „zweiundfünfzig“; „1931“ als „neunzehnhunderteinunddreißig“; „4.000“ als „viertausend“; „Erlengrund“ mit Betonung auf der ersten Silbe."
+    }
+  }
+}

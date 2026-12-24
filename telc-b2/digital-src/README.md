@@ -1,7 +1,7 @@
 # telc Deutsch B2 디지털 시험 (digital.html)
 
 - `data/mt1–7.json`: 문제 데이터 (PDF에서 옮긴 것, 정답은 Lösungsschlüssel S. 20과 대조). 형식은 `SCHEMA.md`.
-- `in-arbeit/`: 음원을 기다리는 Modelltest(지금 8–10회)의 PDF, `mtN.json`, 듣기 대본. 목록에는 「작업 중」으로 보이고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md`.
+- `in-arbeit/`: 음원을 기다리는 Modelltest(지금 8–11회)의 PDF, `mtN.json`, 듣기 대본. 목록에는 「작업 중」으로 보이고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md`.
 - `template.html`: 시험 화면 (HTML/CSS/JS 한 파일). `build-digital.py`가 데이터·로고·글꼴을 넣어 이 앱 폴더에 `digital.html`을 만듭니다.
 - 검사: `python3 digital-src/validate.py 1 2 3 4 5 6 7`
 - 빌드: `python3 digital-src/build-digital.py`

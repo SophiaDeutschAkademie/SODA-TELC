@@ -1,0 +1,838 @@
+{
+  "id": 11,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie zuerst die zehn Überschriften. Lesen Sie dann die fünf Texte und entscheiden Sie, welche Überschrift (a–j) am besten zu welchem Text (1–5) passt.\nTragen Sie Ihre Lösungen in den Antwortbogen bei den Aufgaben 1–5 ein.",
+      "headlines": [
+        {
+          "letter": "a",
+          "text": "Beim Friseur gibt es jetzt auch Diagnosen"
+        },
+        {
+          "letter": "b",
+          "text": "Damit die Retter nicht lange suchen müssen"
+        },
+        {
+          "letter": "c",
+          "text": "Der Schalter kommt zu den Kunden"
+        },
+        {
+          "letter": "d",
+          "text": "Geschlossene Bankfilialen werden wieder eröffnet"
+        },
+        {
+          "letter": "e",
+          "text": "In wenigen Minuten um die halbe Welt"
+        },
+        {
+          "letter": "f",
+          "text": "Medikamente gehören in die Kühlschranktür"
+        },
+        {
+          "letter": "g",
+          "text": "Pflegeheim fährt mit seinen Bewohnern ans Meer"
+        },
+        {
+          "letter": "h",
+          "text": "Student findet teure Kamera in einem fremden Koffer"
+        },
+        {
+          "letter": "i",
+          "text": "Vier Augen sehen mehr, vor allem von hinten"
+        },
+        {
+          "letter": "j",
+          "text": "Wer hier kauft, weiß nicht, was er bekommt"
+        }
+      ],
+      "texts": [
+        {
+          "no": "1",
+          "paragraphs": [
+            "Wenn dienstags kurz vor neun ein zwölf Meter langer Bus auf dem Kirchplatz von Haselgrund hält, warten dort meistens schon die ersten Stammkunden. Eine Fahrkarte braucht hier niemand, denn man steigt nur ein, um Geld abzuheben, Überweisungen abzugeben oder sich beraten zu lassen. Seit vier Jahren steuert Anett Kretzschmar die rollende Zweigstelle der Sparkasse durch das Erzgebirge und versorgt damit 23 Ortschaften. Angefangen hat die 51-Jährige in einer gewöhnlichen Filiale, die später wegen sinkender Kundenzahlen geschlossen wurde. Statt in die Zentrale nach Chemnitz zu wechseln, machte sie mit 47 Jahren noch den Lastwagenführerschein. „Meine Kollegen haben mich damals für verrückt erklärt“, erinnert sie sich lachend. Die meisten ihrer überwiegend älteren Kunden begrüßt sie inzwischen mit Namen, und sie weiß, wer gerade Großvater geworden ist oder demnächst operiert wird. Manche kommen sogar dann vorbei, wenn sie überhaupt keine Bankgeschäfte zu erledigen haben. Weil sie ihre Leute kennt, bemerkt sie auch sofort, wenn etwas nicht stimmt. Als eine Rentnerin kürzlich 8.000 Euro für einen angeblichen Polizisten abheben wollte, verständigte Kretzschmar die echte Polizei. Die geschlossenen Standorte wieder zu eröffnen, kommt für die Sparkasse nicht infrage, einen zweiten Bus dagegen hat sie bereits bestellt. Gesucht wird dafür noch jemand, der sich mit Krediten ebenso gut auskennt wie mit vereisten Bergstraßen."
+          ]
+        },
+        {
+          "no": "2",
+          "paragraphs": [
+            "Was im eigenen Nacken oder auf der Kopfhaut geschieht, bemerkt man im Badezimmerspiegel kaum. Im Bereich von Kopf und Hals entsteht jedoch nach Angaben von Fachleuten ungefähr jedes fünfte Melanom, eine besonders gefährliche Form von Hautkrebs. Zwei Hautärztinnen aus Zschopau sind deshalb auf eine ungewöhnliche Idee gekommen: Sie schulen Friseurinnen und Friseure, die ihren Kunden ohnehin alle paar Wochen auf den Kopf schauen. Inzwischen beteiligen sich 64 Salons aus der Region an dem Projekt. An zwei Abenden lernen die Beschäftigten anhand von Fotos, auffällige Flecken von harmlosen zu unterscheiden, und üben außerdem, ein derart unangenehmes Thema behutsam anzusprechen. Wo geschultes Personal arbeitet, erkennt man an einem blauen Aufkleber neben der Ladentür. Ein medizinisches Urteil dürfen die Friseure selbstverständlich nicht abgeben. Stattdessen überreichen sie ein Kärtchen mit der Empfehlung, die betreffende Stelle ärztlich untersuchen zu lassen. Innerhalb eines Jahres wurden auf diese Weise 212 Kärtchen verteilt. Daraufhin vereinbarten 97 Personen tatsächlich einen Arzttermin, und bei elf von ihnen wurde Hautkrebs in einem frühen Stadium entdeckt, in dem er meistens heilbar ist. „Am Anfang hatte ich Angst, meine Kunden zu erschrecken“, berichtet Salonbesitzerin Silvana Uhlmann. „Doch fast alle waren dankbar, dass jemand so genau hinschaut.“ Im kommenden Jahr sollen auch Physiotherapeuten und Fußpflegerinnen geschult werden."
+          ]
+        },
+        {
+          "no": "3",
+          "paragraphs": [
+            "Edeltraud Loos hält sich an der Armlehne fest und lacht laut auf. „Gleich kommt die nächste Welle“, ruft die 87-Jährige und zieht vorsichtshalber die Füße hoch. Nass werden kann sie allerdings nicht, denn das Meer rauscht nur in einem Gerät, das aussieht wie eine viel zu groß geratene Taucherbrille. Im Pflegeheim „Am Stadtpark“ in Annaberg stehen seit dem vergangenen Herbst jeden Mittwochnachmittag virtuelle Reisen auf dem Programm. Die Auswahl umfasst ungefähr vierzig Reiseziele, vom Markusplatz in Venedig bis zu den schneebedeckten Gipfeln der Anden, und wer das Bett nicht mehr verlassen kann, reist einfach im Liegen mit. Gesteuert wird alles über ein Tablet, auf dem die Betreuer genau verfolgen können, was gerade durch die Brille zu sehen ist. Angeschafft hat die Geräte Pflegedienstleiterin Mandy Drechsel, nachdem mehrere Bewohner erzählt hatten, wie sehr ihnen das Unterwegssein fehle. „Am meisten überraschen mich die Gespräche danach“, sagt sie. Ein ehemaliger Seemann, der monatelang kaum ein Wort gesprochen hatte, beschrieb nach einem Rundgang durch den Rostocker Hafen ausführlich die Schiffe, auf denen er gearbeitet hatte. Länger als eine Viertelstunde dauert jedoch kein Ausflug, weil manchen sonst schwindlig wird, und während der gesamten Zeit bleibt jemand vom Personal in der Nähe. Uneingeschränkt begeistert sind trotzdem nicht alle. Einige Angehörige befürchten, die Technik könnte am Ende echte Spaziergänge und Besuche ersetzen. Drechsel nimmt diesen Einwand ernst. Die Brillen seien eine Ergänzung, betont sie, und keineswegs ein Grund, die Bewohner seltener an die frische Luft zu begleiten. Frau Loos möchte das Gerät unterdessen gar nicht mehr abnehmen. In der nächsten Woche will sie unbedingt nach Paris, denn dorthin durfte sie als junge Frau in der DDR nicht fahren."
+          ]
+        },
+        {
+          "no": "4",
+          "paragraphs": [
+            "„45 Euro zum Ersten, zum Zweiten und zum Dritten!“ Der Hammer fällt, und plötzlich gehört mir ein dunkelblauer Koffer, von dem ich lediglich weiß, dass er 17 Kilogramm wiegt. Zweimal im Jahr lässt der Flughafen versteigern, was Reisende dort zurückgelassen haben. Das meiste wird zwar innerhalb weniger Tage abgeholt, doch was drei Monate lang niemand vermisst hat, bekommt der Höchstbietende. Ausweise, Bargeld und verderbliche Lebensmittel werden vorher entfernt, über alles andere verrät der Auktionator kein Wort. Gerade in dieser Ungewissheit liegt wohl der Reiz der Veranstaltung, denn im Saal sitzen ungefähr zweihundert Menschen, die sich gegenseitig überbieten, als ginge es um Goldbarren. Schwere Koffer seien besonders vielversprechend, behauptet eine ältere Dame, die nach eigener Auskunft seit zehn Jahren keinen einzigen Termin verpasst hat. Neben mir hofft ein Student auf eine hochwertige Kameraausrüstung und gibt erst bei 130 Euro auf. Bezahlt wird sofort und ausschließlich bar, ein Umtausch ist grundsätzlich ausgeschlossen. Zu Hause öffne ich meinen Schatz mit klopfendem Herzen. Zum Vorschein kommen elf karierte Hemden in Größe XXL, ein norwegisches Wörterbuch und ein einzelner Skischuh. Ein gutes Geschäft sieht vermutlich anders aus. Trotzdem habe ich mir den nächsten Termin bereits notiert, denn so aufgeregt war ich beim Einkaufen zuletzt als Kind."
+          ]
+        },
+        {
+          "no": "5",
+          "paragraphs": [
+            "Wer zu Hause plötzlich bewusstlos zusammenbricht, kann dem Rettungsdienst keine Auskunft mehr geben. Für solche Situationen empfiehlt sich eine sogenannte Notfalldose, die es in vielen Apotheken für wenige Euro zu kaufen gibt. Dabei handelt es sich um einen kleinen Kunststoffbehälter mit einem Informationsblatt und zwei Aufklebern. Füllen Sie das Blatt sorgfältig aus und notieren Sie darauf Krankheiten, Allergien, die Namen Ihrer Medikamente sowie die Telefonnummer einer Vertrauensperson. Tabletten haben in der Dose dagegen nichts verloren. Anschließend stellen Sie den Behälter in die Kühlschranktür. Das klingt zunächst merkwürdig, hat jedoch einen einfachen Grund: Einen Kühlschrank gibt es in jeder Wohnung, und zu übersehen ist er kaum. Einer der Aufkleber kommt an die Innenseite der Wohnungstür, der andere außen an den Kühlschrank, damit die Einsatzkräfte sofort Bescheid wissen. Überprüfen Sie Ihre Angaben mindestens einmal jährlich, denn veraltete Informationen können mehr schaden als nützen."
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "1",
+          "answer": "c"
+        },
+        {
+          "no": "2",
+          "answer": "i"
+        },
+        {
+          "no": "3",
+          "answer": "e"
+        },
+        {
+          "no": "4",
+          "answer": "j"
+        },
+        {
+          "no": "5",
+          "answer": "b"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie zuerst den Artikel und lösen Sie dann die Aufgaben 6–10 zu dem Text.",
+      "kind": "article",
+      "title": "Vier Sekunden Stille",
+      "lead": "Im Gespräch zu schweigen, gilt vielen als unhöflich oder peinlich. Warum wir uns mehr Pausen gönnen sollten, erklärte die Sprachwissenschaftlerin Ilka Weigelt am Donnerstagabend in der Chemnitzer Stadtbibliothek.",
+      "paragraphs": [
+        "Der Vortrag begann damit, dass nichts geschah. Ilka Weigelt trat ans Mikrofon, blickte freundlich in die voll besetzten Reihen und sagte kein einziges Wort. Nach wenigen Sekunden wurde irgendwo nervös gekichert, und ein Mitarbeiter überprüfte hastig die Kabel, weil er eine technische Störung vermutete. Andere glaubten offenbar, die Rednerin habe vor lauter Aufregung ihren Text vergessen. Erst nach zwölf Sekunden erlöste sie die Anwesenden: „Sie haben sich gerade ziemlich unwohl gefühlt, und genau das wollte ich Ihnen vorführen.“",
+        "Wie empfindlich Menschen auf Stille reagieren, zeigte sie anschließend anhand eines Experiments der niederländischen Universität Groningen. Studierende sahen sich dort ein kurzes Video an, in dem sich mehrere Personen unterhielten. In einer von zwei Fassungen entstand nach einer Bemerkung eine Pause von vier Sekunden. Auf Nachfrage erinnerte sich hinterher kaum jemand daran, dass überhaupt geschwiegen worden war. Trotzdem fühlten sich die Betrachter dieser Fassung deutlich unsicherer als die Vergleichsgruppe und hatten sogar den Eindruck, zurückgewiesen zu werden. Weigelt erklärte das mit unserer Vergangenheit: Für unsere Vorfahren sei es lebensgefährlich gewesen, aus der Gruppe ausgeschlossen zu werden. Ein flüssiges Gespräch verstehe unser Gehirn deshalb bis heute als Beweis dafür, dass wir dazugehören.",
+        "Welche Pausenlänge als normal empfunden wird, ist allerdings von Land zu Land verschieden. In den Besprechungen japanischer Bankangestellter wurde laut einer älteren Untersuchung durchschnittlich mehr als fünf Sekunden pro Minute geschwiegen, bei ihren amerikanischen Kollegen war es nicht einmal eine Sekunde. Selbst innerhalb Deutschlands gebe es Unterschiede, berichtete die Rednerin, denn an der Küste ertrage man Gesprächspausen erheblich gelassener als im Rheinland. Wer solche Unterschiede nicht kennt, bezahlt dafür unter Umständen teuer. Weigelt erzählte von einem Maschinenbauer aus Zwickau, der bei Verhandlungen in Nagoya den Preis zweimal gesenkt hatte, weil die Gastgeber minutenlang nichts sagten. Beim Abendessen erfuhr er, dass sie schon mit dem ersten Angebot einverstanden gewesen waren und lediglich in Ruhe nachgedacht hatten.",
+        "Auch im Klassenzimmer lohnt sich Geduld. Amerikanische Forscher stellten bereits vor Jahrzehnten fest, dass Lehrkräfte nach einer Frage durchschnittlich nur etwa eine Sekunde warteten, bevor sie weiterredeten oder die Antwort selbst gaben. Verlängerten sie diese Zeit auf mindestens drei Sekunden, fielen die Antworten deutlich ausführlicher aus, und zwar bei Erstklässlern ebenso wie bei Jugendlichen kurz vor dem Schulabschluss. Zudem meldeten sich plötzlich Kinder zu Wort, von denen man sonst den ganzen Vormittag nichts hörte. Die verbreitete Sorge, dadurch kostbare Unterrichtszeit zu verlieren, hielt Weigelt deshalb für unbegründet.",
+        "Immer harmlos sei Schweigen jedoch nicht, räumte sie ein. Wer nach einem Streit tagelang kein Wort mit seiner Familie wechsle, mache keine Pause, sondern bestrafe die anderen. Für gewöhnliche Unterhaltungen empfahl sie dagegen eine einfache Übung. Nach jeder Frage solle man innerlich bis fünf zählen, bevor man erneut das Wort ergreife, und die Stille auf keinen Fall mit Bemerkungen über das Wetter überbrücken. Am Ende wollte ein Zuhörer wissen, ob man es mit den Pausen nicht auch übertreiben könne. Die Rednerin schaute ihn freundlich an und schwieg, bis der ganze Saal zu lachen begann."
+      ],
+      "source": "",
+      "taskInstruction": "Lösen Sie die Aufgaben 6–10. Entscheiden Sie, welche Lösung (a, b oder c) richtig ist, und tragen Sie Ihre Lösung in den Antwortbogen bei den Aufgaben 6–10 ein.",
+      "items": [
+        {
+          "no": "6",
+          "stem": "Zu Beginn schwieg die Rednerin, weil",
+          "options": {
+            "a": "das Mikrofon nicht richtig funktionierte.",
+            "b": "das Publikum dabei etwas erleben sollte.",
+            "c": "ihr vor Nervosität nichts einfiel."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "7",
+          "stem": "Das Experiment in Groningen zeigte, dass",
+          "options": {
+            "a": "schon eine unbemerkte Pause Wirkung hat.",
+            "b": "Studierende im Gespräch oft schweigen.",
+            "c": "die Zuschauer das stille Video angenehmer fanden."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "8",
+          "stem": "Der Maschinenbauer",
+          "options": {
+            "a": "hatte anfangs zu viel Geld verlangt.",
+            "b": "brauchte bei den Verhandlungen Zeit zum Nachdenken.",
+            "c": "deutete das Verhalten der Gastgeber falsch."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "9",
+          "stem": "Warten Lehrkräfte nach einer Frage etwas länger,",
+          "options": {
+            "a": "beteiligen sich auch die stilleren Kinder.",
+            "b": "geht viel Zeit für den Unterricht verloren.",
+            "c": "beantworten sie ihre Frage am Ende selbst."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "10",
+          "stem": "Frau Weigelt rät dazu,",
+          "options": {
+            "a": "nach einem Streit lange zu schweigen.",
+            "b": "anderen Zeit für ihre Antwort zu lassen.",
+            "c": "Pausen mit einem harmlosen Thema zu füllen."
+          },
+          "answer": "b"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie zuerst die zehn Situationen (11–20) und dann die zwölf Info-Texte (a–l). Welcher Info-Text passt zu welcher Situation? Sie können jeden Info-Text nur einmal verwenden.\nMarkieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 11–20.\nManchmal gibt es keine Lösung. Markieren Sie dann x.",
+      "items": [
+        {
+          "no": "11",
+          "text": "Ein Feinschmecker aus Ihrem Bekanntenkreis will nebenbei Geld verdienen.",
+          "answer": "e"
+        },
+        {
+          "no": "12",
+          "text": "Ein Freund möchte seine Ski künftig selbst pflegen.",
+          "answer": "b"
+        },
+        {
+          "no": "13",
+          "text": "Eine Nachbarin würde gern heimlich die Beratung in Geschäften prüfen.",
+          "answer": "h"
+        },
+        {
+          "no": "14",
+          "text": "Ihr Neffe (1,95 m) würde gern als Maskottchen auftreten.",
+          "answer": "x"
+        },
+        {
+          "no": "15",
+          "text": "Ihr Onkel sitzt gern am Steuer und hat im März Zeit.",
+          "answer": "c"
+        },
+        {
+          "no": "16",
+          "text": "Ihr Vater (62) sucht eine Wintersportart, die die Knie schont.",
+          "answer": "j"
+        },
+        {
+          "no": "17",
+          "text": "Ihre Cousine arbeitet gern draußen, aber nur in den Wintermonaten.",
+          "answer": "i"
+        },
+        {
+          "no": "18",
+          "text": "Ihre Mitbewohnerin möchte ohne Auto zum Skifahren kommen.",
+          "answer": "k"
+        },
+        {
+          "no": "19",
+          "text": "Ihre Schwester träumt von einer Übernachtung im Schnee.",
+          "answer": "d"
+        },
+        {
+          "no": "20",
+          "text": "Ihre Tante sucht für das Wochenende eine ruhige Nebentätigkeit.",
+          "answer": "f"
+        }
+      ],
+      "infos": [
+        {
+          "letter": "a",
+          "header": "REITERHOF MORGNER",
+          "tag": "",
+          "title": "Zu zweit durch den Winterwald",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Eingehüllt in warme Decken trinken Sie heißen Gewürzwein und hören nichts als das leise Klingeln der Glöckchen, während unser historischer Pferdeschlitten durch den verschneiten Wald gleitet. Nach ungefähr einer Stunde erreichen verliebte Paare eine abgelegene Jagdhütte, in der ein romantisches Abendessen bei Kerzenlicht und Kaminfeuer auf sie wartet. Fehlt ausnahmsweise der Schnee, spannen wir die Pferde einfach vor eine elegante Kutsche. Geschenkgutscheine verschicken wir auf Wunsch gern per Post."
+          ],
+          "footer": "149 Euro für zwei Personen · Tel. 0371 / 48 20 17"
+        },
+        {
+          "letter": "b",
+          "header": "",
+          "tag": "",
+          "title": "SCHARFE KANTEN, SCHNELLE BRETTER",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Stumpfe Kanten und ein zerkratzter Belag verwandeln jede Abfahrt in eine Rutschpartie. Statt jedes Jahr viel Geld für den Service im Sportgeschäft auszugeben, kannst du bei uns lernen, wie man Ski und Snowboards fachgerecht instand hält. An einem Abend zeigt dir ein erfahrener Techniker, wie du Kanten schärfst, Kratzer ausbesserst und für jede Temperatur das passende Wachs auswählst. Bring einfach deine eigenen Bretter mit, das Werkzeug stellen wir."
+          ],
+          "footer": "Skiwerkstatt am Kaßberg · 25 Euro · Tel. 0371 / 60 11 94"
+        },
+        {
+          "letter": "c",
+          "header": "",
+          "tag": "",
+          "title": "Wer bringt unseren Bus nach Hause?",
+          "subtitle": "Fahrer oder Fahrerin gesucht",
+          "facts": [],
+          "body": [
+            "Wegen einer Blinddarmoperation mussten wir unseren Urlaub vorzeitig abbrechen und nach Hause fliegen, sodass unser alter Kleinbus noch immer auf einem Campingplatz an der portugiesischen Atlantikküste steht. Wer hätte Lust, ihn im März gemütlich nach Chemnitz zu fahren? Flug, Benzin und sämtliche Autobahngebühren übernehmen selbstverständlich wir, und zusätzlich bekommt ihr 400 Euro. Weil ihr hinten im Bus übernachten könnt, dürft ihr euch für die 2.700 Kilometer gern eine Woche Zeit lassen."
+          ],
+          "footer": "Familie Zschocke · 0152 / 310 44 86"
+        },
+        {
+          "letter": "d",
+          "header": "BERGFREUNDE CHEMNITZ E. V.",
+          "tag": "",
+          "title": "Schlafzimmer aus Schnee",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Wie lebt es sich in einem Haus, dessen Wände im Frühling schmelzen? An zwei Wochenenden im Februar errichten wir auf einer einsamen Hochebene mehrere Iglus und bleiben anschließend bis zum nächsten Morgen darin. Weil die Temperatur drinnen selbst bei starkem Frost kaum unter null Grad sinkt, genügt dafür ein gewöhnlicher Winterschlafsack. Erfahrene Vereinsmitglieder zeigen Ihnen, wie man die Schneeblöcke zuschneidet und aufeinandersetzt. Enge Räume sollten Ihnen allerdings nichts ausmachen."
+          ],
+          "footer": "65 Euro, Mitglieder 40 Euro · Tel. 0371 / 55 09 81"
+        },
+        {
+          "letter": "e",
+          "header": "",
+          "tag": "INSTITUT FÜR LEBENSMITTELQUALITÄT",
+          "title": "Hier arbeitet man mit vollem Mund",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Schmeckt die neue Schokolade zu süß, und ist der Käse nach drei Wochen noch genießbar? Bei solchen Fragen verlassen sich viele Hersteller lieber auf menschliche Zungen als auf Maschinen, weshalb wir Personen suchen, die feinste Unterschiede bemerken und treffend beschreiben können. Nach einer bezahlten Schulung probieren Sie zweimal monatlich bis zu zwölf Produkte und beantworten dazu einen Fragebogen. Pro Sitzung erhalten Sie 45 Euro, Raucher dürfen allerdings nicht teilnehmen."
+          ],
+          "footer": "Anmeldung zum Geschmackstest: Tel. 0371 / 23 66 08"
+        },
+        {
+          "letter": "f",
+          "header": "",
+          "tag": "",
+          "title": "Hüten Sie unsere Schätze",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "An manchen Tagen besuchen mehr als tausend Gäste unser Museum, und jemand muss darauf achten, dass niemand die Gemälde berührt. Wir suchen deshalb freundliche Personen, die samstags und sonntags jeweils sechs Stunden lang in einem der Ausstellungsräume Aufsicht führen. Viel Abwechslung dürfen Sie dabei nicht erwarten, dafür genügend Zeit, sich in ein einzelnes Kunstwerk zu vertiefen. Kunstgeschichtliche Kenntnisse setzen wir nicht voraus, wohl aber ein höfliches Auftreten."
+          ],
+          "footer": "Dr. Frauke Oehme · Museum am Stadtgraben · Tel. 0371 / 29 05 63"
+        },
+        {
+          "letter": "g",
+          "header": "16. JANUAR",
+          "tag": "Sa",
+          "title": "Mit Schneeschuhen durch die Nacht",
+          "subtitle": "",
+          "facts": [
+            "17–21 Uhr"
+          ],
+          "body": [
+            "Ohne Straßenlaternen und Verkehrslärm wirkt der verschneite Winterwald wie eine andere Welt. Ausgerüstet mit Stirnlampen wandern wir neun Kilometer über den Kamm des Erzgebirges, überwinden dabei fast 400 Höhenmeter und erfahren von unserer Bergführerin, welche Tiere im Schnee ihre Spuren hinterlassen haben. Weil wir auch steile Abschnitte bewältigen, eignet sich die Tour ausschließlich für erfahrene Wanderer mit ausgezeichneter Kondition. Schneeschuhe und Stöcke können Sie gegen eine geringe Gebühr ausleihen."
+          ],
+          "footer": "Treffpunkt: Berghütte Kammblick · 35 Euro"
+        },
+        {
+          "letter": "h",
+          "header": "",
+          "tag": "Nebenjob mit freier Zeiteinteilung",
+          "title": "Einkaufen im Auftrag",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Wie freundlich wird man im Möbelhaus begrüßt, und wie gut kennt sich der Verkäufer mit seinen Matratzen aus? Für große Handelsketten suchen wir Testpersonen, die sich in den Filialen wie gewöhnliche Kunden verhalten und erst zu Hause einen ausführlichen Fragebogen ausfüllen. Wann Sie Ihre Besuche innerhalb einer Woche erledigen, entscheiden Sie selbst, und pro Auftrag verdienen Sie zwischen 15 und 40 Euro. Voraussetzung ist ein gutes Gedächtnis, denn Notizen sind vor Ort streng verboten."
+          ],
+          "footer": "Agentur Tarnkappe · Tel. 0371 / 70 28 45"
+        },
+        {
+          "letter": "i",
+          "header": "SAISONKRÄFTE GESUCHT",
+          "tag": "",
+          "title": "Arbeitsplatz mit Aussicht",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Sobald Mitte Dezember unsere Lifte laufen, brauchen wir Verstärkung. Bis Ende März kontrollieren Sie Skipässe, helfen Anfängern beim Einsteigen und befreien frühmorgens die Sitze von Eis und Schnee. Weil Sie den ganzen Tag an der frischen Luft verbringen, stellen wir Ihnen beheizbare Handschuhe und eine wetterfeste Jacke zur Verfügung. Technische Kenntnisse vermitteln wir in einer zweitägigen Einführung, und Ihre gesamte Familie darf während der Wintersaison kostenlos unsere Pisten benutzen."
+          ],
+          "footer": "Skigebiet Kammblick · Tel. 0371 / 84 33 70"
+        },
+        {
+          "letter": "j",
+          "header": "",
+          "tag": "",
+          "title": "Gleiten statt stürzen",
+          "subtitle": "LANGLAUF FÜR EINSTEIGER",
+          "facts": [],
+          "body": [
+            "Für steile Pisten fühlen Sie sich zu alt, auf regelmäßige Bewegung im Schnee möchten Sie trotzdem nicht verzichten? Beim Langlauf trainieren Sie Herz und Rücken, ohne die Gelenke besonders stark zu belasten. An drei Vormittagen üben wir auf einer vollkommen flachen Strecke die wichtigsten Techniken, das Bremsen und notfalls auch das Aufstehen nach einem Sturz. Weil unsere Gruppen aus höchstens acht Personen bestehen, nimmt sich der Skilehrer für jeden Einzelnen Zeit."
+          ],
+          "footer": "ab 12. Januar · 95 Euro mit Leihausrüstung · Skischule Winterfreude"
+        },
+        {
+          "letter": "k",
+          "header": "",
+          "tag": "",
+          "title": "Einsteigen und losfahren!",
+          "subtitle": "Mit dem Schneezug auf die Piste",
+          "facts": [],
+          "body": [
+            "Keine Lust auf vereiste Straßen, überfüllte Parkplätze und endlose Staus auf dem Rückweg? Von Januar bis März bringt Sie unser Sonderzug jeden Samstag um 7.15 Uhr direkt aus dem Chemnitzer Zentrum ins Gebirge, wo Sie ein Pendelbus bis zum Lift befördert. Die Fahrkarte für 52 Euro gilt gleichzeitig als Tageskarte für sämtliche Skilifte. Während Ihre Ausrüstung in einem eigenen Gepäckwagen reist, genießen Sie im Speisewagen ein ausgiebiges Frühstück."
+          ],
+          "footer": "Auskunft und Fahrkarten: Tel. 0371 / 77 52 40"
+        },
+        {
+          "letter": "l",
+          "header": "",
+          "tag": "",
+          "title": "WIR SUCHEN UNSEREN EISBÄREN",
+          "subtitle": "",
+          "facts": [],
+          "body": [
+            "Bei jedem Heimspiel unserer Eishockeymannschaft begeistert Maskottchen „Frosti“ das Publikum, tanzt mit den Kindern und lässt sich mit den Fans fotografieren. Weil unser bisheriger Darsteller zum Studium ins Ausland geht, suchen wir schnellstmöglich eine sportliche und vor allem hitzebeständige Person, denn unter dem Fell wird es ziemlich warm. Außerdem musst du zwischen 1,75 und 1,85 Meter groß sein, weil dir das Kostüm sonst nicht passt. Pro Spiel verdienst du 60 Euro."
+          ],
+          "footer": "EHC BERGSTADT · TEL. 0371 / 91 46 20"
+        }
+      ]
+    },
+    "sb1": {
+      "instruction": "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort (a, b oder c) in die jeweilige Lücke passt. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 21–30.",
+      "paragraphs": [
+        "Sehr geehrter Herr Leistner,",
+        "im Namen von 58 Anwohnerinnen und Anwohnern bitte ich Sie, in der Uhlandstraße einen Zebrastreifen einzurichten. Vor dem Ärztehaus überqueren täglich mehrere Hundert Menschen die Fahrbahn, und obwohl dort eine Höchstgeschwindigkeit von 30 km/h gilt, wird häufig deutlich schneller gefahren. Besonders gefährdet sind ältere Personen, {{21}} Reaktionen langsamer sind und die im Verkehrslärm manches herannahende Auto überhören.",
+        "Vor drei Wochen wäre eine 79-jährige Nachbarin {{22}} von einem Lieferwagen angefahren worden; der Fahrer setzte seine Fahrt anschließend fort, {{23}} sich um die erschrockene Frau zu kümmern. Daraufhin haben wir an vier Vormittagen den Straßenverkehr beobachtet, und der Zusammenhang {{24}} kaum zu übersehen: Je mehr Patientinnen und Patienten in die Praxen kommen, {{25}} unübersichtlicher wird die Situation, weil überall Fahrzeuge am Straßenrand halten.",
+        "Unserer Ansicht {{26}} darf die Stadtverwaltung mit einer Entscheidung nicht bis zum ersten schweren Unfall warten. Selbstverständlich ist uns bewusst, dass ein Zebrastreifen Geld kostet, doch die Ausgaben ließen sich erheblich {{27}}, wenn die Arbeiten zusammen mit der ohnehin geplanten Erneuerung der Fahrbahn erledigt würden. Bis dahin könnte eine {{28}} aufgestellte Warntafel die Autofahrer wenigstens zur Vorsicht ermahnen.",
+        "Für einen gemeinsamen Termin vor Ort nehmen wir uns gern Zeit, damit Sie {{29}} persönlich ein Bild von der Verkehrslage machen können. Über eine baldige {{30}} würden wir uns sehr freuen.",
+        "Mit freundlichen Grüßen",
+        "Margarethe Pönisch"
+      ],
+      "items": [
+        {
+          "no": "21",
+          "options": {
+            "a": "denen",
+            "b": "deren",
+            "c": "dessen"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "22",
+          "options": {
+            "a": "kaum",
+            "b": "längst",
+            "c": "beinahe"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "23",
+          "options": {
+            "a": "ohne",
+            "b": "damit",
+            "c": "um"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "24",
+          "options": {
+            "a": "ist",
+            "b": "hat",
+            "c": "wird"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "25",
+          "options": {
+            "a": "so",
+            "b": "desto",
+            "c": "immer"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "von",
+            "b": "aus",
+            "c": "nach"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "senken",
+            "b": "sinken",
+            "c": "gesenkt"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "rasche",
+            "b": "raschen",
+            "c": "rasch"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "sich",
+            "b": "Ihnen",
+            "c": "Sie"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "Rücksicht",
+            "b": "Rückmeldung",
+            "c": "Rückkehr"
+          },
+          "answer": "b"
+        }
+      ],
+      "types": [
+        "Relativpronomen im Genitiv (deren ↔ denen)",
+        "Adverb beim irrealen Geschehen (wäre beinahe …)",
+        "Infinitivkonstruktion (ohne … zu)",
+        "sein + zu + Infinitiv (ist kaum zu übersehen)",
+        "zweiteiliger Konnektor (je … desto)",
+        "nachgestellte Präposition (unserer Ansicht nach)",
+        "transitives ↔ intransitives Verb (senken ↔ sinken)",
+        "Adverb ↔ Adjektiv (rasch aufgestellt)",
+        "Reflexivpronomen im Dativ (sich ein Bild machen)",
+        "Wortwahl beim Nomen (Rückmeldung ↔ Rücksicht)"
+      ]
+    },
+    "sb2": {
+      "instruction": "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort aus dem Kasten (a–o) in die Lücken 31–40 passt. Sie können jedes Wort im Kasten nur einmal verwenden. Nicht alle Wörter passen in den Text. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 31–40.",
+      "title": "Süßes für den Ernst des Lebens",
+      "paragraphs": [
+        "Wer in Deutschland eingeschult wird, hält an diesem besonderen Tag meistens eine riesige spitze Papptüte im Arm, die mit Süßigkeiten, Buntstiften und kleinen Geschenken {{31}} ist. Außerhalb des deutschsprachigen Raums ist dieser Brauch allerdings weitgehend {{32}}. Entstanden ist er in Sachsen und Thüringen, und zwar vermutlich bereits gegen Ende des 18. Jahrhunderts; darauf {{33}} jedenfalls die Lebenserinnerungen eines Theologen hin, der ausführlich über seinen ersten Schultag berichtet.",
+        "Den Kindern erzählte man damals, im Keller des Schulgebäudes wachse ein geheimnisvoller Baum, an dem solche Tüten hingen. {{34}} diese groß genug seien, dürften sie gepflückt werden, und dann beginne natürlich auch der Unterricht. In Wirklichkeit gaben Großeltern und Paten die Schultüten heimlich beim Lehrer ab. In den größeren Städten setzte sich der Brauch erstaunlich schnell {{35}}, im Süden und Westen des Landes fand er hingegen erst im 20. Jahrhundert allgemeine {{36}}.",
+        "Anfangs wurden die Tüten ausschließlich von Hand gebastelt, bis um 1910 eine Fabrik im Erzgebirge begann, sie in {{37}} herzustellen. Das Familienunternehmen existiert immer noch, und nach eigenen {{38}} verlassen jährlich mehr als zwei Millionen Schultüten das Werk. Nicht einmal die deutsche Teilung brachte die Tradition zum Verschwinden, nur die bevorzugte Form unterscheidet sich nach wie vor: In Ostdeutschland sind die Tüten üblicherweise sechseckig und 85 Zentimeter lang, im Westen sind sie {{39}} rund und etwas kürzer.",
+        "Auch der Inhalt verändert sich allmählich. {{40}} Schokolade stecken viele Eltern inzwischen lieber Kinderbücher, Knete oder eine Trinkflasche hinein, worüber sich nicht nur Zahnärzte freuen. Geblieben ist der ursprüngliche Gedanke, dass ein wenig Süßes den Kindern helfen soll, den sogenannten Ernst des Lebens leichter zu ertragen."
+      ],
+      "words": {
+        "a": "ANGABEN",
+        "b": "BEDECKT",
+        "c": "BEVOR",
+        "d": "DAGEGEN",
+        "e": "DESHALB",
+        "f": "DEUTEN",
+        "g": "DURCH",
+        "h": "GEFÜLLT",
+        "i": "REIHE",
+        "j": "SERIE",
+        "k": "SOBALD",
+        "l": "STATT",
+        "m": "UNBEKANNT",
+        "n": "VERBREITUNG",
+        "o": "ZEIGEN"
+      },
+      "items": [
+        {
+          "no": "31",
+          "answer": "h"
+        },
+        {
+          "no": "32",
+          "answer": "m"
+        },
+        {
+          "no": "33",
+          "answer": "f"
+        },
+        {
+          "no": "34",
+          "answer": "k"
+        },
+        {
+          "no": "35",
+          "answer": "g"
+        },
+        {
+          "no": "36",
+          "answer": "n"
+        },
+        {
+          "no": "37",
+          "answer": "j"
+        },
+        {
+          "no": "38",
+          "answer": "a"
+        },
+        {
+          "no": "39",
+          "answer": "d"
+        },
+        {
+          "no": "40",
+          "answer": "l"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören nun eine Nachrichtensendung. Dazu sollen Sie fünf Aufgaben lösen. Sie hören die Nachrichtensendung nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 41–45. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 41–45. Sie haben dazu 30 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "41",
+          "text": "Wer sein Auto nur kurz abstellt, benötigt künftig keinen Parkschein mehr.",
+          "answer": "F"
+        },
+        {
+          "no": "42",
+          "text": "Die Hochzeiten am Samstag fallen weg, weil sich zu wenige Paare dafür anmelden.",
+          "answer": "F"
+        },
+        {
+          "no": "43",
+          "text": "Hinter dem Feuer in der Fabrik steckt nach Ansicht der Polizei kein Verbrechen.",
+          "answer": "R"
+        },
+        {
+          "no": "44",
+          "text": "An welchen Stellen sie die Geschwindigkeit misst, behält die Polizei für sich.",
+          "answer": "F"
+        },
+        {
+          "no": "45",
+          "text": "Wer morgen Schnee sehen möchte, muss in die höher gelegenen Orte fahren.",
+          "answer": "R"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören ein Rundfunk-Interview. Dazu sollen Sie zehn Aufgaben lösen. Sie hören dieses Interview nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 46–55. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 46–55. Sie haben dazu 60 Sekunden Zeit.",
+      "items": [
+        {
+          "no": "46",
+          "text": "Wer Post von ihm bekommt, reagiert anfangs häufig misstrauisch.",
+          "answer": "R"
+        },
+        {
+          "no": "47",
+          "text": "Für seinen Beruf muss man eine Prüfung bestehen.",
+          "answer": "F"
+        },
+        {
+          "no": "48",
+          "text": "Meistens arbeitet er im Auftrag eines Gerichts.",
+          "answer": "F"
+        },
+        {
+          "no": "49",
+          "text": "Einmal brachte ihn ein unerwarteter Fund auf die richtige Spur.",
+          "answer": "R"
+        },
+        {
+          "no": "50",
+          "text": "Nicht jede Suche führt am Ende zum Erfolg.",
+          "answer": "R"
+        },
+        {
+          "no": "51",
+          "text": "Schon aus dem ersten Brief geht hervor, wer gestorben ist.",
+          "answer": "F"
+        },
+        {
+          "no": "52",
+          "text": "Bezahlt wird er erst, wenn die Erben ihr Geld haben.",
+          "answer": "R"
+        },
+        {
+          "no": "53",
+          "text": "Über die Höhe seines Honorars lässt er nicht mit sich reden.",
+          "answer": "F"
+        },
+        {
+          "no": "54",
+          "text": "Auch nach der Unterschrift kann man noch auf das Erbe verzichten.",
+          "answer": "R"
+        },
+        {
+          "no": "55",
+          "text": "Die beiden Schwestern kannten sich, bevor er sie ausfindig machte.",
+          "answer": "F"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören jetzt fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Ansagen nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 56–60. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+      "readNote": "",
+      "items": [
+        {
+          "no": "56",
+          "text": "Welche Musikstücke das Publikum hören wird, steht vor Beginn des Konzerts noch nicht fest.",
+          "answer": "R"
+        },
+        {
+          "no": "57",
+          "text": "Am Donnerstag bauen die Handwerker bereits die neue Tür ein, die Sie bestellt haben.",
+          "answer": "F"
+        },
+        {
+          "no": "58",
+          "text": "Wer die Zeitung nach vier Wochen nicht weiterlesen möchte, muss dafür nichts unternehmen.",
+          "answer": "R"
+        },
+        {
+          "no": "59",
+          "text": "Für das eigene Ergebnis spielt es keine Rolle, ob man beim Start vorn oder hinten steht.",
+          "answer": "R"
+        },
+        {
+          "no": "60",
+          "text": "Wer dort anruft, kann nicht verhindern, dass sein Telefongespräch aufgenommen wird.",
+          "answer": "F"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "intro": "Wählen Sie zuerst zwischen Aufgabe A und Aufgabe B. Entscheiden Sie schnell, denn die zur Verfügung stehende Zeit ist begrenzt auf 30 Minuten!",
+    "tasks": [
+      {
+        "letter": "A",
+        "kind": "Bitte um Informationen",
+        "lead": "Im Kino haben Sie vor dem Hauptfilm folgende Werbung gesehen:",
+        "ad": {
+          "header": "Filmtheater Rosalinde",
+          "tag": "UNSER SAAL FÜR IHRE FEIER",
+          "title": "Ihr Fest, Ihr Film, Ihre Gäste",
+          "subtitle": "",
+          "facts": [
+            "48 bequeme Plätze, auch für kleinere Gruppen",
+            "Filmwünsche oder eigene Videos",
+            "Foyer für den Empfang inklusive",
+            "Popcorn und Getränke auf Bestellung",
+            "montags bis donnerstags ab 290 Euro"
+          ],
+          "body": [
+            "Geburtstag, Jubiläum oder Heiratsantrag: Mieten Sie unseren kleinen Saal und bestimmen Sie selbst, was auf der großen Leinwand läuft!"
+          ],
+          "footer": "Gleich den Wunschtermin anfragen! · feiern@filmtheater-rosalinde.de"
+        },
+        "situation": [
+          "Sie planen eine private Feier und interessieren sich für dieses Angebot. Schreiben Sie eine E-Mail an das Filmtheater Rosalinde."
+        ],
+        "choice": [
+          "Behandeln Sie darin entweder",
+          "a) drei der folgenden Punkte oder",
+          "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl."
+        ],
+        "points": [
+          "Beschreiben Sie, was Sie feiern möchten und weshalb Ihnen die Idee gefällt.",
+          "Fragen Sie nach der Auswahl der Filme.",
+          "Bitten Sie um Auskunft über Speisen und Getränke.",
+          "Erkundigen Sie sich nach freien Terminen und Preisen am Wochenende."
+        ],
+        "closing": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Schreiben Sie mindestens 150 Wörter.",
+        "words": 150,
+        "model": {
+          "label": "Beispiel für Variante b): zwei Leitpunkte und ein eigener Aspekt (ca. 170 Wörter)",
+          "text": "Betreff: Kleiner Saal für einen siebzigsten Geburtstag\n\nSehr geehrte Damen und Herren,\n\nam Samstag habe ich im Kino Ihre Werbung gesehen. Dass man einen ganzen Saal mieten kann, wusste ich bisher nicht, und ich bin sofort neugierig geworden.\n\nMein Vater wird am Donnerstag, dem 18. März, siebzig, und genau an diesem Abend möchten wir mit etwa 35 Gästen feiern. Er hat früher in Isfahan in einem kleinen Kino die Filme vorgeführt und erzählt bis heute gern davon. Deshalb kann ich mir für unser Familienfest keinen passenderen Ort vorstellen.\n\nBesonders interessiert mich, welche Filme Sie zeigen dürfen. Mein Vater liebt alte Komödien aus der Stummfilmzeit. Könnten Sie so etwas besorgen, oder müssten wir den Film selbst mitbringen?\n\nEine weitere Frage wird in Ihrer Werbung leider nicht beantwortet: Zwei unserer Gäste sitzen im Rollstuhl. Kommt man ohne Treppen in den kleinen Saal, und wie viele geeignete Plätze gibt es dort?\n\nÜber eine Antwort bis Ende nächster Woche würde ich mich sehr freuen, weil ich bald die Einladungen verschicken möchte.\n\nMit freundlichen Grüßen\nParisa Azadi",
+          "notes": "Leitpunkte\n1 Anlass und Interesse → 70. Geburtstag, Vater war Filmvorführer, etwa 35 Gäste\n2 Auswahl der Filme → Stummfilm-Komödien, wer besorgt den Film?\n+ eigener Aspekt → Zugang und Plätze für zwei Gäste im Rollstuhl\n– Speisen und Getränke (Leitpunkt 3) sowie Termine und Preise am Wochenende (Leitpunkt 4) bewusst weggelassen.\nAufbau\nBetreff mit Anlass · förmliche Anrede · Bezug auf die Werbung · zwei Leitpunkte mit eigenen Angaben · eigener Aspekt als zusätzliche Frage · Bitte um Antwort mit Begründung · Gruß\nBewertung\nI Berücksichtigung der Leitpunkte: zwei Leitpunkte und ein eigener Aspekt, der in der Anzeige und in den Leitpunkten nicht vorkommt.\nII Kommunikative Gestaltung: höfliche Fragen im Konjunktiv II (Könnten Sie …?, müssten wir …?), Verknüpfungen wie deshalb, weil, besonders.\nIII Formale Richtigkeit: Fehler dürfen das Verständnis nicht beeinträchtigen.\nTypische Fehler: Anlass nur genannt, nicht beschrieben · eigener Aspekt, der schon in der Anzeige beantwortet wird · Buchung statt Anfrage · Text zu kurz."
+        }
+      },
+      {
+        "letter": "B",
+        "kind": "Beschwerde",
+        "lead": "Auf der Rückseite eines Kassenbons haben Sie folgende Werbung entdeckt:",
+        "ad": {
+          "header": "BLÜTENKURIER · BLUMEN, DIE PÜNKTLICH FREUDE MACHEN",
+          "tag": "",
+          "title": "Heute bestellt, morgen überreicht",
+          "subtitle": "",
+          "facts": [
+            "Lieferung am Wunschtag, auch samstags",
+            "sieben Tage Frischegarantie",
+            "Grußkarte mit Ihrem persönlichen Text",
+            "vor dem Versand ein Foto per E-Mail",
+            "Sträuße ab 29 Euro"
+          ],
+          "body": [
+            "Überraschen Sie Ihre Liebsten mit einem frischen Strauß, den unsere Floristinnen von Hand für Sie binden, egal ob zum Geburtstag oder einfach zwischendurch."
+          ],
+          "footer": "Jetzt Blumen verschicken · service@bluetenkurier.de"
+        },
+        "situation": [
+          "Sie haben beim Blütenkurier einen Strauß als Geschenk bestellt. Mit der Lieferung sind Sie jedoch überhaupt nicht zufrieden. Schreiben Sie eine Beschwerde an das Unternehmen."
+        ],
+        "choice": [
+          "Behandeln Sie darin entweder",
+          "a) drei der folgenden Punkte oder",
+          "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl."
+        ],
+        "points": [
+          "Erklären Sie, für wen und zu welchem Anlass die Blumen gedacht waren.",
+          "Beschreiben Sie, was bei der Lieferung schiefgegangen ist.",
+          "Schildern Sie, in welchem Zustand der Strauß war.",
+          "Machen Sie deutlich, was Sie jetzt von dem Unternehmen erwarten."
+        ],
+        "closing": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. Schreiben Sie mindestens 150 Wörter.",
+        "words": 150,
+        "model": {
+          "label": "Beispiel für Variante a): drei der vier Leitpunkte (ca. 170 Wörter)",
+          "text": "Betreff: Beschwerde zur Bestellung Nr. 77 310\n\nSehr geehrte Damen und Herren,\n\nam 3. Februar habe ich bei Ihnen einen Strauß für 45 Euro bestellt. Was danach passiert ist, hat mit Ihrem Werbeversprechen leider nichts zu tun.\n\nDie Blumen waren für meine Schwiegermutter bestimmt, die am 10. Februar nach 41 Jahren ihren letzten Arbeitstag im Krankenhaus hatte. Da ich selbst nicht zur Abschiedsfeier fahren konnte, war mir eine pünktliche Lieferung besonders wichtig.\n\nDer Strauß kam jedoch erst zwei Tage später an, als die Feier längst vorbei war. Außerdem fehlte die Grußkarte, sodass meine Schwiegermutter bis zu unserem nächsten Telefongespräch nicht wusste, von wem die Blumen stammten. Auf meine Anrufe hat bei Ihnen tagelang niemand reagiert, und auch das versprochene Foto habe ich nie bekommen.\n\nAus diesen Gründen verlange ich den vollen Kaufpreis zurück. Einen Gutschein akzeptiere ich nicht, weil ich bei Ihnen bestimmt nichts mehr bestellen werde. Bitte überweisen Sie den Betrag bis zum 28. Februar auf das Konto, von dem ich bezahlt habe.\n\nMit freundlichen Grüßen\nMihai Ionescu",
+          "notes": "Leitpunkte\n1 Empfängerin und Anlass → Schwiegermutter, letzter Arbeitstag nach 41 Jahren\n2 Lieferung → zwei Tage zu spät, Grußkarte und Foto fehlten, telefonisch niemand erreichbar\n4 Erwartung → voller Kaufpreis statt Gutschein, Frist\n– Zustand des Straußes (Leitpunkt 3) bewusst weggelassen.\nAufbau\nBetreff mit Bestellnummer · Bestellung und Gesamturteil im Einstieg · Anlass · Mängel in zeitlicher Reihenfolge · klare Forderung mit Frist · Gruß\nRedemittel\n… hat mit Ihrem Werbeversprechen nichts zu tun. · Da ich selbst nicht …, war mir … besonders wichtig. · … kam jedoch erst … an · Außerdem fehlte …, sodass … · Aus diesen Gründen verlange ich … · Bitte überweisen Sie …\nTypische Fehler: Anlass fehlt, deshalb ist der Ärger nicht nachvollziehbar · Versprechen aus der Werbung nicht erwähnt · Forderung ohne Frist · beleidigender Ton."
+        }
+      }
+    ]
+  },
+  "notes": "Aus telc-B2-Modelltest-XI.json erzeugt (tools/to_repo.py). Audio fehlt noch. LIX: LV 1 49.4, LV 2 50.3, LV 3 50.1, SB 1 51.8, SB 2 51.7, HV 1 48.6, HV 2 45.0, HV 3 46.7.",
+  "kommentar": {
+    "intro": "Fallen und Distraktoren je Aufgabe. Anspruchsniveau B2+: Die Aufgaben paraphrasieren den Text, die Distraktoren greifen Wörter aus dem Text auf. LV 1 stammt wie im Original aus zwei Themenbereichen (Gesundheit und Pflege: 2, 3, 5; Geld und Konsum: 1, 4). Falsche Hör-Aussagen werden immer durch den Text widerlegt, nie nur „nicht erwähnt“.",
+    "l3_intro": "Aufbau wie im Original: zwei Themenfelder (Winter und Schnee, Jobs und Nebenverdienst) mit ähnlichen Angeboten, genau eine x-Lösung, drei Info-Texte (a, g, l) bleiben übrig.",
+    "items": {
+      "1": "c – Die „rollende Zweigstelle der Sparkasse“ fährt in die Dörfer (↔ Schalter, Kunden). d verwechselt den Bus mit festen Filialen: Diese wieder zu eröffnen, „kommt für die Sparkasse nicht infrage“.",
+      "2": "i – Was „im eigenen Nacken oder auf der Kopfhaut geschieht“, sieht man selbst kaum, der Friseur dagegen schon (↔ von hinten). a macht aus dem Hinweis eine Diagnose: „Ein medizinisches Urteil dürfen die Friseure selbstverständlich nicht abgeben“.",
+      "3": "e – Mit der Brille reist man „vom Markusplatz in Venedig bis zu den schneebedeckten Gipfeln der Anden“ (↔ halbe Welt). g hält den Ausflug für echt: Das Meer „rauscht nur in einem Gerät“.",
+      "4": "j – Über den Inhalt „verrät der Auktionator kein Wort“ (↔ weiß nicht, was er bekommt). h macht eine Hoffnung zur Tatsache: Auf „eine hochwertige Kameraausrüstung“ hofft der Student nur, und dann gibt er auf.",
+      "5": "b – Ein Kühlschrank steht in jeder Wohnung, „zu übersehen ist er kaum“ (↔ nicht lange suchen). f verwechselt die Angaben mit den Medikamenten selbst: „Tabletten haben in der Dose dagegen nichts verloren.“",
+      "6": "b – „genau das wollte ich Ihnen vorführen“ (↔ etwas erleben). a: Eine „technische Störung“ vermutet nur ein Mitarbeiter; c: Den „Text vergessen“ hat sie nur nach Meinung anderer Zuhörer.",
+      "7": "a – An die Pause „erinnerte sich hinterher kaum jemand“, trotzdem waren die Betrachter „deutlich unsicherer“ (↔ unbemerkt, Wirkung). b: Sie sprachen nicht selbst; c: Im Text steht das Gegenteil.",
+      "8": "c – Er senkte den Preis, obwohl die Gastgeber „schon mit dem ersten Angebot einverstanden gewesen waren“ (↔ falsch gedeutet). a: Zu hoch war der Preis also nicht; b: „in Ruhe nachgedacht“ hatten die Gastgeber.",
+      "9": "a – „Zudem meldeten sich plötzlich Kinder zu Wort“, die sonst nichts sagten (↔ stillere Kinder). b: Diese Sorge hält sie „für unbegründet“; c: Das taten Lehrkräfte, die zu kurz warteten.",
+      "10": "b – Nach einer Frage solle man „innerlich bis fünf zählen“ (↔ Zeit lassen). a: Wer nach einem Streit schweige, „bestrafe die anderen“; c: „auf keinen Fall mit Bemerkungen über das Wetter überbrücken“.",
+      "11": "e – Bezahlt werden Personen, „die feinste Unterschiede bemerken“ (↔ Feinschmecker); h prüft Geschäfte, keine Speisen.",
+      "12": "b – Man lernt, „wie man Ski und Snowboards fachgerecht instand hält“ (↔ selbst pflegen); j ist ein Kurs zum Fahren.",
+      "13": "h – Testpersonen verhalten sich „wie gewöhnliche Kunden“ (↔ heimlich); e prüft Lebensmittel.",
+      "14": "x – l sucht ein Maskottchen, aber „zwischen 1,75 und 1,85 Meter groß“ (Körpergröße).",
+      "15": "c – Ein Kleinbus soll „im März gemütlich nach Chemnitz“ gefahren werden (↔ am Steuer); im Zug k ist man nur Fahrgast.",
+      "16": "j – Langlauf, „ohne die Gelenke besonders stark zu belasten“ (↔ Knie schont); g hat „steile Abschnitte“.",
+      "17": "i – Ab „Mitte Dezember“ den ganzen Tag „an der frischen Luft“ (↔ draußen, Wintermonate); e und f sind Arbeiten in Räumen.",
+      "18": "k – Der Sonderzug fährt „direkt aus dem Chemnitzer Zentrum ins Gebirge“ (↔ ohne Auto); g ist eine Wanderung.",
+      "19": "d – Man baut Iglus und bleibt „bis zum nächsten Morgen darin“ (↔ Übernachtung); g endet um 21 Uhr.",
+      "20": "f – Aufsicht im Museum „samstags und sonntags“, wenig Abwechslung (↔ Wochenende, ruhig); h schickt in Geschäfte.",
+      "21": "deren (Relativpronomen im Genitiv; denen wäre Dativ)",
+      "22": "beinahe (wäre beinahe …; kaum widerspricht dem Sinn)",
+      "23": "ohne (ohne … zu; um passt nicht zum Sinn, damit verlangt einen Nebensatz)",
+      "24": "ist (ist kaum zu übersehen)",
+      "25": "desto (je mehr …, desto …)",
+      "26": "nach (nachgestellt: unserer Ansicht nach)",
+      "27": "senken (etwas senken; sinken hat kein Objekt)",
+      "28": "rasch (Adverb vor aufgestellte)",
+      "29": "sich (Reflexivpronomen im Dativ)",
+      "30": "Rückmeldung (Rücksicht und Rückkehr passen nicht zum Sinn)",
+      "31": "GEFÜLLT – gefüllt mit",
+      "32": "UNBEKANNT",
+      "33": "DEUTEN – hindeuten auf",
+      "34": "SOBALD – Zeitpunkt",
+      "35": "DURCH – sich durchsetzen",
+      "36": "VERBREITUNG – Verbreitung finden",
+      "37": "SERIE – in Serie herstellen",
+      "38": "ANGABEN – nach eigenen Angaben",
+      "39": "DAGEGEN – Gegensatz",
+      "40": "STATT – Präposition",
+      "41": "– „Einen Parkschein muss man allerdings auch in diesem Fall ziehen“ (kostenlos ↔ ohne Nachweis).",
+      "42": "– „An mangelndem Interesse liegt das nicht“, es fehlen Standesbeamtinnen (Nachfrage ↔ Personal).",
+      "43": "+ Eine Absicht „schließt die Polizei inzwischen aus“ (↔ kein Verbrechen; Brandstiftung ↔ Defekt).",
+      "44": "– „Sämtliche Messstellen wurden bereits gestern im Internet veröffentlicht“ (angekündigt ↔ geheim).",
+      "45": "+ Schnee fällt nur „oberhalb von etwa siebenhundert Metern“ (↔ höher gelegene Orte; Höhenlage). Zum verspätet zurückgegebenen Kochbuch gehört keine Aussage (sechs Meldungen, fünf Aufgaben).",
+      "46": "+ Korrigierte Vermutung als Richtig-Aussage: „die meisten halten uns zunächst für Betrüger“ (↔ misstrauisch).",
+      "47": "– Ohne Vermutung widerlegt: „so nennen darf sich im Grunde jeder“.",
+      "48": "– Gegen die Vermutung „von einem Gericht beauftragt“: „Das kommt vor, ist aber die Ausnahme.“",
+      "49": "+ Eine Postkarte, die „zufällig aus einem Roman gefallen war“, hat zu einer Familie geführt (↔ unerwarteter Fund, richtige Spur).",
+      "50": "+ „Gelegentlich müssen wir auch aufgeben“ (↔ nicht zum Erfolg).",
+      "51": "– Gegen die Vermutung „wer gestorben ist und welche Summe mich erwartet“: „Genaueres erfährt man deshalb erst, nachdem man unseren Vertrag unterschrieben hat.“",
+      "52": "+ Das Honorar wird fällig, „wenn das Geld auf Ihrem Konto angekommen ist“ (↔ wenn die Erben ihr Geld haben).",
+      "53": "– Gegen die Vermutung „vermutlich nicht verhandeln“: „man muss lediglich danach fragen“.",
+      "54": "+ Korrigierte Vermutung als Richtig-Aussage: „dazu verpflichtet unser Vertrag niemanden“, ablehnen kann man noch „sechs Wochen lang“ (↔ verzichten).",
+      "55": "– Ohne Vermutung widerlegt: Sie lebten in derselben Stadt, „ohne voneinander zu wissen“.",
+      "56": "+ „Nach jedem Stück stimmt das Publikum per Handzeichen ab“ (↔ steht noch nicht fest; offenes Programm).",
+      "57": "– Am Donnerstag wird nur gemessen, die Herstellung „dauert danach ungefähr zwei Wochen“ (Zwischenschritt ↔ Abschluss).",
+      "58": "+ „nach achtundzwanzig Tagen endet die Lieferung automatisch“ (↔ nichts unternehmen; automatisches Ende).",
+      "59": "+ Die persönliche Zeit läuft erst, „wenn Sie die blaue Matte überqueren“ (Beginn der Zeitmessung).",
+      "60": "– Wer gleich zu Beginn widerspricht, wird nicht aufgezeichnet: „dann verzichten wir auf die Aufnahme“ (Widerspruch möglich)."
+    },
+    "sb2_distraktoren": "Distraktoren aus fünf Wortarten: BEDECKT (31: Sinn), ZEIGEN (33: nicht mit darauf … hin), BEVOR (34: falsche Reihenfolge), REIHE (37: nicht mit herstellen), DESHALB (39: kein Grund)."
+  }
+}
