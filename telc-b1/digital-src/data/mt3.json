@@ -424,11 +424,11 @@
     {
      "no": "21",
      "options": {
-      "a": "für",
-      "b": "nach",
+      "a": "nach",
+      "b": "für",
       "c": "zu"
      },
-     "answer": "b"
+     "answer": "a"
     },
     {
      "no": "22",
@@ -452,28 +452,28 @@
      "no": "24",
      "options": {
       "a": "Ihre",
-      "b": "Ihrer",
-      "c": "Ihren"
+      "b": "Ihren",
+      "c": "Ihrer"
      },
-     "answer": "b"
+     "answer": "c"
     },
     {
      "no": "25",
      "options": {
-      "a": "dem",
+      "a": "der",
       "b": "den",
-      "c": "der"
+      "c": "dem"
      },
-     "answer": "a"
+     "answer": "c"
     },
     {
      "no": "26",
      "options": {
       "a": "wenn",
-      "b": "dass",
-      "c": "ob"
+      "b": "ob",
+      "c": "dass"
      },
-     "answer": "c"
+     "answer": "b"
     },
     {
      "no": "27",
@@ -497,10 +497,10 @@
      "no": "29",
      "options": {
       "a": "jedenfalls",
-      "b": "keinesfalls",
-      "c": "notfalls"
+      "b": "notfalls",
+      "c": "keinesfalls"
      },
-     "answer": "c"
+     "answer": "b"
     },
     {
      "no": "30",
@@ -627,7 +627,7 @@
     },
     {
      "no": "47",
-     "text": "Herr Feld hat seine erste Ausbildung kurz vor dem Abschluss abgebrochen.",
+     "text": "Herr Feld hat seine erste Ausbildung nicht abgeschlossen.",
      "answer": "R"
     },
     {
