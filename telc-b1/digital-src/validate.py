@@ -421,7 +421,9 @@ def main():
         check_structure(d, n)
         clean = True
         if not nopdf:
-            pdf = os.path.join(REPO, f"telc B1 Modelltest {n}.pdf")
+            pdf = os.path.join(os.path.dirname(os.path.abspath(path)), f"telc B1 Modelltest {n}.pdf")   # in-arbeit/: PDF 옆
+            if not os.path.exists(pdf):
+                pdf = os.path.join(REPO, f"telc B1 Modelltest {n}.pdf")
             if errors:
                 print("  (Struktur fehlerhaft, PDF-Vergleich uebersprungen)")
             elif not has_text(pdf):

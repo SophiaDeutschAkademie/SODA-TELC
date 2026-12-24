@@ -1,0 +1,720 @@
+{
+ "id": 10,
+ "lesen": {
+  "t1": {
+   "instruction": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Markieren Sie Ihre Lösungen für die Aufgaben 1–5 auf dem Antwortbogen.",
+   "headlines": [
+    {
+     "letter": "a",
+     "text": "Reisende wünschen sich ein Café am Bahnhof"
+    },
+    {
+     "letter": "b",
+     "text": "Nicht jeder kommt allein zu seinem Zug"
+    },
+    {
+     "letter": "c",
+     "text": "Familien können ihren Christbaum im Tierpark abgeben"
+    },
+    {
+     "letter": "d",
+     "text": "Kunst am frühen Abend kommt beim Publikum gut an"
+    },
+    {
+     "letter": "e",
+     "text": "Schüler bestimmen jetzt selbst, wann Pause ist"
+    },
+    {
+     "letter": "f",
+     "text": "Auch ohne Signal sind alle wieder pünktlich"
+    },
+    {
+     "letter": "g",
+     "text": "Übrig gebliebene Tannen als Festessen für Tiere"
+    },
+    {
+     "letter": "h",
+     "text": "An Donnerstagen kosten Theaterkarten bald weniger"
+    },
+    {
+     "letter": "i",
+     "text": "Ohne Schuhe gesünder, aber bitte langsam anfangen"
+    },
+    {
+     "letter": "j",
+     "text": "Ärztin rät von nackten Füßen im Garten ab"
+    }
+   ],
+   "texts": [
+    {
+     "no": "1",
+     "paragraphs": [
+      "Seit den Herbstferien ist es an der Realschule in Prüfening auffällig still, denn der laute Gong, der jahrzehntelang jede Unterrichtsstunde beendete, wurde abgeschaltet. Seitdem müssen die Jugendlichen selbst auf die Uhr schauen, und auch manche Lehrkraft stellt sich vorsichtshalber einen Wecker. „Anfangs kamen viele verspätet aus der Pause, inzwischen funktioniert es besser als jemals zuvor“, berichtet Schulleiterin Veronika Aigner. Am Stundenplan hat sich nichts geändert, nur das Gedränge vor den Klassenzimmern ist verschwunden."
+     ]
+    },
+    {
+     "no": "2",
+     "paragraphs": [
+      "In Ihrem Artikel „Schöner warten am Hauptbahnhof“ vom 3. März loben Sie das neue Café, erwähnen aber nicht, worüber sich viele Reisende wirklich ärgern. Seit fünf Monaten ist der Aufzug zu Gleis 4 außer Betrieb, sodass Rollstuhlfahrer und Eltern mit Kinderwagen jedes Mal fremde Hilfe benötigen. Mich würde interessieren, ob die Verantwortlichen genauso geduldig wären, wenn sie ihre schweren Koffer täglich selbst die Treppe hinauftragen müssten.",
+      "Korbinian Zellner, Regensburg"
+     ]
+    },
+    {
+     "no": "3",
+     "paragraphs": [
+      "Wer zu Hause oder auf dem Rasen regelmäßig barfuß läuft, trainiert seine Muskeln und verbessert sein Gleichgewicht, erklärt die Orthopädin Magdalena Rauscher. Weil unsere Füße an weiche Sohlen gewöhnt sind, warnt sie jedoch vor übertriebenem Ehrgeiz und empfiehlt, mit zehn Minuten täglich zu beginnen und diese Zeit erst nach mehreren Wochen zu verlängern. Ungeeignet sind heißer Asphalt sowie Wege, auf denen spitze Steine liegen."
+     ]
+    },
+    {
+     "no": "4",
+     "paragraphs": [
+      "Das Stadttheater hat einen Winter lang ausprobiert, was passiert, wenn der Vorhang donnerstags schon um 18 statt um 19.30 Uhr aufgeht. Das Ergebnis überrascht selbst die Theaterleitung: An diesen Abenden waren durchschnittlich 82 Prozent der Plätze besetzt, an den übrigen Wochentagen dagegen nur 64 Prozent. Begeistert sind vor allem Berufstätige, die am nächsten Morgen früh aufstehen müssen. Ab September beginnen deshalb auch die Dienstagsvorstellungen früher."
+     ]
+    },
+    {
+     "no": "5",
+     "paragraphs": [
+      "Nach den Feiertagen landen Tausende von Weihnachtsbäumen auf dem Müll, obwohl die Kamele und Ziegen im Tierpark an der Donau mit großer Begeisterung an frischen Zweigen knabbern. Angenommen werden dort allerdings nur Bäume, die Händler nicht verkaufen konnten, denn an geschmückten Exemplaren aus Wohnzimmern hängen häufig noch Kerzenreste oder kleine Metallhaken. Im vergangenen Januar haben die Tiere über 300 Stück gefressen; nur die dicken Stämme haben sie liegen lassen."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "no": "1",
+     "answer": "f"
+    },
+    {
+     "no": "2",
+     "answer": "b"
+    },
+    {
+     "no": "3",
+     "answer": "i"
+    },
+    {
+     "no": "4",
+     "answer": "d"
+    },
+    {
+     "no": "5",
+     "answer": "g"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 6–10 auf dem Antwortbogen.",
+   "kind": "article",
+   "title": "Gut geschlafen hinter Gittern",
+   "lead": "In der Kleinstadt Altenfels kann man freiwillig im Gefängnis übernachten – und bezahlt dafür sogar noch Geld.",
+   "paragraphs": [
+    "Wo früher sechzig Gefangene auf ihre Entlassung warteten, stehen heute Blumen vor den Fenstern, und zum Frühstück gibt es ein großzügiges Buffet. Hugo Hofstetter hat das Gebäude, das nach seiner Schließung elf Jahre lang leer stand, für einen einzigen Euro von der Stadt gekauft; der Umbau zum Hotel hat den gelernten Koch dagegen beinahe zwei Millionen gekostet.",
+    "Aus jeweils zwei Zellen ist ein Zimmer mit eigenem Bad geworden, und die schweren Eisentüren lassen sich nun auch von innen öffnen. Die Gitter vor den Fenstern wollte der Architekt ursprünglich entfernen, aber Hofstetter bestand darauf, dass sie bleiben, weil die Gäste seiner Meinung nach genau deswegen kommen.",
+    "An den Wochenenden sind die zweiundzwanzig Zimmer meistens ausgebucht, denn manche Menschen kommen aus reiner Neugier, und andere schenken ihrem Vorgesetzten zum Abschied eine Nacht im Gefängnis. Am häufigsten loben die Gäste jedoch, wie ruhig es ist, weil die Mauern einen Meter dick sind und Handys fast nirgends Empfang haben.",
+    "Einmal im Monat führt Quirin S. interessierte Besucher durch das Haus, in dem er als junger Mann selbst vierzehn Monate verbringen musste. Obwohl der 63-Jährige lange gezweifelt hat, ob er dieses Gebäude jemals wieder betreten möchte, erzählt er heute ganz offen von seinem schwierigen Neuanfang; das Honorar spendet er einem Jugendzentrum.",
+    "Nicht alle Einwohner waren von der Idee begeistert, denn einige fanden es geschmacklos, mit dem Unglück anderer Menschen Geld zu verdienen. Seit das Hotel vierzehn Arbeitsplätze geschaffen hat und auch die Restaurants am Marktplatz davon profitieren, beschwert sich kaum noch ein Nachbar."
+   ],
+   "source": "Hotel „Zelle 14“ in Altenfels · 22 Zimmer · Doppelzimmer ab 98 Euro · eine Führung pro Monat",
+   "taskInstruction": "",
+   "items": [
+    {
+     "no": "6",
+     "stem": "Hugo Hofstetter",
+     "options": {
+      "a": "hat für den Umbau viel mehr ausgegeben als für den Kauf.",
+      "b": "hat das Gebäude kurz nach der Schließung des Gefängnisses übernommen.",
+      "c": "hat in dem Gefängnis als Koch gearbeitet."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "7",
+     "stem": "Die Gitter an den Fenstern",
+     "options": {
+      "a": "wurden während des Umbaus auf Wunsch des Architekten entfernt.",
+      "b": "sind nach Hofstetters Ansicht für die Gäste interessant.",
+      "c": "können die Gäste von ihrem Zimmer aus selbst öffnen."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "8",
+     "stem": "Den Gästen gefällt besonders,",
+     "options": {
+      "a": "dass die Zimmer am Wochenende günstiger sind.",
+      "b": "dass man im ganzen Haus gut telefonieren kann.",
+      "c": "dass sie nachts durch nichts gestört werden."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "9",
+     "stem": "Quirin S.",
+     "options": {
+      "a": "behält das Geld für seine Führungen nicht.",
+      "b": "war gleich bereit, in das Gebäude zurückzukehren.",
+      "c": "arbeitet seit vierzehn Monaten für das Hotel."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "10",
+     "stem": "Die Einwohner von Altenfels",
+     "options": {
+      "a": "haben das Hotel von Anfang an unterstützt.",
+      "b": "sagen heute seltener etwas gegen das Hotel als am Anfang.",
+      "c": "ärgern sich, weil die Restaurants am Marktplatz weniger Gäste haben."
+     },
+     "answer": "b"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Markieren Sie Ihre Lösungen für die Aufgaben 11–20 auf dem Antwortbogen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x.",
+   "items": [
+    {
+     "no": "11",
+     "text": "Ihre Schwester kommt für zwei Nächte mit ihrem Baby. Sie brauchen ein kleines Bett.",
+     "answer": "f"
+    },
+    {
+     "no": "12",
+     "text": "Heute ist der 10. Mai. Für den 22. Mai suchen Sie eine Sportveranstaltung, bei der Sie mitlaufen können.",
+     "answer": "x"
+    },
+    {
+     "no": "13",
+     "text": "Sie spielen seit Jahren Schlagzeug und möchten endlich mit anderen Musik machen.",
+     "answer": "a"
+    },
+    {
+     "no": "14",
+     "text": "Sie arbeiten montags bis freitags in München und wollen nicht mehr mit dem Zug fahren.",
+     "answer": "e"
+    },
+    {
+     "no": "15",
+     "text": "Ihre neuen Kollegen sprechen Dialekt, und Sie verstehen in der Pause kaum ein Wort.",
+     "answer": "c"
+    },
+    {
+     "no": "16",
+     "text": "Zum Muttertag möchten Sie eine Massage verschenken, aber höchstens 40 Euro ausgeben.",
+     "answer": "x"
+    },
+    {
+     "no": "17",
+     "text": "Der alte Ring Ihrer Tante ist Ihnen zu groß. Sie möchten ihn trotzdem tragen.",
+     "answer": "j"
+    },
+    {
+     "no": "18",
+     "text": "Ihr Sohn ist 15 und soll im Frühjahr zwei Wochen lang einen Handwerksberuf kennenlernen.",
+     "answer": "i"
+    },
+    {
+     "no": "19",
+     "text": "Über Nacht hat es geschneit. Jemand muss Ihr Auto noch heute für den Winter fit machen.",
+     "answer": "d"
+    },
+    {
+     "no": "20",
+     "text": "Sie haben einen alten Ofen im Haus und brauchen für den Winter etwas zum Heizen.",
+     "answer": "k"
+    }
+   ],
+   "infos": [
+    {
+     "letter": "a",
+     "header": "Donaublitz",
+     "tag": "ROCKBAND",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Seit unser Trommler nach Hamburg umgezogen ist, suchen wir dringend Verstärkung, gern auch weibliche. Geprobt wird mittwochs, und im Sommer spielen wir regelmäßig auf Stadtfesten."
+     ],
+     "footer": "Tel. 0941 / 56 30 18"
+    },
+    {
+     "letter": "b",
+     "header": "Bummeln in München",
+     "tag": "",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Unser Reisebus bringt Sie samstags und sonntags bequem zum Einkaufen oder ins Museum, wobei wir morgens um acht am Hauptbahnhof starten und abends um halb neun zurückkehren."
+     ],
+     "footer": "19 € · hin und zurück · Tel. 0941 / 70 24 63"
+    },
+    {
+     "letter": "c",
+     "header": "Bairisch für Anfänger",
+     "tag": "Kulturverein Stadtamhof",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "An sechs Dienstagabenden erklären wir Zugezogenen die wichtigsten Wörter und Redensarten, üben Gespräche im Biergarten und singen gemeinsam ein Volkslied."
+     ],
+     "footer": "ab 4. Mai · Tel. 0941 / 29 85 07"
+    },
+    {
+     "letter": "d",
+     "header": "Werkstatt Rundum",
+     "tag": "REIFENSERVICE",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Während Sie bei uns einen Kaffee trinken, montieren wir Ihre Winterreifen – montags bis samstags von 8 bis 18 Uhr und selbstverständlich ohne Voranmeldung."
+     ],
+     "footer": "ab 35 € · Tel. 0941 / 83 11 40"
+    },
+    {
+     "letter": "e",
+     "header": "Fahrgemeinschaft",
+     "tag": "",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Da ich an allen Werktagen mit dem Auto nach München pendle, kann ich noch zwei Personen mitnehmen, die sich an den Benzinkosten beteiligen. Abfahrt ist um 6 Uhr, Rückfahrt um 17 Uhr."
+     ],
+     "footer": "Treffpunkt: Kumpfmühl · Tel. 0171 / 392 00 47"
+    },
+    {
+     "letter": "f",
+     "header": "Krabbelkiste",
+     "tag": "VERLEIH",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Für Familienbesuche und Ferien verleihen wir tageweise Reisebetten, Hochstühle und Kindersitze. Alles ist gründlich gereinigt und wird auf Wunsch sogar nach Hause geliefert."
+     ],
+     "footer": "ab 6 € pro Tag · Tel. 0941 / 40 92 75"
+    },
+    {
+     "letter": "g",
+     "header": "Frühlingslauf",
+     "tag": "FÜNF ODER ZEHN KILOMETER",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Am Samstag, dem 22. Mai, laufen Anfänger und Fortgeschrittene gemeinsam an der Donau entlang. Teilnehmen dürfen alle Erwachsenen, die sich bis zum 5. Mai anmelden."
+     ],
+     "footer": "Startgebühr 12 € · Tel. 0941 / 61 73 20"
+    },
+    {
+     "letter": "h",
+     "header": "Alles fürs Baby",
+     "tag": "ZU VERKAUFEN",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Weil unsere Zwillinge groß geworden sind, verkaufen wir zwei Gitterbetten, einen Wickeltisch und einen Kinderwagen, gern auch einzeln und nur an Selbstabholer."
+     ],
+     "footer": "zusammen 220 € · Tel. 0941 / 37 56 14"
+    },
+    {
+     "letter": "i",
+     "header": "Schreinerei Huth",
+     "tag": "Schülerpraktikum",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Jugendliche ab 14 Jahren können eine bis drei Wochen lang in unserer Werkstatt mithelfen, verschiedene Maschinen kennenlernen und am Ende ein selbst gebautes Regal mitnehmen."
+     ],
+     "footer": "Bewerbung: Tel. 0941 / 92 04 86"
+    },
+    {
+     "letter": "j",
+     "header": "Goldschmiede Ackerl",
+     "tag": "Schmuck mit Geschichte",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Wir reparieren und verändern Schmuckstücke, die Ihnen am Herzen liegen, machen Ringe enger oder weiter, erneuern kaputte Verschlüsse und polieren matte Broschen."
+     ],
+     "footer": "Haidplatz 5 · Tel. 0941 / 52 18 09"
+    },
+    {
+     "letter": "k",
+     "header": "Holzhof Grebe",
+     "tag": "LIEFERSERVICE",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Unser zwei Jahre lang getrocknetes Buchenholz brennt besonders sauber und wird, bereits fertig geschnitten, von unseren Fahrern bis vor Ihre Haustür geliefert."
+     ],
+     "footer": "ab 140 € · Tel. 0941 / 66 35 02"
+    },
+    {
+     "letter": "l",
+     "header": "Praxis Ruhepol",
+     "tag": "MASSAGEN",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Nach fünfzig Minuten bei uns fühlen sich die meisten Kundinnen und Kunden wie neugeboren. Eine Behandlung kostet 59 Euro, und auf Wunsch verschicken wir auch hübsch verpackte Gutscheine."
+     ],
+     "footer": "Mo–Sa 9–20 Uhr · Tel. 0941 / 18 47 29"
+    }
+   ]
+  },
+  "sb1": {
+   "instruction": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 21–30 auf dem Antwortbogen.",
+   "paragraphs": [
+    "Liebe Romy,",
+    "stell dir vor, seit Ostern bewohnen fünf Hühner unseren Garten, {{21}} wir niemals geplant hatten!",
+    "Unsere Nachbarin musste ins Seniorenheim umziehen, und {{22}} meine Töchter versprochen hatten, sich täglich um die Tiere zu kümmern, konnte ich nicht Nein sagen. Seitdem laufen die Mädchen bereits {{23}} dem Frühstück nach draußen und streiten höchstens darüber, {{24}} Huhn das größte Ei gelegt hat. Abends sperren wir die Tiere in {{25}} sicheren Stall, weil in der Nachbarschaft mehrmals ein Fuchs gesehen {{26}} ist. Ausgerechnet Berta, unsere kleinste Henne, fliegt regelmäßig über den Gartenzaun und spaziert durchs Dorf, als {{27}} ihr die gesamte Hauptstraße gehören.",
+    "Wenn du uns in den Sommerferien besuchst, brauchst du garantiert keine Eier {{28}}, und weil sich die Hühner {{29}} mit unserer Katze als auch mit kleinen Kindern verstehen, solltest du deinen Sohn unbedingt mitbringen. Schreib bald, wie es {{30}} in der neuen Abteilung gefällt!",
+    "Herzliche Grüße\ndeine Vroni"
+   ],
+   "items": [
+    {
+     "no": "21",
+     "options": {
+      "a": "das",
+      "b": "was",
+      "c": "dass"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "22",
+     "options": {
+      "a": "damit",
+      "b": "sodass",
+      "c": "nachdem"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "23",
+     "options": {
+      "a": "vor",
+      "b": "bevor",
+      "c": "vorher"
+     },
+     "answer": "a"
+    },
+    {
+     "no": "24",
+     "options": {
+      "a": "welcher",
+      "b": "welches",
+      "c": "welchem"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "25",
+     "options": {
+      "a": "einen",
+      "b": "einem",
+      "c": "ein"
+     },
+     "answer": "a"
+    },
+    {
+     "no": "26",
+     "options": {
+      "a": "geworden",
+      "b": "werden",
+      "c": "worden"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "27",
+     "options": {
+      "a": "hätte",
+      "b": "würde",
+      "c": "wäre"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "28",
+     "options": {
+      "a": "gekauft",
+      "b": "kaufst",
+      "c": "zu kaufen"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "29",
+     "options": {
+      "a": "sowohl",
+      "b": "entweder",
+      "c": "weder"
+     },
+     "answer": "a"
+    },
+    {
+     "no": "30",
+     "options": {
+      "a": "dich",
+      "b": "dir",
+      "c": "du"
+     },
+     "answer": "b"
+    }
+   ]
+  },
+  "sb2": {
+   "instruction": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Markieren Sie Ihre Lösungen für die Aufgaben 31–40 auf dem Antwortbogen.",
+   "title": "",
+   "paragraphs": [
+    "Haushüter gesucht\nVom 2. bis zum 22. August suchen wir eine zuverlässige Person, die in unserem Haus wohnt, den Garten gießt und unsere beiden Katzen füttert.\nFamilie Lechner · 93051 Regensburg",
+    "Sehr geehrte Familie Lechner,",
+    "Ihre Anzeige in der „Donaupost“ hat sofort mein {{31}} geweckt, weshalb ich mich Ihnen als zuverlässige Haushüterin vorstellen möchte.",
+    "Ich bin 28 Jahre alt, {{32}} aus Thessaloniki und schreibe zurzeit an der Universität Regensburg meine Masterarbeit. Weil in meinem Studentenwohnheim ständig gefeiert wird, wäre Ihr ruhiges Haus für mich der ideale {{33}} zum Arbeiten. Mit Katzen bin ich {{34}}, denn meine Großeltern hatten immer mindestens zwei. Auf mich können Sie sich wirklich {{35}}, und während Ihrer Abwesenheit würde ich selbstverständlich weder rauchen {{36}} fremde Personen einladen.",
+    "Allerdings würde ich vorher gern erfahren, wie oft der Rasen gemäht werden {{37}}, ob ich in der Küche sämtliche elektrischen Geräte {{38}} darf und an wen ich mich {{39}} kann, falls eines Ihrer Tiere plötzlich erkranken sollte.",
+    "Gern {{40}} ich Ihnen auch die Telefonnummer meiner früheren Vermieterin, damit Sie sich bei ihr persönlich über mich informieren können.",
+    "Mit freundlichen Grüßen\nDespina Nikolaidis"
+   ],
+   "words": {
+    "a": "AUFGEWACHSEN",
+    "b": "BENUTZEN",
+    "c": "DÜRFEN",
+    "d": "GEBE",
+    "e": "GEWACHSEN",
+    "f": "INTERESSE",
+    "g": "INTERESSIERT",
+    "h": "KÜMMERN",
+    "i": "MUSS",
+    "j": "NOCH",
+    "k": "ORT",
+    "l": "STAMME",
+    "m": "VERLASSEN",
+    "n": "WENDEN",
+    "o": "ZÄHLEN"
+   },
+   "items": [
+    {
+     "no": "31",
+     "answer": "f"
+    },
+    {
+     "no": "32",
+     "answer": "l"
+    },
+    {
+     "no": "33",
+     "answer": "k"
+    },
+    {
+     "no": "34",
+     "answer": "a"
+    },
+    {
+     "no": "35",
+     "answer": "m"
+    },
+    {
+     "no": "36",
+     "answer": "j"
+    },
+    {
+     "no": "37",
+     "answer": "i"
+    },
+    {
+     "no": "38",
+     "answer": "b"
+    },
+    {
+     "no": "39",
+     "answer": "n"
+    },
+    {
+     "no": "40",
+     "answer": "d"
+    }
+   ]
+  }
+ },
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 41–45. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 41–45. Sie haben dazu 30 Sekunden Zeit.",
+   "items": [
+    {
+     "no": "41",
+     "text": "Die Sprecherin wäre auch heute noch gern Tierärztin.",
+     "answer": "F"
+    },
+    {
+     "no": "42",
+     "text": "Der Sprecher hat sich mit seinem Beruf einen Kindheitstraum erfüllt.",
+     "answer": "R"
+    },
+    {
+     "no": "43",
+     "text": "Die Sprecherin ist immer noch böse auf ihre Eltern.",
+     "answer": "F"
+    },
+    {
+     "no": "44",
+     "text": "Dem Sprecher gefällt es, immer wieder etwas anderes zu arbeiten.",
+     "answer": "R"
+    },
+    {
+     "no": "45",
+     "text": "Die Sprecherin hofft, dass ihre Tochter eines Tages die Bäckerei übernimmt.",
+     "answer": "F"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 46–55. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 46–55. Sie haben dazu eine Minute Zeit.",
+   "items": [
+    {
+     "no": "46",
+     "text": "Früher war Frau Wimmer selbst Fußballspielerin.",
+     "answer": "R"
+    },
+    {
+     "no": "47",
+     "text": "Vor ihrem ersten Spiel als Schiedsrichterin hatte sie einen Kurs besucht.",
+     "answer": "F"
+    },
+    {
+     "no": "48",
+     "text": "Für ihre Arbeit als Schiedsrichterin bekommt sie kein Geld.",
+     "answer": "F"
+    },
+    {
+     "no": "49",
+     "text": "Während eines Spiels läuft sie mehr Kilometer als manche Spieler.",
+     "answer": "R"
+    },
+    {
+     "no": "50",
+     "text": "Am meisten ärgert sie sich über die Spieler.",
+     "answer": "F"
+    },
+    {
+     "no": "51",
+     "text": "Wegen eines Zuschauers hat sie schon einmal ein Spiel unterbrochen.",
+     "answer": "R"
+    },
+    {
+     "no": "52",
+     "text": "Sie pfeift auch die Spiele ihres eigenen Vereins.",
+     "answer": "F"
+    },
+    {
+     "no": "53",
+     "text": "Wenn sie sich geirrt hat, gibt sie das offen zu.",
+     "answer": "R"
+    },
+    {
+     "no": "54",
+     "text": "Einmal im Jahr muss sie eine Prüfung bestehen.",
+     "answer": "R"
+    },
+    {
+     "no": "55",
+     "text": "Sie wünscht sich, eines Tages in der Bundesliga zu pfeifen.",
+     "answer": "F"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören nun fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Markieren Sie Ihre Lösungen für die Aufgaben 56–60 auf dem Antwortbogen. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch.",
+   "readNote": "",
+   "items": [
+    {
+     "no": "56",
+     "text": "Die Reisegäste sollen an einer anderen Stelle wieder einsteigen.",
+     "answer": "R"
+    },
+    {
+     "no": "57",
+     "text": "Frau Novotná muss das Paket selbst bezahlen.",
+     "answer": "F"
+    },
+    {
+     "no": "58",
+     "text": "Nicht alle Gäste frühstücken zur gleichen Zeit.",
+     "answer": "R"
+    },
+    {
+     "no": "59",
+     "text": "Auf der Autobahn soll man im Auto warten.",
+     "answer": "F"
+    },
+    {
+     "no": "60",
+     "text": "Wer ein Kostüm trägt, bekommt etwas geschenkt.",
+     "answer": "R"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "intro": "",
+  "task": {
+   "lead": "Sie haben von Ihrer Vermieterin folgende E-Mail erhalten:",
+   "mail": [
+    "Guten Tag, Frau/Herr ______,",
+    "das Bad in Ihrer Wohnung ist inzwischen über dreißig Jahre alt, deshalb möchte ich es im kommenden Frühjahr erneuern lassen. Die Arbeiten dauern ungefähr zehn Tage.",
+    "Welcher Zeitraum würde Ihnen am besten passen? Tagsüber müsste jemand den Handwerkern die Tür öffnen. Und natürlich interessiert mich auch, was Sie sich für Ihr neues Bad wünschen.",
+    "Leider können Sie in diesen zehn Tagen zu Hause nicht duschen. Haben Sie schon eine Idee, oder soll ich Ihnen helfen, eine Lösung zu finden?",
+    "Mit freundlichen Grüßen\nTraudl Stadlbauer"
+   ],
+   "instruction": "Antworten Sie auf die E-Mail. Schreiben Sie etwas zu allen vier Punkten:",
+   "points": [
+    "wann Ihnen die Arbeiten am besten passen und warum",
+    "wer den Handwerkern die Tür öffnet",
+    "was Sie sich für das neue Bad wünschen",
+    "wo Sie in dieser Zeit duschen"
+   ],
+   "closing": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss.",
+   "model": {
+    "label": "Beispiel für eine Antwort, die alle vier Leitpunkte behandelt (ca. 150 Wörter)",
+    "text": "Betreff: Neues Bad im Frühjahr\n\nGuten Tag, Frau Stadlbauer,\n\nvielen Dank für Ihre E-Mail. Über ein neues Bad freue ich mich sehr.\n\nAm besten passt es mir ab dem 12. April. Im März schreibe ich drei Prüfungen, und zum Lernen brauche ich zu Hause Ruhe.\n\nMorgens kann ich den Handwerkern selbst öffnen, denn ich gehe erst um halb zehn zur Arbeit. Nachmittags ist mein Nachbar, Herr Brosius, zu Hause. Er hat einen Schlüssel für meine Wohnung und hilft gern.\n\nIch wünsche mir vor allem eine größere Dusche, eine Badewanne brauche ich nicht. Schön wären auch helle Fliesen und ein Schrank für die Handtücher. Das alte Fenster schließt leider nicht mehr richtig. Könnte man es bei dieser Gelegenheit reparieren?\n\nDuschen kann ich in dieser Zeit im Fitnessstudio, dort bin ich Mitglied. Sie müssen sich also um nichts kümmern.\n\nBitte sagen Sie mir Bescheid, sobald der Termin feststeht.\n\nMit freundlichen Grüßen\nTiago Castillo",
+    "marks": [
+     "",
+     "",
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "",
+     ""
+    ],
+    "notes": "Leitpunkte\n1 Termin, warum? → ab 12. April, im März Prüfungen\n2 Tür? → morgens selbst, nachmittags der Nachbar\n3 Wünsche? → größere Dusche, helle Fliesen, Schrank\n4 Duschen? → im Fitnessstudio\nAufbau\nBetreff · Anrede in der Sie-Form (Vermieterin, halbformell) · Einleitung mit Dank · Schluss mit Bitte · Grußformel und Name\nBewertung\nI Inhalt: alle vier Leitpunkte, passend zur Situation. Jeder fehlende Leitpunkt kostet eine Stufe.\nII Kommunikative Gestaltung: Register (Sie), Aufbau, Verknüpfungen wie denn, also, sobald.\nIII Formale Richtigkeit: Fehler dürfen das Verständnis nicht stören.\nTypische Fehler: einen Termin nennen, aber den Grund vergessen (Leitpunkt 1) · nur Fragen stellen, statt eigene Wünsche zu nennen (Leitpunkt 3) · Forderungen ohne höfliche Form (Ich will … statt Schön wäre …) · Grußformel wie an Freunde (Liebe Grüße)."
+   }
+  }
+ },
+ "notes": "Modelltest 10: Umfang nach telc Deutsch B1 / Zertifikat Deutsch, Übungstest 1 (alle Teile innerhalb von ±10 %). Wörter: LV1 340, LV2 283, Anzeigen 423, SB1 151, SB2 152, Hörtexte 339/470/345. LIX: LV1 51.1, LV2 50.8, LV3 52.7, SB1 47.6, SB2 46.8, HV1 42.7, HV2 42.0, HV3 43.7. Sprachbausteine Teil 2: Der erste Absatz in 'paragraphs' ist die Anzeige, auf die der Brief antwortet (im PDF als Kasten über dem Brief). Leseverstehen Teil 2: 'source' enthält die Infozeile unter dem Artikel. Hörtexte stehen im PDF auf Seite 22–23.",
+ "index": {
+  "short": "Gut geschlafen hinter Gittern · Schiedsrichterin im Fußball · Saubere Donau",
+  "hoeren": {
+   "t1": "Fünf kurze Texte",
+   "t2": "Gespräch mit Leni Wimmer: Schiedsrichterin im Fußball",
+   "t3": "Fünf kurze Texte"
+  },
+  "sb1": "E-Mail an Romy: Hühner im Garten",
+  "sb2": "Antwort auf eine Anzeige: Haushüter gesucht",
+  "schreiben": "Antwort an die Vermieterin: neues Bad",
+  "sprechen": {
+   "t2": "Nach der Schule erst einmal ins Ausland?",
+   "t3": "Saubere Donau: Aufräumen am Ufer"
+  }
+ }
+}

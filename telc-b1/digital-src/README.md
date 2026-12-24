@@ -8,15 +8,16 @@
 | `b2.template.html` | telc B2 시험 화면 원본(변경 없는 복사본). `make_template.py`의 입력입니다 |
 | `make_template.py` | `b2.template.html`에서 B1용 `template.html`을 만듭니다(Lesen·Hören·Schreiben 구성, 점수, 이메일 한 통, 단어 수 제한 없음) |
 | `data/mtN.json` | Modelltest N의 지문, 문항, 정답, 쓰기 과제, 모범 답안, 목록 페이지용 `index` 블록. 형식은 `SCHEMA.md` |
+| `in-arbeit/` | 음원을 기다리는 Modelltest(지금 9·10회)의 PDF와 `mtN.json`. 목록에는 「작업 중」으로 보이고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md` |
 | `build-digital.py` | `data`와 `template.html`을 합쳐 이 앱 폴더의 `digital.html`을 만듭니다. 음원 길이는 이 폴더의 MP3에서 읽어 Hören 시간(올림한 분 + 2분)을 정합니다 |
-| `build-index.py` | `data`, PDF, MP3로 이 앱 폴더의 `index.html`(표지·응시 방식·목록·시험별 페이지)을 만듭니다 |
+| `build-index.py` | `data`, PDF, MP3로 이 앱 폴더의 `index.html`(표지·응시 방식·목록·시험별 페이지)을 만듭니다. `in-arbeit/`에 있는 회차는 「작업 중」 줄로 넣습니다 |
 | `guidelib.py`, `build-guide.py`, `build-sprechen.py` | 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`)를 만듭니다. 글은 `guide-data.json`, `sprechen-data.json`에 있고, 모범 답안·대화의 단어 수가 범위를 벗어나면 빌드가 멈춥니다 |
 | `index-style.css` | `index.html`의 스타일 |
 | `erklaerung/` | Modelltest별 해설 페이지 원본(`erklaerung/README.md`). 해설 파일이 있으면 `build-index.py`가 시험 페이지에 「해설」 버튼을 넣습니다 |
 | `validate.py` | `data/mtN.json` 형식 검사. PDF에 글자층이 있으면 정답 40개를 Lösungsschlüssel와 대조하고 본문 누락을 찾습니다 |
 | `logo-small.png`, `logo-index.png` | 시험 화면, 목록 페이지의 로고 |
 | `fonts/pretendard-soda.woff`, `fonts/pretendard-index.woff` | Pretendard 중 시험 화면, 목록 페이지에 쓰는 글자만 담은 파일(SIL OFL 1.1) |
-| `make-font.py` | 시험 화면에 새 한글 문구를 넣어 글자가 빠지면 Pretendard 원본에서 글꼴 파일을 다시 만듭니다 |
+| `make-font.py` | 시험 화면에 새 한글 문구를 넣어 글자가 빠지면 Pretendard 원본에서 글꼴 파일을 다시 만듭니다. 목록 페이지의 글꼴은 `--index`를 붙여 만듭니다 |
 
 ## 다시 만들기
 
