@@ -6,7 +6,7 @@ telc Deutsch B1, B2, C1 Hochschule 모의고사(Modelltest)입니다. 페이퍼 
 
 | 폴더 | 내용 |
 |---|---|
-| `telc-b1/` | telc Deutsch B1, Modelltest 8개, 쓰기·말하기 시험 대비 가이드 |
+| `telc-b1/` | telc Deutsch B1, Modelltest 8개(9·10회는 작업 중), 쓰기·말하기 시험 대비 가이드 |
 | `telc-b2/` | telc Deutsch B2, Modelltest 7개 (페이퍼·디지털 모두), 쓰기·말하기 시험 대비 가이드, Modelltest 1–5 작문 연습(`… 작문 연습.html`, B1 답안을 B2 표현으로 고쳐 쓰기) |
 | `telc-c1-hs/` | telc Deutsch C1 Hochschule, Modelltest 8개 (Mündlich는 PDF로만, 디지털 화면 없음), 쓰기·말하기 시험 대비 가이드, 회차별 해설(`… 해설.html`) |
 | `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py` |
@@ -37,6 +37,10 @@ digital-src/     digital.html과 index.html의 원본(데이터, 템플릿, 빌�
 ## Modelltest 번호 표기 (2026.12.23)
 
 번호는 화면, 해설, 작문 연습, PDF의 표지와 정답 쪽 · 머리줄, 음원 제목에서 모두 아라비아 숫자로 적습니다(Modelltest 4). 화면의 번호는 `data/mtN.json`의 `id`에서 나옵니다. 새 Modelltest를 올릴 때는 PDF 표지와 Lösungsschlüssel 쪽의 번호도 아라비아 숫자인지 확인합니다. telc 채점표의 기준 번호(I, II, III)와 문법 이름(Konjunktiv II, Partizip II)은 그대로 로마 숫자로 적습니다.
+
+## 작업 중인 Modelltest (2026.12.24)
+
+음원이 아직 없는 Modelltest는 목록에 「작업 중」으로만 보이고 열리지 않습니다. 목록에서는 링크가 없는 줄 `<div class="tocl soon" aria-disabled="true">`로 넣고, PDF와 데이터는 앱 폴더가 아니라 `digital-src/in-arbeit/`에 둡니다. 지금은 telc B1 9·10회가 그렇습니다. 여는 방법은 `telc-b1/digital-src/in-arbeit/README.md`에 있습니다.
 
 ## 링크 이름 (2026.12.24)
 

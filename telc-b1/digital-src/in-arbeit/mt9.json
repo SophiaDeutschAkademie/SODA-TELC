@@ -1,0 +1,720 @@
+{
+ "id": 9,
+ "lesen": {
+  "t1": {
+   "instruction": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen. Markieren Sie Ihre Lösungen für die Aufgaben 1–5 auf dem Antwortbogen.",
+   "headlines": [
+    {
+     "letter": "a",
+     "text": "Langsam unterwegs und trotzdem viel erlebt"
+    },
+    {
+     "letter": "b",
+     "text": "Hunde dürfen künftig jeden Sonntag ins Freibad"
+    },
+    {
+     "letter": "c",
+     "text": "Grundschüler erinnern Erwachsene ans Tempolimit"
+    },
+    {
+     "letter": "d",
+     "text": "Krankenhaus bietet jungen Eltern einen Strickkurs an"
+    },
+    {
+     "letter": "e",
+     "text": "Letzter Badetag ist für Gäste mit vier Beinen"
+    },
+    {
+     "letter": "f",
+     "text": "Geschäfte müssen alte Gutscheine bar auszahlen"
+    },
+    {
+     "letter": "g",
+     "text": "Fahrer müssen vor Schulen jetzt mehr Strafe zahlen"
+    },
+    {
+     "letter": "h",
+     "text": "Vergessenes Geschenk ist immer noch etwas wert"
+    },
+    {
+     "letter": "i",
+     "text": "Praktische Tipps für den Urlaub ohne Auto"
+    },
+    {
+     "letter": "j",
+     "text": "Handarbeit hält die kleinsten Patienten warm"
+    }
+   ],
+   "texts": [
+    {
+     "no": "1",
+     "paragraphs": [
+      "Beim Aufräumen habe ich einen Gutschein für ein Kasseler Sportgeschäft wiedergefunden, den mir meine Kollegen im Mai 2024 zum Abschied überreicht haben. Kann ich damit überhaupt noch einkaufen?",
+      "Nach Auskunft unserer Expertin bleiben Gutscheine ohne Ablaufdatum normalerweise drei Jahre lang gültig, wobei diese Frist erst am Ende des Jahres beginnt, in dem sie gekauft wurden. Bis Silvester 2027 können Sie sich also noch etwas aussuchen; Bargeld müssen Ihnen die Verkäufer dafür allerdings nicht geben."
+     ]
+    },
+    {
+     "no": "2",
+     "paragraphs": [
+      "Am zweiten Sonntag im September endet im Waldschwimmbad die Badesaison, und wenige Tage später wird das Wasser aus den Becken gelassen. Dazwischen, nämlich am Montag, dem 13. September, dürfen dort ausnahmsweise Hunde schwimmen und um die Wette springen, während ihre Besitzer am Beckenrand warten. Der Eintritt beträgt drei Euro pro Hund, und sämtliche Einnahmen erhält das Kasseler Tierheim. Tiere, die sich mit anderen Hunden nicht vertragen, sollten lieber zu Hause bleiben."
+     ]
+    },
+    {
+     "no": "3",
+     "paragraphs": [
+      "Dreiundsechzig Tage lang ist der Journalist Arne Holtkamp ausschließlich mit Linienbussen quer durch Deutschland gefahren, von der dänischen Grenze bis zum Bodensee. In seinem Buch erzählt er von Fahrerinnen, die ihn zum Kaffee eingeladen haben, und von einer Nacht, die er in einer Turnhalle verbringen musste, weil der letzte Bus längst abgefahren war. Einen Reiseführer mit nützlichen Adressen darf man nicht erwarten, aber wer gern über Menschen liest, wird sich keine Minute langweilen."
+     ]
+    },
+    {
+     "no": "4",
+     "paragraphs": [
+      "Im Stadtteilzentrum Wehlheiden treffen sich jeden Dienstagnachmittag vierzehn Frauen und zwei Männer, um Mützen zu stricken, die kaum größer sind als eine Orange. Gedacht sind sie für Babys, die viel zu früh auf die Welt gekommen sind und mehrere Wochen im Klinikum verbringen müssen. „Für eine Mütze brauche ich ungefähr zwei Stunden“, sagt Gerlinde Amend, mit einundachtzig Jahren die älteste Teilnehmerin. Über 600 Stück hat die Gruppe im vergangenen Jahr verschenkt."
+     ]
+    },
+    {
+     "no": "5",
+     "paragraphs": [
+      "Saure Gesichter gab es gestern Vormittag in Bettenhausen, wo eine dritte Klasse gemeinsam mit der Polizei Autos angehalten hat. Wer zu schnell unterwegs war, bekam anstelle eines Strafzettels eine Zitrone und musste den Kindern verraten, warum er es so eilig hatte. Alle anderen durften sich über einen selbst gebackenen Keks freuen. Neunzehn von vierundachtzig Autofahrern fuhren schneller als die erlaubten dreißig Stundenkilometer."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "no": "1",
+     "answer": "h"
+    },
+    {
+     "no": "2",
+     "answer": "e"
+    },
+    {
+     "no": "3",
+     "answer": "a"
+    },
+    {
+     "no": "4",
+     "answer": "j"
+    },
+    {
+     "no": "5",
+     "answer": "c"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 6–10 auf dem Antwortbogen.",
+   "kind": "article",
+   "title": "Die Vorspeise bei Fremden",
+   "lead": "Beim Kasseler „Wanderessen“ kochen zweimal im Jahr fast hundert Menschen füreinander, von denen sich die meisten vorher noch nie gesehen haben.",
+   "paragraphs": [
+    "Nervös rührt Samuel Oyelaran in seiner winzigen Küche die Erdnusssuppe um, denn in wenigen Minuten werden vier Unbekannte an der Wohnungstür klingeln. Der Student aus Nigeria und seine Mitbewohnerin Hedda haben sich für die Vorspeise entschieden; bei wem die beiden anschließend den Hauptgang essen, erfahren sie erst später.",
+    "Organisiert wird der Abend seit neun Jahren von dem Verein „Offene Tische“, dessen Regeln schnell erklärt sind: Immer zwei Personen bilden ein Team und bereiten in der eigenen Küche einen von drei Gängen für zwei andere Teams zu. Nach anderthalb Stunden ziehen alle weiter, sodass man im Laufe des Abends an drei verschiedenen Tischen sitzt und zwölf neue Leute kennenlernt.",
+    "„Ob das Essen perfekt gelingt, ist beinahe Nebensache“, meint die Vereinsvorsitzende Rabea Umbach, die von teuren Zutaten ausdrücklich abrät, weil kein Team mehr als fünfundzwanzig Euro ausgeben soll. Die nächste Adresse steckt in einem verschlossenen Umschlag, der erst nach dem letzten Bissen geöffnet werden darf.",
+    "Trotz sorgfältiger Vorbereitung wartete im vergangenen Herbst ein Team zwanzig Minuten lang vor dem falschen Haus, und einem Gastgeber fiel der Nachtisch vom Balkon, wo er eigentlich abkühlen sollte. Ernsthaft gestritten hat sich bisher allerdings niemand, und zwei Paare, die sich an einem dieser Abende kennengelernt haben, sind mittlerweile verheiratet.",
+    "Um halb elf treffen sich alle Teilnehmenden in einer Kneipe am Königsplatz, wo bis weit nach Mitternacht Rezepte getauscht werden. Obwohl es für den nächsten Termin längst eine Warteliste gibt, will der Verein die Veranstaltung nicht vergrößern, weil sich sonst die Wege zwischen den Wohnungen kaum noch planen ließen."
+   ],
+   "source": "Wanderessen in Kassel · zweimal im Jahr · 96 Plätze · Anmeldung nur zu zweit",
+   "taskInstruction": "",
+   "items": [
+    {
+     "no": "6",
+     "stem": "Samuel Oyelaran",
+     "options": {
+      "a": "kocht an diesem Abend vor allem für seine Mitbewohnerin Hedda.",
+      "b": "hat seine Gäste schon bei einem früheren Treffen kennengelernt.",
+      "c": "weiß noch nicht, wen er nach dem ersten Gang besuchen wird."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "7",
+     "stem": "Wer beim „Wanderessen“ mitmacht,",
+     "options": {
+      "a": "muss an einem Abend drei verschiedene Gerichte zubereiten.",
+      "b": "isst jeden Gang des Menüs in einer anderen Wohnung.",
+      "c": "kocht in einer Küche, die dem Verein gehört."
+     },
+     "answer": "b"
+    },
+    {
+     "no": "8",
+     "stem": "Rabea Umbach findet,",
+     "options": {
+      "a": "dass man beim Einkaufen der Lebensmittel eher sparen sollte.",
+      "b": "dass vor allem erfahrene Köche teilnehmen sollten.",
+      "c": "dass die Teams den Weg zum nächsten Haus rechtzeitig planen müssen."
+     },
+     "answer": "a"
+    },
+    {
+     "no": "9",
+     "stem": "Bei früheren Treffen",
+     "options": {
+      "a": "haben vor allem verheiratete Paare gekocht.",
+      "b": "sind einige Gäste nach einem Streit nach Hause gegangen.",
+      "c": "gab es für manche Teams unangenehme Überraschungen."
+     },
+     "answer": "c"
+    },
+    {
+     "no": "10",
+     "stem": "In Zukunft",
+     "options": {
+      "a": "soll das „Wanderessen“ häufiger als bisher stattfinden.",
+      "b": "sollen nicht mehr Menschen teilnehmen als heute.",
+      "c": "sollen die Teams den ganzen Abend in einer Kneipe kochen."
+     },
+     "answer": "b"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Markieren Sie Ihre Lösungen für die Aufgaben 11–20 auf dem Antwortbogen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x.",
+   "items": [
+    {
+     "no": "11",
+     "text": "Von Ihrem Onkel haben Sie mehrere Hundert alte Bücher geerbt. Sie möchten sie verkaufen.",
+     "answer": "e"
+    },
+    {
+     "no": "12",
+     "text": "Im Januar sind Sie im Ausland, aber vor Ihrem Haus darf kein Schnee liegen bleiben.",
+     "answer": "j"
+    },
+    {
+     "no": "13",
+     "text": "Ihre 16-jährige Tochter möchte mit Kinderbetreuung Geld verdienen und sich darauf gut vorbereiten.",
+     "answer": "g"
+    },
+    {
+     "no": "14",
+     "text": "Am Donnerstagabend möchten Sie mit Kollegen ausgehen und zeigen, wie viel Sie wissen.",
+     "answer": "d"
+    },
+    {
+     "no": "15",
+     "text": "Sie möchten am Samstag zu dritt aus einem verschlossenen Zimmer entkommen und dabei Rätsel lösen.",
+     "answer": "x"
+    },
+    {
+     "no": "16",
+     "text": "Es ist Mittwoch, 20 Uhr. Morgen früh muss Ihre Schwester ihre Abschlussarbeit als gebundenes Buch abgeben.",
+     "answer": "f"
+    },
+    {
+     "no": "17",
+     "text": "Ihr Großvater wohnt allein. Er kann nicht mehr kochen, möchte aber mittags warm essen.",
+     "answer": "h"
+    },
+    {
+     "no": "18",
+     "text": "Im Februar besuchen Sie Ihre Nichten. Sie möchten mit ihnen Rodelbahn fahren.",
+     "answer": "x"
+    },
+    {
+     "no": "19",
+     "text": "Wegen Ihrer kleinen Kinder suchen Sie eine Arbeit, die Sie abends zu Hause erledigen können.",
+     "answer": "c"
+    },
+    {
+     "no": "20",
+     "text": "Ihr Bruder darf seit Kurzem Motorrad fahren und möchte im Mai eine Tour machen, besitzt aber selbst keins.",
+     "answer": "i"
+    }
+   ],
+   "infos": [
+    {
+     "letter": "a",
+     "header": "Rodeln im Grünen",
+     "tag": "",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Bei trockenem Wetter geht es auf unserer 900 Meter langen Bahn von April bis Oktober täglich ins Tal; Kinder unter acht Jahren müssen von Erwachsenen begleitet werden."
+     ],
+     "footer": "3,50 € · pro Fahrt · Tel. 0561 / 47 30 12"
+    },
+    {
+     "letter": "b",
+     "header": "Raum Dreizehn",
+     "tag": "RÄTSELSPIEL",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Sie werden eingeschlossen und haben genau sechzig Minuten Zeit, um mithilfe versteckter Hinweise den Schlüssel zu finden. Gespielt wird täglich in Teams von vier bis sieben Personen."
+     ],
+     "footer": "Tel. 0561 / 28 66 90"
+    },
+    {
+     "letter": "c",
+     "header": "Institut Stimmungsbild",
+     "tag": "NEBENJOB",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Für unsere Umfragen suchen wir freundliche Interviewer, die zwischen 17 und 20 Uhr von der eigenen Wohnung aus telefonieren. Die Technik stellen wir, bezahlt werden 16 Euro pro Stunde."
+     ],
+     "footer": "Bewerbung: Tel. 0561 / 90 15 77"
+    },
+    {
+     "letter": "d",
+     "header": "Großes Kneipenquiz",
+     "tag": "GASTHAUS ZUM BÄREN",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Jeden Donnerstag um 20 Uhr stellen wir dreißig Fragen aus Geschichte, Sport und Musik. Die beste Mannschaft bekommt ihr Abendessen und sämtliche Getränke geschenkt."
+     ],
+     "footer": "Teilnahme 2 € · Tel. 0561 / 33 84 06"
+    },
+    {
+     "letter": "e",
+     "header": "Antiquariat Eselsohr",
+     "tag": "An- und Verkauf",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Wir interessieren uns für komplette Bibliotheken ebenso wie für wertvolle Einzelstücke, besuchen Sie zu Hause, machen Ihnen ein faires Angebot und bezahlen sofort."
+     ],
+     "footer": "Tel. 0561 / 71 22 48"
+    },
+    {
+     "letter": "f",
+     "header": "Copyshop am Campus",
+     "tag": "DRUCKEN UND BINDEN",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Dreißig Minuten nachdem Sie uns Ihre Datei geschickt haben, liegt Ihre Arbeit fertig gebunden bereit. Unser Geschäft ist werktags durchgehend von 8 bis 23 Uhr geöffnet."
+     ],
+     "footer": "Moritzstraße 18 · ab 12 € · Tel. 0561 / 80 43 21"
+    },
+    {
+     "letter": "g",
+     "header": "Fit als Babysitter",
+     "tag": "Familienzentrum Bettenhausen",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "An zwei Samstagen lernen Jugendliche ab 15 Jahren, wie man Kleinkinder beschäftigt, Babys wickelt und im Notfall richtig reagiert. Am Ende bekommen alle Teilnehmenden eine Bescheinigung."
+     ],
+     "footer": "Kosten: 35 € · Tel. 0561 / 52 09 63"
+    },
+    {
+     "letter": "h",
+     "header": "Küche Herzhaft",
+     "tag": "Essen auf Rädern",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Zwischen 11 und 13 Uhr bringen unsere Fahrer täglich ein frisch gekochtes Gericht heiß an Ihre Wohnungstür. Sie haben die Wahl zwischen vier Menüs, darunter ein vegetarisches."
+     ],
+     "footer": "ab 8,90 € · Tel. 0561 / 64 17 35"
+    },
+    {
+     "letter": "i",
+     "header": "Kurvenglück",
+     "tag": "MOTORRADVERLEIH",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Von April bis Oktober vermieten wir gepflegte Maschinen tageweise oder übers Wochenende; Helm und Schutzkleidung sind im Preis enthalten. Mitzubringen ist nur Ihr Führerschein."
+     ],
+     "footer": "Tel. 0561 / 93 40 08"
+    },
+    {
+     "letter": "j",
+     "header": "Firma Flocke",
+     "tag": "WINTERDIENST",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Damit auf Ihrem Gehweg niemand ausrutscht, räumen und streuen wir von November bis März schon vor sieben Uhr morgens, auch an Sonn- und Feiertagen."
+     ],
+     "footer": "Tel. 0561 / 26 70 58"
+    },
+    {
+     "letter": "k",
+     "header": "Bücherbasar",
+     "tag": "SPENDEN GESUCHT",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Für unseren Basar am 5. Juni freuen wir uns über gut erhaltene Romane und Kinderbücher als Geschenk, höchstens zwei Kartons pro Haushalt."
+     ],
+     "footer": "Gemeindehaus West · Tel. 0561 / 38 55 14"
+    },
+    {
+     "letter": "l",
+     "header": "Telefonservice Nord",
+     "tag": "",
+     "title": "",
+     "subtitle": "",
+     "facts": [],
+     "body": [
+      "Wir suchen Mitarbeitende, die abends zwischen 18 und 22 Uhr Bestellungen entgegennehmen. Ihr Arbeitsplatz befindet sich in unserem Büro; Homeoffice ist nicht möglich."
+     ],
+     "footer": "15,50 € pro Stunde · Tel. 0561 / 44 08 29"
+    }
+   ]
+  },
+  "sb1": {
+   "instruction": "Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 21–30 auf dem Antwortbogen.",
+   "paragraphs": [
+    "Liebe Esther,",
+    "{{21}} meine drei Neffen gestern Abend abgereist sind, herrscht in meiner Wohnung endlich wieder Ruhe.",
+    "Meine Schwester wollte ein romantisches Wochenende in Prag verbringen, weshalb ich mich um die achtjährigen Zwillinge und {{22}} kleinen Bruder gekümmert habe. Schon beim Frühstück haben die Großen darüber gestritten, {{23}} auf dem blauen Stuhl sitzen darf, und nachmittags ist der Jüngste im Auepark ins Wasser gefallen, sodass wir mit {{24}} Schuhen nach Hause laufen mussten. Glücklicherweise hat uns eine Nachbarin, {{25}} Kinder längst erwachsen sind, einen riesigen Topf Nudeln gebracht, sonst {{26}} wir hungrig ins Bett gegangen. Die drei sind allerdings erst {{27}} Mitternacht eingeschlafen.",
+    "Am Sonntag habe ich sie im Wohnzimmer eine Höhle aus Wolldecken bauen {{28}}, und plötzlich war alles friedlich. Jetzt verstehe ich viel {{29}}, warum meine Schwester ständig erschöpft ist, aber Kinder kosten nicht nur Kraft, {{30}} bringen auch unglaublich viel Freude.",
+    "Herzliche Grüße\ndeine Tilda"
+   ],
+   "items": [
+    {
+     "no": "21",
+     "options": {
+      "a": "nachher",
+      "b": "danach",
+      "c": "seitdem"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "22",
+     "options": {
+      "a": "ihren",
+      "b": "ihrem",
+      "c": "ihre"
+     },
+     "answer": "a"
+    },
+    {
+     "no": "23",
+     "options": {
+      "a": "wen",
+      "b": "wer",
+      "c": "was"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "24",
+     "options": {
+      "a": "nasse",
+      "b": "nassen",
+      "c": "nasser"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "25",
+     "options": {
+      "a": "die",
+      "b": "denen",
+      "c": "deren"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "26",
+     "options": {
+      "a": "wären",
+      "b": "hätten",
+      "c": "würden"
+     },
+     "answer": "a"
+    },
+    {
+     "no": "27",
+     "options": {
+      "a": "seit",
+      "b": "zwischen",
+      "c": "gegen"
+     },
+     "answer": "c"
+    },
+    {
+     "no": "28",
+     "options": {
+      "a": "gelassen",
+      "b": "lassen",
+      "c": "lässt"
+     },
+     "answer": "b"
+    },
+    {
+     "no": "29",
+     "options": {
+      "a": "besser",
+      "b": "gut",
+      "c": "am besten"
+     },
+     "answer": "a"
+    },
+    {
+     "no": "30",
+     "options": {
+      "a": "aber",
+      "b": "doch",
+      "c": "sondern"
+     },
+     "answer": "c"
+    }
+   ]
+  },
+  "sb2": {
+   "instruction": "Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal. Markieren Sie Ihre Lösungen für die Aufgaben 31–40 auf dem Antwortbogen.",
+   "title": "",
+   "paragraphs": [
+    "Urlaub im Wohnmobil\nWir vermieten zwei moderne Fahrzeuge mit jeweils vier Schlafplätzen, Küche und Dusche. Bei Problemen helfen wir Ihnen auch unterwegs jederzeit telefonisch weiter.\nRollende Ferien · Familie Kersting · 34128 Kassel",
+    "Sehr geehrte Familie Kersting,",
+    "in einer Reisezeitschrift {{31}} ich auf Ihre Anzeige gestoßen, und da meine Frau und ich vom 10. bis zum 24. Juli mit unseren beiden Söhnen durch Dänemark reisen möchten, habe ich einige Fragen zu Ihren Wohnmobilen.",
+    "Wir sind {{32}} schon häufig mit dem Zelt verreist, haben aber noch nie ein so großes Fahrzeug gefahren. Hilfreich wäre es daher, wenn Sie uns vor der Abfahrt die gesamte Technik in Ruhe {{33}} könnten. Reicht für Ihre Modelle ein gewöhnlicher Führerschein, und in welcher {{34}} müssen wir eine Kaution bezahlen? Außerdem möchten wir wissen, ob wir unseren kleinen Hund {{35}} dürfen und wer die Reparaturkosten übernimmt, falls unterwegs ein {{36}} entsteht.",
+    "Könnten wir das Wohnmobil schon am Freitagabend {{37}} erst am Samstagmorgen abholen, und ist die {{38}} am letzten Urlaubstag auch nach 18 Uhr möglich?",
+    "Bitte teilen Sie uns möglichst bald mit, ob eines der Fahrzeuge in diesem Zeitraum noch {{39}} ist und bis wann wir uns {{40}} müssen.",
+    "Mit freundlichen Grüßen\nDariusz Lukasik"
+   ],
+   "words": {
+    "a": "BIN",
+    "b": "ENTSCHEIDEN",
+    "c": "ENTSCHIEDEN",
+    "d": "ERKLÄREN",
+    "e": "FREI",
+    "f": "HABE",
+    "g": "HÖHE",
+    "h": "MITKOMMEN",
+    "i": "MITNEHMEN",
+    "j": "PREIS",
+    "k": "RÜCKGABE",
+    "l": "SCHADE",
+    "m": "SCHADEN",
+    "n": "STATT",
+    "o": "ZWAR"
+   },
+   "items": [
+    {
+     "no": "31",
+     "answer": "a"
+    },
+    {
+     "no": "32",
+     "answer": "o"
+    },
+    {
+     "no": "33",
+     "answer": "d"
+    },
+    {
+     "no": "34",
+     "answer": "g"
+    },
+    {
+     "no": "35",
+     "answer": "i"
+    },
+    {
+     "no": "36",
+     "answer": "m"
+    },
+    {
+     "no": "37",
+     "answer": "n"
+    },
+    {
+     "no": "38",
+     "answer": "k"
+    },
+    {
+     "no": "39",
+     "answer": "e"
+    },
+    {
+     "no": "40",
+     "answer": "b"
+    }
+   ]
+  }
+ },
+ "hoeren": {
+  "t1": {
+   "instruction": "Sie hören nun fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören diese Texte nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 41–45. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 41–45. Sie haben dazu 30 Sekunden Zeit.",
+   "items": [
+    {
+     "no": "41",
+     "text": "Die Sprecherin steht an ihrem Geburtstag gern im Mittelpunkt.",
+     "answer": "R"
+    },
+    {
+     "no": "42",
+     "text": "Der Sprecher freut sich, wenn ihm seine Kollegen zum Geburtstag gratulieren.",
+     "answer": "F"
+    },
+    {
+     "no": "43",
+     "text": "Die Sprecherin findet es besser, mit wenigen Menschen zu feiern.",
+     "answer": "R"
+    },
+    {
+     "no": "44",
+     "text": "Der Sprecher ist traurig, dass er an seinem Geburtstag arbeiten muss.",
+     "answer": "F"
+    },
+    {
+     "no": "45",
+     "text": "Der Sprecherin ist gemeinsamer Spaß wichtiger als gekaufte Geschenke.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t2": {
+   "instruction": "Sie hören nun ein Gespräch. Dazu sollen Sie zehn Aufgaben lösen. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig oder falsch sind. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 46–55. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch auf dem Antwortbogen.",
+   "readNote": "Lesen Sie jetzt die Aufgaben 46–55. Sie haben dazu eine Minute Zeit.",
+   "items": [
+    {
+     "no": "46",
+     "text": "Herr Rohde wollte schon immer Hausmeister werden.",
+     "answer": "F"
+    },
+    {
+     "no": "47",
+     "text": "Morgens kommt Herr Rohde als Erster in die Schule.",
+     "answer": "R"
+    },
+    {
+     "no": "48",
+     "text": "Herr Rohde ist die meiste Zeit mit Reparaturen beschäftigt.",
+     "answer": "F"
+    },
+    {
+     "no": "49",
+     "text": "Wenn es schneit, steht Herr Rohde mitten in der Nacht auf.",
+     "answer": "R"
+    },
+    {
+     "no": "50",
+     "text": "Kleidung, die niemand abholt, wirft Herr Rohde nach einiger Zeit weg.",
+     "answer": "F"
+    },
+    {
+     "no": "51",
+     "text": "Manche Kinder erzählen Herrn Rohde von ihren Problemen.",
+     "answer": "R"
+    },
+    {
+     "no": "52",
+     "text": "Herr Rohde bringt Schülern auch etwas Praktisches bei.",
+     "answer": "R"
+    },
+    {
+     "no": "53",
+     "text": "In den Sommerferien hat Herr Rohde sechs Wochen frei.",
+     "answer": "F"
+    },
+    {
+     "no": "54",
+     "text": "Herr Rohde wohnt auf dem Gelände der Schule.",
+     "answer": "F"
+    },
+    {
+     "no": "55",
+     "text": "Als Rentner möchte er den Kontakt zu den Kindern behalten.",
+     "answer": "R"
+    }
+   ]
+  },
+  "t3": {
+   "instruction": "Sie hören nun fünf kurze Texte. Dazu sollen Sie fünf Aufgaben lösen. Sie hören jeden Text zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig oder falsch sind. Markieren Sie Ihre Lösungen für die Aufgaben 56–60 auf dem Antwortbogen. Markieren Sie PLUS (+) gleich richtig und MINUS (–) gleich falsch.",
+   "readNote": "",
+   "items": [
+    {
+     "no": "56",
+     "text": "Das Endspiel fängt später an als geplant.",
+     "answer": "F"
+    },
+    {
+     "no": "57",
+     "text": "Frau Farhadi bezahlt nicht mehr als vereinbart.",
+     "answer": "R"
+    },
+    {
+     "no": "58",
+     "text": "Das Theaterstück wird an einem anderen Tag gezeigt.",
+     "answer": "F"
+    },
+    {
+     "no": "59",
+     "text": "Für die Wasserspiele braucht man eine Eintrittskarte.",
+     "answer": "F"
+    },
+    {
+     "no": "60",
+     "text": "Musikwünsche nimmt der Sender heute nur telefonisch an.",
+     "answer": "R"
+    }
+   ]
+  }
+ },
+ "schreiben": {
+  "intro": "",
+  "task": {
+   "lead": "Sie haben von Ihrer Freundin Milena aus Linz folgende E-Mail erhalten:",
+   "mail": [
+    "Hallo ______,",
+    "du wirst staunen: Ich möchte deine Muttersprache lernen! Seit dem Sommer arbeitet bei uns eine Kollegin aus deinem Heimatland, und wir verstehen uns so gut, dass ich sie bald mit ein paar Sätzen überraschen will.",
+    "Leider weiß ich überhaupt nicht, womit ich anfangen soll. Ist deine Sprache schwer? Und was hat dir am meisten geholfen, als du Deutsch gelernt hast? Einen Kurs habe ich hier in Linz nicht gefunden.",
+    "Vielleicht hast du ja Lust, ab und zu mit mir zu üben?",
+    "Liebe Grüße\nMilena"
+   ],
+   "instruction": "Antworten Sie auf die E-Mail. Schreiben Sie etwas zu allen vier Punkten:",
+   "points": [
+    "was an Ihrer Sprache leicht oder schwer ist",
+    "wie Milena am besten anfangen sollte",
+    "was Ihnen selbst beim Deutschlernen geholfen hat",
+    "ob und wie Sie mit Milena üben können"
+   ],
+   "closing": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss.",
+   "model": {
+    "label": "Beispiel für eine Antwort, die alle vier Leitpunkte behandelt (ca. 150 Wörter)",
+    "text": "Betreff: Persisch lernen – tolle Idee!\n\nLiebe Milena,\n\ndeine Nachricht hat mich sehr gefreut! Dass du Persisch lernen willst, finde ich großartig.\n\nDie Grammatik ist leichter, als du denkst, denn bei uns gibt es kein „der, die, das“. Schwer ist am Anfang nur die Schrift, weil wir von rechts nach links schreiben.\n\nFang deshalb lieber mit dem Sprechen an! Lern zuerst zehn kurze Sätze, zum Beispiel für die Begrüßung, und hör dir jeden Tag ein persisches Lied an.\n\nMir haben beim Deutschlernen vor allem Filme mit Untertiteln geholfen. Außerdem habe ich neue Wörter auf Zettel geschrieben und in der ganzen Wohnung aufgehängt.\n\nNatürlich übe ich gern mit dir. Wie wäre es, wenn wir jeden Sonntagabend eine halbe Stunde telefonieren? Am Samstag schicke ich dir ein paar Sätze als Sprachnachricht, dann kannst du sie so oft hören, wie du willst.\n\nSchreib mir bitte, ob dir der Termin passt. Deine Kollegin wird sich sicher freuen!\n\nLiebe Grüße\nNavid",
+    "marks": [
+     "",
+     "",
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "",
+     ""
+    ],
+    "notes": "Leitpunkte\n1 leicht oder schwer? → kein „der, die, das“, aber eine andere Schrift\n2 Anfang? → zuerst sprechen, zehn Sätze, Lieder\n3 eigene Erfahrung? → Filme mit Untertiteln, Zettel\n4 zusammen üben? → ja, sonntags am Telefon\nAufbau\nBetreff · Anrede in der Du-Form (Freundin, persönlich) · Einleitung mit Reaktion auf die Nachricht · Schluss · Grußformel und Name\nBewertung\nI Inhalt: alle vier Leitpunkte, passend zur Situation. Jeder fehlende Leitpunkt kostet eine Stufe.\nII Kommunikative Gestaltung: Register (du), Aufbau, Verknüpfungen wie denn, weil, deshalb, außerdem.\nIII Formale Richtigkeit: Fehler dürfen das Verständnis nicht stören.\nTypische Fehler: nur allgemein schreiben, wie man Sprachen lernt, und nichts über die eigene Sprache sagen (Leitpunkt 1) · zusagen, aber nicht erklären, wie man zusammen übt (Leitpunkt 4) · Sie statt du, obwohl Milena eine Freundin ist."
+   }
+  }
+ },
+ "notes": "Modelltest 9: Umfang nach telc Deutsch B1 / Zertifikat Deutsch, Übungstest 1 (alle Teile innerhalb von ±10 %). Wörter: LV1 351, LV2 289, Anzeigen 426, SB1 148, SB2 165, Hörtexte 339/471/315. LIX: LV1 51.0, LV2 50.9, LV3 49.9, SB1 46.6, SB2 47.4, HV1 42.7, HV2 42.3, HV3 44.3. Sprachbausteine Teil 2: Der erste Absatz in 'paragraphs' ist die Anzeige, auf die der Brief antwortet (im PDF als Kasten über dem Brief). Leseverstehen Teil 2: 'source' enthält die Infozeile unter dem Artikel. Hörtexte stehen im PDF auf Seite 22–23.",
+ "index": {
+  "short": "Die Vorspeise bei Fremden · Hausmeister an einer Grundschule · Sportnachmittag",
+  "hoeren": {
+   "t1": "Fünf kurze Texte",
+   "t2": "Gespräch mit Gernot Rohde: Hausmeister an einer Grundschule",
+   "t3": "Fünf kurze Texte"
+  },
+  "sb1": "E-Mail an Esther: Wochenende mit den Neffen",
+  "sb2": "Anfrage: Wohnmobil für den Sommerurlaub",
+  "schreiben": "Antwort an Milena: Ihre Muttersprache",
+  "sprechen": {
+   "t2": "Urlaub: genau planen oder spontan losfahren?",
+   "t3": "Sportnachmittag mit dem Nachbarkurs"
+  }
+ }
+}
