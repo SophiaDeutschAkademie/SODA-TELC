@@ -3,8 +3,8 @@
 
 python3 digital-src/build-index.py        # 이 앱 폴더의 index.html을 다시 씁니다
 
-필요한 것: 이 앱 폴더의 `telc B1 Modelltest N.pdf`, `telc B1 Modelltest N.1.mp3` ~ `N.3.mp3`, digital-src/data/mtN.json
-(`index` 블록: 목록용 제목·주제), ffprobe(음원 길이)
+필요한 것: 이 앱 폴더의 `telc B1 Modelltest N.pdf`, digital-src/data/mtN.json(`index` 블록: 목록용 제목·주제),
+음원 길이(audiolib.py: 1–8회는 이 앱 폴더의 MP3, 9회부터는 SODA-TELC-AUDIO 저장소의 telc-b1/ 또는 audio.json)
 
 digital-src/in-arbeit/mtN.json이 있는 회차(음원 대기)는 두 목록에 링크 없는 「작업 중」 줄로만 나옵니다.
 """
@@ -20,6 +20,8 @@ import sys
 from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import audiolib  # noqa: E402
 LEVEL = "B1"
 PREFIX = "sodaTelcB1.v1."
 PDF_PAGES = {"lesen": [2, 4, 6, 9, 10], "hoeren": [11, 12, 13], "schreiben": 14, "sprechen": [15, 16, 18],
@@ -47,12 +49,6 @@ def check_glyphs(font_path, text):
         print("Hinweis: Diese Zeichen fehlen in fonts/pretendard-index.woff und erscheinen in der Systemschrift:", "".join(missing))
 
 
-def duration(path):
-    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
-                         capture_output=True, text=True, check=True).stdout.strip()
-    return float(out)
-
-
 def mmss(sec):
     s = int(round(sec))
     return f"{s // 60}:{s % 60:02d}"
@@ -68,18 +64,13 @@ class Test:
         self.d = json.load(open(os.path.join(HERE, "data", f"mt{n}.json"), encoding="utf-8"))
         self.nr = str(self.d["id"])
         self.pdf = quote(f"telc {LEVEL} Modelltest {n}.pdf")
-        self.dur = []
-        for k in range(1, 4):
-            fp = os.path.join(repo, f"telc {LEVEL} Modelltest {n}.{k}.mp3")
-            if not os.path.exists(fp):
-                sys.exit(f"Audio fehlt: {fp}")
-            self.dur.append(duration(fp))
+        self.dur = audiolib.durations(n, repo)
         if not os.path.exists(os.path.join(repo, f"telc {LEVEL} Modelltest {n}.pdf")):
             sys.exit(f"PDF fehlt: Modelltest {n}")
         self.hoeren_min = int(-(-sum(self.dur) // 60)) + 2   # wie in build-digital.py
 
     def mp3(self, k):
-        return quote(f"telc {LEVEL} Modelltest {self.n}.{k}.mp3")
+        return audiolib.src(self.n, k)
 
     def pg(self, p):
         return f'{self.pdf}#page={p}'
@@ -133,7 +124,7 @@ def paper_page(t):
     out.append('<div class="mod"><h3 lang="de">Leseverstehen und Sprachbausteine<small>90 Min.</small></h3>')
     out.append(item("Lesen 1", "Fünf kurze Texte", "Überschriften a–j · Zuordnung · 1–5 · Seite 2–3", link(t, pl[0])))
     out.append(item("Lesen 2", L["t2"]["title"], "Zeitungsartikel · a / b / c · 6–10 · Seite 4–5", link(t, pl[1])))
-    out.append(item("Lesen 3", "Situationen und Anzeigen", "Situationen 11–20 · Anzeigen a–l · eine Situation ohne Lösung (x) · Seite 6–8", link(t, pl[2])))
+    out.append(item("Lesen 3", "Situationen und Anzeigen", "Situationen 11–20 · Anzeigen a–l · keine passende Anzeige: x · Seite 6–8", link(t, pl[2])))
     out.append(item("Sprache 1", ix["sb1"], "Grammatik · a / b / c · 21–30", link(t, pl[3])))
     out.append(item("Sprache 2", ix["sb2"], "Wortschatz · Wortkasten a–o · 31–40", link(t, pl[4])))
     out.append('</div>')
