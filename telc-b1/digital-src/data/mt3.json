@@ -497,7 +497,7 @@
      "no": "29",
      "options": {
       "a": "jedenfalls",
-      "b": "allenfalls",
+      "b": "keinesfalls",
       "c": "notfalls"
      },
      "answer": "c"
