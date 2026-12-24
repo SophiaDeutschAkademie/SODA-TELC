@@ -572,11 +572,11 @@
           "no": "55",
           "stem": "Im Vergleich zu den Wäldern der Erde",
           "options": {
-            "a": "wachsen Moore deutlich schneller nach.",
-            "b": "binden Moore erheblich mehr Kohlenstoff.",
+            "a": "binden Moore erheblich mehr Kohlenstoff.",
+            "b": "wachsen Moore deutlich schneller nach.",
             "c": "verrotten Pflanzen im Moor besonders rasch."
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "56",
@@ -613,10 +613,10 @@
           "stem": "Wird ein Moor wiedervernässt,",
           "options": {
             "a": "verschlechtert sich die Klimabilanz auf lange Sicht.",
-            "b": "sinken die Emissionen ohne nennenswerte Verzögerung.",
-            "c": "kehrt die ursprüngliche Pflanzenwelt umgehend dorthin zurück."
+            "b": "kehrt die ursprüngliche Pflanzenwelt umgehend dorthin zurück.",
+            "c": "sinken die Emissionen ohne nennenswerte Verzögerung."
           },
-          "answer": "b"
+          "answer": "c"
         },
         {
           "no": "60",
@@ -652,21 +652,21 @@
           "no": "63",
           "stem": "Für Dr. Clausens Forschung sind Moore vor allem wertvoll, weil",
           "options": {
-            "a": "sich an ihnen vergangene Landschaften ablesen lassen.",
-            "b": "die Knochen menschlicher Überreste darin nicht zerfallen.",
+            "a": "die Knochen menschlicher Überreste darin nicht zerfallen.",
+            "b": "sich an ihnen vergangene Landschaften ablesen lassen.",
             "c": "seltene Blütenpflanzen dort bis heute überdauert haben."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "64",
           "stem": "Der Moorschutz kommt nach Dr. Clausen nur schleppend voran, weil",
           "options": {
             "a": "sich in der Bevölkerung kaum jemand dafür interessiert.",
-            "b": "die bewilligten Fördermittel bereits aufgebraucht sind.",
-            "c": "sich die behördlichen Verfahren zu lange hinziehen."
+            "b": "sich die behördlichen Verfahren zu lange hinziehen.",
+            "c": "die bewilligten Fördermittel bereits aufgebraucht sind."
           },
-          "answer": "c"
+          "answer": "b"
         }
       ]
     },

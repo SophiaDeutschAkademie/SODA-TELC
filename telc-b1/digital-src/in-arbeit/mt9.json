@@ -140,11 +140,11 @@
      "no": "8",
      "stem": "Rabea Umbach findet,",
      "options": {
-      "a": "dass man beim Einkaufen der Lebensmittel eher sparen sollte.",
-      "b": "dass vor allem erfahrene Köche teilnehmen sollten.",
+      "a": "dass vor allem erfahrene Köche teilnehmen sollten.",
+      "b": "dass man beim Einkaufen der Lebensmittel eher sparen sollte.",
       "c": "dass die Teams den Weg zum nächsten Haus rechtzeitig planen müssen."
      },
-     "answer": "a"
+     "answer": "b"
     },
     {
      "no": "9",
@@ -160,11 +160,11 @@
      "no": "10",
      "stem": "In Zukunft",
      "options": {
-      "a": "soll das „Wanderessen“ häufiger als bisher stattfinden.",
-      "b": "sollen nicht mehr Menschen teilnehmen als heute.",
+      "a": "sollen nicht mehr Menschen teilnehmen als heute.",
+      "b": "soll das „Wanderessen“ häufiger als bisher stattfinden.",
       "c": "sollen die Teams den ganzen Abend in einer Kneipe kochen."
      },
-     "answer": "b"
+     "answer": "a"
     }
    ]
   },
@@ -382,11 +382,11 @@
     {
      "no": "21",
      "options": {
-      "a": "nachher",
+      "a": "seitdem",
       "b": "danach",
-      "c": "seitdem"
+      "c": "nachher"
      },
-     "answer": "c"
+     "answer": "a"
     },
     {
      "no": "22",
@@ -427,11 +427,11 @@
     {
      "no": "26",
      "options": {
-      "a": "wären",
+      "a": "würden",
       "b": "hätten",
-      "c": "würden"
+      "c": "wären"
      },
-     "answer": "a"
+     "answer": "c"
     },
     {
      "no": "27",
@@ -566,13 +566,13 @@
     },
     {
      "no": "44",
-     "text": "Der Sprecher ist traurig, dass er an seinem Geburtstag arbeiten muss.",
-     "answer": "F"
+     "text": "Den Sprecher stört es nicht, an seinem Geburtstag zu arbeiten.",
+     "answer": "R"
     },
     {
      "no": "45",
-     "text": "Der Sprecherin ist gemeinsamer Spaß wichtiger als gekaufte Geschenke.",
-     "answer": "R"
+     "text": "Die Sprecherin wünscht sich von ihren Gästen vor allem Blumen.",
+     "answer": "F"
     }
    ]
   },
@@ -597,13 +597,13 @@
     },
     {
      "no": "49",
-     "text": "Wenn es schneit, steht Herr Rohde mitten in der Nacht auf.",
-     "answer": "R"
+     "text": "Im Winter räumen meistens die Schulkinder den Schnee weg.",
+     "answer": "F"
     },
     {
      "no": "50",
-     "text": "Kleidung, die niemand abholt, wirft Herr Rohde nach einiger Zeit weg.",
-     "answer": "F"
+     "text": "Mit vergessenen Sachen verdient die Schule ein bisschen Geld.",
+     "answer": "R"
     },
     {
      "no": "51",

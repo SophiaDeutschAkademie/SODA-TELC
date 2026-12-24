@@ -583,10 +583,10 @@
           "stem": "Der Wert alter Sorten besteht für Dr. Haverkamp in",
           "options": {
             "a": "ihrem unverfälschten Geschmack.",
-            "b": "ihrer zuverlässigen Ernte.",
-            "c": "ihrer Verschiedenartigkeit."
+            "b": "ihrer Verschiedenartigkeit.",
+            "c": "ihrer zuverlässigen Ernte."
           },
-          "answer": "c"
+          "answer": "b"
         },
         {
           "no": "57",
@@ -623,10 +623,10 @@
           "stem": "Das Lager auf Spitzbergen",
           "options": {
             "a": "steht Fachleuten aus aller Welt offen.",
-            "b": "verwahrt Duplikate anderer Bestände.",
-            "c": "erprobt besonders kältefeste Pflanzen."
+            "b": "erprobt besonders kältefeste Pflanzen.",
+            "c": "verwahrt Duplikate anderer Bestände."
           },
-          "answer": "b"
+          "answer": "c"
         },
         {
           "no": "61",

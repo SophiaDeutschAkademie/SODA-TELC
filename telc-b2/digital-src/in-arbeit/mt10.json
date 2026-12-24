@@ -413,11 +413,11 @@
         {
           "no": "24",
           "options": {
-            "a": "behandelt",
-            "b": "gehandelt",
+            "a": "gehandelt",
+            "b": "behandelt",
             "c": "behandeln"
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "25",
@@ -458,11 +458,11 @@
         {
           "no": "29",
           "options": {
-            "a": "davon",
-            "b": "dessen",
+            "a": "dessen",
+            "b": "davon",
             "c": "daran"
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "30",

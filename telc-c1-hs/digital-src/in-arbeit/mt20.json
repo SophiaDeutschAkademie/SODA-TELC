@@ -577,10 +577,10 @@
           "stem": "Echte Geräusche nimmt sie selten auf, weil diese",
           "options": {
             "a": "viel zu teuer wären.",
-            "b": "schwer aufzunehmen sind.",
-            "c": "unglaubwürdig klingen."
+            "b": "unglaubwürdig klingen.",
+            "c": "schwer aufzunehmen sind."
           },
-          "answer": "c"
+          "answer": "b"
         },
         {
           "no": "57",
@@ -637,10 +637,10 @@
           "stem": "Stille im Hörspiel hält Frau Leitner",
           "options": {
             "a": "für einen technischen Fehler.",
-            "b": "für ein wirksames Mittel.",
-            "c": "für reine Verschwendung."
+            "b": "für reine Verschwendung.",
+            "c": "für ein wirksames Mittel."
           },
-          "answer": "b"
+          "answer": "c"
         },
         {
           "no": "63",

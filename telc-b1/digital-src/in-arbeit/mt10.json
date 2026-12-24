@@ -120,11 +120,11 @@
      "no": "6",
      "stem": "Hugo Hofstetter",
      "options": {
-      "a": "hat für den Umbau viel mehr ausgegeben als für den Kauf.",
-      "b": "hat das Gebäude kurz nach der Schließung des Gefängnisses übernommen.",
+      "a": "hat das Gebäude kurz nach der Schließung des Gefängnisses übernommen.",
+      "b": "hat für den Umbau viel mehr ausgegeben als für den Kauf.",
       "c": "hat in dem Gefängnis als Koch gearbeitet."
      },
-     "answer": "a"
+     "answer": "b"
     },
     {
      "no": "7",
@@ -160,11 +160,11 @@
      "no": "10",
      "stem": "Die Einwohner von Altenfels",
      "options": {
-      "a": "haben das Hotel von Anfang an unterstützt.",
-      "b": "sagen heute seltener etwas gegen das Hotel als am Anfang.",
+      "a": "sagen heute seltener etwas gegen das Hotel als am Anfang.",
+      "b": "haben das Hotel von Anfang an unterstützt.",
       "c": "ärgern sich, weil die Restaurants am Marktplatz weniger Gäste haben."
      },
-     "answer": "b"
+     "answer": "a"
     }
    ]
   },
@@ -400,11 +400,11 @@
     {
      "no": "23",
      "options": {
-      "a": "vor",
+      "a": "vorher",
       "b": "bevor",
-      "c": "vorher"
+      "c": "vor"
      },
-     "answer": "a"
+     "answer": "c"
     },
     {
      "no": "24",
@@ -445,11 +445,11 @@
     {
      "no": "28",
      "options": {
-      "a": "gekauft",
+      "a": "zu kaufen",
       "b": "kaufst",
-      "c": "zu kaufen"
+      "c": "gekauft"
      },
-     "answer": "c"
+     "answer": "a"
     },
     {
      "no": "29",
@@ -556,13 +556,13 @@
     },
     {
      "no": "42",
-     "text": "Der Sprecher hat sich mit seinem Beruf einen Kindheitstraum erfüllt.",
-     "answer": "R"
+     "text": "Der Sprecher hat am Ende doch einen einfacheren Beruf gelernt.",
+     "answer": "F"
     },
     {
      "no": "43",
-     "text": "Die Sprecherin ist immer noch böse auf ihre Eltern.",
-     "answer": "F"
+     "text": "Die Sprecherin versteht ihre Eltern heute besser als früher.",
+     "answer": "R"
     },
     {
      "no": "44",
@@ -592,8 +592,8 @@
     },
     {
      "no": "48",
-     "text": "Für ihre Arbeit als Schiedsrichterin bekommt sie kein Geld.",
-     "answer": "F"
+     "text": "Als Schiedsrichterin verdient sie nur wenig Geld.",
+     "answer": "R"
     },
     {
      "no": "49",
@@ -607,8 +607,8 @@
     },
     {
      "no": "51",
-     "text": "Wegen eines Zuschauers hat sie schon einmal ein Spiel unterbrochen.",
-     "answer": "R"
+     "text": "Wenn Eltern sie beschimpfen, reagiert sie nicht darauf.",
+     "answer": "F"
     },
     {
      "no": "52",

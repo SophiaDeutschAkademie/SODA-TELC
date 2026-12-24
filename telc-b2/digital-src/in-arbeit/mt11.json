@@ -119,11 +119,11 @@
           "no": "6",
           "stem": "Zu Beginn schwieg die Rednerin, weil",
           "options": {
-            "a": "das Mikrofon nicht richtig funktionierte.",
-            "b": "das Publikum dabei etwas erleben sollte.",
+            "a": "das Publikum dabei etwas erleben sollte.",
+            "b": "das Mikrofon nicht richtig funktionierte.",
             "c": "ihr vor Nervosität nichts einfiel."
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "7",
@@ -149,11 +149,11 @@
           "no": "9",
           "stem": "Warten Lehrkräfte nach einer Frage etwas länger,",
           "options": {
-            "a": "beteiligen sich auch die stilleren Kinder.",
-            "b": "geht viel Zeit für den Unterricht verloren.",
+            "a": "geht viel Zeit für den Unterricht verloren.",
+            "b": "beteiligen sich auch die stilleren Kinder.",
             "c": "beantworten sie ihre Frage am Ende selbst."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "10",
@@ -777,10 +777,10 @@
       "3": "e – Mit der Brille reist man „vom Markusplatz in Venedig bis zu den schneebedeckten Gipfeln der Anden“ (↔ halbe Welt). g hält den Ausflug für echt: Das Meer „rauscht nur in einem Gerät“.",
       "4": "j – Über den Inhalt „verrät der Auktionator kein Wort“ (↔ weiß nicht, was er bekommt). h macht eine Hoffnung zur Tatsache: Auf „eine hochwertige Kameraausrüstung“ hofft der Student nur, und dann gibt er auf.",
       "5": "b – Ein Kühlschrank steht in jeder Wohnung, „zu übersehen ist er kaum“ (↔ nicht lange suchen). f verwechselt die Angaben mit den Medikamenten selbst: „Tabletten haben in der Dose dagegen nichts verloren.“",
-      "6": "b – „genau das wollte ich Ihnen vorführen“ (↔ etwas erleben). a: Eine „technische Störung“ vermutet nur ein Mitarbeiter; c: Den „Text vergessen“ hat sie nur nach Meinung anderer Zuhörer.",
+      "6": "a – „genau das wollte ich Ihnen vorführen“ (↔ etwas erleben). b: Eine „technische Störung“ vermutet nur ein Mitarbeiter; c: Den „Text vergessen“ hat sie nur nach Meinung anderer Zuhörer.",
       "7": "a – An die Pause „erinnerte sich hinterher kaum jemand“, trotzdem waren die Betrachter „deutlich unsicherer“ (↔ unbemerkt, Wirkung). b: Sie sprachen nicht selbst; c: Im Text steht das Gegenteil.",
       "8": "c – Er senkte den Preis, obwohl die Gastgeber „schon mit dem ersten Angebot einverstanden gewesen waren“ (↔ falsch gedeutet). a: Zu hoch war der Preis also nicht; b: „in Ruhe nachgedacht“ hatten die Gastgeber.",
-      "9": "a – „Zudem meldeten sich plötzlich Kinder zu Wort“, die sonst nichts sagten (↔ stillere Kinder). b: Diese Sorge hält sie „für unbegründet“; c: Das taten Lehrkräfte, die zu kurz warteten.",
+      "9": "b – „Zudem meldeten sich plötzlich Kinder zu Wort“, die sonst nichts sagten (↔ stillere Kinder). a: Diese Sorge hält sie „für unbegründet“; c: Das taten Lehrkräfte, die zu kurz warteten.",
       "10": "b – Nach einer Frage solle man „innerlich bis fünf zählen“ (↔ Zeit lassen). a: Wer nach einem Streit schweige, „bestrafe die anderen“; c: „auf keinen Fall mit Bemerkungen über das Wetter überbrücken“.",
       "11": "e – Bezahlt werden Personen, „die feinste Unterschiede bemerken“ (↔ Feinschmecker); h prüft Geschäfte, keine Speisen.",
       "12": "b – Man lernt, „wie man Ski und Snowboards fachgerecht instand hält“ (↔ selbst pflegen); j ist ein Kurs zum Fahren.",

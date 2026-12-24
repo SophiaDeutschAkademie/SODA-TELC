@@ -602,20 +602,20 @@
           "stem": "Die Herkunft der Bilder beglaubigte das Ehepaar mithilfe",
           "options": {
             "a": "zahlreicher gefälschter Urkunden.",
-            "b": "einer nachgestellten Aufnahme.",
-            "c": "eines bestochenen Gutachters."
+            "b": "eines bestochenen Gutachters.",
+            "c": "einer nachgestellten Aufnahme."
           },
-          "answer": "b"
+          "answer": "c"
         },
         {
           "no": "59",
           "stem": "Gebrauchte Leinwände",
           "options": {
             "a": "machen eine Untersuchung nahezu aussichtslos.",
-            "b": "sind für Fälscher nur schwer zu beschaffen.",
-            "c": "bewahren häufig Spuren früherer Motive."
+            "b": "bewahren häufig Spuren früherer Motive.",
+            "c": "sind für Fälscher nur schwer zu beschaffen."
           },
-          "answer": "c"
+          "answer": "b"
         },
         {
           "no": "60",

@@ -601,11 +601,11 @@
           "no": "58",
           "stem": "Unser heutiges Hochdeutsch entstand vor allem",
           "options": {
-            "a": "aus der Sprache von Texten.",
-            "b": "aus der Mundart von Hannover.",
+            "a": "aus der Mundart von Hannover.",
+            "b": "aus der Sprache von Texten.",
             "c": "aus einem Beschluss von Gelehrten."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "59",
@@ -641,11 +641,11 @@
           "no": "62",
           "stem": "Die Dialekte in Deutschland",
           "options": {
-            "a": "sterben demnächst aus.",
-            "b": "gleichen sich regional an.",
+            "a": "gleichen sich regional an.",
+            "b": "sterben demnächst aus.",
             "c": "kehren in die Städte zurück."
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "63",

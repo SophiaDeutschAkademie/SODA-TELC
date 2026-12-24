@@ -632,11 +632,11 @@
           "no": "61",
           "stem": "Die riesige Kolonie am Mittelmeer besteht aus Nestern, die",
           "options": {
-            "a": "sich eine Königin teilen.",
-            "b": "friedlich zusammenleben.",
+            "a": "friedlich zusammenleben.",
+            "b": "sich eine Königin teilen.",
             "c": "anderen Arten Schutz bieten."
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "62",
@@ -652,11 +652,11 @@
           "no": "63",
           "stem": "Gegen Ameisen in der Speisekammer empfiehlt Dr. Dierks,",
           "options": {
-            "a": "ihre Duftspur zu beseitigen.",
-            "b": "Backpulver auszustreuen.",
+            "a": "Backpulver auszustreuen.",
+            "b": "ihre Duftspur zu beseitigen.",
             "c": "ihr Nest im Garten zu zerstören."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "64",

@@ -583,10 +583,10 @@
           "stem": "Am Begriff „Stimmabdruck“ bemängelt Dr. Reinders, dass er",
           "options": {
             "a": "in der Öffentlichkeit kaum geläufig ist.",
-            "b": "eine nicht vorhandene Beständigkeit vortäuscht.",
-            "c": "allenfalls auf die Stimmen von Geschwistern zutrifft."
+            "b": "allenfalls auf die Stimmen von Geschwistern zutrifft.",
+            "c": "eine nicht vorhandene Beständigkeit vortäuscht."
           },
-          "answer": "b"
+          "answer": "c"
         },
         {
           "no": "57",
@@ -602,31 +602,31 @@
           "no": "58",
           "stem": "Aus einer anonymen Aufnahme lässt sich am ehesten",
           "options": {
-            "a": "das ungefähre Lebensalter ermitteln.",
-            "b": "die regionale Prägung erkennen.",
+            "a": "die regionale Prägung erkennen.",
+            "b": "das ungefähre Lebensalter ermitteln.",
             "c": "auf die Körpergröße schließen."
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "59",
           "stem": "Über Menschen, die einen Täter nur gehört haben, sagt Dr. Reinders, dass",
           "options": {
             "a": "die Todesangst ihr Gedächtnis schärft.",
-            "b": "ihre Selbstsicherheit für richtige Angaben bürgt.",
-            "c": "ihre Angaben mit der Zeit an Wert verlieren."
+            "b": "ihre Angaben mit der Zeit an Wert verlieren.",
+            "c": "ihre Selbstsicherheit für richtige Angaben bürgt."
           },
-          "answer": "c"
+          "answer": "b"
         },
         {
           "no": "60",
           "stem": "Bei Telefonaufnahmen erschwert die Arbeit vor allem, dass",
           "options": {
-            "a": "meist zu wenig gesprochen wird.",
-            "b": "hohe Töne abgeschnitten werden.",
+            "a": "hohe Töne abgeschnitten werden.",
+            "b": "meist zu wenig gesprochen wird.",
             "c": "störender Straßenlärm zu hören ist."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "61",

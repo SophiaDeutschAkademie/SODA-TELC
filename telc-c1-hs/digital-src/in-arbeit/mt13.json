@@ -570,11 +570,11 @@
           "no": "55",
           "stem": "Familiennamen entstanden im Mittelalter, weil",
           "options": {
-            "a": "Vornamen zur Unterscheidung nicht mehr genügten.",
-            "b": "Herrscher sie ihren Untertanen vorschrieben.",
+            "a": "Herrscher sie ihren Untertanen vorschrieben.",
+            "b": "Vornamen zur Unterscheidung nicht mehr genügten.",
             "c": "die Geistlichen sie für ihre Taufbücher verlangten."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "56",
@@ -620,11 +620,11 @@
           "no": "60",
           "stem": "Spöttische Namen blieben bestehen, weil",
           "options": {
-            "a": "sie den Betroffenen durchaus gefielen.",
-            "b": "Beschwerden die Obrigkeit kaltließen.",
+            "a": "Beschwerden die Obrigkeit kaltließen.",
+            "b": "sie den Betroffenen durchaus gefielen.",
             "c": "kaum jemand ihre Bedeutung verstand."
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "61",

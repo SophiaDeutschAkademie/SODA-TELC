@@ -120,11 +120,11 @@
           "no": "6",
           "stem": "Die amerikanische Untersuchung ergab, dass die Teilnehmenden",
           "options": {
-            "a": "vor allem schlecht über andere redeten.",
+            "a": "fast eine Stunde am Tag tratschten.",
             "b": "sich wegen der Aufnahmegeräte zurückhielten.",
-            "c": "fast eine Stunde am Tag tratschten."
+            "c": "vor allem schlecht über andere redeten."
           },
-          "answer": "c"
+          "answer": "a"
         },
         {
           "no": "7",
@@ -151,20 +151,20 @@
           "stem": "Das Experiment in Berkeley zeigt, dass",
           "options": {
             "a": "unfaire Spieler durch Klatsch nervös werden.",
-            "b": "es guttut, andere vor Egoisten zu warnen.",
-            "c": "Zuschauer sich lieber aus Konflikten heraushalten."
+            "b": "Zuschauer sich lieber aus Konflikten heraushalten.",
+            "c": "es guttut, andere vor Egoisten zu warnen."
           },
-          "answer": "b"
+          "answer": "c"
         },
         {
           "no": "10",
           "stem": "Im Artikel wird kritisiert, dass das Buch",
           "options": {
-            "a": "zu wenig auf die Opfer von Gerüchten eingeht.",
-            "b": "keinerlei Ratschläge für den Alltag gibt.",
+            "a": "keinerlei Ratschläge für den Alltag gibt.",
+            "b": "zu wenig auf die Opfer von Gerüchten eingeht.",
             "c": "sich zu ausführlich mit dem Internet beschäftigt."
           },
-          "answer": "a"
+          "answer": "b"
         }
       ]
     },
@@ -386,11 +386,11 @@
         {
           "no": "21",
           "options": {
-            "a": "für",
-            "b": "bei",
+            "a": "bei",
+            "b": "für",
             "c": "über"
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "22",
@@ -422,11 +422,11 @@
         {
           "no": "25",
           "options": {
-            "a": "sowohl",
-            "b": "zwar",
+            "a": "zwar",
+            "b": "sowohl",
             "c": "weder"
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "26",
@@ -778,11 +778,11 @@
       "3": "j – Eine Genossenschaft ließ in der Kirche „15 barrierefreie Wohnungen einbauen“ (↔ Gotteshaus, Zuhause). f erklärt Erhaltenes für verloren: Die Glocken läuten „weiterhin jeden Samstag um 18 Uhr“.",
       "4": "c – Ohne Besprechungen sind Aufgaben „schon am Nachmittag erledigt“ (↔ ungestört arbeiten). g verwechselt zwei Maßnahmen: „Wir sitzen zwar alle wie gewohnt im Büro“.",
       "5": "b – „fünf zusätzliche freie Tage“ für neue Großeltern (↔ Auszeit, Omas und Opas). a schmälert die Leistung: Das Unternehmen zahlt „den vollen Lohn weiter“.",
-      "6": "c – „täglich 52 Minuten über Menschen, die gerade nicht anwesend waren“ (↔ fast eine Stunde). a: Nur „rund 15 Prozent der Gespräche“ waren negativ; b: „kaum jemand verzichtete ganz darauf“.",
+      "6": "a – „täglich 52 Minuten über Menschen, die gerade nicht anwesend waren“ (↔ fast eine Stunde). c: Nur „rund 15 Prozent der Gespräche“ waren negativ; b: „kaum jemand verzichtete ganz darauf“.",
       "7": "a – „schlecht geredet wurde von beiden Geschlechtern gleich oft“ (↔ nicht häufiger lästern). b: Insgesamt sprachen Frauen „häufiger über Abwesende“; c: Häufiger waren „ausschließlich die neutralen Gespräche“.",
       "8": "c – Klatsch schafft Vertrauen und ist „eine Art sozialer Klebstoff“ (↔ Beziehungen festigen). a: Regeln erfährt man nur „Nebenbei“, festgelegt werden sie nicht; b kommt bei Dunbar nicht vor.",
-      "9": "b – Das Herz „beruhigte sich aber wieder“, sobald man andere informieren durfte (↔ es tut gut). a: Schneller schlug das Herz der Beobachter, nicht der Spieler; c: Die Beobachter mischten sich ein.",
-      "10": "a – Das Leid der Betroffenen wird nur „auf ganzen vier von 270 Seiten“ behandelt (↔ zu wenig). b: Es gibt „eine brauchbare Regel für den Alltag“; c: Gerüchte im Internet „erwähnt sie lediglich am Rande“.",
+      "9": "c – Das Herz „beruhigte sich aber wieder“, sobald man andere informieren durfte (↔ es tut gut). a: Schneller schlug das Herz der Beobachter, nicht der Spieler; b: Die Beobachter mischten sich ein.",
+      "10": "b – Das Leid der Betroffenen wird nur „auf ganzen vier von 270 Seiten“ behandelt (↔ zu wenig). a: Es gibt „eine brauchbare Regel für den Alltag“; c: Gerüchte im Internet „erwähnt sie lediglich am Rande“.",
       "11": "j – Auf der „16 Kilometer langen Rundwanderung“ führt ein Geologe, und zwar „jeden dritten Sonntag im Monat“; h ist ein Vortrag am Donnerstag.",
       "12": "x – a vermittelt „ausschließlich an Familien, die innerhalb der Aachener Stadtgrenzen leben“; k nimmt das Umland auf, ist aber ein Treffen für Zwillingseltern (Wohnort).",
       "13": "l – Kisten für „Kindergärten und Grundschulen“ (↔ Erzieherin, Versuche); d ist für Jugendliche ab 14.",

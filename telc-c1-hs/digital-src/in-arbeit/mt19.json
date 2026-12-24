@@ -601,11 +601,11 @@
           "no": "58",
           "stem": "Besonders viel lernt er von Testern, die",
           "options": {
-            "a": "gelangweilt wirken.",
-            "b": "ihn anschließend loben.",
+            "a": "ihn anschließend loben.",
+            "b": "gelangweilt wirken.",
             "c": "etwas vorschlagen."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "59",
@@ -631,11 +631,11 @@
           "no": "61",
           "stem": "Ein weltweit bekanntes Brettspiel geht ursprünglich zurück auf",
           "options": {
-            "a": "einen arbeitslosen Verkäufer.",
-            "b": "eine kritisch denkende Frau.",
+            "a": "eine kritisch denkende Frau.",
+            "b": "einen arbeitslosen Verkäufer.",
             "c": "einen Immobilienhändler."
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "62",

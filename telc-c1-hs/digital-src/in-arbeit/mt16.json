@@ -572,10 +572,10 @@
           "stem": "Mit der Zauberei begann Frau Grabowski",
           "options": {
             "a": "aufgrund eines Weihnachtsgeschenks.",
-            "b": "nach dem Besuch eines Zirkus.",
-            "c": "während eines Klinikaufenthalts."
+            "b": "während eines Klinikaufenthalts.",
+            "c": "nach dem Besuch eines Zirkus."
           },
-          "answer": "c"
+          "answer": "b"
         },
         {
           "no": "56",
@@ -612,10 +612,10 @@
           "stem": "Kleine Kinder sind schwer zu täuschen, weil sie",
           "options": {
             "a": "über schärfere Augen verfügen.",
-            "b": "Hinweise kaum beachten.",
-            "c": "Tricks schneller verstehen."
+            "b": "Tricks schneller verstehen.",
+            "c": "Hinweise kaum beachten."
           },
-          "answer": "b"
+          "answer": "c"
         },
         {
           "no": "60",
@@ -1039,7 +1039,7 @@
         },
         {
           "who": "Sprecher 8",
-          "text": "Seit einunddreißig Jahren beschäftige ich mit Balladen, und den Erlkönig habe ich bestimmt zwanzigmal im Seminar behandelt. Ich dachte, dazu könne mir niemand mehr etwas erzählen. Dann hielt im Winter ein Student aus Ghana sein Referat und fragte zum Einstieg, warum eigentlich keiner von uns dem Kind glaube. In seiner Familie hätte man angehalten und nachgesehen. Zuerst haben alle gelacht, danach war es ziemlich lange still. Ich bin an diesem Abend zu Fuß nach Hause gegangen und habe ein ganzes Kapitel meines neuen Buches gestrichen. Sein Name steht jetzt im Vorwort. Manche Kollegen würden diese Vorträge ja am liebsten abschaffen, weil Anfänger angeblich nichts Wesentliches beizutragen haben. Denen erzähle ich dann gern vom Erlkönig."
+          "text": "Seit dreißig Jahren befasse ich mich mit Balladen, und den Erlkönig habe ich bestimmt zwanzigmal im Seminar behandelt. Ich dachte, dazu könne mir niemand mehr etwas erzählen. Dann hielt im Winter ein Student aus Ghana sein Referat und fragte zum Einstieg, warum eigentlich keiner von uns dem Kind glaube. In seiner Familie hätte man angehalten und nachgesehen. Zuerst haben alle gelacht, danach war es ziemlich lange still. Ich bin an diesem Abend zu Fuß nach Hause gegangen und habe ein ganzes Kapitel meines neuen Buches gestrichen. Sein Name steht jetzt im Vorwort. Manche Kollegen würden diese Vorträge ja am liebsten abschaffen, weil Anfänger angeblich nichts Wesentliches beizutragen haben. Denen erzähle ich dann gern vom Erlkönig."
         }
       ]
     },

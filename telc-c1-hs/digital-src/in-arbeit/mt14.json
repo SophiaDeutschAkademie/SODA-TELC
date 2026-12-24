@@ -590,11 +590,11 @@
           "no": "57",
           "stem": "Verkohlte Buchseiten werden bei der Restaurierung",
           "options": {
-            "a": "mit durchsichtigem Papier verstärkt.",
-            "b": "um den verlorenen Text ergänzt.",
+            "a": "um den verlorenen Text ergänzt.",
+            "b": "mit durchsichtigem Papier verstärkt.",
             "c": "an den Rändern sorgfältig beschnitten."
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "58",
@@ -630,11 +630,11 @@
           "no": "61",
           "stem": "Digitalisierte Fassungen hält Dr. Nolting für",
           "options": {
-            "a": "einen echten Ersatz.",
-            "b": "eine nützliche Ergänzung.",
+            "a": "eine nützliche Ergänzung.",
+            "b": "einen echten Ersatz.",
             "c": "eine überflüssige Ausgabe."
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "62",

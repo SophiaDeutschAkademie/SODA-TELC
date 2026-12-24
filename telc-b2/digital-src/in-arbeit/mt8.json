@@ -140,11 +140,11 @@
           "no": "6",
           "stem": "Bei einem Ohrwurm",
           "options": {
-            "a": "hört man meist das ganze Lied.",
-            "b": "bleibt oft nur ein kurzes Stück hängen.",
+            "a": "bleibt oft nur ein kurzes Stück hängen.",
+            "b": "hört man meist das ganze Lied.",
             "c": "handelt es sich fast immer um den Refrain."
           },
-          "answer": "b"
+          "answer": "a"
         },
         {
           "no": "7",
@@ -180,11 +180,11 @@
           "no": "10",
           "stem": "Laut Text hilft gegen einen Ohrwurm",
           "options": {
-            "a": "eine Denkaufgabe mittlerer Schwierigkeit.",
-            "b": "ein strenges Verbot, an das Lied zu denken.",
+            "a": "ein strenges Verbot, an das Lied zu denken.",
+            "b": "eine Denkaufgabe mittlerer Schwierigkeit.",
             "c": "das innere Mitsingen des Liedes."
           },
-          "answer": "a"
+          "answer": "b"
         }
       ]
     },
@@ -408,10 +408,10 @@
           "no": "21",
           "options": {
             "a": "indem",
-            "b": "in dem",
-            "c": "in das"
+            "b": "in das",
+            "c": "in dem"
           },
-          "answer": "b"
+          "answer": "c"
         },
         {
           "no": "22",
@@ -461,11 +461,11 @@
         {
           "no": "27",
           "options": {
-            "a": "über",
+            "a": "für",
             "b": "an",
-            "c": "für"
+            "c": "über"
           },
-          "answer": "c"
+          "answer": "a"
         },
         {
           "no": "28",
@@ -479,11 +479,11 @@
         {
           "no": "29",
           "options": {
-            "a": "Sollten",
-            "b": "Hätten",
+            "a": "Hätten",
+            "b": "Sollten",
             "c": "Müssten"
           },
-          "answer": "a"
+          "answer": "b"
         },
         {
           "no": "30",
@@ -799,11 +799,11 @@
       "3": "i – Die Gäste „treten kräftig in die Pedale“ (↔ Muskelkraft) und fahren über „die stillgelegte Strecke“ (↔ ohne Züge). h vertauscht den Antrieb: „Einen Motor besitzen die Fahrzeuge nicht“.",
       "4": "f – Thema sind „Reisen innerhalb Thüringens“ (↔ Ferien nebenan), zwei Drittel der Objekte sind „Leihgaben aus Privatbesitz“ (↔ Erinnerungsstücke der Einwohner). e verlegt den Ort: Bilder von „Ostseestränden“ sucht man „vergeblich“.",
       "5": "d – Die Orgel wird „in ihre Einzelteile zerlegt“, Orgelbauer „ersetzen beschädigte Holzpfeifen“ (↔ Schönheitskur). j macht Vorübergehendes dauerhaft: Die Konzerte finden zwei Jahre lang „in der Nachbarkirche statt, danach wieder am gewohnten Ort“.",
-      "6": "b – „nicht um ein vollständiges Musikstück, sondern um einen wenige Sekunden langen Ausschnitt“ (↔ kurzes Stück). a widerspricht; c macht aus „häufig aus dem Refrain“ ein Fast-immer.",
+      "6": "a – „nicht um ein vollständiges Musikstück, sondern um einen wenige Sekunden langen Ausschnitt“ (↔ kurzes Stück). b widerspricht; c macht aus „häufig aus dem Refrain“ ein Fast-immer.",
       "7": "c – „einem vertrauten Muster“ und zugleich „eine kleine Überraschung“ (↔ Vertrautes mit Unerwartetem). a: Die Vergleichslieder waren „ähnlich erfolgreich“; b: Ohrwürmer haben oft „ein schnelles Tempo“.",
       "8": "a – „in Momenten, in denen der Kopf wenig gefordert ist“ (↔ kaum beschäftigt). b: Wer konzentriert arbeitet, „hat kaum Kapazitäten für Musik im Kopf übrig“; c: Auslöser ist ein Lied, das man „kurz zuvor gehört“ hat.",
       "9": "b – „Etwa jeder Siebte fühlt sich allerdings gestört“ (↔ Minderheit). a: „Krankhaft ist das in aller Regel nicht“; c: zum Arzt erst, „wenn die Musik im Kopf überhaupt nicht mehr verstummt“.",
-      "10": "a – eine Tätigkeit, „die weder zu leicht noch zu schwierig ist“ (↔ Denkaufgabe mittlerer Schwierigkeit). b: „Je stärker man es unterdrückt, desto hartnäckiger kehrt es zurück.“; c: Kaugummi hilft, weil er die innere Stimme stört, „mit der wir Melodien unbewusst leise mitsingen“.",
+      "10": "b – eine Tätigkeit, „die weder zu leicht noch zu schwierig ist“ (↔ Denkaufgabe mittlerer Schwierigkeit). a: „Je stärker man es unterdrückt, desto hartnäckiger kehrt es zurück.“; c: Kaugummi hilft, weil er die innere Stimme stört, „mit der wir Melodien unbewusst leise mitsingen“.",
       "11": "d – Man lernt, Texte „Buchstabe für Buchstabe zu entziffern“ (↔ Post lesen); f arbeitet „mit Abschriften“, das Lesen ist „nicht Bestandteil des Kurses“.",
       "12": "i – Saal „für bis zu 80 Gäste“, Küche, „in der Sie selbst kochen“ können (↔ selbst bewirten); c zu klein.",
       "13": "x – Kein Raum ist groß genug: i „für bis zu 80 Gäste“, c „für bis zu 30 Personen“, h bietet nur Musik (Kapazität).",
