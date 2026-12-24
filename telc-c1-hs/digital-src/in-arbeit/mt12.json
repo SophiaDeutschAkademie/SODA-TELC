@@ -1,0 +1,1294 @@
+{
+  "id": 12,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden. Markieren Sie Ihre Lösungen für die Aufgaben 1–6 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "intro": "In einer Kulturzeitschrift lesen Sie den folgenden Artikel:",
+      "title": "Gold gesucht, Porzellan gefunden",
+      "paragraphs": [
+        "An den Fürstenhöfen des 17. Jahrhunderts galt chinesisches Porzellan als Inbegriff des Luxus. Ganze Schiffsladungen davon kamen über Amsterdam nach Europa, doch woraus die hauchdünnen Gefäße bestanden, vermochte dort niemand zu sagen. {{0}} Sammler zahlten dafür geradezu unvernünftige Preise, und noch 1717 überließ August der Starke, Kurfürst von Sachsen, dem preußischen König für 151 Gefäße nicht weniger als 600 Soldaten.",
+        "Den Anstoß zur Enträtselung gab ausgerechnet ein Hochstapler. Der Apothekerlehrling Johann Friedrich Böttger hatte 1701 in Berlin vor Zeugen angeblich mehrere Silbermünzen in reines Gold verwandelt. {{1}} Dort erging es ihm allerdings kaum besser, denn August der Starke, dessen Staatskasse chronisch leer war, ließ ihn umgehend festsetzen und verlangte seinerseits Gold.",
+        "Jahrelang experimentierte Böttger unter strenger Bewachung, ohne dem begehrten Edelmetall auch nur einen Schritt näherzukommen. {{2}} Der Naturforscher Ehrenfried Walther von Tschirnhaus, der sich seit Langem mit Keramik beschäftigte und mit riesigen Brennspiegeln bis dahin unerreichte Temperaturen erzeugte, überredete ihn, seine Fähigkeiten einem anderen Vorhaben zu widmen.",
+        "Gemeinsam mit erfahrenen Bergleuten erprobten die beiden daraufhin unzählige Erden und Mischungsverhältnisse, bis Anfang 1708 in einem Dresdner Kellergewölbe endlich ein weißes, durchscheinendes Gefäß den Ofen verließ. {{3}} Im Oktober desselben Jahres starb er unerwartet, sodass wenige Monate später allein Böttger dem Kurfürsten die geglückte Erfindung melden konnte.",
+        "1710 entstand die erste europäische Porzellanmanufaktur, die man aus Angst vor Spionen noch im selben Jahr in die hoch über Meißen gelegene Albrechtsburg verlegte. {{4}} Jeder Arbeiter kannte deshalb lediglich denjenigen Abschnitt des Verfahrens, für den er zuständig war, und Fremden blieb der Zutritt verwehrt.",
+        "Von langer Dauer war die Geheimhaltung trotzdem nicht. {{5}} Im folgenden Jahr kehrte er zwar reumütig zurück und machte vor seiner Abreise sogar die österreichischen Vorräte unbrauchbar, doch aufzuhalten war die Verbreitung des Verfahrens nicht mehr, und innerhalb weniger Jahrzehnte entstanden Manufakturen in ganz Europa.",
+        "Böttger selbst hatte von alledem wenig. Erst 1714 erhielt er die Freiheit zurück, und bereits fünf Jahre später starb er siebenunddreißigjährig, gezeichnet von giftigen Dämpfen und übermäßigem Alkoholkonsum. {{6}} Manche Fachleute sprechen das Verdienst überwiegend Tschirnhaus zu, andere halten das erste europäische Porzellan für eine Gemeinschaftsleistung, an der auch die namenlosen Bergleute ihren Anteil hatten. Unbestritten ist lediglich, dass der Kurfürst statt des erhofften Goldes etwas bekam, was sich als nahezu ebenso einträglich erwies."
+      ],
+      "sentences": [
+        {
+          "letter": "a",
+          "text": "Ob ihm der Ruhm des Erfinders überhaupt zusteht, ist bis heute umstritten."
+        },
+        {
+          "letter": "b",
+          "text": "Dass ihn dieser Misserfolg nicht den Kopf kostete, hatte er vor allem seinem Aufseher zu verdanken."
+        },
+        {
+          "letter": "c",
+          "text": "Bereits 1719 setzte sich ein leitender Mitarbeiter nach Wien ab und verriet der dortigen Konkurrenz sein Fachwissen."
+        },
+        {
+          "letter": "d",
+          "text": "Den Triumph konnte Tschirnhaus allerdings kaum noch auskosten."
+        },
+        {
+          "letter": "e",
+          "text": "In China hingegen wurde das begehrte Geschirr bereits seit Jahrhunderten in gewaltigen Stückzahlen gebrannt und bis nach Persien verschifft."
+        },
+        {
+          "letter": "f",
+          "text": "Als der preußische König daraufhin nach ihm verlangte, floh der junge Mann überstürzt nach Sachsen."
+        },
+        {
+          "letter": "g",
+          "text": "Einträchtig leiteten die beiden anschließend noch jahrelang die Herstellung in größerem Umfang."
+        },
+        {
+          "letter": "h",
+          "text": "Hinter deren meterdicken Mauern sollte das kostbare Rezept für alle Zeiten verborgen bleiben."
+        }
+      ],
+      "example": {
+        "letter": "z",
+        "text": "Gelehrte vermuteten dahinter wahlweise zerstoßene Muscheln, Eierschalen oder jahrzehntelang vergrabene Tonmassen."
+      },
+      "items": [
+        {
+          "no": "1",
+          "answer": "f"
+        },
+        {
+          "no": "2",
+          "answer": "b"
+        },
+        {
+          "no": "3",
+          "answer": "d"
+        },
+        {
+          "no": "4",
+          "answer": "h"
+        },
+        {
+          "no": "5",
+          "answer": "c"
+        },
+        {
+          "no": "6",
+          "answer": "a"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie den folgenden Text. In welchem Textabsatz a–e finden Sie die Antworten auf die Fragen 7–12? Es gibt jeweils nur eine richtige Lösung. Jeder Absatz kann Antworten auf mehrere Fragen enthalten. Markieren Sie Ihre Lösungen für die Aufgaben 7–12 auf dem Antwortbogen.",
+      "title": "Ein klares Vielleicht",
+      "sections": [
+        {
+          "letter": "a",
+          "text": "Vor drei Wochen habe ich acht Menschen zum Abendessen eingeladen, und zwar mit großzügigem Vorlauf. Die Antworten trafen innerhalb weniger Minuten ein und klangen ausnahmslos herzlich. „Fantastische Idee, ich schaue mal!“, schrieb eine Freundin. „Wenn nichts dazwischenkommt, bin ich dabei“, versprach ein Kollege, und mein Schwager schickte einen tanzenden Pinguin, dessen Bedeutung ich bis heute nicht entschlüsselt habe. Eine Zusage befand sich, wie mir erst später auffiel, nicht darunter. Am betreffenden Samstag kochte ich also für neun. Zwischen sechzehn und neunzehn Uhr summte mein Telefon ununterbrochen, denn der eine war überraschend erschöpft, der Nächste steckte im Büro fest, und die Dritte hatte „irgendwie vollkommen vergessen“, dass Samstag war. Am festlich gedeckten Tisch saßen schließlich nur meine Nachbarin und ich. Es wurde ein ausgesprochen vergnüglicher Abend, und Gulasch gab es bei mir anschließend bis Donnerstag."
+        },
+        {
+          "letter": "b",
+          "text": "Früher war selbstverständlich alles besser, wird mancher jetzt seufzen. Wer sich in den Achtzigerjahren um drei Uhr unter der Bahnhofsuhr verabredet hatte, stand um drei Uhr unter der Bahnhofsuhr, denn eine Möglichkeit, unterwegs noch schnell abzusagen, existierte schlichtweg nicht. Trotzdem sollte man sich hüten, diese Epoche nachträglich zu vergolden. Meine Eltern verbrachten ungezählte Sonntagnachmittage auf Kaffeekränzchen, vor denen ihnen bereits mittwochs graute, weil eine Absage unweigerlich als schwere Beleidigung gegolten hätte. Mein Vater erschien sogar mit hohem Fieber bei der Konfirmation eines entfernten Verwandten, den er überhaupt nicht ausstehen konnte. Verlässlichkeit hatte damals also mindestens so viel mit gesellschaftlichem Zwang zu tun wie mit gegenseitiger Zuneigung. Dass man heutzutage eine Einladung ausschlagen darf, ohne anschließend aus der Familie verstoßen zu werden, halte ich durchaus für einen Fortschritt, auf den ich keinesfalls wieder verzichten möchte."
+        },
+        {
+          "letter": "c",
+          "text": "Woher also rührt die neue Unverbindlichkeit? Der Soziologe Zygmunt Bauman beschrieb schon um die Jahrtausendwende eine „flüchtige Moderne“, in der feste Bindungen als hinderlich gelten, weil sie die persönliche Beweglichkeit einschränken. Seit jeder ein Telefon in der Tasche trägt, lässt sich diese Haltung mühelos auf den Alltag übertragen, denn eine Verabredung ist seither kein Versprechen mehr, sondern lediglich ein Zwischenstand, der sich bis zur letzten Minute korrigieren lässt. Hinzu kommt die Befürchtung, sich durch eine voreilige Zusage etwas Besseres zu verbauen, schließlich findet irgendwo gleichzeitig immer ein noch spannenderes Konzert statt, von dem man eine halbe Stunde vorher erfährt. Wir verhalten uns wie Fluggesellschaften, die ihre Plätze mehrfach verkaufen, bloß dass wir anschließend keine Entschädigung anbieten. Das Vielleicht hält uns sämtliche Türen offen, und das ist zweifellos ausgesprochen bequem, zumindest für denjenigen, der es ausspricht."
+        },
+        {
+          "letter": "d",
+          "text": "Dass vor diesen Türen jemand wartet, übersehen wir dabei geflissentlich. Eine Bekannte, die ehrenamtlich einen Kirchenchor leitet, weiß am Probenabend nie, ob sie mit vierzig oder lediglich mit elf Stimmen rechnen darf. Den ersten Auftritt des Jahres musste sie streichen, weil vormittags sämtliche Tenöre von einer rätselhaften Erkältung heimgesucht wurden, die sie nachmittags bei strahlendem Sonnenschein am Badesee auskurierten. Noch mehr beschäftigt mich allerdings meine einundneunzigjährige Großtante, die in einem Seniorenheim lebt und sich jedes Mal schon nach dem Frühstück in ihrer besten Bluse ans Fenster setzt, wenn sich ihre Enkelkinder angekündigt haben. Für die ist „Wir schaffen es heute doch nicht“ eine Nachricht von sechs Wörtern, für meine Großtante war es die ganze Woche. Wer im letzten Augenblick absagt, erspart sich selbst ein paar unbequeme Stunden und bürdet die Kosten jemandem auf, der sich wahrscheinlich niemals beschweren wird."
+        },
+        {
+          "letter": "e",
+          "text": "Bevor ich mich allerdings weiter über andere erhebe, muss ich etwas beichten. Im vergangenen Monat habe ich einem langjährigen Freund zwei Stunden vor seinem ersten öffentlichen Klavierabend abgesagt und dafür eine Migräne erfunden, obwohl ich in Wahrheit lediglich auf dem Sofa lag und dort auch liegen bleiben wollte. Er wünschte mir gute Besserung, und ich habe mich selten so geschämt. Seither halte ich mich an eine einfache Abmachung, die ich allen Unentschlossenen ausdrücklich empfehlen möchte. Innerhalb eines Tages bekommt jede Einladung eine Antwort, und die lautet entweder Ja oder Nein. Das Nein kostet zwar jedes Mal Überwindung, doch übel genommen hat es mir bislang niemand, denn wer es frühzeitig ausspricht, schenkt dem anderen schließlich die Freiheit, anders zu planen. Meine Zusagen sind seltener geworden, dafür aber neuerdings etwas wert. Am kommenden Samstag koche ich übrigens wieder, und zwar für genau fünf Personen."
+        }
+      ],
+      "exampleLead": "In welchem Abschnitt …",
+      "example": {
+        "stem": "begrüßt der Autor, dass eine Absage heute kaum noch Folgen hat?",
+        "answer": "b"
+      },
+      "itemsLead": "In welchem Abschnitt …",
+      "items": [
+        {
+          "no": "7",
+          "stem": "gibt der Autor eine eigene Unaufrichtigkeit preis?",
+          "answer": "e"
+        },
+        {
+          "no": "8",
+          "stem": "warnt der Autor davor, vergangene Zeiten zu verklären?",
+          "answer": "b"
+        },
+        {
+          "no": "9",
+          "stem": "hält der Autor seinen Mitmenschen vor Augen, wer unter ihrer Bequemlichkeit leidet?",
+          "answer": "d"
+        },
+        {
+          "no": "10",
+          "stem": "macht sich der Autor über nichtssagende Rückmeldungen lustig?",
+          "answer": "a"
+        },
+        {
+          "no": "11",
+          "stem": "wirbt der Autor dafür, sich rasch und eindeutig festzulegen?",
+          "answer": "e"
+        },
+        {
+          "no": "12",
+          "stem": "führt der Autor das Zögern auf die Sorge zurück, eine attraktivere Gelegenheit zu versäumen?",
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie den folgenden Text und die Aussagen 13–23. Welche der Aussagen sind richtig (r), falsch (f) oder gar nicht im Text enthalten (–)? Es gibt jeweils nur eine richtige Lösung. Markieren Sie Ihre Lösungen für die Aufgaben 13–23 auf dem Antwortbogen.",
+      "title": "",
+      "paragraphs": [
+        "Auf dem Labortisch steht ein Glas mit frisch gepresstem Orangensaft. Der Psychologe Philipp Odenthal ergreift mit einer Pinzette eine Küchenschabe, taucht sie für einige Sekunden hinein und zieht sie wieder heraus. Das Insekt sei vollständig sterilisiert, versichert er, und damit erheblich ungefährlicher als jede Türklinke des Instituts. Die Biologiestudentin Carla Thiessen, die sich freiwillig für den Versuch gemeldet hat, bezweifelt das keineswegs. Trotzdem rührt sie das Glas, das er ihr mit einladender Geste über den Tisch schiebt, nicht an. „Mein Kopf hat verstanden, dass nichts passieren kann“, sagt sie, „aber mein Magen glaubt es ihm nicht.“",
+        "Erdacht hat diese Versuchsanordnung der Amerikaner Paul Rozin, der den Ekel in den Achtzigerjahren zu einem ernst zu nehmenden Forschungsgegenstand machte. Bis dahin hatte die Psychologie dieses Gefühl erstaunlich vernachlässigt, obwohl bereits Charles Darwin darüber geschrieben hatte. In Feuerland hatte ein Einheimischer dessen Konservenfleisch betastet und angewidert das Gesicht verzogen, weil es sich so kalt und weich anfühlte. Darwin wiederum verging der Appetit, weil ein Fremder seine Mahlzeit mit bloßen Fingern berührt hatte. Zwei Menschen, dasselbe Stück Fleisch, zwei vollkommen verschiedene Gründe.",
+        "Wozu das Gefühl dient, gilt mittlerweile als weitgehend geklärt. Es hält uns von allem fern, womit wir uns anstecken könnten, lange bevor wir über Krankheitserreger auch nur nachdenken. Die britische Forscherin Valerie Curtis legte dazu Anfang des Jahrtausends rund 40 000 Internetnutzern aus aller Welt Bildpaare vor, die sich nur geringfügig voneinander unterschieden. Nahezu ausnahmslos erschien diejenige Aufnahme abstoßender, auf der etwas an Ansteckung erinnerte, beispielsweise ein überfüllter statt eines leeren U-Bahn-Wagens. Frauen reagierten insgesamt empfindlicher als Männer, und mit zunehmendem Alter ließ der Widerwille allmählich nach.",
+        "Angeboren ist uns jedoch lediglich die Veranlagung. Säuglinge spucken zwar Bitteres aus, doch mit eigentlichem Ekel hat das noch nichts zu tun. In einem berühmt gewordenen Versuch griff die Mehrheit der Kleinkinder beherzt zu, als man ihnen vermeintlichen Hundekot anbot, der in Wirklichkeit aus Erdnussbutter und stark riechendem Käse bestand. Erst zwischen dem zweiten und dem vierten Lebensjahr ändert sich das, vor allem deshalb, weil Kinder fortwährend die Gesichter ihrer Eltern beobachten und deren Reaktionen allmählich verinnerlichen.",
+        "Entsprechend unterschiedlich fällt aus, was Menschen für ungenießbar halten. Im schwedischen Malmö widmet sich seit 2018 sogar ein eigenes Museum den umstrittensten Speisen der Welt, von vergorenem Hering bis zu gebratenen Spinnen, und als Eintrittskarte erhält man dort eine Spucktüte. Odenthal, der regelmäßig mit seinen Studierenden hinreist, beobachtet dabei mit besonderem Vergnügen die übrigen Gäste. Besucher aus Ostasien stünden fassungslos vor dem Schimmelkäse, erzählt er, während sich die Europäer ein paar Meter weiter vor den Seidenraupen schütteln. Nach dem Rundgang halte niemand mehr seinen eigenen Geschmack für naturgegeben.",
+        "Erstaunlich hartnäckig widersetzt sich der Ekel jeder Vernunft, wie weitere Untersuchungen von Rozin belegen. Zahlreiche Versuchspersonen weigerten sich, einen frisch gereinigten Pullover überzuziehen, nachdem sie erfahren hatten, dass er angeblich einem Mörder gehört hatte. Ihre Lieblingssuppe ließen sie stehen, sobald sie jemand mit einer fabrikneuen Fliegenklatsche umgerührt hatte. Was mit etwas Abscheulichem in Berührung gekommen ist oder auch nur daran erinnert, bleibt in unserer Vorstellung dauerhaft verunreinigt, und dagegen richten weder Waschmittel noch wissenschaftliche Erklärungen etwas aus.",
+        "Im Gehirn ist daran vor allem die Inselrinde beteiligt, eine tief unter der Oberfläche verborgene Region. Sie wird aktiv, wenn uns der Geruch ranziger Butter in die Nase steigt, aber ebenso, wenn wir lediglich beobachten, wie jemand anderes angewidert das Gesicht verzieht. Ekel überträgt sich demnach von einem Menschen auf den anderen, und das ist ausgesprochen zweckmäßig, denn wer erst selbst vom verdorbenen Fisch kosten muss, lernt womöglich zu spät. Vermutlich erklärt das auch, weshalb bei Tisch manchmal ein einziges verzogenes Gesicht genügt, um einer ganzen Familie den Appetit zu verderben.",
+        "Abgewöhnen lässt sich der Ekel durchaus, allerdings nur innerhalb enger Grenzen. Rozin befragte Medizinstudierende vor und nach dem mehrmonatigen Sezierkurs. Den Umgang mit Leichen empfanden sie am Ende tatsächlich als wesentlich weniger unangenehm, auf alles Übrige, von verdorbenen Speisen bis zu verschmutzten Toiletten, reagierten sie hingegen unverändert. „Wir gewöhnen uns nicht an den Ekel“, fasst Odenthal zusammen, „sondern immer nur an eine ganz bestimmte Sache.“ Selbst erfahrene Rettungskräfte, die beim Anblick schwerster Verletzungen vollkommen ruhig bleiben, hätten gewöhnlich irgendeinen wunden Punkt, und sei es ein fremdes Haar im Waschbecken.",
+        "Eine bemerkenswerte Ausnahme bilden offenbar Eltern, wie eine Arbeitsgruppe aus Bristol Anfang 2026 feststellte. Mütter und Väter schrecken weder vor verschmutzten Windeln noch vor anderen Körperausscheidungen sonderlich zurück, und zwar dauerhaft, jedoch erst, sobald das jüngste Kind zusätzlich feste Nahrung bekommt. Solange es ausschließlich Milch trinkt, reagieren seine Eltern ebenso angewidert wie Kinderlose. Vermutlich werden auf diese Weise ausgerechnet die anfälligsten Säuglinge vor gefährlichen Krankheitserregern geschützt.",
+        "Sprachlich machen wir zwischen verdorbenem Fleisch und verdorbenem Charakter kaum einen Unterschied, widerlich nennen wir schließlich beides. 2006 sorgte eine Veröffentlichung für Aufsehen, der zufolge Menschen häufiger zu Reinigungstüchern greifen, nachdem sie an eigene Verfehlungen gedacht haben. Wiederholungen mit wesentlich größeren Teilnehmerzahlen konnten diesen Zusammenhang nicht bestätigen. Odenthal hat ihn deshalb schweren Herzens aus seiner Vorlesung gestrichen, „denn die Geschichte war einfach zu schön“.",
+        "Nützlich machen lässt sich das Gefühl trotzdem. An einer britischen Autobahnraststätte blendeten Forschende über den Eingängen der Toiletten wechselnde Botschaften ein und erfassten mithilfe von Sensoren, wie häufig anschließend Seife benutzt wurde. Männer ließen sich am ehesten durch unappetitliche Andeutungen beeindrucken, Frauen dagegen durch den sachlichen Hinweis, dass Wasser allein gegen Krankheitserreger wenig ausrichtet. Ausgerechnet jenes Gefühl, das die Psychologie so lange übersehen hatte, erwies sich damit als ausgesprochen brauchbares Mittel der Gesundheitsvorsorge.",
+        "Umgekehrt bemüht sich die Lebensmittelindustrie, unseren Widerwillen zu überlisten. Seit 2021 sind in der Europäischen Union getrocknete Mehlwürmer als Nahrungsmittel zugelassen, deren Aufzucht wesentlich weniger Fläche beansprucht als die von Rindern. Unzerkleinert finden sie hierzulande kaum Abnehmer, zu Mehl verarbeitet und in Nudeln versteckt schon eher. Gefährlich wird das Gefühl nach Odenthals Überzeugung erst, wenn es sich gegen Menschen richtet, denn wer andere als Ungeziefer bezeichnet, weiß meistens genau, was er damit auslöst.",
+        "Carla Thiessen hat inzwischen aufgegeben und das Glas von sich geschoben. Odenthal lächelt, greift nach der Küchenschabe und beißt ihr den Kopf ab. Sie bestehe aus Marzipan, gesteht er kauend, echte Tiere verwende er seit Jahren nicht mehr, denn das Ergebnis sei dasselbe. Den Saft könne sie jetzt unbesorgt austrinken. Die Studentin betrachtet abwechselnd das Glas und den Psychologen. „Danke“, sagt sie schließlich, „aber jetzt erst recht nicht.“"
+      ],
+      "itemsLead": "Aussagen 13–23",
+      "items": [
+        {
+          "no": "13",
+          "text": "Dass Thiessen den Saft verschmäht, lässt sich gesundheitlich nicht begründen.",
+          "answer": "r"
+        },
+        {
+          "no": "14",
+          "text": "Darwin und der Einheimische störten sich an derselben Eigenschaft des Fleisches.",
+          "answer": "f"
+        },
+        {
+          "no": "15",
+          "text": "In der Bilderstudie reagierten die Bewohner heißer Länder besonders empfindlich.",
+          "answer": "n"
+        },
+        {
+          "no": "16",
+          "text": "Echter Ekel zeigt sich bei Kindern bereits unmittelbar nach der Geburt.",
+          "answer": "f"
+        },
+        {
+          "no": "17",
+          "text": "Der Museumsbesuch verdeutlicht, wie sehr die eigene Herkunft den Geschmack prägt.",
+          "answer": "r"
+        },
+        {
+          "no": "18",
+          "text": "Die Suppe wurde verschmäht, weil man sie mit etwas Schmutzigem umgerührt hatte.",
+          "answer": "f"
+        },
+        {
+          "no": "19",
+          "text": "Nach dem Sezierkurs ekelten sich die Studierenden weniger vor Leichen und Verdorbenem.",
+          "answer": "f"
+        },
+        {
+          "no": "20",
+          "text": "Bei Eltern setzt die Gewöhnung ein, sobald das Kind nicht mehr nur Milch bekommt.",
+          "answer": "r"
+        },
+        {
+          "no": "21",
+          "text": "Väter gewöhnen sich langsamer an volle Windeln als Mütter.",
+          "answer": "n"
+        },
+        {
+          "no": "22",
+          "text": "An der Raststätte sprachen Männer und Frauen auf unterschiedliche Botschaften an.",
+          "answer": "r"
+        },
+        {
+          "no": "23",
+          "text": "Odenthal nimmt aus Umweltschutzgründen gelegentlich selbst Mehlwürmer zu sich.",
+          "answer": "n"
+        }
+      ],
+      "headline": {
+        "instruction": "Welche der Überschriften a, b oder c trifft die Aussage des Textes am besten? Markieren Sie Ihre Lösung für die Aufgabe 24 auf dem Antwortbogen.",
+        "no": "24",
+        "options": {
+          "a": "Nützlicher Widerwille – was uns der Ekel erspart und wie er entsteht",
+          "b": "Von Natur aus angewidert – warum sich Ekel weder erlernen noch ablegen lässt",
+          "c": "Mehlwürmer statt Rindfleisch – wie sich unser Ekel überlisten lässt"
+        },
+        "answer": "a"
+      }
+    },
+    "sb": {
+      "instruction": "Lesen Sie den folgenden Text. Welche Lösung (a, b, c oder d) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 25–46 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "title": "Die Küche, von der sie nichts mehr hören wollte",
+      "paragraphs": [
+        "Ausgerechnet eine Frau, {{0}} nach eigenem Bekunden niemals kochte, sondern lieber ins Wirtshaus ging, hat den Arbeitsalltag in Millionen von Haushalten geprägt. Margarete Schütte-Lihotzky, 1897 in Wien geboren, {{25}} zu den ersten Architektinnen Österreichs. Dass eine junge Frau dieses Fach studierte, {{26}} damals auf erheblichen Widerstand, und selbst ihr Vater riet ihr nachdrücklich davon {{27}}.",
+        "1926 holte sie der Stadtbaurat Ernst May nach Frankfurt am Main, wo {{28}} der drückenden Wohnungsnot innerhalb weniger Jahre Tausende preiswerter Wohnungen mit möglichst geringem Platzbedarf entstehen sollten. Nach dem Vorbild amerikanischer Fabriken ermittelte sie mit der Stoppuhr, wie viel Zeit die einzelnen Handgriffe in {{29}} nahmen, und orientierte sich an Speisewagen, {{30}} Personal auf engstem Raum Hunderte von Mahlzeiten zubereitete. Das Ergebnis war ein kaum sechseinhalb Quadratmeter {{31}} Raum, der sämtliche {{32}} griffbereit hielt und schließlich rund zehntausendmal eingebaut wurde. {{33}} die blaue Lackierung hatte ihren Grund, da Fliegen diese Farbe meiden {{34}}.",
+        "Längst nicht alle Zeitgenossen konnten sich {{35}} begeistern. {{36}} ersparte die sogenannte Frankfurter Küche den Frauen unzählige Schritte, doch weil in dem schmalen Raum höchstens eine einzelne Person Platz {{37}}, blieb die Hausarbeit erst recht an ihnen {{38}}, wie die Frauenbewegung später kritisierte.",
+        "Weitaus weniger bekannt ist, welchen Mut die Architektin bewies. {{39}} in Istanbul, wo sie seit 1938 arbeitete, in Sicherheit zu bleiben, reiste sie Ende 1940 im {{40}} des kommunistischen Widerstands nach Wien. Bereits nach fünfundzwanzig Tagen wurde sie verhaftet, {{41}} der Todesstrafe um Haaresbreite und verbrachte die restlichen Kriegsjahre in einem bayerischen Zuchthaus. Öffentliche Aufträge blieben ihr in Österreich auch später {{42}} ihrer politischen Überzeugung nahezu vollständig {{43}}, sodass ihre {{44}} nie wieder richtig in Gang kam.",
+        "Erst im hohen Alter wurde sie mit Ehrungen überhäuft, und an ihrem hundertsten Geburtstag tanzte sie sogar mit dem Wiener Bürgermeister. Verärgert war sie trotzdem, denn schließlich hatte sie auch Siedlungen, Schulen und Kindergärten entworfen, gefragt wurde sie jedoch immer nur nach {{45}}. {{46}} sie das vorher gewusst, erklärte sie mit über hundert Jahren, so hätte sie „diese verdammte Küche nie gebaut“. Das ungeliebte Stück steht heutzutage in mehreren bedeutenden Museen, von Wien bis New York, wo Besucher andächtig die beschrifteten Schubladen für Mehl und Zucker bestaunen."
+      ],
+      "example": {
+        "options": {
+          "a": "das",
+          "b": "der",
+          "c": "deren",
+          "d": "die"
+        },
+        "answer": "d"
+      },
+      "items": [
+        {
+          "no": "25",
+          "options": {
+            "a": "galt",
+            "b": "reihte",
+            "c": "schätzte",
+            "d": "zählte"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "erregte",
+            "b": "geriet",
+            "c": "stieß",
+            "d": "weckte"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "ab",
+            "b": "an",
+            "c": "auf",
+            "d": "aus"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "angesichts",
+            "b": "anlässlich",
+            "c": "einschließlich",
+            "d": "ungeachtet"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "Abrede",
+            "b": "Angriff",
+            "c": "Anspruch",
+            "d": "Augenschein"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "denen",
+            "b": "deren",
+            "c": "dessen",
+            "d": "die"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "31",
+          "options": {
+            "a": "umfangreicher",
+            "b": "umfassende",
+            "c": "umfassender",
+            "d": "umfasster"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "32",
+          "options": {
+            "a": "Utensielien",
+            "b": "Utensilien",
+            "c": "Utenzielien",
+            "d": "Utenzilien"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "33",
+          "options": {
+            "a": "Allerdings",
+            "b": "Ebenfalls",
+            "c": "Selbst",
+            "d": "Vielmehr"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "34",
+          "options": {
+            "a": "dürfen",
+            "b": "können",
+            "c": "möchten",
+            "d": "sollen"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "35",
+          "options": {
+            "a": "dafür",
+            "b": "damit",
+            "c": "darüber",
+            "d": "davon"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "36",
+          "options": {
+            "a": "Obgleich",
+            "b": "Sowohl",
+            "c": "Weder",
+            "d": "Zwar"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "37",
+          "options": {
+            "a": "bot",
+            "b": "fand",
+            "c": "gab",
+            "d": "machte"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "38",
+          "options": {
+            "a": "hängen",
+            "b": "hocken",
+            "c": "liegen",
+            "d": "stecken"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "39",
+          "options": {
+            "a": "Anstelle",
+            "b": "Damit",
+            "c": "Statt",
+            "d": "Um"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "40",
+          "options": {
+            "a": "Auftrag",
+            "b": "Beitrag",
+            "c": "Nachtrag",
+            "d": "Vertrag"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "41",
+          "options": {
+            "a": "entfiel",
+            "b": "entgegnete",
+            "c": "entging",
+            "d": "entzog"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "42",
+          "options": {
+            "a": "anhand",
+            "b": "aufgrund",
+            "c": "mithilfe",
+            "d": "zugunsten"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "43",
+          "options": {
+            "a": "verhindert",
+            "b": "verkehrt",
+            "c": "verwahrt",
+            "d": "verwehrt"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "44",
+          "options": {
+            "a": "Cariere",
+            "b": "Carriere",
+            "c": "Kariere",
+            "d": "Karriere"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "45",
+          "options": {
+            "a": "dasselbe",
+            "b": "demselben",
+            "c": "denselben",
+            "d": "derjenigen"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "46",
+          "options": {
+            "a": "Hätte",
+            "b": "Sollte",
+            "c": "Wäre",
+            "d": "Würde"
+          },
+          "answer": "a"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören die Meinungen von acht Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, welche Aussage (a–j) zu welcher Person (Sprecher/in 1–8) passt. Zwei Aussagen passen nicht. Markieren Sie Ihre Lösungen für die Aufgaben 47–54 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aussagen a–j. Sie haben dazu eine Minute Zeit.",
+      "title": "Ein Unternehmen gründen – schon während des Studiums?",
+      "statements": [
+        {
+          "letter": "a",
+          "text": "Erfolg lässt sich nicht allein an fortwährendem Wachstum messen."
+        },
+        {
+          "letter": "b",
+          "text": "Wem eine Entwicklung rechtlich gehört, sollte von vornherein feststehen."
+        },
+        {
+          "letter": "c",
+          "text": "Letztlich hat mich das gemeinsame Vorhaben einen vertrauten Menschen gekostet."
+        },
+        {
+          "letter": "d",
+          "text": "Wer nebenbei eine Firma leitet, sollte von einem Teil der Prüfungen befreit werden."
+        },
+        {
+          "letter": "e",
+          "text": "Erst die eigene Praxis hat dem Lernstoff für mich einen Sinn verliehen."
+        },
+        {
+          "letter": "f",
+          "text": "Ohne Einblick in die Branche entwickelt man leicht am Bedarf vorbei."
+        },
+        {
+          "letter": "g",
+          "text": "Ohne fremdes Kapital lässt sich heutzutage kaum noch etwas aufbauen."
+        },
+        {
+          "letter": "h",
+          "text": "Auch ein gescheiterter Versuch kann sich im Nachhinein auszahlen."
+        },
+        {
+          "letter": "i",
+          "text": "Ein solches Wagnis muss man sich überhaupt erst leisten können."
+        },
+        {
+          "letter": "j",
+          "text": "Weniger an Einfällen mangelt es als an Geduld mit den Vorschriften."
+        }
+      ],
+      "items": [
+        {
+          "no": "47",
+          "label": "Sprecherin 1",
+          "answer": "h"
+        },
+        {
+          "no": "48",
+          "label": "Sprecher 2",
+          "answer": "c"
+        },
+        {
+          "no": "49",
+          "label": "Sprecherin 3",
+          "answer": "f"
+        },
+        {
+          "no": "50",
+          "label": "Sprecher 4",
+          "answer": "i"
+        },
+        {
+          "no": "51",
+          "label": "Sprecherin 5",
+          "answer": "a"
+        },
+        {
+          "no": "52",
+          "label": "Sprecher 6",
+          "answer": "j"
+        },
+        {
+          "no": "53",
+          "label": "Sprecherin 7",
+          "answer": "b"
+        },
+        {
+          "no": "54",
+          "label": "Sprecher 8",
+          "answer": "e"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören eine Radiosendung. Sie hören die Sendung nur einmal. Entscheiden Sie beim Hören, welche Aussage (a, b oder c) am besten passt. Markieren Sie Ihre Lösungen für die Aufgaben 55–64 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 55–64. Sie haben dazu drei Minuten Zeit.",
+      "items": [
+        {
+          "no": "55",
+          "stem": "Mit ihren Untersuchungen kann Dr. Siebold",
+          "options": {
+            "a": "die Urheberschaft eines Malers bestätigen.",
+            "b": "Unstimmigkeiten eines Bildes aufdecken.",
+            "c": "den Marktwert eines Bildes schätzen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "56",
+          "stem": "Mit besonderer Vorliebe liefern Fälscher",
+          "options": {
+            "a": "vermeintlich verschollene Bilder.",
+            "b": "Nachahmungen berühmter Meisterwerke.",
+            "c": "Werke unbekannter Künstler."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "57",
+          "stem": "Zum Verhängnis wurde Beltracchi",
+          "options": {
+            "a": "der vertrauliche Hinweis eines Mitwissers.",
+            "b": "seine nicht ausgereifte Maltechnik.",
+            "c": "die lückenhafte Angabe eines Herstellers."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "58",
+          "stem": "Die Herkunft der Bilder beglaubigte das Ehepaar mithilfe",
+          "options": {
+            "a": "zahlreicher gefälschter Urkunden.",
+            "b": "einer nachgestellten Aufnahme.",
+            "c": "eines bestochenen Gutachters."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "59",
+          "stem": "Gebrauchte Leinwände",
+          "options": {
+            "a": "machen eine Untersuchung nahezu aussichtslos.",
+            "b": "sind für Fälscher nur schwer zu beschaffen.",
+            "c": "bewahren häufig Spuren früherer Motive."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "60",
+          "stem": "Van Meegeren bekannte sich zu seinen Fälschungen,",
+          "options": {
+            "a": "um einer härteren Strafe zu entgehen.",
+            "b": "weil ihn sein schlechtes Gewissen quälte.",
+            "c": "nachdem Fachleute ihn überführt hatten."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "61",
+          "stem": "An den damaligen Gutachtern beanstandet Dr. Siebold",
+          "options": {
+            "a": "ihre unzureichenden Fachkenntnisse.",
+            "b": "ihr übereiltes Urteil unter Zeitdruck.",
+            "c": "ihre Beteiligung am Verkaufserlös."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "62",
+          "stem": "Entlarvte Fälschungen",
+          "options": {
+            "a": "gelangen mitunter erneut in den Handel.",
+            "b": "müssen hierzulande dauerhaft gekennzeichnet werden.",
+            "c": "dienen gewöhnlich als Anschauungsmaterial."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "63",
+          "stem": "Angaben über den Anteil gefälschter Werke hält Dr. Siebold für",
+          "options": {
+            "a": "deutlich übertrieben.",
+            "b": "vollkommen willkürlich.",
+            "c": "inzwischen längst überholt."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "64",
+          "stem": "Vor einem Kauf empfiehlt Dr. Siebold,",
+          "options": {
+            "a": "die Unterschrift genau zu vergleichen.",
+            "b": "sich die Vorbesitzer nachweisen zu lassen.",
+            "c": "das Gemälde im Labor untersuchen zu lassen."
+          },
+          "answer": "b"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören einen Vortrag. Sie hören den Vortrag nur einmal. Sie haben Handzettel mit den Folien der Präsentation erhalten. Schreiben Sie die fehlenden Informationen stichwortartig in die freien Zeilen 65–74 in der rechten Spalte.",
+      "exampleNote": "Die Lösung 0 ist ein Beispiel.",
+      "readNote": "Lesen Sie jetzt die Stichworte. Sie haben dazu eine Minute Zeit.",
+      "finalNote": "Sie haben jetzt fünf Minuten Zeit, Ihre Antworten zu den Aufgaben 65–74 auf den Antwortbogen zu übertragen.",
+      "exampleAnswer": "Geld und Gesellschaft",
+      "slides": [
+        {
+          "title": "Ringvorlesung",
+          "lines": [
+            {
+              "no": "0",
+              "bullet": false,
+              "dash": false,
+              "text": "„…“"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Thema heute: Inflation – gefühlt und gemessen"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Referent: Dr. Marius Tewes, Wirtschaftshistoriker"
+            }
+          ]
+        },
+        {
+          "title": "Ein altes Problem",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Rom: immer weniger Silber in den Münzen"
+            },
+            {
+              "no": "65",
+              "bullet": true,
+              "dash": false,
+              "text": "Folge überhöhter Preise für Händler (301): …"
+            },
+            {
+              "no": "66",
+              "bullet": true,
+              "dash": false,
+              "text": "Wirkung auf das Angebot: …"
+            }
+          ]
+        },
+        {
+          "title": "Deutschland 1923",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "ein Brot im November: über 200 Milliarden Mark"
+            },
+            {
+              "no": "67",
+              "bullet": true,
+              "dash": false,
+              "text": "Rhythmus der Lohnzahlung: …"
+            },
+            {
+              "no": "68",
+              "bullet": true,
+              "dash": false,
+              "text": "wer einen Vorteil davon hatte: …"
+            }
+          ]
+        },
+        {
+          "title": "Die Rentenmark",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "zwölf Nullen gestrichen"
+            },
+            {
+              "no": "69",
+              "bullet": true,
+              "dash": false,
+              "text": "womit das neue Geld angeblich gesichert war: …"
+            }
+          ]
+        },
+        {
+          "title": "Der Warenkorb",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "rund 700 Güterarten"
+            },
+            {
+              "no": "70",
+              "bullet": true,
+              "dash": false,
+              "text": "größter Ausgabenposten: …"
+            },
+            {
+              "no": "71",
+              "bullet": true,
+              "dash": false,
+              "text": "was nicht als Preisanstieg zählt: …"
+            }
+          ]
+        },
+        {
+          "title": "Gefühlte Inflation",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "2002: „Teuro“"
+            },
+            {
+              "no": "72",
+              "bullet": true,
+              "dash": false,
+              "text": "was unsere Wahrnehmung prägt: …"
+            },
+            {
+              "no": "73",
+              "bullet": true,
+              "dash": false,
+              "text": "Fachbegriff für weniger Inhalt bei gleichem Preis: …"
+            }
+          ]
+        },
+        {
+          "title": "Ziel der Zentralbanken",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "zwei Prozent statt null"
+            },
+            {
+              "no": "74",
+              "bullet": true,
+              "dash": false,
+              "text": "was man dadurch verhindern will: …"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "65",
+          "solution": "Todesstrafe"
+        },
+        {
+          "no": "66",
+          "solution": "Waren verschwanden vom Markt (auch „Händler boten nichts mehr an“)"
+        },
+        {
+          "no": "67",
+          "solution": "täglich (teils zweimal am Tag)"
+        },
+        {
+          "no": "68",
+          "solution": "Schuldner (auch der Staat)"
+        },
+        {
+          "no": "69",
+          "solution": "(landwirtschaftlicher, gewerblicher) Grundbesitz („Gold“ ist falsch)"
+        },
+        {
+          "no": "70",
+          "solution": "Wohnen (Miete, Wasser, Heizung)"
+        },
+        {
+          "no": "71",
+          "solution": "Verbesserungen der Qualität"
+        },
+        {
+          "no": "72",
+          "solution": "häufig gekaufte Waren (Brötchen, Kaffee, Benzin)"
+        },
+        {
+          "no": "73",
+          "solution": "Shrinkflation (Fachbegriff erforderlich)"
+        },
+        {
+          "no": "74",
+          "solution": "fallende Preise (Deflation)"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "instruction": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.",
+    "minWords": 350,
+    "minutes": 70,
+    "themes": [
+      {
+        "no": "1",
+        "paragraphs": [
+          "In einem Seminar zur Bildungspolitik wird diskutiert, ob internationale Studierende mit Stipendium verpflichtet werden sollten, nach dem Abschluss einige Jahre in ihrem Heimatland zu arbeiten.",
+          "Erörtern Sie Argumente für und gegen eine Rückkehrpflicht, greifen Sie die Zitate auf und beziehen Sie eigene Erfahrungen ein. Ziehen Sie ein begründetes Fazit."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Wer gefördert wird, sollte etwas zurückgeben.“",
+          "„Wissen kennt keine Staatsgrenzen.“"
+        ],
+        "model": {
+          "title": "Stipendium mit Rückfahrkarte?",
+          "paragraphs": [
+            "Viele Industrieländer fördern Jahr für Jahr Tausende junge Menschen aus dem Ausland mit Stipendien. Ein Teil von ihnen bleibt nach dem Abschluss dort, wo er studiert hat, und fehlt anschließend in der Heimat, etwa in Krankenhäusern, Schulen oder Verwaltungen. Einige Programme verlangen deshalb schon heute eine Rückkehr für mehrere Jahre. Ob eine solche Pflicht allgemein eingeführt werden sollte, ist allerdings umstritten.",
+            "Dafür spricht vor allem der Zweck der Förderung. Häufig stammen die Mittel aus der Entwicklungszusammenarbeit und sollen nicht nur einzelnen Personen, sondern ganzen Gesellschaften zugutekommen. In diesem Sinne lässt sich das erste Zitat verstehen. Hinzu kommt, dass die Herkunftsländer in der Regel die gesamte Schulbildung finanziert haben. Wandern gerade die am besten Ausgebildeten ab, so zahlen ausgerechnet die ärmeren Staaten für den Wohlstand der reicheren. Eine klare Regelung hätte zudem den Vorteil, dass alle Beteiligten von Anfang an wüssten, worauf sie sich einlassen.",
+            "Andererseits greift eine Rückkehrpflicht tief in persönliche Entscheidungen ein. Wer fünf Jahre im Ausland gelebt hat, hat dort möglicherweise eine Familie gegründet oder ein Forschungsprojekt übernommen, das sich nicht einfach verlegen lässt. Nicht selten fehlen im Heimatland auch die passenden Stellen. Einer Kernphysikerin ohne Labor ist mit einer Rückkehr ebenso wenig geholfen wie ihrem Land. Außerdem fließt Wissen, wie das zweite Zitat andeutet, auch auf anderen Wegen zurück, zum Beispiel durch gemeinsame Projekte, Gastvorlesungen oder die Betreuung von Abschlussarbeiten.",
+            "In meinem Bekanntenkreis habe ich beide Seiten kennengelernt. Eine Freundin aus Ghana kehrte mit einem solchen Vertrag zurück und leitet inzwischen eine Geburtsstation, worauf sie ausgesprochen stolz ist. Ein anderer Stipendiat verbrachte dagegen zwei Jahre in einer Behörde, in der niemand etwas mit seinen Kenntnissen anzufangen wusste. Kaum war die Frist abgelaufen, wanderte er aus, diesmal endgültig.",
+            "Daraus ziehe ich den Schluss, dass nicht die Pflicht an sich entscheidend ist, sondern ihre Ausgestaltung. Dient eine Förderung ausdrücklich der Entwicklung eines Landes, halte ich eine Rückkehr für zwei bis drei Jahre für zumutbar, sofern dort eine angemessene Stelle zugesichert wird. Fehlt sie, sollten die Geförderten ihren Beitrag auch aus der Ferne leisten dürfen, beispielsweise durch Unterricht per Video. Auf diese Weise bliebe der Gedanke der Gegenleistung erhalten, ohne dass aus dem Stipendium eine Fessel würde, die am Ende niemandem nützt."
+          ],
+          "hint": "Textsorte Erörterung für ein Seminar. Aufbau: Einleitung mit Problemlage und Leitfrage – Argumente für die Pflicht mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – zwei gegensätzliche Beispiele aus dem Bekanntenkreis – Fazit mit Bedingungen. Sprachliche Mittel: sachlicher Stil, uneingeleitete Konditionalsätze (Wandern … ab, so …; Dient eine Förderung …; Fehlt sie, …), Konjunktiv II (hätte, wüssten, sollten, bliebe, würde), Nominalstil (Förderung, Regelung, Ausgestaltung, Gegenleistung), feste Verbindungen (zugutekommen, sich einlassen auf, den Schluss ziehen, einen Beitrag leisten), Konnektoren der Abwägung (dafür spricht, hinzu kommt, zudem, andererseits, außerdem, dagegen). Umfang: 362 Wörter."
+        }
+      },
+      {
+        "no": "2",
+        "paragraphs": [
+          "Ihre Hochschule plant, Alkohol auf dem gesamten Campus zu verbieten, auch bei Sommerfesten und Institutsfeiern. Die Hochschulzeitung bittet um Beiträge.",
+          "Nehmen Sie persönlich Stellung: Legen Sie dar, was für und was gegen ein solches Verbot spricht, beziehen Sie die Zitate ein und begründen Sie Ihre Meinung."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Erwachsene Menschen brauchen keine Aufpasser.“",
+          "„Wer nüchtern bleibt, steht auf jeder Feier am Rand.“"
+        ],
+        "model": {
+          "title": "Schorle am Grill",
+          "paragraphs": [
+            "Auf dem letzten Sommerfest unseres Instituts stand ich mit einer Rhabarberschorle am Grill und wurde innerhalb einer Stunde viermal gefragt, ob ich krank, schwanger oder mit dem Auto da sei. Nichts davon traf zu, ich hatte schlicht keine Lust auf Bier. Seitdem verstehe ich ziemlich gut, was mit dem zweiten Zitat gemeint ist, denn am Rand stand ich an diesem Abend tatsächlich, obwohl ich mitten im Gedränge war. Trotzdem hat mich der Plan unserer Hochschule erschreckt, Alkohol gleich auf dem gesamten Campus zu verbieten.",
+            "Natürlich gibt es gute Gründe dafür. Nach jeder Semesterparty kehren die Hausmeister Scherben und Schlimmeres zusammen, und im vergangenen Winter musste zweimal der Rettungswagen kommen. Manche in meinem Semester meiden solche Abende inzwischen ganz, sei es aus religiöser Überzeugung oder weil ihnen Betrunkene einfach unangenehm sind. Eine Hochschule, die angeblich für alle offen ist, sollte das nicht mit einem Schulterzucken abtun.",
+            "Dennoch glaube ich nicht, dass ein Verbot daran viel ändern würde. Wer sich betrinken will, tut das dann eben vorher oder im Park gegenüber, wo im Notfall niemand hinschaut. Außerdem sind wir an einer Hochschule und nicht auf einer Klassenfahrt. Das erste Zitat klingt zwar ein wenig trotzig, hat im Kern aber recht. Man traut uns zu, Gutachten zu schreiben, in Gremien abzustimmen und in Laboren mit gefährlichen Stoffen zu hantieren. Dann wird man uns nach einer bestandenen Promotion wohl auch ein Glas Sekt zutrauen dürfen.",
+            "Deshalb schlage ich etwas anderes vor. Schnaps hat auf Veranstaltungen der Hochschule nichts verloren, dafür sollte es mindestens drei alkoholfreie Getränke geben, die besser schmecken als lauwarmer Orangensaft und weniger kosten als Bier. Wer ein Fest organisiert, benennt zwei Personen, die nüchtern bleiben und im Zweifel ein Taxi rufen. Und in den Gebäuden, in denen gelernt und gearbeitet wird, bleiben die Flaschen zu. Damit könnten vermutlich alle leben, auch diejenigen, die bisher lieber zu Hause geblieben sind.",
+            "Am wichtigsten wäre mir allerdings etwas, was sich nicht verordnen lässt. Beim nächsten Sommerfest möchte ich mit meiner Schorle am Grill stehen, ohne mich dafür rechtfertigen zu müssen. Vielleicht erkundigt sich dann zur Abwechslung jemand danach, wie es mit meiner Abschlussarbeit vorangeht. Wenn ich es mir recht überlege, waren mir die Fragen nach dem Bier eigentlich doch lieber."
+          ],
+          "hint": "Textsorte persönliche Stellungnahme für die Hochschulzeitung. Aufbau: Einstieg mit einer eigenen Erlebnisszene und Bezug auf Zitat 2 – Verständnis für das Verbot – Einwände mit Bezug auf Zitat 1 – Gegenvorschlag – Rückkehr zur Anfangsszene mit Pointe. Sprachliche Mittel: Ich-Perspektive, Ironie in Maßen (Scherben und Schlimmeres, nicht auf einer Klassenfahrt), wertende Ausdrücke (hat im Kern recht, hat nichts verloren), Konjunktiv II (würde, sollte, könnten, wäre), Verben mit Dativ und Präposition (jemandem etwas zutrauen, sich erkundigen nach, sich rechtfertigen für), Verknüpfungen (seitdem, trotzdem, dennoch, deshalb, dafür). Umfang: 366 Wörter."
+        }
+      }
+    ]
+  },
+  "muendlich": {
+    "teil1": [
+      {
+        "who": "A",
+        "themes": [
+          "Erklären Sie, wie in Ihrem Heimatland Vornamen ausgewählt werden. Welche Bedeutung haben sie für die Familien?",
+          "Sollte es ein gesetzliches Recht auf Homeoffice geben? Begründen Sie Ihre Meinung und gehen Sie auch auf Gegenargumente ein."
+        ]
+      },
+      {
+        "who": "B",
+        "themes": [
+          "Stellen Sie einige Gesten vor, die in Ihrem Heimatland üblich sind. Welche Missverständnisse können dadurch mit Menschen aus anderen Ländern entstehen?",
+          "Sollten private Autos aus den Innenstädten verbannt werden? Begründen Sie Ihre Meinung."
+        ]
+      },
+      {
+        "who": "C",
+        "themes": [
+          "Beschreiben Sie, wie in Ihrem Heimatland geheiratet wird. Welche Bräuche werden noch gepflegt, und welche verschwinden allmählich?",
+          "Sollten Mädchen und Jungen in einigen Fächern getrennt unterrichtet werden? Begründen Sie Ihre Meinung."
+        ]
+      }
+    ],
+    "teil2": [
+      {
+        "no": "1",
+        "text": "„Das Bekannte überhaupt ist darum, weil es bekannt ist, nicht erkannt.“",
+        "author": "Georg Wilhelm Friedrich Hegel, 1770–1831, Philosoph"
+      },
+      {
+        "no": "2",
+        "text": "„Die Menschenrechte haben kein Geschlecht.“",
+        "author": "Hedwig Dohm, 1831–1919, Schriftstellerin und Frauenrechtlerin"
+      },
+      {
+        "no": "3",
+        "text": "„Ein Buch muss die Axt sein für das gefrorene Meer in uns.“",
+        "author": "Franz Kafka, 1883–1924, Schriftsteller"
+      }
+    ]
+  },
+  "notes": "Aus den Inhaltsdateien des Generators gebaut (portal.py, Modelltest XII); hoertexte und muster stammen aus derselben Quelle.",
+  "index": {
+    "short": "Gold gesucht, Porzellan gefunden · Ein klares Vielleicht · Die Küche, von der sie nichts mehr hören wollte",
+    "lesen": {
+      "t1": "Gold gesucht, Porzellan gefunden",
+      "t2": "Ein klares Vielleicht",
+      "t3": "Nützlicher Widerwille – was uns der Ekel erspart und wie er entsteht",
+      "sb": "Die Küche, von der sie nichts mehr hören wollte"
+    },
+    "hoeren": {
+      "t1": "Ein Unternehmen gründen – schon während des Studiums?",
+      "t2": "Kunstfälschungen",
+      "t3": "Inflation – gefühlt und gemessen"
+    },
+    "schreiben": {
+      "t1": "Rückkehrpflicht nach einem Stipendium?",
+      "t2": "Alkoholverbot auf dem Campus?"
+    },
+    "sprechen": {
+      "t1": [
+        {
+          "who": "A",
+          "topics": [
+            "Vornamen im Heimatland",
+            "Recht auf Homeoffice"
+          ]
+        },
+        {
+          "who": "B",
+          "topics": [
+            "Gesten und Missverständnisse",
+            "Innenstädte ohne private Autos"
+          ]
+        },
+        {
+          "who": "C",
+          "topics": [
+            "Hochzeiten im Heimatland",
+            "Getrennter Unterricht für Mädchen und Jungen"
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "no": "1",
+          "author": "Georg Wilhelm Friedrich Hegel"
+        },
+        {
+          "no": "2",
+          "author": "Hedwig Dohm"
+        },
+        {
+          "no": "3",
+          "author": "Franz Kafka"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Ein Unternehmen gründen – schon während des Studiums?“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Im vierten Semester haben wir zu dritt eine App entwickelt, über die man in seiner Stadt kurzfristig Umzugshelfer finden konnte. Wir waren überzeugt, dass ganz Deutschland darauf wartet. Gewartet haben am Ende genau zweihundert Leute, und die meisten davon kannten wir persönlich. Nach achtzehn Monaten war das Geld weg, und ich wollte zwei Wochen lang niemanden sehen. Trotzdem möchte ich diese Zeit nicht missen, denn heute kann ich verhandeln, eine Bilanz lesen und vor fremden Menschen sprechen, ohne rot zu werden. In keinem einzigen Seminar hat mir das jemand beigebracht. Als ich mich später beworben habe, interessierte sich im Gespräch übrigens niemand für meine Noten. Gefragt haben sie ausschließlich nach der App und danach, was wir heute anders machen würden."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Mit Jonas teilte ich seit der fünften Klasse alles, die Hausaufgaben, den ersten Liebeskummer und später die Wohnung. Natürlich haben wir auch unser Geschäft zusammen angefangen, einen Onlinehandel für gebrauchte Kletterausrüstung. Einen Vertrag hielten wir für überflüssig, wir waren schließlich beste Freunde. Das funktionierte wunderbar, solange nichts zu verdienen war. Dann kamen die ersten Gewinne, und plötzlich rechnete jeder dem anderen vor, wer am Wochenende länger im Lager gestanden oder mehr Pakete verschickt hatte. Die Firma gibt es noch, sie läuft sogar ausgezeichnet. Nur gehört sie inzwischen ihm allein, und gesprochen haben wir seit anderthalb Jahren nicht mehr. Das Geld, das er mir für meinen Anteil überwiesen hat, liegt unberührt auf einem Konto. Ich würde es sofort wieder hergeben."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "Ich lehre Maschinenbau und sitze jedes Jahr in der Jury eines Gründerwettbewerbs. Dort sehe ich glänzende Folien und begeisterte junge Menschen, und das sage ich ohne jede Ironie. Im vergangenen Jahr präsentierte uns eine Gruppe einen Sensor, der Landwirte warnt, sobald ihre Kühe zu wenig trinken. Ich habe mich erkundigt, wie viele Bauernhöfe die jungen Leute vorher besucht hätten, und daraufhin wurde es still. Jeder Landwirt hätte ihnen in zwei Minuten erklärt, dass moderne Tränken so etwas seit fünfzehn Jahren automatisch melden. Meinen Studierenden rate ich deshalb, zuerst ein paar Jahre in einem Betrieb zu arbeiten und dort aufmerksam zuzuhören. Die wirklich brauchbaren Ideen entstehen ohnehin meistens dort, wo sich jemand tagtäglich über etwas ärgert."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Auf unserem Campus hängt ein Plakat, darauf steht: Trau dich einfach! Jedes Mal, wenn ich daran vorbeigehe, muss ich mich zusammenreißen. Meine Mutter arbeitet als Altenpflegerin, mein Vater fährt Bus, und wenn bei mir etwas schiefgeht, fängt mich niemand auf. Zwei Kommilitonen aus meinem Semester haben im Herbst eine Kaffeerösterei eröffnet, den Laden hat der eine Vater bezahlt, die Maschine der andere. Ich gönne ihnen das von Herzen, sie arbeiten ja auch hart. Aber dass der Unterschied zwischen ihnen und mir im Mut bestehen soll, das lasse ich mir nicht erzählen. Eine eigene Idee habe ich übrigens schon seit zwei Jahren, sogar ziemlich gut durchgerechnet. Sie liegt in meiner Schreibtischschublade, gleich neben dem Bescheid über mein Studiendarlehen."
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "Seit dem zweiten Semester repariere ich Lastenfahrräder, anfangs im Keller meiner Großtante, heute in einer kleinen Werkstatt am Güterbahnhof. Angefangen habe ich mit vierhundert Euro und einem Satz Schraubenschlüssel, einen Kredit brauchte ich nie. Zu tun gibt es mehr als genug. Bei Treffen mit anderen Gründern werde ich trotzdem jedes Mal gefragt, wann ich denn endlich die zweite Filiale eröffne und ob ich schon mit Geldgebern gesprochen hätte. Wozu eigentlich? Ich verdiene, was ich brauche, kenne meine Kunden beim Namen und sitze abends um sieben auf dem Balkon. Neulich wollte jemand mitleidig wissen, ob mir das nicht zu bescheiden sei. Genau so habe ich es mir vorgestellt, habe ich geantwortet, und meine Lastenräder fahren ja trotzdem durch die ganze Stadt."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "In meine Beratung an der Hochschule kommen jede Woche Leute mit Plänen, auf die ich selbst niemals gekommen wäre. Daran liegt es also nicht. Ernst wird es, sobald ich die Mappe mit den Unterlagen aus dem Schrank hole. Gewerbeanmeldung, Steuernummer, Versicherung, Datenschutz, und jedes Amt möchte zuerst die Bescheinigung des anderen sehen. Vor zwei Wochen saß eine junge Frau hier, die Handcreme aus Kaffeesatz herstellt, ein wunderbares Produkt. Nach dem dritten Formular hat sie höflich gefragt, ob sie das Ganze nicht doch lieber als Hobby betreiben könne. Verdenken konnte ich es ihr nicht. Von zehn Vorhaben, die mich inhaltlich überzeugen, überstehen vielleicht drei diese Phase. Die übrigen scheitern nicht am Markt, sondern am Schreibtisch, und das tut mir jedes Mal leid."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "Für meine Doktorarbeit habe ich ein Verfahren entwickelt, mit dem man Keime im Trinkwasser innerhalb weniger Minuten nachweisen kann. Eine Freundin aus der Betriebswirtschaft meinte sofort, daraus müsse man eine Firma machen. Also haben wir Logos gezeichnet, Namen gesammelt und sogar schon mit einem Wasserwerk verhandelt. Erst als wir unterschreiben wollten, kam jemand auf den Gedanken, in meinen Arbeitsvertrag zu schauen. Ich bin an der Universität angestellt, und deshalb darf zuerst sie entscheiden, was mit der Erfindung geschieht. Böse Absicht steckt überhaupt nicht dahinter, so steht es nun einmal im Gesetz. Aber wir haben acht Monate verloren, und das Wasserwerk hat inzwischen einen anderen Anbieter. Heute lese ich zuerst das Kleingedruckte und zeichne danach die Logos."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Die ersten drei Semester Wirtschaftsinformatik habe ich mehr oder weniger verschlafen. Buchhaltung, Vertragsrecht, Statistik, ich wusste beim besten Willen nicht, wozu ich das jemals brauchen würde. Dann habe ich mit meiner Schwester angefangen, Eintrittskarten für kleine Theater über das Internet zu verkaufen. Nach sechs Wochen kam die erste Rechnung, die wir nicht verstanden, und nach acht die erste Mahnung. Plötzlich saß ich in der Vorlesung zum Vertragsrecht ganz vorne und habe mitgeschrieben wie ein Besessener. Meine Dozentin hat sich gewundert, und ich mich ehrlich gesagt auch. Eine Sonderbehandlung bei den Prüfungen wollte ich übrigens nie, obwohl man sie mir angeboten hat. Vorher hatte ich eben immer nur Antworten auf Fragen gelernt, die sich mir überhaupt nicht stellten."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Hinter den Kulissen“",
+      "cast": "Valentin Harms, Moderator · Dr. Regine Siebold, Kunsttechnologin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Guten Abend und herzlich willkommen bei „Hinter den Kulissen“. Wer im Museum vor einem alten Gemälde steht, geht gewöhnlich davon aus, dass es tatsächlich von demjenigen stammt, dessen Name auf dem Schild daneben vermerkt ist. Unsere heutige Gesprächspartnerin hat sich diese Gutgläubigkeit längst abgewöhnt. Dr. Regine Siebold untersucht als Kunsttechnologin Bilder, deren Echtheit angezweifelt wird. Frau Siebold, Ihre Aufgabe besteht also darin, Kunstwerken ihre Echtheit zu bescheinigen?"
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "Das würde ich mir niemals anmaßen. Beweisen kann ich lediglich, dass etwas nicht stimmt, beispielsweise weil ein Pigment verwendet wurde, das es zu Lebzeiten des Malers überhaupt noch nicht gab. Finde ich keinen solchen Widerspruch, dann bedeutet das bloß, dass vorläufig nichts gegen das Bild spricht, und wie viel es auf dem Kunstmarkt einbringen könnte, gehört glücklicherweise ebenfalls nicht zu meinem Fachgebiet."
+        },
+        {
+          "who": "Moderator",
+          "text": "Unter einem Fälscher stelle ich mir unwillkürlich jemanden vor, der nachts heimlich die Mona Lisa kopiert. Kommt das der Wirklichkeit denn halbwegs nahe?"
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "Damit käme man heutzutage nicht besonders weit, schließlich weiß jeder, wo sich die Mona Lisa befindet. Wesentlich geschickter ist es, eine Lücke zu füllen, denn in alten Ausstellungsverzeichnissen stehen zahlreiche Bilder, von denen lediglich der Titel überliefert ist und die seit Jahrzehnten niemand mehr gesehen hat. Wer eines davon malt, liefert dem Kunsthandel genau das, wovon er träumt, nämlich eine Wiederentdeckung. Vollkommen unbekannte Künstler lohnen sich dagegen kaum, weil niemand etwas für sie bezahlt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Auf diese Weise arbeitete auch Wolfgang Beltracchi, der vermutlich bekannteste Kunstfälscher Deutschlands, dessen Gemälde jahrzehntelang als echt galten und in bedeutenden Sammlungen hingen. Woran ist er schließlich gescheitert?"
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "An einer Farbtube. 2006 wurde ein „Rotes Bild mit Pferden“ für beinahe drei Millionen Euro versteigert, das angeblich 1914 entstanden war. Die Käufer verlangten hinterher einen Nachweis, und im Labor stieß man auf Titanweiß, das damals noch gar nicht erhältlich war. Beltracchi hatte eine Tube Zinkweiß benutzt, auf deren Etikett der Titananteil schlichtweg nicht vermerkt war. Verraten hat ihn also kein Mitwisser, und auch an seinem handwerklichen Können gab es, das muss man leider zugeben, überhaupt nichts auszusetzen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Irgendjemand muss sich doch erkundigt haben, woher all diese Bilder plötzlich stammten. Wie gelang es ihm, eine glaubwürdige Herkunft vorzutäuschen?"
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "Auf Urkunden verzichtete das Ehepaar wohlweislich, weil die heutzutage eher verdächtig wirken. Stattdessen erzählte Helene Beltracchi, die Gemälde kämen aus der Sammlung ihres Großvaters, der sie vor dem Krieg versteckt habe. Als jemand Genaueres wissen wollte, verkleidete sie sich als ihre eigene Großmutter und ließ sich vor den Fälschungen fotografieren, und zwar auf altem Fotopapier. Dem Kunsthandel reichte das vollkommen. Bestechen musste das Ehepaar niemanden, denn die Beteiligten wollten diese Geschichte unbedingt glauben."
+        },
+        {
+          "who": "Moderator",
+          "text": "Wenn jemand eine jahrhundertealte Leinwand benutzt, ist das Labor vermutlich machtlos, denn dann stimmt zumindest das Alter."
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "Im Gegenteil, gerade das verrät ihn häufig. Alte Leinwände bekommt man auf jedem Flohmarkt für wenig Geld, indem man ein wertloses Gemälde kauft und die Farbe abkratzt. Vollständig gelingt das allerdings so gut wie nie, weshalb im Röntgenbild darunter plötzlich Reste einer Kuhweide oder ein fremdes Gesicht erscheinen, manchmal sogar auf dem Kopf stehend. Natürlich haben auch bedeutende Maler aus Sparsamkeit gebrauchte Leinwände benutzt, deshalb muss man sehr genau hinschauen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Einer der merkwürdigsten Fälle ereignete sich unmittelbar nach dem Zweiten Weltkrieg in den Niederlanden. Dort wurde der Maler Han van Meegeren verhaftet, weil er während der Besatzung einen kostbaren Vermeer an Hermann Göring verkauft haben sollte. Kurz darauf erklärte er den verblüfften Ermittlern, dass er das Bild eigenhändig gemalt habe. Was hat ihn zu diesem erstaunlichen Geständnis bewogen?"
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "Mit einem schlechten Gewissen hatte das jedenfalls nichts zu tun, ihm blieb schlichtweg nichts anderes übrig. Wer nationales Kulturgut an den Feind verkaufte, musste im schlimmsten Fall mit der Todesstrafe rechnen, auf Betrug standen dagegen höchstens ein paar Jahre Gefängnis. Überführt hatte ihn bis dahin niemand, die Fachwelt hielt seine Bilder ja für echt. Glauben wollte man ihm zunächst trotzdem nicht, deshalb malte er unter Aufsicht einen weiteren Vermeer und wurde über Nacht zum Volkshelden, der Göring hereingelegt hatte."
+        },
+        {
+          "who": "Moderator",
+          "text": "Auch bei Beltracchi bestätigten namhafte Fachleute die Echtheit. Vermutlich war dabei nicht allein Unwissenheit im Spiel."
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "Das sehen Sie richtig. Fachlich waren das durchweg angesehene Leute, und über Zeitmangel konnten sie sich ebenfalls nicht beklagen. Wer damals ein Gutachten schrieb, verdiente allerdings mitunter am Verkauf mit, und ein Bild, das sich als echt herausstellt, bringt nun einmal erheblich mehr ein als ein falsches. Bestechlich muss man dafür gar nicht sein, es genügt, dass man sich ein bestimmtes Ergebnis wünscht."
+        },
+        {
+          "who": "Moderator",
+          "text": "Sobald eine Fälschung auffliegt, wird sie doch hoffentlich vernichtet, damit sie keinen weiteren Schaden anrichten kann."
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "Das kommt in Deutschland nur ausnahmsweise vor. Gewöhnlich bleibt das Bild Eigentum desjenigen, der es gekauft hat, und der hängt es entweder ins Gästezimmer oder versucht, seinen Verlust auszugleichen. Dadurch tauchen manche Fälschungen nach zwanzig Jahren wieder im Angebot irgendeines Auktionshauses auf, als wäre nichts gewesen. Ich wünsche mir seit Langem eine Markierung auf der Rückseite, doch dazu ist bislang niemand verpflichtet. Unserem Labor überlässt man leider nur selten ein solches Stück zu Übungszwecken."
+        },
+        {
+          "who": "Moderator",
+          "text": "Immer wieder ist zu lesen, in den Museen sei jedes zweite Werk gefälscht. Muss ich mir beim nächsten Ausstellungsbesuch also ernsthaft Sorgen machen?"
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "Solche Zahlen sind frei erfunden, und ich ärgere mich jedes Mal darüber. Wie viele Fälschungen unentdeckt geblieben sind, kann niemand wissen, gerade weil sie unentdeckt sind. Ob diese Schätzungen zu hoch oder zu niedrig gegriffen sind, lässt sich deshalb beim besten Willen nicht beurteilen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Angenommen, ich entdecke in einem Antiquitätengeschäft ein Gemälde, das mir ausgesprochen gut gefällt. Sollte ich es vor dem Kauf in ein Labor wie Ihres bringen?"
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "Das wäre in den meisten Fällen unverhältnismäßig teuer. Fragen Sie lieber, wo sich das Bild in den vergangenen Jahrzehnten befunden hat, und lassen Sie sich die einzelnen Stationen belegen. Klafft zwischen 1933 und 1945 eine Lücke, sollten Sie doppelt hellhörig werden, denn dann könnte es sich auch um Raubkunst handeln. Auf die Unterschrift würde ich dagegen überhaupt nichts geben, die lässt sich nämlich am leichtesten nachahmen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Manche bewundern Fälscher geradezu, schließlich hätten sie lediglich ein paar reiche Sammler blamiert. Können Sie dieser Sicht etwas abgewinnen?"
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "Ich verstehe, weshalb man darüber schmunzelt. Für mich besteht der Schaden jedoch nicht hauptsächlich im verlorenen Geld. Wenn jahrelang Doktorarbeiten über ein Werk geschrieben werden, das in Wirklichkeit vor wenigen Jahren in einer Garage entstanden ist, verfälscht das unsere Vorstellung von einem Künstler, und hinterher müssen ganze Kapitel der Kunstgeschichte umgeschrieben werden."
+        },
+        {
+          "who": "Moderator",
+          "text": "Haben Sie sich trotz Ihrer langjährigen Erfahrung selbst schon einmal täuschen lassen?"
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "Natürlich, und zwar ausgerechnet beim Geburtstagsgeschenk für meinen Mann, einer angeblich antiken Taschenuhr. Er trägt sie trotzdem jeden Tag, und inzwischen hängen wir an ihr mehr als an jeder echten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Wird die künstliche Intelligenz Ihnen diese mühsame Arbeit eines Tages abnehmen?"
+        },
+        {
+          "who": "Dr. Siebold",
+          "text": "Beim Vergleichen von Pinselstrichen leistet sie bereits Erstaunliches. Nur lernt sie ausschließlich aus Bildern, die wir ihr als echt vorlegen, und befinden sich darunter ein paar unentdeckte Fälschungen, dann lernt sie eben auch diese."
+        },
+        {
+          "who": "Moderator",
+          "text": "Herzlichen Dank für dieses aufschlussreiche Gespräch, Frau Siebold, und Ihnen, liebe Hörerinnen und Hörer, einen angenehmen Abend, möglichst ohne misstrauische Blicke auf das Gemälde über Ihrem Sofa."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Inflation – gefühlt und gemessen“",
+      "cast": "Prof. Dr. Ingeborg Vetter, Moderatorin der Ringvorlesung · Dr. Marius Tewes, Referent",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "paragraphs": [
+            "Liebe Studierende, liebe Gäste, ich begrüße Sie zur fünften Sitzung unserer Ringvorlesung „Geld und Gesellschaft“. In der vergangenen Woche haben wir über Schulden gesprochen, heute geht es um etwas, wozu jeder, der gelegentlich einkaufen geht, eine Meinung hat. Unser Referent, der Wirtschaftshistoriker Dr. Marius Tewes, beschäftigt sich seit zwanzig Jahren mit der Geschichte der Preise. Herr Tewes, Sie haben das Wort."
+          ],
+          "text": "Liebe Studierende, liebe Gäste, ich begrüße Sie zur fünften Sitzung unserer Ringvorlesung „Geld und Gesellschaft“. In der vergangenen Woche haben wir über Schulden gesprochen, heute geht es um etwas, wozu jeder, der gelegentlich einkaufen geht, eine Meinung hat. Unser Referent, der Wirtschaftshistoriker Dr. Marius Tewes, beschäftigt sich seit zwanzig Jahren mit der Geschichte der Preise. Herr Tewes, Sie haben das Wort."
+        },
+        {
+          "who": "Dr. Tewes",
+          "paragraphs": [
+            "Vielen Dank, Frau Vetter, und guten Abend. Bevor ich beginne, möchte ich Sie um eine kleine Schätzung bitten, die Sie zunächst für sich behalten dürfen. Um wie viel Prozent sind die Preise in Deutschland im vergangenen Jahr durchschnittlich gestiegen? Falls dieses Publikum ähnlich antwortet wie die meisten Befragten, dann liegt Ihre Vermutung wahrscheinlich deutlich über der amtlichen Angabe. Weshalb das so ist und warum sich trotzdem niemand verrechnet hat, darum soll es heute Abend gehen.",
+            "Über steigende Preise wurde bereits vor mehr als siebzehnhundert Jahren geklagt. Im Römischen Reich hatten die Herrscher den Silbergehalt ihrer Münzen über Generationen hinweg immer weiter verringert, bis davon fast nichts mehr übrig war, und die Händler reagierten darauf, indem sie entsprechend mehr Münzen verlangten. Kaiser Diokletian ließ deshalb im Jahr 301 für mehr als tausend Waren und Dienstleistungen Höchstpreise in Stein meißeln, vom Weizen bis zum Haarschnitt, und wer sich nicht daran hielt, dem drohte die Todesstrafe. Genützt hat das erstaunlich wenig. Zeitgenössischen Berichten zufolge verschwanden zahlreiche Waren einfach vom Markt, weil niemand mit Verlust verkaufen wollte, und nach wenigen Jahren geriet das Gesetz in Vergessenheit.",
+            "Das berühmteste Beispiel stammt jedoch aus dem Jahr 1923. Schon während des Ersten Weltkriegs hatte sich das Deutsche Reich das nötige Geld größtenteils geliehen, statt die Steuern kräftig zu erhöhen, und als Anfang 1923 auch noch das Ruhrgebiet besetzt wurde, bezahlte die Regierung die streikenden Arbeiter mit frisch gedruckten Banknoten. Ein Brot, das in Berlin im Januar noch 250 Mark gekostet hatte, kostete im August 69 000 und im November über 200 Milliarden. Löhne wurden schließlich täglich ausgezahlt, mancherorts sogar zweimal am Tag, weil das Geld bis zum Abend bereits einen beträchtlichen Teil seines Wertes eingebüßt hätte. Vor den Fabriktoren warteten Familienangehörige mit Waschkörben, um damit unverzüglich zum nächsten Bäcker zu laufen.",
+            "Ruiniert war danach vor allem das Bürgertum, das seine Ersparnisse auf der Bank oder in Kriegsanleihen angelegt hatte. Ein Vermögen, von dem man zuvor ein ganzes Haus hätte kaufen können, reichte am Ende nicht einmal mehr für eine Briefmarke. Weitaus weniger bekannt ist, dass es auch Gewinner gab, nämlich sämtliche Schuldner. Wer vor dem Krieg einen Kredit aufgenommen hatte, konnte ihn nun mit dem Gegenwert eines bescheidenen Frühstücks zurückzahlen, und der größte Schuldner von allen war übrigens der Staat selbst, dessen gewaltige Kriegsschulden sich dadurch praktisch in Luft auflösten.",
+            "Beendet wurde der Albtraum innerhalb weniger Tage, und zwar durch einen geschickten Kunstgriff. Mitte November gab man eine neue Währung aus, die Rentenmark, und strich dabei kurzerhand zwölf Nullen. Gold, mit dem sich das neue Geld hätte decken lassen, besaß das Reich allerdings kaum noch. Stattdessen belastete man den landwirtschaftlichen und gewerblichen Grundbesitz mit einer Schuld, die als Sicherheit dienen sollte. In ein Stück Acker umtauschen konnte seine Scheine selbstverständlich trotzdem niemand. Entscheidend war etwas anderes: Die Bevölkerung vertraute der neuen Währung, und Geld ist letzten Endes nichts weiter als ein Versprechen, das nur so lange funktioniert, wie genügend Menschen daran glauben.",
+            "Wie aber misst man heutzutage, ob alles teurer wird? Das Statistische Bundesamt stellt dafür einen sogenannten Warenkorb zusammen, der rund siebenhundert Güterarten enthält, vom Brötchen bis zur Bestattung. Monat für Monat werden dafür ungefähr 300 000 Einzelpreise erhoben, in Geschäften, im Internet und zunehmend auch direkt aus den Kassensystemen. Entscheidend ist dabei, wie stark die einzelnen Posten gewichtet werden. Butter fällt kaum ins Gewicht, obwohl über ihren Preis ununterbrochen gesprochen wird, und dasselbe gilt für Eier und Olivenöl. Den mit Abstand größten Anteil beansprucht das Wohnen, also Miete, Wasser und Heizung, wofür die Haushalte durchschnittlich rund ein Viertel ihrer Ausgaben aufwenden.",
+            "Knifflig wird es, sobald sich die Produkte selbst verändern. Kostet ein neues Smartphone genauso viel wie sein Vorgänger, macht aber wesentlich schärfere Bilder, dann ist es aus Sicht der Statistik billiger geworden, weil Verbesserungen der Qualität aus den Preisen herausgerechnet werden. Methodisch ist das vollkommen einwandfrei, an der Ladenkasse hilft es Ihnen jedoch wenig, weil das ältere und günstigere Modell gewöhnlich gar nicht mehr angeboten wird.",
+            "Damit sind wir bei der gefühlten Inflation. Als 2002 das Euro-Bargeld eingeführt wurde, waren zahlreiche Deutsche überzeugt, alles habe sich schlagartig verteuert, und erfanden dafür das Wort „Teuro“. Die amtliche Statistik verzeichnete damals einen Anstieg von weniger als zwei Prozent. Der Statistiker Hans Wolfgang Brachinger lieferte für diesen Widerspruch eine einleuchtende Erklärung. Unser Gefühl orientiert sich hauptsächlich an Waren, die wir häufig kaufen, also an Brötchen, Kaffee und Benzin. Eine Waschmaschine, deren Preis womöglich seit Langem sinkt, kauft man dagegen höchstens alle zehn Jahre, sodass uns ihre erfreuliche Entwicklung überhaupt nicht auffällt. Außerdem ärgert uns jede Preiserhöhung ungefähr doppelt so sehr, wie uns eine gleich große Preissenkung freut.",
+            "Manche Hersteller kennen diese Empfindlichkeit ganz genau und lassen den Preis deshalb unverändert. Verkleinert wird stattdessen der Inhalt, sodass sich in derselben Chipstüte plötzlich nur noch 150 statt 175 Gramm befinden, was beim hastigen Wocheneinkauf kaum jemandem auffällt. In der Fachsprache hat sich dafür der englische Ausdruck Shrinkflation eingebürgert. Die amtlichen Statistiker lassen sich davon selbstverständlich nicht hinters Licht führen, denn sie rechnen jeden Preis auf dieselbe Menge um.",
+            "Häufig werde ich gefragt, warum die Zentralbanken überhaupt zwei Prozent Inflation anstreben und nicht null. Vollkommen stabile Preise klingen schließlich verlockend. Gefürchtet wird aber das Gegenteil, nämlich fallende Preise. Wenn jeder damit rechnet, dass der Kühlschrank im nächsten Jahr billiger wird, kauft ihn in diesem Jahr niemand, die Fabriken drosseln ihre Produktion, entlassen Beschäftigte, und die Nachfrage sinkt noch weiter. Eine leichte Teuerung dient also gewissermaßen als Sicherheitsabstand. Wissenschaftlich berechnet hat diese Zahl übrigens niemand, sie geht vielmehr auf einen neuseeländischen Finanzminister zurück, der Ende der Achtzigerjahre in einem Fernsehinterview ziemlich spontan eine ähnliche nannte.",
+            "Damit kehre ich zu Ihrer Schätzung vom Anfang zurück. Falls sie über dem amtlichen Wert lag, dann haben Sie sich nicht geirrt, sondern lediglich etwas anderes gemessen, nämlich Ihren eigenen Alltag. Wenn Sie es genauer wissen möchten, heben Sie drei Monate lang sämtliche Kassenzettel auf und verwenden Sie anschließend den Rechner, den das Statistische Bundesamt im Internet anbietet und mit dem sich Ihre ganz persönliche Inflationsrate ermitteln lässt. Meine eigene verrate ich Ihnen lieber nicht, denn sie hängt beunruhigend stark vom Kaffeepreis ab. Herzlichen Dank für Ihre Aufmerksamkeit."
+          ],
+          "text": "Vielen Dank, Frau Vetter, und guten Abend. Bevor ich beginne, möchte ich Sie um eine kleine Schätzung bitten, die Sie zunächst für sich behalten dürfen. Um wie viel Prozent sind die Preise in Deutschland im vergangenen Jahr durchschnittlich gestiegen? Falls dieses Publikum ähnlich antwortet wie die meisten Befragten, dann liegt Ihre Vermutung wahrscheinlich deutlich über der amtlichen Angabe. Weshalb das so ist und warum sich trotzdem niemand verrechnet hat, darum soll es heute Abend gehen. Über steigende Preise wurde bereits vor mehr als siebzehnhundert Jahren geklagt. Im Römischen Reich hatten die Herrscher den Silbergehalt ihrer Münzen über Generationen hinweg immer weiter verringert, bis davon fast nichts mehr übrig war, und die Händler reagierten darauf, indem sie entsprechend mehr Münzen verlangten. Kaiser Diokletian ließ deshalb im Jahr 301 für mehr als tausend Waren und Dienstleistungen Höchstpreise in Stein meißeln, vom Weizen bis zum Haarschnitt, und wer sich nicht daran hielt, dem drohte die Todesstrafe. Genützt hat das erstaunlich wenig. Zeitgenössischen Berichten zufolge verschwanden zahlreiche Waren einfach vom Markt, weil niemand mit Verlust verkaufen wollte, und nach wenigen Jahren geriet das Gesetz in Vergessenheit. Das berühmteste Beispiel stammt jedoch aus dem Jahr 1923. Schon während des Ersten Weltkriegs hatte sich das Deutsche Reich das nötige Geld größtenteils geliehen, statt die Steuern kräftig zu erhöhen, und als Anfang 1923 auch noch das Ruhrgebiet besetzt wurde, bezahlte die Regierung die streikenden Arbeiter mit frisch gedruckten Banknoten. Ein Brot, das in Berlin im Januar noch 250 Mark gekostet hatte, kostete im August 69 000 und im November über 200 Milliarden. Löhne wurden schließlich täglich ausgezahlt, mancherorts sogar zweimal am Tag, weil das Geld bis zum Abend bereits einen beträchtlichen Teil seines Wertes eingebüßt hätte. Vor den Fabriktoren warteten Familienangehörige mit Waschkörben, um damit unverzüglich zum nächsten Bäcker zu laufen. Ruiniert war danach vor allem das Bürgertum, das seine Ersparnisse auf der Bank oder in Kriegsanleihen angelegt hatte. Ein Vermögen, von dem man zuvor ein ganzes Haus hätte kaufen können, reichte am Ende nicht einmal mehr für eine Briefmarke. Weitaus weniger bekannt ist, dass es auch Gewinner gab, nämlich sämtliche Schuldner. Wer vor dem Krieg einen Kredit aufgenommen hatte, konnte ihn nun mit dem Gegenwert eines bescheidenen Frühstücks zurückzahlen, und der größte Schuldner von allen war übrigens der Staat selbst, dessen gewaltige Kriegsschulden sich dadurch praktisch in Luft auflösten. Beendet wurde der Albtraum innerhalb weniger Tage, und zwar durch einen geschickten Kunstgriff. Mitte November gab man eine neue Währung aus, die Rentenmark, und strich dabei kurzerhand zwölf Nullen. Gold, mit dem sich das neue Geld hätte decken lassen, besaß das Reich allerdings kaum noch. Stattdessen belastete man den landwirtschaftlichen und gewerblichen Grundbesitz mit einer Schuld, die als Sicherheit dienen sollte. In ein Stück Acker umtauschen konnte seine Scheine selbstverständlich trotzdem niemand. Entscheidend war etwas anderes: Die Bevölkerung vertraute der neuen Währung, und Geld ist letzten Endes nichts weiter als ein Versprechen, das nur so lange funktioniert, wie genügend Menschen daran glauben. Wie aber misst man heutzutage, ob alles teurer wird? Das Statistische Bundesamt stellt dafür einen sogenannten Warenkorb zusammen, der rund siebenhundert Güterarten enthält, vom Brötchen bis zur Bestattung. Monat für Monat werden dafür ungefähr 300 000 Einzelpreise erhoben, in Geschäften, im Internet und zunehmend auch direkt aus den Kassensystemen. Entscheidend ist dabei, wie stark die einzelnen Posten gewichtet werden. Butter fällt kaum ins Gewicht, obwohl über ihren Preis ununterbrochen gesprochen wird, und dasselbe gilt für Eier und Olivenöl. Den mit Abstand größten Anteil beansprucht das Wohnen, also Miete, Wasser und Heizung, wofür die Haushalte durchschnittlich rund ein Viertel ihrer Ausgaben aufwenden. Knifflig wird es, sobald sich die Produkte selbst verändern. Kostet ein neues Smartphone genauso viel wie sein Vorgänger, macht aber wesentlich schärfere Bilder, dann ist es aus Sicht der Statistik billiger geworden, weil Verbesserungen der Qualität aus den Preisen herausgerechnet werden. Methodisch ist das vollkommen einwandfrei, an der Ladenkasse hilft es Ihnen jedoch wenig, weil das ältere und günstigere Modell gewöhnlich gar nicht mehr angeboten wird. Damit sind wir bei der gefühlten Inflation. Als 2002 das Euro-Bargeld eingeführt wurde, waren zahlreiche Deutsche überzeugt, alles habe sich schlagartig verteuert, und erfanden dafür das Wort „Teuro“. Die amtliche Statistik verzeichnete damals einen Anstieg von weniger als zwei Prozent. Der Statistiker Hans Wolfgang Brachinger lieferte für diesen Widerspruch eine einleuchtende Erklärung. Unser Gefühl orientiert sich hauptsächlich an Waren, die wir häufig kaufen, also an Brötchen, Kaffee und Benzin. Eine Waschmaschine, deren Preis womöglich seit Langem sinkt, kauft man dagegen höchstens alle zehn Jahre, sodass uns ihre erfreuliche Entwicklung überhaupt nicht auffällt. Außerdem ärgert uns jede Preiserhöhung ungefähr doppelt so sehr, wie uns eine gleich große Preissenkung freut. Manche Hersteller kennen diese Empfindlichkeit ganz genau und lassen den Preis deshalb unverändert. Verkleinert wird stattdessen der Inhalt, sodass sich in derselben Chipstüte plötzlich nur noch 150 statt 175 Gramm befinden, was beim hastigen Wocheneinkauf kaum jemandem auffällt. In der Fachsprache hat sich dafür der englische Ausdruck Shrinkflation eingebürgert. Die amtlichen Statistiker lassen sich davon selbstverständlich nicht hinters Licht führen, denn sie rechnen jeden Preis auf dieselbe Menge um. Häufig werde ich gefragt, warum die Zentralbanken überhaupt zwei Prozent Inflation anstreben und nicht null. Vollkommen stabile Preise klingen schließlich verlockend. Gefürchtet wird aber das Gegenteil, nämlich fallende Preise. Wenn jeder damit rechnet, dass der Kühlschrank im nächsten Jahr billiger wird, kauft ihn in diesem Jahr niemand, die Fabriken drosseln ihre Produktion, entlassen Beschäftigte, und die Nachfrage sinkt noch weiter. Eine leichte Teuerung dient also gewissermaßen als Sicherheitsabstand. Wissenschaftlich berechnet hat diese Zahl übrigens niemand, sie geht vielmehr auf einen neuseeländischen Finanzminister zurück, der Ende der Achtzigerjahre in einem Fernsehinterview ziemlich spontan eine ähnliche nannte. Damit kehre ich zu Ihrer Schätzung vom Anfang zurück. Falls sie über dem amtlichen Wert lag, dann haben Sie sich nicht geirrt, sondern lediglich etwas anderes gemessen, nämlich Ihren eigenen Alltag. Wenn Sie es genauer wissen möchten, heben Sie drei Monate lang sämtliche Kassenzettel auf und verwenden Sie anschließend den Rechner, den das Statistische Bundesamt im Internet anbietet und mit dem sich Ihre ganz persönliche Inflationsrate ermitteln lässt. Meine eigene verrate ich Ihnen lieber nicht, denn sie hängt beunruhigend stark vom Kaffeepreis ab. Herzlichen Dank für Ihre Aufmerksamkeit."
+        },
+        {
+          "who": "Moderatorin",
+          "paragraphs": [
+            "Herr Tewes, vielen Dank für diesen anregenden Vortrag. Liebe Gäste, jetzt ist Zeit für Ihre Fragen und Einwände."
+          ],
+          "text": "Herr Tewes, vielen Dank für diesen anregenden Vortrag. Liebe Gäste, jetzt ist Zeit für Ihre Fragen und Einwände."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in A, Thema 2: Recht auf Homeoffice (346 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Ich spreche heute über die Frage, ob es ein gesetzliches Recht auf Homeoffice geben sollte. Das Thema beschäftigt mich auch persönlich. Meine Schwester arbeitet als Übersetzerin in einem großen Unternehmen und fährt jeden Tag siebzig Minuten ins Büro, um dort allein in einem Zimmer am Computer zu sitzen. Ihr Chef sagt, er möchte seine Leute eben sehen. Allerdings sitzt er zwei Stockwerke über ihr.",
+        "Ich nenne zuerst die wichtigsten Argumente dafür und danach die Einwände. Am Ende sage ich dir, welche Lösung ich für sinnvoll halte.",
+        "Dafür spricht zunächst die gewonnene Zeit. Wer nicht pendeln muss, kann länger schlafen, Sport treiben oder die Kinder abholen, und auch die Straßen werden leerer. Außerdem gibt es inzwischen gute Zahlen. In einem großen chinesischen Reiseunternehmen durfte eine Hälfte von rund 1600 Beschäftigten zwei Tage pro Woche zu Hause arbeiten, die andere nicht. Entschieden hat darüber der Geburtstag. Die Leistung blieb in beiden Gruppen gleich, aber in der Gruppe mit Homeoffice kündigte ein Drittel weniger Leute. Für eine Firma ist das bares Geld wert.",
+        "Andererseits verstehe ich auch die Arbeitgeber. Neue Kolleginnen und Kollegen lernen am Anfang vieles nebenbei, zum Beispiel, wen man bei welchem Problem fragt. Das funktioniert am Bildschirm schlechter. Hinzu kommt eine Frage der Gerechtigkeit. Eine Krankenpflegerin oder ein Busfahrer kann die Arbeit nicht mit nach Hause nehmen. Von einem solchen Gesetz hätten also vor allem diejenigen etwas, die ohnehin schon bequemer arbeiten. Und nicht jeder hat zu Hause einen ruhigen Platz.",
+        "Aus diesen Gründen bin ich gegen ein unbegrenztes Recht, aber für einen Anspruch auf eine Begründung. Wer zu Hause arbeiten möchte, sollte das beantragen dürfen, und der Arbeitgeber müsste schriftlich erklären, warum es nicht geht. „Das haben wir noch nie so gemacht“ würde dann nicht mehr reichen. Außerdem sollten mindestens zwei gemeinsame Tage im Büro vereinbart werden, damit man sich nicht aus den Augen verliert.",
+        "Zusammenfassend kann ich sagen: Entscheidend ist nicht, wo jemand sitzt, sondern was dabei herauskommt. Meine Schwester hat ihrem Chef diesen Vorschlag übrigens schon gemacht. Er denkt noch darüber nach, vermutlich im Homeoffice. Vielen Dank fürs Zuhören. Hast du Fragen dazu?"
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "B",
+          "text": "Du hast die Frage behandelt, ob Beschäftigte ein Recht auf Homeoffice bekommen sollten, und mit der Geschichte deiner Schwester angefangen, die jeden Tag über eine Stunde ins Büro fährt. Dafür spricht aus deiner Sicht die gesparte Zeit, und du hast eine Untersuchung aus China erwähnt, nach der die Leistung gleich bleibt, aber weniger Leute kündigen. Dagegen hast du eingewandt, dass neue Mitarbeiter weniger nebenbei lernen und dass viele Berufe von so einem Gesetz gar nichts hätten. Dein Vorschlag ist deshalb ein Mittelweg. Man darf einen Antrag stellen, und eine Ablehnung muss begründet werden."
+        },
+        {
+          "who": "B",
+          "text": "Mich würde interessieren, was passiert, wenn der Arbeitgeber eine schlechte Begründung aufschreibt. Wer entscheidet dann?"
+        },
+        {
+          "who": "A",
+          "text": "Das ist tatsächlich der schwierige Punkt. In größeren Firmen könnte der Betriebsrat vermitteln. In kleinen Betrieben müsste man wohl darauf hoffen, dass sich der Chef vor einer schlechten Begründung ein bisschen schämt."
+        },
+        {
+          "who": "B",
+          "text": "Und würdest du selbst lieber zu Hause arbeiten?"
+        },
+        {
+          "who": "A",
+          "text": "Zwei Tage in der Woche gern. An den übrigen Tagen brauche ich Leute um mich herum, sonst rede ich irgendwann mit der Kaffeemaschine."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 3: „Ein Buch muss die Axt sein für das gefrorene Meer in uns.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Das ist ein ziemlich starkes Bild. Kafka meint wohl, dass in uns etwas eingefroren ist, unsere Gefühle zum Beispiel oder unsere Gewohnheiten, und dass ein gutes Buch dieses Eis aufbrechen soll."
+        },
+        {
+          "who": "B",
+          "text": "So verstehe ich es auch. Mir ist das einmal mit einem Roman über Demenz passiert. Danach habe ich meinen Großvater angerufen, den ich monatelang nicht besucht hatte. Ganz angenehm war das Lesen übrigens nicht."
+        },
+        {
+          "who": "A",
+          "text": "Genau das stört mich ein bisschen an dem Satz. Kafka sagt, ein Buch muss so sein. Nach einem langen Arbeitstag möchte ich aber keine Axt, sondern einen Krimi. Ist der dann wertlos?"
+        },
+        {
+          "who": "B",
+          "text": "Wertlos sicher nicht. Aber ich könnte dir von den letzten zehn Krimis, die ich gelesen habe, keinen einzigen mehr erzählen. Den Roman über Demenz habe ich nach sechs Jahren noch im Kopf."
+        },
+        {
+          "who": "A",
+          "text": "Das ist ein guter Punkt. Vielleicht gibt es eben Bücher zum Ausruhen und Bücher, die uns verändern. Kafka interessiert sich nur für die zweite Sorte."
+        },
+        {
+          "who": "B",
+          "text": "Und außerdem war er selbst Schriftsteller. Von seinen eigenen Texten hat er vermutlich dasselbe verlangt. Ich finde übrigens, dass man das Zitat auch auf Filme oder Musik übertragen kann."
+        },
+        {
+          "who": "A",
+          "text": "Da stimme ich dir zu. Wichtig scheint mir nur, dass man sich freiwillig darauf einlässt. In der Schule wurde mir die Axt verordnet, und da ist überhaupt nichts aufgebrochen."
+        },
+        {
+          "who": "B",
+          "text": "Dann halten wir fest: Ein Buch darf uns unterhalten, aber die Bücher, an die wir uns erinnern, haben uns meistens auch ein bisschen wehgetan."
+        }
+      ]
+    }
+  }
+}

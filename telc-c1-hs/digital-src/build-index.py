@@ -5,6 +5,8 @@ python3 digital-src/build-index.py        # 이 앱 폴더의 index.html을 다�
 
 필요한 것: 이 앱 폴더의 `telc C1 HS Modelltest N.pdf`, `telc C1 HS Modelltest N.1.mp3` ~ `N.3.mp3`, digital-src/data/mtN.json
 (`index` 블록: 목록용 제목·주제), ffprobe(음원 길이)
+
+digital-src/in-arbeit/mtN.json이 있는 회차(음원 대기)는 두 목록에 링크 없는 「작업 중」 줄로만 나옵니다.
 """
 import argparse
 import base64
@@ -23,6 +25,7 @@ FILE = "C1 HS"            # Dateinamen: telc C1 HS Modelltest N.pdf
 PREFIX = "sodaTelcC1HS.v1."
 PDF_PAGES = {"lesen": [2, 4, 6, 9], "hoeren": [11, 12, 13], "schreiben": 15, "sprechen": [16, 19],   # sprechen: Teil 1 (A 16, B 17, C 18), Teil 2 (19)
              "loesung": 20, "muster": 21, "muendlich": 23, "hoertexte": 25, "kommentar": 31}
+MUENDLICH = {n: 22 for n in range(9, 21)}   # 말하기 모범 답안이 22쪽 아래에서 시작하는 회차(나머지는 PDF_PAGES의 23쪽)
 ARROW = ('<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2.5 11 8l-5.5 5.5" fill="none" '
          'stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 ARROW_R = ('<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" fill="none" '
@@ -85,6 +88,14 @@ class Test:
 
     def short(self):
         return self.d["index"]["short"]
+
+
+class Wip:
+    """작업 중인 Modelltest(음원 대기, digital-src/in-arbeit/mtN.json). 목록에 제목과 주제만 나오고 열리지 않습니다."""
+    def __init__(self, n):
+        self.n = n
+        d = json.load(open(os.path.join(HERE, "in-arbeit", f"mt{n}.json"), encoding="utf-8"))
+        self.nr, self.topics = str(d["id"]), d["index"]["short"]
 
 
 def link(t, p, label=None):
@@ -158,7 +169,8 @@ def paper_page(t):
     out.append('<div class="mod"><h3 lang="de">Lösungen und Materialien</h3>')
     out.append(item("Lösungen", "Lösungsschlüssel", "Lesen · Sprachbausteine · Hören · Punkte · Seite 20", link(t, PDF_PAGES["loesung"])))
     out.append(item("Schreiben", "Musterlösungen", "Beispieltexte zu Thema 1 und 2 · Seite 21–22", link(t, PDF_PAGES["muster"])))
-    out.append(item("Sprechen", "Musterlösungen", "Präsentationen und Diskussion · Seite 23–24", link(t, PDF_PAGES["muendlich"])))
+    mu = MUENDLICH.get(n, PDF_PAGES["muendlich"])
+    out.append(item("Sprechen", "Musterlösungen", f"Präsentationen und Diskussion · Seite {mu}–24", link(t, mu)))
     out.append(item("Hörtexte", "Transkripte", "Hören Teil 1–3 · Seite 25–30", link(t, PDF_PAGES["hoertexte"])))
     out.append(item("Lehrende", "Kommentar", f"Aufgabentypen und Lösungswege · Seite {PDF_PAGES['kommentar']}–{t.pages}", link(t, PDF_PAGES["kommentar"])))
     out.append('</div></div>')
@@ -192,12 +204,16 @@ def digital_page(t):
     return "\n".join(out)
 
 
-def toc(tests, prefix, label):
+def toc(tests, prefix, label, wip=()):
     lis = []
     for t in tests:
         lis.append(f'<li><a class="tocl" href="#{prefix}{t.n}"><span class="no">{list_no(t.n)}</span><span>'
                    f'<span class="nm" lang="de">Modelltest {e(t.nr)}</span><span class="ds" lang="de">{e(t.short())}</span></span>'
                    f'<span class="lk">{ARROW}</span></a></li>')
+    for t in wip:
+        lis.append(f'<li><div class="tocl soon" aria-disabled="true"><span class="no">{list_no(t.n)}</span><span>'
+                   f'<span class="nm" lang="de">Modelltest {e(t.nr)}</span><span class="ds" lang="de">{e(t.topics)}</span></span>'
+                   f'<span class="wip">작업 중</span></div></li>')
     return f'<ol class="toc" aria-label="{label}">\n' + "\n".join(lis) + '\n    </ol>'
 
 
@@ -208,6 +224,8 @@ def main():
     a = ap.parse_args()
     nums = sorted(int(re.search(r"mt(\d+)\.json$", f).group(1)) for f in glob.glob(os.path.join(HERE, "data", "mt*.json")))
     tests = [Test(n, a.repo) for n in nums]
+    wip = [Wip(n) for n in sorted(int(re.search(r"mt(\d+)\.json$", f).group(1)) for f in glob.glob(os.path.join(HERE, "in-arbeit", "mt*.json")))
+           if n not in nums]
     ids = ["cover", "mode", "list", "digital"] + [f"m{n}" for n in nums] + [f"d{n}" for n in nums]
     hide = ",".join(f'html:not([data-page="{i}"]) #{i}' for i in ids) + "{display:none}"
     anim = ",".join(f"#{i}" for i in ids) + "{animation:pgIn .35s ease both}"
@@ -218,11 +236,12 @@ def main():
     logo = "data:image/png;base64," + base64.b64encode(open(os.path.join(HERE, "logo-index.png"), "rb").read()).decode()
     lo, hi = nums[0], nums[-1]
     rng = f"{lo}–{hi}"
+    rx = "(" + "|".join(str(n) for n in nums) + ")"   # 열 수 있는 회차의 주소(#1, #d1 …). 작업 중인 회차의 주소는 표지로 갑니다
     pre = ('<!DOCTYPE html>\n<html lang="ko">\n<head>\n<meta charset="UTF-8">\n'
            '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
            '<meta name="color-scheme" content="light">\n<meta name="robots" content="noindex,nofollow">\n'
            "<script>(function(){var h=location.hash.replace('#','');var p='cover';if(h==='mode'||h==='list'||h==='digital')p=h;"
-           f"else if(/^[{lo}-{hi}]$/.test(h))p='m'+h;else if(/^d[{lo}-{hi}]$/.test(h))p=h;"
+           f"else if(/^{rx}$/.test(h))p='m'+h;else if(/^d{rx}$/.test(h))p=h;"
            "document.documentElement.setAttribute('data-page',p);})();</script>\n"
            f'<title>telc {LEVEL} 모의고사 | SODA Modelltest</title>\n'
            '<style>/* Pretendard (SIL Open Font License 1.1, digital-src/fonts/Pretendard-OFL.txt), Teilmenge mit den hier verwendeten Zeichen */'
@@ -235,6 +254,7 @@ def main():
     <p class="eyebrow">Prüfungsvorbereitung</p>
     <h1 lang="de">telc {LEVEL}</h1>
     <p class="lead">Modelltest {rng} · Papier und digital</p>
+    <p class="desc">telc Deutsch {LEVEL} 시험 형식 그대로 종이나 디지털 화면으로 풀어 보는 모의고사입니다.</p>
     <div class="rule" aria-hidden="true"></div>
     <a class="start" href="#mode" id="start" style="text-decoration:none">시작하기 {ARROW_R}</a>
   </div>
@@ -264,7 +284,7 @@ def main():
     <p class="eyebrow">telc Deutsch {LEVEL} · Papier</p>
     <h2 id="list-h" lang="de">Modelltest</h2>
     <p class="lead">페이퍼 시험 · 모의고사를 선택하면 PDF 문제지와 듣기 음원을 열거나 내려받을 수 있습니다.</p>
-    {toc(tests, "", "Modelltest 목록")}
+    {toc(tests, "", "Modelltest 목록", wip)}
   </div>
   <div class="foot"><a href="#mode">← 응시 방식</a><span>telc {LEVEL} · Papier</span></div>
 </section>
@@ -275,7 +295,7 @@ def main():
     <p class="eyebrow">telc {LEVEL} · Digital</p>
     <h2 id="dg-h" lang="de">Modelltest digital</h2>
     <p class="lead">디지털 시험 · 모의고사를 고른 뒤 Lesen · Hören · Schreiben 모듈을 컴퓨터에서 풉니다.</p>
-    {toc(tests, "d", "디지털 Modelltest 목록")}
+    {toc(tests, "d", "디지털 Modelltest 목록", wip)}
   </div>
   <div class="foot"><a href="#mode">← 응시 방식</a><span>telc {LEVEL} · Digital</span></div>
 </section>
@@ -297,7 +317,7 @@ def main():
       els[i].textContent=t;
     }}
   }}
-  function route(){{var h=location.hash.replace('#','');var p='cover';if(h==='mode'||h==='list'||h==='digital')p=h;else if(/^[{lo}-{hi}]$/.test(h))p='m'+h;else if(/^d[{lo}-{hi}]$/.test(h))p=h;root.setAttribute('data-page',p);window.scrollTo(0,0);if(p.charAt(0)==='d'&&p!=='digital')status(p.slice(1));}}
+  function route(){{var h=location.hash.replace('#','');var p='cover';if(h==='mode'||h==='list'||h==='digital')p=h;else if(/^{rx}$/.test(h))p='m'+h;else if(/^d{rx}$/.test(h))p=h;root.setAttribute('data-page',p);window.scrollTo(0,0);if(p.charAt(0)==='d'&&p!=='digital')status(p.slice(1));}}
   window.addEventListener('hashchange',route);
   route();
 }})();
@@ -313,7 +333,8 @@ def main():
     theme = os.path.join(HERE, "..", "..", "tools", "soda-theme.py")
     if os.path.exists(theme):
         subprocess.run([sys.executable, theme, out, "--kind", "index"], check=True)
-    print(f"geschrieben: {out} ({len(doc.encode('utf-8')) / 1024:.0f} KB), Modelltests: {', '.join(str(n) for n in nums)}")
+    print(f"geschrieben: {out} ({len(doc.encode('utf-8')) / 1024:.0f} KB), Modelltests: {', '.join(str(n) for n in nums)}"
+          + (f", 작업 중: {', '.join(str(t.n) for t in wip)}" if wip else ""))
 
 
 if __name__ == "__main__":

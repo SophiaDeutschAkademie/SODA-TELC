@@ -1,0 +1,1293 @@
+{
+  "id": 18,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden. Markieren Sie Ihre Lösungen für die Aufgaben 1–6 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "intro": "In einer Geschichtszeitschrift lesen Sie den folgenden Artikel:",
+      "title": "Zwanzig Minuten auf See",
+      "paragraphs": [
+        "Am späten Nachmittag des 10. August 1628 versammelte sich halb Stockholm am Hafen, um das prächtigste Kriegsschiff seiner Zeit feierlich zu verabschieden. {{0}} Nach ungefähr dreizehnhundert Metern erfasste eine gewöhnliche Böe die Segel, der Rumpf neigte sich zur Seite, und durch die geöffneten Geschützpforten strömten gewaltige Wassermassen ins Innere. Vor den Augen der fassungslosen Zuschauer versank der ganze Stolz der schwedischen Krone mit wehenden Fahnen.",
+        "An deutlichen Warnungen hatte es keineswegs gefehlt. {{1}} Nach dem dritten Durchgang schwankte das Schiff bereits derart bedrohlich, dass der anwesende Vizeadmiral den Versuch hastig abbrechen ließ. Auslaufen musste es trotzdem, denn der kriegführende König wartete ungeduldig an der preußischen Küste und duldete keinerlei Aufschub.",
+        "Schon am folgenden Vormittag begann die Suche nach den Verantwortlichen. {{2}} Der Kapitän etwa schwor bei Gott, seine Mannschaft sei vollkommen nüchtern und jede einzelne Kanone vorschriftsmäßig befestigt gewesen. Den eigentlichen Baumeister konnte allerdings niemand mehr befragen, da er bereits ein Jahr zuvor gestorben war.",
+        "Bestraft wurde letztendlich niemand, vermutlich weil die Spur unweigerlich bis zum Thron geführt hätte. {{3}} Dadurch lag der Schwerpunkt verhängnisvoll weit oben, was sich mit zusätzlichen Steinen im untersten Laderaum nicht mehr ausgleichen ließ.",
+        "Mehr als drei Jahrhunderte lang ruhte das vergessene Wrack im Schlamm, bis es der Ingenieur Anders Franzén 1956 nach jahrelanger, scheinbar aussichtsloser Suche mit einem selbst konstruierten Lot aufspürte. {{4}} In der Ostsee fehlt nämlich wegen des geringen Salzgehalts der Schiffsbohrwurm, der anderswo jedes versunkene Fahrzeug innerhalb weniger Jahrzehnte zerfrisst.",
+        "1961 hob man den Rumpf mit ungeheurem Aufwand an die Oberfläche, und siebzehn Jahre lang wurde er anschließend mit einer Konservierungsflüssigkeit besprüht. {{5}} Dabei kamen auch vier Lineale zum Vorschein, zwei davon mit schwedischen, die beiden anderen mit den etwas kürzeren Amsterdamer Maßen. Möglicherweise arbeiteten die Zimmerleute auf beiden Seiten also mit unterschiedlichen Einheiten, jedenfalls ist der Schiffskörper nachweislich unsymmetrisch gebaut.",
+        "Inzwischen steht die Vasa in einem eigens für sie errichteten Museum, das jährlich weit über eine Million Besucher anlockt, darunter auffallend viele Ingenieurinnen und Ingenieure. {{6}} Wäre das Schiff nämlich wie vorgesehen in die Schlacht gesegelt, so wüssten heutzutage bloß noch einige Fachleute, dass es jemals existiert hat. Gustav Adolf hätte sich sein berühmtestes Denkmal wahrscheinlich trotzdem etwas anders vorgestellt."
+      ],
+      "sentences": [
+        {
+          "letter": "a",
+          "text": "Ausgerechnet ihrem schnellen Untergang verdankt sie diese außergewöhnliche Berühmtheit."
+        },
+        {
+          "letter": "b",
+          "text": "Wenige Wochen zuvor waren dreißig Matrosen zur Probe gemeinsam über das Deck hin und her gerannt."
+        },
+        {
+          "letter": "c",
+          "text": "Zur Strafe mussten mehrere hochrangige Offiziere und Werftarbeiter jahrelang im Gefängnis ausharren, bevor man sie auf persönliche Anordnung des Königs wieder freiließ."
+        },
+        {
+          "letter": "d",
+          "text": "Gustav Adolf persönlich hatte die Abmessungen genehmigt und eine möglichst schwere Bewaffnung verlangt."
+        },
+        {
+          "letter": "e",
+          "text": "Bei der ersten vorsichtigen Berührung zerfiel es deshalb in unzählige morsche Einzelteile."
+        },
+        {
+          "letter": "f",
+          "text": "Zur allgemeinen Verblüffung waren die eichenen Planken nahezu unversehrt."
+        },
+        {
+          "letter": "g",
+          "text": "Archäologen untersuchten unterdessen in mühsamer Kleinarbeit mehr als vierzigtausend Fundstücke."
+        },
+        {
+          "letter": "h",
+          "text": "Verhört wurden nacheinander sämtliche Beteiligten, und jeder schob die Schuld auf einen anderen."
+        }
+      ],
+      "example": {
+        "letter": "z",
+        "text": "Weit gekommen ist die Vasa an diesem Tag allerdings nicht."
+      },
+      "items": [
+        {
+          "no": "1",
+          "answer": "b"
+        },
+        {
+          "no": "2",
+          "answer": "h"
+        },
+        {
+          "no": "3",
+          "answer": "d"
+        },
+        {
+          "no": "4",
+          "answer": "f"
+        },
+        {
+          "no": "5",
+          "answer": "g"
+        },
+        {
+          "no": "6",
+          "answer": "a"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie den folgenden Text. In welchem Textabsatz a–e finden Sie die Antworten auf die Fragen 7–12? Es gibt jeweils nur eine richtige Lösung. Jeder Absatz kann Antworten auf mehrere Fragen enthalten. Markieren Sie Ihre Lösungen für die Aufgaben 7–12 auf dem Antwortbogen.",
+      "title": "Dreihundert kleine Bildschirme",
+      "sections": [
+        {
+          "letter": "a",
+          "text": "Die Lieblingsband meiner Jugend hatte sich nach siebenundzwanzig Jahren wieder versöhnt, und ich stand mit klopfendem Herzen in der neunten Reihe. Gesehen habe ich den Sänger trotzdem hauptsächlich in Briefmarkengröße. Kaum erklangen die ersten Töne, schossen nämlich ringsum Hunderte von Armen in die Höhe, und vor mir leuchtete statt der Bühne eine undurchdringliche Wand aus Telefonen. Über die Schulter eines hochgewachsenen Herrn verfolgte ich das Konzert schließlich auf dessen Bildschirm, bis er zu meiner Empörung zwischendurch seine Nachrichten beantwortete. Entrüsten darf ich mich darüber allerdings nur begrenzt. Als nämlich ausgerechnet jenes Lied gespielt wurde, zu dem ich mit sechzehn meinen ersten Liebeskummer durchlitten hatte, hielt auch ich plötzlich ein Gerät in der Hand. Das Ergebnis besitze ich noch, vier Minuten lang sieht man darauf eine fremde Schulter in bemerkenswerter Schärfe und hört mich entsetzlich falsch mitsingen."
+        },
+        {
+          "letter": "b",
+          "text": "Seither lässt mich die Frage nicht mehr los, was wir uns mit dieser Angewohnheit eigentlich antun. Eine amerikanische Psychologin führte Studierende durch ein Kunstmuseum und bat sie, einen Teil der Ausstellungsstücke zu fotografieren, die übrigen dagegen bloß aufmerksam zu betrachten. Am nächsten Tag erinnerten sich die Teilnehmer an das Fotografierte deutlich schlechter. Offenbar verlässt sich das Gehirn darauf, dass das Gerät die Arbeit schon erledigen werde, und legt sich gewissermaßen schlafen. Mich hat das unangenehm berührt, denn von unserer zweiwöchigen Reise nach Sizilien besitze ich achthundert Aufnahmen und ungefähr fünf Erinnerungen. Interessanterweise verschwand der Nachteil, sobald die Studierenden ein einzelnes Detail heranzoomten, etwa die Füße einer Statue. Schuld ist demnach vermutlich gar nicht das Fotografieren als solches, sondern die Gedankenlosigkeit, mit der wir auf den Auslöser drücken."
+        },
+        {
+          "letter": "c",
+          "text": "Mein Großvater nahm in den Urlaub genau einen Film mit, sechsunddreißig Bilder für drei Wochen Ostsee. Wer ein Foto wollte, musste vorher nachdenken, und anschließend wartete die ganze Familie gespannt, was wohl aus der Entwicklung zurückkäme. Auf meinem Telefon lagern gegenwärtig vierzehntausend Dateien, darunter erstaunlich viele Parkhausebenen und mehrere Dutzend Aufnahmen von Mahlzeiten, an deren Geschmack ich mich beim besten Willen nicht erinnern kann. Meine Tochter fotografiert neuerdings sogar Tafelbilder, Speisekarten und Fahrpläne, statt sie einfach zu lesen. Angesehen habe ich mir die wenigsten jemals wieder. Zum Erinnern sind sie wahrscheinlich ohnehin nicht gedacht, sie dienen eher als Beweismittel. Seht her, sagen sie, ich bin dort gewesen, mir geht es ausgezeichnet, und das Eis schmilzt bereits. Früher verschickte man zu diesem Zweck Ansichtskarten, die zuverlässig erst eintrafen, wenn man selbst längst wieder zu Hause war, sodass der Augenblick ungestört bleiben durfte."
+        },
+        {
+          "letter": "d",
+          "text": "Trotzdem wäre es ungerecht, sämtliche Kameras zum Teufel zu wünschen. Vom achtzigsten Geburtstag meiner Tante Gerda existiert eine verwackelte Aufnahme, auf der sie ausgelassen das Tanzbein schwingt und dabei schallend lacht. Ein halbes Jahr später war sie nicht mehr da, und kein gerahmtes Porträt in unserem Wohnzimmer bedeutet mir auch nur annähernd so viel wie diese neunzig Sekunden. Ohne meine aufdringliche Cousine, die damals ununterbrochen „Bitte noch einmal!“ rief, besäßen wir davon überhaupt nichts. Dieselbe Cousine hat bei ihrer eigenen Hochzeit übrigens eine Lösung gefunden, die ich ausdrücklich empfehlen kann. Am Eingang stand ein Körbchen, in das sämtliche Gäste ihre Telefone legten, und für Erinnerungsfotos war den gesamten Abend über ausschließlich ihr jüngerer Bruder zuständig. So vergnügt, so gesprächig und so wenig frisiert habe ich meine Verwandtschaft selten erlebt."
+        },
+        {
+          "letter": "e",
+          "text": "Im Oktober besuchte ich erneut eine Veranstaltung, diesmal den Klavierabend einer Pianistin, die für ihre Strenge berüchtigt ist. Vor dem Saal verschloss man unsere Geräte in kleinen grauen Stofftaschen, die sich erst nach der Vorstellung wieder öffnen ließen. Während der ersten zehn Minuten spürte ich fortwährend ein Vibrieren an der Hüfte, obwohl dort überhaupt nichts mehr war, und mehrere Sitznachbarn tasteten verstohlen ihre Jackentaschen ab. Danach geschah etwas Merkwürdiges. Die Hände kamen zur Ruhe, irgendjemand atmete hörbar aus, und mitten im langsamen Satz bemerkte ich, dass der wildfremden Dame neben mir Tränen über die Wangen liefen. Sie lächelte verlegen, ich lächelte zurück, und einen Augenblick lang kannten wir einander besser als manche Kollegen nach zehn gemeinsamen Berufsjahren. Belegen kann ich davon leider nichts. Sie werden mir also einfach glauben müssen, genau wie früher."
+        }
+      ],
+      "exampleLead": "In welchem Abschnitt …",
+      "example": {
+        "stem": "beschreibt die Autorin, was ihr die Sicht auf die Bühne versperrte?",
+        "answer": "a"
+      },
+      "itemsLead": "In welchem Abschnitt …",
+      "items": [
+        {
+          "no": "7",
+          "stem": "schildert die Autorin, wie sich eine anfängliche Unruhe allmählich legte?",
+          "answer": "e"
+        },
+        {
+          "no": "8",
+          "stem": "stellt die Autorin der heutigen Bilderflut die Sparsamkeit früherer Zeiten gegenüber?",
+          "answer": "c"
+        },
+        {
+          "no": "9",
+          "stem": "räumt die Autorin ein, dass sie selbst keineswegs besser ist?",
+          "answer": "a"
+        },
+        {
+          "no": "10",
+          "stem": "gesteht die Autorin Aufnahmen in bestimmten Fällen einen unschätzbaren Wert zu?",
+          "answer": "d"
+        },
+        {
+          "no": "11",
+          "stem": "zieht die Autorin eine Untersuchung heran, die ihr Unbehagen bestätigt?",
+          "answer": "b"
+        },
+        {
+          "no": "12",
+          "stem": "befürwortet die Autorin, dass einer stellvertretend für alle filmt?",
+          "answer": "d"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie den folgenden Text und die Aussagen 13–23. Welche der Aussagen sind richtig (r), falsch (f) oder gar nicht im Text enthalten (–)? Es gibt jeweils nur eine richtige Lösung. Markieren Sie Ihre Lösungen für die Aufgaben 13–23 auf dem Antwortbogen.",
+      "title": "",
+      "paragraphs": [
+        "Die Nummer siebzehn hatte Hanna Krautwald eigentlich zurückgeben wollen, weil der entsprechende Platz direkt hinter einer Säule lag. Gezogen hatte sie den Zettel an ihrem allerersten Studientag aus einem Hut, denn der Professor bestand darauf, die Sitzordnung im überfüllten Einführungsseminar auszulosen. Auf der Achtzehn saß bereits Ines Rohde, die ihr wortlos ein Pfefferminzbonbon hinüberschob. Inzwischen sind elf Jahre vergangen, beide arbeiten längst in verschiedenen Berufen und Stadtteilen, und dennoch gehen sie jeden Donnerstagabend gemeinsam schwimmen. Ob sie einander ohne diese Säule jemals kennengelernt hätten, fragt sich Krautwald bis heute manchmal zwischen zwei Bahnen.",
+        "Vermutlich nicht, lautet die ernüchternde Antwort der Freundschaftsforschung. 2008 werteten Leipziger Psychologen ein Experiment aus, das dieser Szene verblüffend ähnelt. Vierundfünfzig Studienanfänger waren einander vollkommen unbekannt gewesen, als man ihnen durch das Los ihre Plätze zuwies und sie den ersten Eindruck voneinander bewerten ließ. Ein Jahr später sollten sie angeben, wie eng sie mit den einzelnen Kommilitonen befreundet waren. Besonders nahe standen sich auffallend häufig diejenigen, die damals zufällig nebeneinander oder wenigstens in derselben Reihe gesessen hatten. Vergleichbare Beobachtungen hat man inzwischen auch in ungarischen Schulklassen gemacht.",
+        "„Wir bilden uns gern ein, unsere Freunde sorgfältig ausgewählt zu haben“, sagt der Soziologe Matthias Isenberg, der sich seit fünfzehn Jahren mit solchen Beziehungen beschäftigt. Tatsächlich würden wir hauptsächlich aus denjenigen Menschen auswählen, die uns ohnehin ständig über den Weg liefen. In einem amerikanischen Studentenwohnheim wurde bereits um 1950 nachgewiesen, dass Bewohner sich vorzugsweise mit ihren unmittelbaren Zimmernachbarn anfreundeten, während sie Gleichgesinnte zwei Stockwerke höher nicht einmal dem Namen nach kannten. Gemeinsame Vorlieben entwickelten sich häufig erst im Nachhinein, was Isenberg scherzhaft die unterschätzte Macht der Türklinke nennt.",
+        "Nähe allein genügt freilich nicht, hinzukommen muss Zeit, und zwar beträchtlich mehr, als die meisten vermuten. Der Kommunikationswissenschaftler Jeffrey Hall ließ Erwachsene, die kurz zuvor umgezogen waren, sowie Studienanfänger darüber Buch führen, wie viele Stunden sie mit neuen Bekannten verbrachten. Nach ungefähr fünfzig gemeinsamen Stunden wurde aus einer flüchtigen Bekanntschaft eine lockere Freundschaft, nach neunzig bezeichnete man einander ohne Zögern als Freunde. Bis jemand zum engsten Kreis gehörte, vergingen allerdings mehr als zweihundert. Umgerechnet entspricht das etwa einem halben Jahr, in dem man täglich eine gute Stunde miteinander verbringt.",
+        "Entscheidend war dabei keineswegs nur die Dauer, sondern vor allem die Art der gemeinsamen Beschäftigung. Wer zweihundert Stunden lang im selben Großraumbüro sitzt und sich dort höflich über Druckerpatronen unterhält, ist seinem Gegenüber am Ende womöglich keinen einzigen Schritt nähergekommen. Als wirkungsvoll erwiesen sich hingegen scheinbar vollkommen nutzlose Tätigkeiten, etwa Herumalbern, Kochen oder nächtelanges Reden über den ersten Liebeskummer. Isenberg spricht in diesem Zusammenhang gern von produktiver Zeitverschwendung, was bei seinen Vorträgen vor Unternehmern regelmäßig für Unruhe sorgt.",
+        "Unbegrenzt vermehren lassen sich solche Beziehungen trotzdem nicht. Der britische Anthropologe Robin Dunbar geht davon aus, dass ein Mensch höchstens hundertfünfzig stabile Beziehungen pflegen kann, von denen durchschnittlich gerade einmal fünf zu den engsten Vertrauten zählen. Die Anzahl bleibt nach seinen Beobachtungen selbst dann erstaunlich konstant, wenn sich das persönliche Umfeld vollständig verändert. Tritt jemand Neues in den innersten Kreis, so rückt ein anderer beinahe zwangsläufig ein beträchtliches Stück nach außen. Böse Absicht stecke selten dahinter, betont Isenberg, der Tag habe eben bloß vierundzwanzig Stunden. Ausnahmen mag es selbstverständlich geben, am Durchschnitt ändern sie jedoch wenig.",
+        "Unangenehmer ist für viele Menschen ein Befund, den israelische und amerikanische Wissenschaftler 2016 veröffentlichten. Sie baten Studierende, sämtliche Kursteilnehmer danach einzustufen, wie nahe diese ihnen standen, und gleichzeitig vorherzusagen, wie sie selbst wohl eingeschätzt würden. Nahezu alle rechneten selbstverständlich damit, dass ihre Zuneigung auf Gegenseitigkeit beruhe. In Wirklichkeit traf das lediglich auf ungefähr die Hälfte der angegebenen Freundschaften zu. Überschätzt wurde demnach vor allem die eigene Beliebtheit. Wer sich nun besorgt fragt, auf welche Hälfte er sich verlassen könne, befindet sich nach Auskunft des Soziologen in zahlreicher Gesellschaft.",
+        "Hinzu kommt eine beunruhigende Vergänglichkeit. Ein niederländischer Kollege befragte mehr als tausend Erwachsene zu ihrem persönlichen Umfeld und wiederholte dieselbe Befragung nach sieben Jahren. Zwar verfügten die meisten noch immer über annähernd gleich viele Vertraute, ausgetauscht hatte sich in der Zwischenzeit jedoch rund die Hälfte davon. Zerstritten hatte man sich nur in den seltensten Fällen, wesentlich häufiger war ein gemeinsamer Anlass weggefallen, beispielsweise der Sportverein, die Spielplatzbank oder schlicht das benachbarte Büro, und niemand hatte rechtzeitig für Ersatz gesorgt.",
+        "Dabei wäre etwas mehr Aufmerksamkeit durchaus angebracht, denn Freundschaften halten nachweislich gesund. Eine umfangreiche Auswertung von hundertachtundvierzig Studien ergab, dass Menschen mit verlässlichen sozialen Beziehungen im untersuchten Zeitraum eine um die Hälfte höhere Überlebenswahrscheinlichkeit hatten als Vereinsamte. Der Einfluss war damit ungefähr so groß wie derjenige des Nichtrauchens. Erklären lässt sich das unter anderem mit niedrigeren Stresshormonen, aber auch damit, dass Freunde einen rechtzeitig zum Arzt schicken. Einsamkeit gilt in der Medizin deshalb längst nicht mehr als bloße Privatangelegenheit.",
+        "Selbst die Wahrnehmung verändert sich in vertrauter Gesellschaft. Englische und amerikanische Psychologen stellten ihre Versuchspersonen mit einem schweren Rucksack an den Fuß eines Hügels und ließen sie dessen Steigung schätzen. Teilnehmern, die von einem Freund begleitet wurden, erschien der Hang erheblich flacher als denjenigen, die allein davorstanden, und zwar umso flacher, je länger sie einander kannten. In einem weiteren Versuch genügte es bereits, sich den Freund bloß vorzustellen. Muskelkraft allein bestimmt unser Empfinden demnach offensichtlich nicht, den Rucksack tragen musste man hinterher selbstverständlich trotzdem selbst.",
+        "Ob sich das alles auch über Bildschirme erreichen lässt, wird Isenberg nach jedem Vortrag gefragt. Für besonders bedrohlich hält er die zahllosen kurzen Mitteilungen nicht, im Gegenteil. Neue Freundschaften entstünden auf diesem Weg zwar vergleichsweise selten, bestehende ließen sich damit jedoch hervorragend über Entfernungen und anstrengende Lebensphasen hinwegretten. Verhängnisvoll sei allein das Schweigen. Aus Untersuchungen wisse man außerdem, wie sehr sich Menschen freuten, wenn sich nach langer Zeit unverhofft jemand bei ihnen melde, und wie gründlich der Absender diese Freude regelmäßig unterschätze. Man solle die Nachricht deshalb einfach abschicken, statt wochenlang an ihr herumzuformulieren.",
+        "Krautwald hat Isenbergs Vortrag in der Volkshochschule gehört und ihrer Freundin anschließend im Schwimmbad ausführlich davon berichtet. Eine Weile hingen beide nachdenklich schweigend am Beckenrand. Auf der Neunzehn hatte seinerzeit ein außergewöhnlich schüchterner junger Mann aus Rostock gesessen, der in jeder Sitzung heimlich Kreuzworträtsel löste und nach dem Examen spurlos aus ihrem Leben verschwunden war. Noch in der Umkleidekabine schrieb Rohde ihm ein paar unbeholfene Zeilen. Die Antwort traf ein, bevor ihre Haare getrocknet waren. „Sieben Buchstaben, sehr große Freude“, stand darin. „Wann habt ihr Zeit?“"
+      ],
+      "itemsLead": "Aussagen 13–23",
+      "items": [
+        {
+          "no": "13",
+          "text": "Rohde hatte ursprünglich ein anderes Fach studieren wollen.",
+          "answer": "n"
+        },
+        {
+          "no": "14",
+          "text": "Wo jemand am ersten Tag saß, beeinflusste noch ein Jahr später seine Beziehungen.",
+          "answer": "r"
+        },
+        {
+          "no": "15",
+          "text": "Schon nach rund fünfzig gemeinsamen Stunden gilt man nach Hall als enger Freund.",
+          "answer": "f"
+        },
+        {
+          "no": "16",
+          "text": "Höfliche Gespräche am Arbeitsplatz bringen Menschen einander nicht unbedingt näher.",
+          "answer": "r"
+        },
+        {
+          "no": "17",
+          "text": "Mit etwas gutem Willen lässt sich die Zahl der engsten Vertrauten beliebig vergrößern.",
+          "answer": "f"
+        },
+        {
+          "no": "18",
+          "text": "Die Studierenden sagten treffend voraus, wer ihre Zuneigung erwidert.",
+          "answer": "f"
+        },
+        {
+          "no": "19",
+          "text": "Ein Umzug ins Ausland beendet die meisten Freundschaften endgültig.",
+          "answer": "n"
+        },
+        {
+          "no": "20",
+          "text": "Gute Beziehungen beeinflussen die Lebenserwartung ähnlich stark wie der Verzicht auf Zigaretten.",
+          "answer": "r"
+        },
+        {
+          "no": "21",
+          "text": "Schon der Anblick eines Haustiers lässt Anstrengungen geringer erscheinen.",
+          "answer": "n"
+        },
+        {
+          "no": "22",
+          "text": "Isenberg sieht in den vielen kurzen Mitteilungen eine Gefahr für Freundschaften.",
+          "answer": "f"
+        },
+        {
+          "no": "23",
+          "text": "Mit einer unerwarteten Nachricht bereitet man mehr Freude, als man selbst annimmt.",
+          "answer": "r"
+        }
+      ],
+      "headline": {
+        "instruction": "Welche der Überschriften a, b oder c trifft die Aussage des Textes am besten? Markieren Sie Ihre Lösung für die Aufgabe 24 auf dem Antwortbogen.",
+        "no": "24",
+        "options": {
+          "a": "Platz siebzehn – wie aus Zufall und Zeit Freundschaft wird",
+          "b": "Platz siebzehn – warum sich nur Gleichgesinnte auf Dauer verstehen",
+          "c": "Platz siebzehn – weshalb echte Freunde niemals verloren gehen"
+        },
+        "answer": "a"
+      }
+    },
+    "sb": {
+      "instruction": "Lesen Sie den folgenden Text. Welche Lösung (a, b, c oder d) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 25–46 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "title": "Der Mann, der vom Hügel sprang",
+      "paragraphs": [
+        "Stundenlang lagen die Brüder Otto und Gustav Lilienthal als Jugendliche auf den Wiesen rund um Anklam und beobachteten Störche, {{0}} sich scheinbar mühelos in die Luft erhoben. Schon bald bastelten sie eigene Flügel aus Buchenholz und erprobten diese vorsichtshalber nachts, {{25}} ihre Mitschüler sie nicht auslachen konnten.",
+        "Zwei Jahrzehnte {{26}} kehrte Otto, inzwischen ein angesehener Maschinenbauer und erfolgreicher Fabrikant, zu dieser Leidenschaft zurück. Mit selbst konstruierten Geräten {{27}} er, wie viel Auftrieb unterschiedlich geformte Flächen erzeugen, und stellte dabei fest, dass leicht gewölbte Flügel den ebenen weit {{28}} sind. Seine Ergebnisse veröffentlichte er 1889 in einem umfangreichen Buch, das zunächst allerdings kaum {{29}} fand.",
+        "{{30}} zahlreicher Warnungen wagte er sich 1891 in der Nähe von Potsdam erstmals in die Luft. Lenken ließen sich seine zerbrechlichen Konstruktionen lediglich, {{31}} er sein Körpergewicht geschickt verlagerte. Aus anfänglich fünfundzwanzig Metern wurden im Laufe der Jahre zweihundertfünfzig, und insgesamt brachte er es {{32}} mehr als zweitausend Gleitflüge.",
+        "Da geeignete Anhöhen in der Umgebung fehlten, ließ er in Lichterfelde bei Berlin {{33}} einen fünfzehn Meter hohen Hügel aufschütten, {{34}} dem aus er bei jeder Windrichtung starten konnte. An sonnigen Wochenenden strömten dort Hunderte von Schaulustigen {{35}}, und mitgereiste Fotografen hielten die spektakulären Sprünge für Zeitschriften in aller Welt {{36}}. Einen seiner Gleiter fertigte er in der eigenen Maschinenfabrik sogar serienmäßig und verkaufte ihn an begeisterte Nachahmer aus mehreren Ländern. Als wichtigste {{37}} für den Erfolg betrachtete der Flugpionier übrigens nicht den Mut, sondern geduldiges Üben.",
+        "Am 9. August 1896 {{38}} er bei Stölln in eine unerwartete Windböe, {{39}} die Kontrolle und stürzte aus beträchtlicher Höhe ab, tags darauf erlag er in einem Berliner Krankenhaus seinen Verletzungen. Der berühmte Satz, Opfer müssten gebracht werden, der ihm häufig {{40}} wird, stammt wahrscheinlich nicht von ihm.",
+        "Seine Messungen überdauerten ihn {{41}}. In Amerika studierten zwei Fahrradhändler namens Wright aufmerksam seine Schriften, {{42}} sie 1903 den ersten gesteuerten Motorflug unternahmen. Unter sämtlichen Vorgängern, schrieb Wilbur Wright später anerkennend, {{43}} Lilienthal zweifellos der bedeutendste gewesen. In der Luftfahrtgeschichte nimmt er seither einen festen {{44}} ein, und im Museum seiner Heimatstadt herrscht zwischen nachgebauten Gleitern eine beinahe feierliche {{45}}. Nur die Störche kehren jeden Frühling ungerührt zurück, {{46}} wäre nichts geschehen."
+      ],
+      "example": {
+        "options": {
+          "a": "denen",
+          "b": "deren",
+          "c": "die",
+          "d": "welchen"
+        },
+        "answer": "c"
+      },
+      "items": [
+        {
+          "no": "25",
+          "options": {
+            "a": "damit",
+            "b": "indem",
+            "c": "obwohl",
+            "d": "wofür"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "seither",
+            "b": "später",
+            "c": "spätestens",
+            "d": "vorhin"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "maß",
+            "b": "tippte",
+            "c": "wog",
+            "d": "zählte"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "überflüssig",
+            "b": "überlegen",
+            "c": "übertroffen",
+            "d": "übrig"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "Beachtung",
+            "b": "Begutachtung",
+            "c": "Betrachtung",
+            "d": "Verachtung"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "Anlässlich",
+            "b": "Hinsichtlich",
+            "c": "Ungeachtet",
+            "d": "Zugunsten"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "31",
+          "options": {
+            "a": "damit",
+            "b": "indem",
+            "c": "obwohl",
+            "d": "sodass"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "32",
+          "options": {
+            "a": "an",
+            "b": "auf",
+            "c": "für",
+            "d": "über"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "33",
+          "options": {
+            "a": "eigen",
+            "b": "eigenhändig",
+            "c": "eigens",
+            "d": "eigentlich"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "34",
+          "options": {
+            "a": "ab",
+            "b": "auf",
+            "c": "aus",
+            "d": "von"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "35",
+          "options": {
+            "a": "aneinander",
+            "b": "beisammen",
+            "c": "miteinander",
+            "d": "zusammen"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "36",
+          "options": {
+            "a": "auf",
+            "b": "aus",
+            "c": "fest",
+            "d": "stand"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "37",
+          "options": {
+            "a": "Vorausetzung",
+            "b": "Voraussetzung",
+            "c": "Vorrausetzung",
+            "d": "Vorraussetzung"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "38",
+          "options": {
+            "a": "gelang",
+            "b": "geriet",
+            "c": "geschah",
+            "d": "gewann"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "39",
+          "options": {
+            "a": "vergaß",
+            "b": "verließ",
+            "c": "verlor",
+            "d": "verpasste"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "40",
+          "options": {
+            "a": "abgeschrieben",
+            "b": "umgeschrieben",
+            "c": "vorgeschrieben",
+            "d": "zugeschrieben"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "41",
+          "options": {
+            "a": "danach",
+            "b": "demnach",
+            "c": "demnächst",
+            "d": "dennoch"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "42",
+          "options": {
+            "a": "bevor",
+            "b": "nachdem",
+            "c": "seitdem",
+            "d": "sobald"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "43",
+          "options": {
+            "a": "habe",
+            "b": "hätte",
+            "c": "sei",
+            "d": "würde"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "44",
+          "options": {
+            "a": "Halt",
+            "b": "Ort",
+            "c": "Platz",
+            "d": "Standort"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "45",
+          "options": {
+            "a": "Athmosfäre",
+            "b": "Athmosphäre",
+            "c": "Atmosfäre",
+            "d": "Atmosphäre"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "46",
+          "options": {
+            "a": "als",
+            "b": "ob",
+            "c": "wenn",
+            "d": "wie"
+          },
+          "answer": "a"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören die Meinungen von acht Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, welche Aussage (a–j) zu welcher Person (Sprecher/in 1–8) passt. Zwei Aussagen passen nicht. Markieren Sie Ihre Lösungen für die Aufgaben 47–54 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aussagen a–j. Sie haben dazu eine Minute Zeit.",
+      "title": "Duales Studium: zwischen Hörsaal und Betrieb",
+      "statements": [
+        {
+          "letter": "a",
+          "text": "Wer so studiert, erreicht seinen Abschluss deutlich schneller als alle anderen."
+        },
+        {
+          "letter": "b",
+          "text": "Das Unternehmen redet bei den Inhalten zu viel mit."
+        },
+        {
+          "letter": "c",
+          "text": "Betriebe sichern sich auf diese Weise rechtzeitig guten Nachwuchs."
+        },
+        {
+          "letter": "d",
+          "text": "Theorie leuchtet erst ein, wenn man sie sogleich erprobt."
+        },
+        {
+          "letter": "e",
+          "text": "Zu einem Studium gehört auch, sich verirren zu dürfen."
+        },
+        {
+          "letter": "f",
+          "text": "Welche Belastung auf sie zukommt, ahnen viele Bewerber nicht."
+        },
+        {
+          "letter": "g",
+          "text": "Eigenes Einkommen macht unabhängig von der Familie."
+        },
+        {
+          "letter": "h",
+          "text": "Bei Kollegen muss man sich den Respekt mühsam verdienen."
+        },
+        {
+          "letter": "i",
+          "text": "Eine frühe Festlegung kann ausgesprochen befreiend wirken."
+        },
+        {
+          "letter": "j",
+          "text": "Wer ständig wechselt, ist am Ende nirgendwo richtig zu Hause."
+        }
+      ],
+      "items": [
+        {
+          "no": "47",
+          "label": "Sprecherin 1",
+          "answer": "g"
+        },
+        {
+          "no": "48",
+          "label": "Sprecher 2",
+          "answer": "i"
+        },
+        {
+          "no": "49",
+          "label": "Sprecherin 3",
+          "answer": "d"
+        },
+        {
+          "no": "50",
+          "label": "Sprecher 4",
+          "answer": "b"
+        },
+        {
+          "no": "51",
+          "label": "Sprecherin 5",
+          "answer": "j"
+        },
+        {
+          "no": "52",
+          "label": "Sprecher 6",
+          "answer": "f"
+        },
+        {
+          "no": "53",
+          "label": "Sprecherin 7",
+          "answer": "c"
+        },
+        {
+          "no": "54",
+          "label": "Sprecher 8",
+          "answer": "e"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören eine Radiosendung. Sie hören die Sendung nur einmal. Entscheiden Sie beim Hören, welche Aussage (a, b oder c) am besten passt. Markieren Sie Ihre Lösungen für die Aufgaben 55–64 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 55–64. Sie haben dazu drei Minuten Zeit.",
+      "items": [
+        {
+          "no": "55",
+          "stem": "Als Kind lebte Frau Stolze",
+          "options": {
+            "a": "in dialektfreier Umgebung.",
+            "b": "mit zweierlei Mundarten.",
+            "c": "unter Sprachverboten."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "56",
+          "stem": "Georg Wenker untersuchte die Dialekte mithilfe",
+          "options": {
+            "a": "von eigenen ausgedehnten Reisen.",
+            "b": "von frühen Tonaufnahmen.",
+            "c": "von Schreiben an Schulen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "57",
+          "stem": "Zwischen benachbarten Dialekten fand Wenker",
+          "options": {
+            "a": "eine eindeutige Grenze.",
+            "b": "so gut wie keinen Unterschied.",
+            "c": "meist fließende Übergänge."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "58",
+          "stem": "Unser heutiges Hochdeutsch entstand vor allem",
+          "options": {
+            "a": "aus der Sprache von Texten.",
+            "b": "aus der Mundart von Hannover.",
+            "c": "aus einem Beschluss von Gelehrten."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "59",
+          "stem": "Laut einer Studie führt eine deutliche Dialektfärbung",
+          "options": {
+            "a": "zu seltenerer Beförderung.",
+            "b": "zu geringerem Verdienst.",
+            "c": "zu häufigerem Stellenwechsel."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "60",
+          "stem": "Dass Kinder zu Hause Dialekt sprechen, ist nach heutigem Wissen",
+          "options": {
+            "a": "eher von Vorteil.",
+            "b": "ohne Einfluss.",
+            "c": "schulisch riskant."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "61",
+          "stem": "Ob wir einen Dialekt mögen, hängt vor allem davon ab,",
+          "options": {
+            "a": "ob er melodisch klingt.",
+            "b": "wie gut wir ihn verstehen.",
+            "c": "was wir damit verbinden."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "62",
+          "stem": "Die Dialekte in Deutschland",
+          "options": {
+            "a": "sterben demnächst aus.",
+            "b": "gleichen sich regional an.",
+            "c": "kehren in die Städte zurück."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "63",
+          "stem": "Junge Leute verwenden Dialekt neuerdings gern",
+          "options": {
+            "a": "in privaten Nachrichten.",
+            "b": "in Vorstellungsgesprächen.",
+            "c": "in der Fernsehwerbung."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "64",
+          "stem": "Wer in eine andere Gegend zieht, sollte",
+          "options": {
+            "a": "erst einmal zuhören.",
+            "b": "rasch selbst mitreden.",
+            "c": "weiter hochdeutsch reden."
+          },
+          "answer": "a"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören einen Vortrag. Sie hören den Vortrag nur einmal. Sie haben Handzettel mit den Folien der Präsentation erhalten. Schreiben Sie die fehlenden Informationen stichwortartig in die freien Zeilen 65–74 in der rechten Spalte.",
+      "exampleNote": "Die Lösung 0 ist ein Beispiel.",
+      "readNote": "Lesen Sie jetzt die Stichworte. Sie haben dazu eine Minute Zeit.",
+      "finalNote": "Sie haben jetzt fünf Minuten Zeit, Ihre Antworten zu den Aufgaben 65–74 auf den Antwortbogen zu übertragen.",
+      "exampleAnswer": "Krankheit und Gesellschaft",
+      "slides": [
+        {
+          "title": "Ringvorlesung",
+          "lines": [
+            {
+              "no": "0",
+              "bullet": false,
+              "dash": false,
+              "text": "„…“"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Thema heute: Die Geschichte der Quarantäne"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Referentin: Dr. Beate Neuhaus, Medizinhistorikerin"
+            }
+          ]
+        },
+        {
+          "title": "Ragusa, 27. Juli 1377",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "verdächtige Ankömmlinge müssen auf eine Insel"
+            },
+            {
+              "no": "65",
+              "bullet": true,
+              "dash": false,
+              "text": "warum man den Hafen nicht sperrte: …"
+            }
+          ]
+        },
+        {
+          "title": "Eine Zahl",
+          "lines": [
+            {
+              "no": "66",
+              "bullet": true,
+              "dash": false,
+              "text": "anfängliche Dauer: …"
+            },
+            {
+              "no": "67",
+              "bullet": true,
+              "dash": false,
+              "text": "woher die Zahl vierzig stammt: …"
+            }
+          ]
+        },
+        {
+          "title": "Die Lazarettinseln",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "1423: Venedig eröffnet ein Pestkrankenhaus"
+            },
+            {
+              "no": "68",
+              "bullet": true,
+              "dash": false,
+              "text": "worüber sich Reisende dort beschwerten: …"
+            }
+          ]
+        },
+        {
+          "title": "Briefe und Ballen",
+          "lines": [
+            {
+              "no": "69",
+              "bullet": true,
+              "dash": false,
+              "text": "womit man die Post behandelte: …"
+            },
+            {
+              "no": "70",
+              "bullet": true,
+              "dash": false,
+              "text": "Grund für die Ausnahme in Marseille 1720: …"
+            }
+          ]
+        },
+        {
+          "title": "Mary Mallon",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Köchin in New York, 1907 erstmals isoliert"
+            },
+            {
+              "no": "71",
+              "bullet": true,
+              "dash": false,
+              "text": "das Tückische an ihrem Fall: …"
+            }
+          ]
+        },
+        {
+          "title": "Vom Mond in die Gegenwart",
+          "lines": [
+            {
+              "no": "72",
+              "bullet": true,
+              "dash": false,
+              "text": "Dauer für die drei Astronauten: …"
+            },
+            {
+              "no": "73",
+              "bullet": true,
+              "dash": false,
+              "text": "Fachbegriff für die entscheidende Frist: …"
+            },
+            {
+              "no": "74",
+              "bullet": true,
+              "dash": false,
+              "text": "was am zuverlässigsten zum Durchhalten bringt: …"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "65",
+          "solution": "Handel (Einnahmen der Stadt)"
+        },
+        {
+          "no": "66",
+          "solution": "dreißig Tage (auch „ein Monat“)"
+        },
+        {
+          "no": "67",
+          "solution": "Bibel (Religion)"
+        },
+        {
+          "no": "68",
+          "solution": "Langeweile, Ungeziefer, Preise (2 von 3 erforderlich)"
+        },
+        {
+          "no": "69",
+          "solution": "Rauch, Essig (eine Angabe genügt)"
+        },
+        {
+          "no": "70",
+          "solution": "Verkauf auf der Messe (auch „Geschäfte der Kaufleute“)"
+        },
+        {
+          "no": "71",
+          "solution": "ansteckend, ohne krank zu sein"
+        },
+        {
+          "no": "72",
+          "solution": "drei Wochen"
+        },
+        {
+          "no": "73",
+          "solution": "Inkubationszeit (Fachbegriff erforderlich)"
+        },
+        {
+          "no": "74",
+          "solution": "offene, klare Informationen"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "instruction": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.",
+    "minWords": 350,
+    "minutes": 70,
+    "themes": [
+      {
+        "no": "1",
+        "paragraphs": [
+          "In einem Seminar zur Hochschuldidaktik wird diskutiert, ob jede Abschlussarbeit künftig zusätzlich vor einer Kommission mündlich verteidigt werden sollte.",
+          "Erörtern Sie Argumente für und gegen eine solche Verteidigung, greifen Sie die Zitate auf und beziehen Sie eigene Erfahrungen ein. Ziehen Sie ein begründetes Fazit."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Wer seine Arbeit selbst geschrieben hat, kann sie auch erklären.“",
+          "„Nicht jeder, der gut denkt, redet auch gut.“"
+        ],
+        "model": {
+          "title": "Dreißig Minuten vor der Kommission",
+          "paragraphs": [
+            "An manchen Hochschulen endet ein Studium vollkommen still. Man gibt seine Abschlussarbeit ab, wartet einige Wochen und erhält schließlich eine Benachrichtigung. Für viele Absolventen ist das beinahe enttäuschend. Andernorts muss die Arbeit dagegen vor einer Kommission verteidigt werden. Ob eine solche Prüfung überall vorgeschrieben sein sollte, möchte ich im Folgenden erörtern.",
+            "Dafür spricht in erster Linie die Glaubwürdigkeit des Abschlusses. Seit Programme innerhalb weniger Sekunden ganze Kapitel formulieren, sieht man einem Text kaum noch an, wer ihn verfasst hat. In einem Gespräch zeigt sich das dagegen rasch, wie das erste Zitat zutreffend feststellt. Darüber hinaus gehört es in nahezu jedem akademischen Beruf dazu, eigene Ergebnisse verständlich vorzustellen und auf kritische Rückfragen zu reagieren. Schließlich empfinden es viele als Wertschätzung, wenn sich Fachleute eine halbe Stunde lang ernsthaft mit ihrer Arbeit auseinandersetzen.",
+            "Auf der anderen Seite begünstigt ein solches Verfahren diejenigen, die gern reden. Das zweite Zitat weist darauf hin, dass Denken und Sprechen verschiedene Fähigkeiten sind. Wer schüchtern ist oder in einer Fremdsprache studiert, wirkt womöglich unsicher, obwohl er hervorragende Arbeit geleistet hat. Außerdem wäre der organisatorische Aufwand beträchtlich. In großen Fächern müssten jedes Semester Hunderte von Terminen mit jeweils zwei Prüfenden gefunden werden, und diese Zeit fehlte dann bei der Betreuung, an der es vielerorts ohnehin mangelt.",
+            "Ich selbst habe meine Bachelorarbeit in Krakau verteidigt, wo das seit jeher üblich ist. Drei Nächte vorher konnte ich nicht schlafen. Im Prüfungsraum stellte sich dann heraus, dass einer der Professoren meine Daten vollkommen anders deutete als ich. Zunächst erschrak ich, doch nach zehn Minuten hatten wir gemeinsam einen Zusammenhang entdeckt, auf den ich allein niemals gekommen wäre. Für die fertige Arbeit kam diese Einsicht zu spät, für mein weiteres Studium wurde sie zum Ausgangspunkt. Damals empfand ich das Gespräch als ausgesprochen ungerecht, heute erzähle ich gern davon.",
+            "Zusammenfassend halte ich eine Verteidigung für sinnvoll, sofern sie nicht als zusätzliche Hürde, sondern als Fachgespräch gestaltet wird. Eine halbe Stunde in kleiner Runde würde genügen, und wer unter starker Nervosität leidet, sollte Notizen verwenden dürfen. Den Ausschlag für die Gesamtbewertung müsste weiterhin der geschriebene Text geben. Auf diese Weise ließe sich überprüfen, ob jemand seine Arbeit wirklich verstanden hat, ohne dass am Ende bloß die Redegewandten gewinnen."
+          ],
+          "hint": "Textsorte Erörterung für ein Seminar. Aufbau: Einleitung mit Gegenüberstellung zweier Verfahren – Argumente dafür mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – eigene Prüfungserfahrung – Fazit mit Bedingung. Sprachliche Mittel: sachlicher Stil, Relativ- und Konditionalsätze (sofern sie nicht als zusätzliche Hürde …), Konjunktiv II (wäre beträchtlich, müssten gefunden werden, ließe sich überprüfen), Passiv (verteidigt werden, gestaltet wird), feste Verbindungen (in erster Linie, auf Rückfragen reagieren, an etwas mangelt es), Konnektoren der Abwägung (darüber hinaus, schließlich, auf der anderen Seite, außerdem, zunächst, zusammenfassend). Umfang: 364 Wörter."
+        }
+      },
+      {
+        "no": "2",
+        "paragraphs": [
+          "Um Energie zu sparen, möchte Ihre Hochschule den Campus im Januar schließen und alle Veranstaltungen ins Internet verlegen. Das Campusmagazin bittet um Beiträge.",
+          "Nehmen Sie persönlich Stellung: Legen Sie dar, was für und was gegen den Plan spricht, beziehen Sie die Zitate ein und begründen Sie Ihre Meinung."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Zu Hause muss ich meine Heizung selbst bezahlen.“",
+          "„Leere Hörsäle zu wärmen, kann sich niemand mehr leisten.“"
+        ],
+        "model": {
+          "title": "Januar mit Mütze",
+          "paragraphs": [
+            "Mein Zimmer misst elf Quadratmeter, hat ein Fenster nach Norden und eine Heizung, die klingt wie ein hustender Dackel. Nebenan übt jemand Saxofon. Genau dort soll ich nach dem Willen unserer Hochschule den ganzen Januar verbringen, weil der Campus geschlossen wird. Gespart wird dabei durchaus, die Frage ist nur, bei wem.",
+            "Um fair zu bleiben, beginne ich mit den Vorteilen. Unser Hauptgebäude stammt aus dem Jahr 1962, und wer im dritten Stock die Hand ans Fenster hält, spürt, wohin das Geld verschwindet. Im vergangenen Winter saßen wir montags zu neunt in einem Saal für dreihundert Personen, sodass ich dem zweiten Zitat kaum widersprechen kann. Außerdem entfielen vier Wochen lang unzählige Autofahrten, und wer außerhalb wohnt, gewänne täglich zwei Stunden. Selbst die Pflanzen im Foyer dürften endlich einmal Ferien machen. Auch dem Klima wäre damit geholfen, jedenfalls auf den ersten Blick.",
+            "Auf den zweiten sieht die Rechnung anders aus. Statt eines Gebäudes müssten nun zwölftausend Zimmer tagsüber geheizt werden, und zwar auf Kosten derer, die dort wohnen. Das erste Zitat spricht mir deshalb aus der Seele. Meine Mitbewohnerin geht im Winter nicht nur wegen der Bücher in die Bibliothek, sondern weil es dort warm ist und das Internet funktioniert. Hinzu kommt etwas, was in keiner Abrechnung steht. Im Januar ist es um halb fünf dunkel, und manchmal ist die Viertelstunde vor dem Kaffeeautomaten das einzige Gespräch des Tages. Von der Stimmung in einem Seminar, in dem zwanzig schwarze Kacheln schweigen, möchte ich gar nicht erst anfangen. Wer das streicht, spart am falschen Ende.",
+            "Dabei ließe sich mit etwas Fantasie beides verbinden. Statt alles zuzusperren, könnte man den Betrieb in den beiden neuesten Gebäuden zusammenlegen und nur die schlecht gedämmten schließen. Große Vorlesungen, in denen ohnehin niemand etwas sagt, dürften gern vier Wochen lang ins Netz wandern, Seminare und Labore blieben dagegen geöffnet. Und mit dem eingesparten Geld lässt man endlich die Fenster im dritten Stock abdichten, dann stellt sich die Frage im nächsten Winter gar nicht mehr.",
+            "Falls jemand aus der Verwaltung diese Zeilen liest, darf er sich gern persönlich ein Bild machen, Tee ist vorhanden. Bis dahin sitze ich vorsichtshalber mit Mütze am Schreibtisch. Der Dackel hat nämlich schon wieder angefangen zu husten."
+          ],
+          "hint": "Textsorte persönliche Stellungnahme für das Campusmagazin. Aufbau: Einstieg mit der eigenen Wohnsituation – Vorteile des Plans mit Bezug auf Zitat 2 – Einwände mit Bezug auf Zitat 1 – Kompromissvorschlag – Pointe, die das Bild vom Dackel aufgreift. Sprachliche Mittel: Ich-Perspektive, Vergleiche (wie ein hustender Dackel), konkrete Zahlen, Konjunktiv II (entfielen, gewänne, müssten, blieben), feste Wendungen (aus der Seele sprechen, am falschen Ende sparen, auf den ersten Blick), Verknüpfungen (sodass, außerdem, deshalb, hinzu kommt, dabei, ohnehin, nämlich). Umfang: 363 Wörter."
+        }
+      }
+    ]
+  },
+  "muendlich": {
+    "teil1": [
+      {
+        "who": "A",
+        "themes": [
+          "Beschreiben Sie, welches Verhalten in Ihrem Heimatland als höflich oder unhöflich gilt. Nennen Sie Beispiele aus dem Alltag.",
+          "Sollten öffentliche Toiletten überall kostenlos sein? Begründen Sie Ihre Meinung und gehen Sie auch auf Gegenargumente ein."
+        ]
+      },
+      {
+        "who": "B",
+        "themes": [
+          "Erzählen Sie von einer Reise, die Sie geprägt hat. Was haben Sie dabei über sich selbst erfahren?",
+          "Sollten Übersetzungsprogramme in Prüfungen erlaubt sein? Begründen Sie Ihre Meinung."
+        ]
+      },
+      {
+        "who": "C",
+        "themes": [
+          "Stellen Sie ein Produkt vor, für das Ihr Heimatland bekannt ist. Wie wird es hergestellt, und was bedeutet es den Menschen?",
+          "Sollten private Drohnen verboten werden? Begründen Sie Ihre Meinung."
+        ]
+      }
+    ],
+    "teil2": [
+      {
+        "no": "1",
+        "text": "„Freiheit ist immer Freiheit der Andersdenkenden.“",
+        "author": "Rosa Luxemburg, 1871–1919, Politikerin"
+      },
+      {
+        "no": "2",
+        "text": "„Die Tiefe muss man verstecken. Wo? An der Oberfläche.“",
+        "author": "Hugo von Hofmannsthal, 1874–1929, Schriftsteller"
+      },
+      {
+        "no": "3",
+        "text": "„Die schlechtsten Früchte sind es nicht, woran die Wespen nagen.“",
+        "author": "Gottfried August Bürger, 1747–1794, Dichter"
+      }
+    ]
+  },
+  "notes": "Aus den Inhaltsdateien des Generators gebaut (portal.py, Modelltest XVIII); hoertexte und muster stammen aus derselben Quelle.",
+  "index": {
+    "short": "Zwanzig Minuten auf See · Dreihundert kleine Bildschirme · Der Mann, der vom Hügel sprang",
+    "lesen": {
+      "t1": "Zwanzig Minuten auf See",
+      "t2": "Dreihundert kleine Bildschirme",
+      "t3": "Platz siebzehn – wie aus Zufall und Zeit Freundschaft wird",
+      "sb": "Der Mann, der vom Hügel sprang"
+    },
+    "hoeren": {
+      "t1": "Duales Studium: zwischen Hörsaal und Betrieb",
+      "t2": "Dialekte",
+      "t3": "Dreißig Tage, vierzig Tage – die Geschichte der Quarantäne"
+    },
+    "schreiben": {
+      "t1": "Abschlussarbeit mündlich verteidigen?",
+      "t2": "Campus im Januar schließen?"
+    },
+    "sprechen": {
+      "t1": [
+        {
+          "who": "A",
+          "topics": [
+            "Höflichkeit im Heimatland",
+            "Kostenlose öffentliche Toiletten"
+          ]
+        },
+        {
+          "who": "B",
+          "topics": [
+            "Prägende Reise",
+            "Übersetzungsprogramme in Prüfungen"
+          ]
+        },
+        {
+          "who": "C",
+          "topics": [
+            "Bekanntes Produkt des Heimatlandes",
+            "Verbot privater Drohnen"
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "no": "1",
+          "author": "Rosa Luxemburg"
+        },
+        {
+          "no": "2",
+          "author": "Hugo von Hofmannsthal"
+        },
+        {
+          "no": "3",
+          "author": "Gottfried August Bürger"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Duales Studium: zwischen Hörsaal und Betrieb“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Meine Eltern haben eine kleine Schneiderei in Gelsenkirchen, und ich habe noch zwei jüngere Brüder. Dass man mir ein fünfjähriges Studium hätte finanzieren können, stand bei uns niemals zur Debatte. Ich studiere Versicherungswirtschaft, bin abwechselnd drei Monate im Hörsaal und drei Monate in der Firma, und am Ersten jedes Monats ist Geld auf meinem Konto. Beim ersten Mal habe ich mir den Kontoauszug bestimmt dreimal angesehen. Ich zahle meine Miete selbst, ich kaufe mir meine Winterschuhe selbst, und zu Weihnachten habe ich meiner Mutter eine neue Nähmaschine geschenkt. Wer nie um zwanzig Euro bitten musste, versteht vermutlich gar nicht, wovon ich rede. Dafür verzichte ich gern auf die endlosen Semesterferien, von denen die anderen immer so schwärmen."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Mit achtzehn hat mich jeder gefragt, was ich einmal werden möchte, und jeder hat dabei so geguckt, als hinge das Schicksal der Menschheit davon ab. Zweihundert Studiengänge habe ich mir im Internet angesehen, bis mir regelrecht schlecht wurde. Dann kam das Angebot von einem Hersteller für Medizintechnik, drei Jahre, fester Plan, danach ein Arbeitsplatz. Ich habe unterschrieben und zum ersten Mal seit Monaten wieder durchgeschlafen. Meine Freunde diskutieren im sechsten Semester immer noch darüber, ob sie vielleicht doch lieber etwas mit Tieren machen sollten. Manche finden das spannend. Ich finde es wunderbar, dass eine Tür zugegangen ist und ich mich nicht mehr fragen muss, was dahinter gewesen wäre. Langweilig war mir seitdem übrigens noch keinen einzigen Tag."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "In der Vorlesung ging es um Betonmischungen. Seite hundertzwölf, eine Tabelle mit neun Spalten, ich hätte sie auswendig lernen können und trotzdem kein Wort verstanden. Vier Wochen später stand ich im Januar auf einer Brückenbaustelle, es waren minus sechs Grad, und der Polier fragte, ob wir heute überhaupt betonieren dürften. Plötzlich sah ich die Tabelle vor mir, Spalte sieben, Mindesttemperatur. Ich habe nein gesagt, und er hat genickt. Seitdem kann ich diese Seite, ohne sie jemals gelernt zu haben. Genauso ging es mir mit der Statik und sogar mit dem Vertragsrecht. In einem gewöhnlichen Studium hätte ich vermutlich bis zum Abschlussexamen gewartet, um zu erfahren, wozu das alles überhaupt gut ist. Und im Sommer lernt man auf einer Baustelle übrigens auch erstaunlich viel über Eistee."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Meine Projektarbeit wollte ich über Mitbestimmung schreiben, also darüber, was Betriebsräte in unserer Branche tatsächlich erreichen. Meine Betreuerin im Betrieb hat freundlich gelächelt und gesagt, das sei ja hochinteressant, aber sie hätten da schon etwas vorbereitet. Untersucht habe ich dann, wie sich die Lagerhaltung um elf Prozent verbilligen lässt. Bei den Wahlfächern war es genauso, da lag eines Morgens eine Liste auf meinem Schreibtisch, und drei Kreuze waren bereits gemacht. Bezahlt werde ich anständig, die Kollegen sind nett, und mein Professor zuckt bloß mit den Schultern, schließlich kommt das Geld für seinen Stiftungslehrstuhl aus derselben Kasse. Aber an einer Hochschule möchte ich doch auch Fragen stellen dürfen, deren Antwort meinem Arbeitgeber möglicherweise nicht gefällt."
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "Alle zwölf Wochen packe ich meinen Koffer. In der Firma bin ich die Studentin, die ja sowieso bald wieder weg ist, deshalb fragt mich niemand, ob ich zum Sommerfest komme. An der Hochschule haben sich inzwischen Lerngruppen gebildet, und wenn ich zurückkehre, lachen alle über Dinge, die im März passiert sind, während ich Rechnungen geprüft habe. Ich besitze zwei Schreibtische, zwei Fahrräder und zwei Zahnbürsten, aber keinen einzigen Stammplatz. Beide Seiten geben sich wirklich Mühe, darüber kann ich mich nicht beschweren. Im Betrieb hat man mich von Anfang an ernst genommen und mir sogar eigene Kunden anvertraut. Nur einen Geburtstag habe ich in diesen zweieinhalb Jahren noch nirgends gefeiert, weil ich jedes Mal gerade erst angekommen war."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "Ich berate Abiturienten bei der Arbeitsagentur, und beim dualen Studium leuchten regelmäßig alle Augen. Gehalt, Hochschulabschluss, Sicherheit, das klingt nach einem Geschenk. Ich zeige dann den Kalender einer ehemaligen Schülerin, die ihn mir freundlicherweise überlassen hat. Sechs Wochen Urlaub im Jahr statt fünf Monate vorlesungsfreie Zeit. Klausuren in derselben Woche, in der im Betrieb Inventur ist. Dienstags bis achtzehn Uhr Büro und danach noch die Hausarbeit. Meistens wird es dann ziemlich still, und die Mütter fangen an, Fragen zu stellen. Abraten möchte ich damit niemandem, um Gottes willen, viele schaffen das ja hervorragend. Aber mindestens einer von vieren, die mir gegenübersitzen, hat bis zu diesem Augenblick geglaubt, er studiere und bekomme nebenbei Geld dafür."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "In unserer Gegend gibt es mehr Maschinen als Menschen, die sie bedienen können. Ich leite einen Betrieb mit hundertzehn Beschäftigten, wir bauen Pumpen, und als wir vor zehn Jahren einen Ingenieur suchten, meldeten sich genau zwei Bewerber. Einer davon hatte sich in der Adresse geirrt. Seither nehmen wir jedes Jahr zwei junge Leute auf, die bei uns arbeiten und in der Kreisstadt studieren. Nach drei Jahren kennen sie jede Schraube, sämtliche Stammkunden und die wechselnden Launen unseres Hausmeisters. Neun von zwölf sind geblieben, einer leitet inzwischen die Entwicklung. Das kostet uns natürlich einiges, und meine Buchhalterin seufzt jeden Herbst vernehmlich über ihren Tabellen. Aber eine Stellenanzeige, auf die sich niemand meldet, kostet auf die Dauer wesentlich mehr."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Eingeschrieben war ich für Geschichte, und irgendwann bin ich vor dem Regen in den falschen Hörsaal geflüchtet. Dort erklärte eine alte Dame mit Gummistiefeln, wie Flechten auf Grabsteinen wachsen. Ich bin sitzen geblieben, das ganze Semester lang. Heute arbeite ich im Denkmalschutz und bestimme das Alter von Mauern anhand ihres Bewuchses, was ungefähr vierzig Menschen in Europa können. Geplant war das niemals, und in keinem Vertrag der Welt hätte es gestanden. Meine Nichte hat sich gerade für ein duales Studium entschieden, jede Woche ist durchgetaktet bis zum Jahr 2029. Sie ist glücklich, und ich freue mich für sie. Trotzdem wünsche ich ihr insgeheim, dass es irgendwann einmal kräftig regnet und die nächstbeste Tür offen steht."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Sprechstunde Sprache“",
+      "cast": "Tobias Paschke, Moderator · Prof. Dr. Ulrike Stolze, Dialektforscherin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Guten Abend und herzlich willkommen zur „Sprechstunde Sprache“. Heute reden wir darüber, weshalb man in Berlin eine Schrippe kauft, in Stuttgart ein Weckle und in Hamburg ein Rundstück, obwohl überall dasselbe in der Tüte landet. Unser Gast ist Professorin Ulrike Stolze, die seit Jahrzehnten Dialekte erforscht. Frau Stolze, in Ihrem Elternhaus wurde bestimmt ausschließlich gepflegtes Hochdeutsch gesprochen?"
+        },
+        {
+          "who": "Prof. Stolze",
+          "text": "Schön wäre es gewesen, zumindest für meine Grundschullehrerin. Mein Vater stammte aus Ostfriesland, meine Mutter aus der Pfalz, und keiner von beiden dachte im Traum daran, nachzugeben. Vorschriften gab es deswegen nicht, jeder redete, wie ihm der Schnabel gewachsen war, weshalb ich das mit fünf Jahren für zwei verschiedene Fremdsprachen hielt, eine für Männer und eine für Frauen. Aufgefallen ist mir der Irrtum erst, als mein pfälzischer Großvater zu Besuch kam und plötzlich wie meine Mutter redete."
+        },
+        {
+          "who": "Moderator",
+          "text": "Aus dieser Verwirrung ist offensichtlich ein Beruf geworden. Ihr Fach gibt es bereits seit rund hundertfünfzig Jahren. Wie hat man die Dialekte eines ganzen Landes eigentlich erfasst, bevor irgendjemand Stimmen aufzeichnen konnte?"
+        },
+        {
+          "who": "Prof. Stolze",
+          "text": "Mit bewundernswerter Sturheit und sehr viel Briefpapier, denn der Bibliothekar Georg Wenker verschickte seit 1876 kurze Beispielsätze an Tausende von Dorfschulen und bat die dortigen Lehrer, sie gemeinsam mit den Kindern in die örtliche Mundart zu übertragen. Einer dieser Sätze lautete: „Im Winter fliegen die trocknen Blätter durch die Luft herum.“ Zurück kamen schließlich mehr als vierzigtausend handschriftlich ausgefüllte Bögen. Gereist ist Wenker dafür verhältnismäßig wenig, ihm genügte im Grunde ein zuverlässiger Postbote."
+        },
+        {
+          "who": "Moderator",
+          "text": "Dafür hätte mir vermutlich schon nach wenigen Wochen die Geduld gefehlt. Was wollte er mit diesem ungeheuren Aufwand denn ursprünglich beweisen?"
+        },
+        {
+          "who": "Prof. Stolze",
+          "text": "Dass sich die Mundarten sauber voneinander trennen lassen wie Grundstücke. Er rechnete mit einer klaren Linie, diesseits so, jenseits anders, stattdessen verlief beinahe jede sprachliche Eigenheit woanders. Mancherorts sagt man noch „maken“, aber bereits „ich“ statt „ik“, im nächsten Dorf verhält es sich umgekehrt. Verschieden sind die Dialekte durchaus, allerdings verändern sie sich von Ort zu Ort bloß um eine Kleinigkeit, und wo der eine aufhört und der andere anfängt, lässt sich meistens gar nicht sagen. Der bedauernswerte Mann hat trotzdem bis zu seinem Lebensende unermüdlich Landkarten gezeichnet."
+        },
+        {
+          "who": "Moderator",
+          "text": "Irgendwoher muss jedoch auch unser Hochdeutsch stammen. Hartnäckig hält sich ja die Behauptung, ursprünglich sei das einfach der Dialekt von Hannover gewesen."
+        },
+        {
+          "who": "Prof. Stolze",
+          "text": "Die Hannoveraner hören das ausgesprochen gern. In Wirklichkeit sprach man dort früher Niederdeutsch und musste sich das Hochdeutsche mühsam aneignen, möglicherweise klingt es gerade deshalb so ordentlich. Entstanden ist es über Jahrhunderte auf dem Papier, in Kanzleien, Druckereien und nicht zuletzt in Luthers Bibelübersetzung, überwiegend auf der Grundlage südlicher und mittlerer Mundarten. Eine Akademie, die es förmlich beschlossen hätte, gab es bei uns niemals. Gesprochen wurde es anfangs praktisch von niemandem."
+        },
+        {
+          "who": "Moderator",
+          "text": "Demnach waren unsere Dialekte zuerst da, und das Hochdeutsche ist gewissermaßen ihr ehrgeiziges Enkelkind. Verlassen wir damit die Geschichte und wenden uns der Gegenwart zu, in der es für viele Menschen um etwas sehr Handfestes geht. Manche besuchen eigens Kurse, um ihre Herkunft nicht mehr hören zu lassen. Ist diese Sorge übertrieben, oder schadet ein kräftiger Akzent tatsächlich im Berufsleben?"
+        },
+        {
+          "who": "Prof. Stolze",
+          "text": "Übertrieben ist sie leider nicht. Eine Arbeitsgruppe hat Tonaufnahmen von Beschäftigten ausgewertet und mit deren Arbeitslohn verglichen. Wer erkennbar regional gefärbt sprach, bekam bei gleicher Ausbildung durchschnittlich ein Fünftel weniger. Ob solche Leute seltener aufsteigen oder häufiger kündigen, wurde dabei gar nicht untersucht, am Können lag es jedenfalls nicht. Ausschlaggebend dürfte sein, was wir den Sprechern unwillkürlich zutrauen, sobald sie den Mund aufmachen. Als ich meinen Studierenden diese Zahlen präsentierte, wurden sogar die selbstbewussten Bayern für einen Augenblick nachdenklich."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das dürfte manche Eltern in der Überzeugung bestärken, mit ihren Kindern lieber von Anfang an hochdeutsch zu reden, um ihnen in der Schule Nachteile zu ersparen."
+        },
+        {
+          "who": "Prof. Stolze",
+          "text": "Davon würde ich dringend abraten. Lange galt der Dialekt tatsächlich als Bildungshindernis, inzwischen beurteilen wir das beinahe entgegengesetzt. Wer neben der Standardsprache noch eine Mundart beherrscht, trainiert von klein auf, zwischen zwei Systemen umzuschalten, und darin ähneln diese Kinder den zweisprachig aufgewachsenen. Folgenlos ist das also keineswegs, viele von ihnen entwickeln ein erstaunlich feines Gespür für Grammatik. Bedingung dafür ist natürlich, dass ihnen irgendjemand auch auf Hochdeutsch vorliest."
+        },
+        {
+          "who": "Moderator",
+          "text": "Kommen wir zu einer besonders heiklen Angelegenheit, bei der ich mir vermutlich Beschwerdebriefe einhandle. In sämtlichen Umfragen landet das Sächsische zuverlässig auf dem letzten Platz. Klingt es denn objektiv so viel schlechter als beispielsweise das Bairische?"
+        },
+        {
+          "who": "Prof. Stolze",
+          "text": "Keineswegs, und das lässt sich sogar überprüfen, denn spielt man Hörern aus dem Ausland, die kein Wort Deutsch verstehen, verschiedene Mundarten vor, so schneidet das Sächsische vollkommen durchschnittlich ab. Im achtzehnten Jahrhundert galt es übrigens als besonders vornehm, der junge Goethe wurde eigens nach Leipzig geschickt. Wir hören offenbar niemals bloß Laute, wir hören Urlaubserinnerungen, Fußballvereine und alte Vorurteile. Verstehen kann ich das Bairische manchmal kaum, sympathisch finde ich es trotzdem, weil mir dabei sofort ein See einfällt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Dann genießen wir diese Vielfalt am besten, solange es sie überhaupt noch gibt. In meiner eigenen Verwandtschaft spricht von den Jüngeren jedenfalls niemand mehr Platt."
+        },
+        {
+          "who": "Prof. Stolze",
+          "text": "Für das Plattdeutsche mache ich mir tatsächlich Sorgen, den allgemeinen Abgesang halte ich allerdings für verfrüht, der wird seit zweihundert Jahren regelmäßig angestimmt. Was wir beobachten, ist eher eine Vergröberung. Früher erkannte man am Klang das Nachbardorf, heutzutage erkennt man allenfalls noch die Region, weil sich die kleinen Eigenheiten abschleifen und größere Räume entstehen. In Metropolen wie Berlin oder München geht der Gebrauch weiterhin zurück, eine Rückkehr kann ich dort beim besten Willen nicht feststellen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Und trotzdem schickt mir meine neunzehnjährige Nichte aus Freiburg neuerdings Mitteilungen, die ich mir selbst laut vorlesen muss, um sie halbwegs zu begreifen."
+        },
+        {
+          "who": "Prof. Stolze",
+          "text": "Das erlebe ich bei meinen Studierenden täglich. Unter Freunden tippen sie, wie sie reden, ohne Rechtschreibung und mit sichtlichem Vergnügen, denn Dialekt schafft Nähe, da kann kein Smiley mithalten. Sobald es um eine Stelle geht, wechseln dieselben jungen Leute übrigens blitzschnell in makelloses Hochdeutsch. Und was die Werbung angeht, die hat das Bairische schon vor fünfzig Jahren für Bier und Käse entdeckt, mit der Jugend hat das wenig zu tun."
+        },
+        {
+          "who": "Moderator",
+          "text": "Angenommen, jemand zieht aus beruflichen Gründen von Kiel nach Augsburg. Was würden Sie ihm raten, sofort mitmachen oder vornehm Abstand halten?"
+        },
+        {
+          "who": "Prof. Stolze",
+          "text": "Weder noch. Wer nach drei Wochen begeistert „Grüß Gott, beinander!“ ruft, erntet gewöhnlich mitleidige Blicke, und wer sich demonstrativ verweigert, sitzt bald allein in der Kantine. Hinhören, nachfragen, sich die schönsten Wörter erklären lassen, das genügt für den Anfang vollkommen. Der Rest stellt sich mit den Jahren von selbst ein, oder eben nicht. Mein Vater hat nach vierzig Jahren in der Pfalz noch immer keine einzige Leberwurst richtig ausgesprochen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Haben Sie nach so vielen Berufsjahren eigentlich ein persönliches Lieblingswort?"
+        },
+        {
+          "who": "Prof. Stolze",
+          "text": "Mehrere, je nach Wetterlage. In Ostfriesland gibt es beispielsweise eine wunderbare Bezeichnung für das zufriedene Nichtstun am Nachmittag, die ich hier lieber nicht verrate, sonst beruft sich morgen jeder Arbeitnehmer darauf."
+        },
+        {
+          "who": "Moderator",
+          "text": "Und welche Mundart würden Sie auf eine einsame Insel mitnehmen?"
+        },
+        {
+          "who": "Prof. Stolze",
+          "text": "Selbstverständlich die pfälzische, denn dort unterhält man sich dermaßen leidenschaftlich, dass man notfalls auch ganz ohne Gesprächspartner auskommt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Herzlichen Dank für diesen Besuch, Frau Stolze. Und Ihnen, liebe Hörerinnen und Hörer, wünsche ich einen schönen Abend, wie auch immer man das bei Ihnen zu Hause ausspricht."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Dreißig Tage, vierzig Tage – die Geschichte der Quarantäne“",
+      "cast": "Prof. Dr. Konrad Zeller, Moderator der Ringvorlesung · Dr. Beate Neuhaus, Referentin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Guten Abend, meine Damen und Herren, herzlich willkommen zur zweiten Veranstaltung unserer Ringvorlesung „Krankheit und Gesellschaft“. Das Wort, um das es heute geht, kannte man bis vor wenigen Jahren hauptsächlich aus Romanen und danach plötzlich aus dem eigenen Wohnzimmer. Dr. Beate Neuhaus ist Medizinhistorikerin und hat in den Archiven mehrerer Hafenstädte geforscht. Frau Neuhaus, wir sind gespannt."
+          ],
+          "text": "Guten Abend, meine Damen und Herren, herzlich willkommen zur zweiten Veranstaltung unserer Ringvorlesung „Krankheit und Gesellschaft“. Das Wort, um das es heute geht, kannte man bis vor wenigen Jahren hauptsächlich aus Romanen und danach plötzlich aus dem eigenen Wohnzimmer. Dr. Beate Neuhaus ist Medizinhistorikerin und hat in den Archiven mehrerer Hafenstädte geforscht. Frau Neuhaus, wir sind gespannt."
+        },
+        {
+          "who": "Dr. Neuhaus",
+          "paragraphs": [
+            "Vielen Dank, Herr Zeller, und guten Abend. Gestatten Sie mir zu Beginn eine kleine Zeitreise. Sie haben ein Vierteljahr auf See verbracht, das Trinkwasser schmeckt nach altem Fass, und endlich erblicken Sie die vertrauten Türme Ihrer Heimatstadt. An Land gehen dürfen Sie trotzdem nicht, stattdessen bringt Sie ein Ruderboot auf eine kahle Felseninsel, wo Sie wochenlang festsitzen, obwohl Ihnen überhaupt nichts fehlt. Ich möchte heute erklären, weshalb Menschen auf diesen merkwürdigen Gedanken verfielen, warum er erstaunlich gut funktionierte und woran er dennoch immer wieder gescheitert ist.",
+            "Die älteste erhaltene Verordnung stammt aus Ragusa, dem heutigen Dubrovnik, einer wohlhabenden Hafenstadt an der Adria. Seit dem ersten verheerenden Ausbruch der Pest waren knapp dreißig Jahre vergangen, und der Rat befand sich in einer Zwickmühle. Ließ man Schiffe aus verseuchten Gegenden herein, so kam die Krankheit mit Sicherheit zurück. Schloss man die Stadttore vollständig, so versiegte der Handel, von dem in Ragusa praktisch jeder lebte. Deshalb beschloss man im Sommer 1377 einen klugen Mittelweg. Wer aus einem betroffenen Gebiet eintraf, musste zunächst auf eine unbewohnte Insel oder in einen Nachbarort.",
+            "Dort blieb man anfangs dreißig Tage, und die Maßnahme hieß dementsprechend auch noch anders. Unser heutiges Wort setzte sich erst durch, als Venedig und weitere Städte die Frist auf vierzig Tage verlängerten, auf Italienisch quaranta. Medizinisch begründen ließ sich diese Zahl keineswegs, doch vierzig Tage dauerte in der Bibel die Sintflut, vierzig Tage fastete Jesus in der Wüste, und vierzig Tage währt bis heute die Fastenzeit vor Ostern. Man vertraute also einer Zahl, die nach Reinigung klang. Dass sie für die Pest mehr als ausreichte, war ein glücklicher Zufall, der zahllosen Menschen das Leben gerettet hat.",
+            "1423 richtete Venedig auf einer Laguneninsel das erste dauerhafte Pestkrankenhaus ein, und einige Jahrzehnte später folgte eine zweite Insel eigens für Gesunde, die lediglich unter Verdacht standen. Besonders behaglich war es dort nicht, denn in Briefen und Tagebüchern schimpfen die Reisenden über entsetzliche Langeweile, über Ungeziefer und nicht zuletzt über die Preise, weil sie für Unterkunft und Verpflegung selbst aufkommen mussten. An den Wänden der Lagerhalle kann man bis heute nachlesen, was Kaufleute und Gepäckträger in ihrer Verzweiflung hinterlassen haben, nämlich Namen, Jahreszahlen, gezeichnete Schiffe und gelegentlich einen herzhaften Fluch.",
+            "Abgesondert wurden übrigens nicht nur Menschen, sondern auch Gegenstände, allen voran die Post. Einen Brief aus Konstantinopel nahm man mit einer langen Zange entgegen, durchlöcherte ihn mit feinen Klingen und hielt ihn anschließend über Rauch oder tauchte ihn in Essig. Geschadet hat das vermutlich bloß der Leserlichkeit, denn erst gegen Ende des neunzehnten Jahrhunderts erkannte man, dass die Pest durch Flöhe und Ratten übertragen wird, die sich um Vorschriften bekanntlich wenig kümmern. Für Sammler sind solche durchstochenen, bräunlich verfärbten Umschläge heutzutage kleine Kostbarkeiten.",
+            "Wie teuer eine einzige Ausnahme werden kann, erfuhr 1720 die Stadt Marseille, als dort im Mai die Grand-Saint-Antoine einlief, beladen mit kostbaren Stoffen aus dem Orient. Unterwegs waren an Bord bereits mehrere Menschen gestorben, und eigentlich hätte das Schiff vor einer abgelegenen Insel ankern müssen. Die Ladung gehörte allerdings zum Teil einflussreichen Bürgern, und die wollten sie unbedingt noch rechtzeitig auf der berühmten Messe von Beaucaire verkaufen. Also drückten die zuständigen Behörden beide Augen zu, die Ballen wurden vorzeitig ausgeladen, und innerhalb von zwei Jahren starb ungefähr die Hälfte der Einwohner.",
+            "Am schwierigsten waren zu allen Zeiten diejenigen Fälle, in denen sich jemand kerngesund fühlte. In New York erkrankten Anfang des zwanzigsten Jahrhunderts auffallend viele wohlhabende Familien an Typhus, und jedes Mal hatte dort zuvor dieselbe Köchin gearbeitet, eine irische Einwanderin namens Mary Mallon. Sie trug die Bakterien in sich und gab sie über das Essen weiter, ohne selbst jemals Beschwerden zu haben. 1907 brachte man sie gegen ihren Willen auf eine Insel im East River. Drei Jahre später kam sie frei, weil sie versprach, nie wieder zu kochen, und 1915 entdeckte man sie unter falschem Namen in der Küche eines Krankenhauses.",
+            "Insgesamt verbrachte sie sechsundzwanzig Jahre in der Isolation, länger als mancher Mörder im Gefängnis. Man kann das für unvermeidlich halten, man kann jedoch ebenso fragen, ob ihr jemals irgendjemand geduldig erklärt hat, wie eine gesunde Frau andere anstecken kann, und weshalb ihr niemand eine Beschäftigung verschaffte, von der sie genauso gut hätte leben können. Unter Hunderten vergleichbarer Fälle war sie jedenfalls die Einzige, die man derart hartnäckig einsperrte. Ihr Spitzname, Typhoid Mary, ist im Englischen noch immer ein Schimpfwort.",
+            "Zuweilen trifft es allerdings auch Helden. Als Neil Armstrong, Buzz Aldrin und Michael Collins im Juli 1969 vom Mond zurückkehrten, durften sie weder ihre Ehefrauen umarmen noch dem Präsidenten die Hand schütteln. Man steckte sie in einen umgebauten Wohnwagen, weil niemand ausschließen konnte, dass sie unbekannte Keime mitgebracht hatten. Drei Wochen dauerte diese Vorsichtsmaßnahme, und gefunden wurde nicht das Geringste, obwohl man selbstverständlich sämtliche Proben gewissenhaft untersuchte. Aldrin erzählte später belustigt, er habe in der Unterkunft Ameisen beobachtet, die vollkommen ungehindert hinein- und wieder hinausspazierten.",
+            "Heutzutage orientiert sich die Dauer nicht mehr an der Bibel, sondern an der Biologie. Entscheidend ist die Zeitspanne, die zwischen der Ansteckung und den ersten Beschwerden vergeht, in der Fachsprache Inkubationszeit genannt. Bei der Grippe beträgt sie ein bis zwei Tage, bei Masern ungefähr zehn und bei Tollwut mitunter mehrere Monate. Wer diese Frist unbeschadet übersteht, hat sich höchstwahrscheinlich nicht angesteckt. So einleuchtend das klingt, so schwer lässt sich jemandem vermitteln, dass er wegen einer bloßen Möglichkeit zu Hause bleiben soll.",
+            "Damit bin ich bei der letzten und vielleicht wichtigsten Erkenntnis. Zu Beginn der Corona-Pandemie werteten britische Psychologinnen zahlreiche Untersuchungen darüber aus, wie Menschen eine solche Absonderung verkraften. Geld und gefüllte Vorratsschränke erleichtern sie, eine kurze Dauer selbstverständlich ebenfalls. Vor allem aber hielten diejenigen durch, denen man offen und verständlich gesagt hatte, worum es ging und wann es vorbei sein würde, während Strafandrohungen erheblich weniger bewirkten, und wer sich belogen fühlte, hielt sich irgendwann an überhaupt keine Vorschrift mehr.",
+            "In den Hafenstädten der Adria ahnte man das offenbar schon. Wer seine Zeit abgesessen hatte, bekam ein versiegeltes Gesundheitszeugnis und durfte erhobenen Hauptes durch das Stadttor schreiten. Verdächtig war man nur vorübergehend, willkommen danach umso mehr. Vielleicht erinnern wir uns daran, wenn es irgendwann wieder so weit ist. Bis dahin wünsche ich Ihnen offene Häfen. Vielen Dank."
+          ],
+          "text": "Vielen Dank, Herr Zeller, und guten Abend. Gestatten Sie mir zu Beginn eine kleine Zeitreise. Sie haben ein Vierteljahr auf See verbracht, das Trinkwasser schmeckt nach altem Fass, und endlich erblicken Sie die vertrauten Türme Ihrer Heimatstadt. An Land gehen dürfen Sie trotzdem nicht, stattdessen bringt Sie ein Ruderboot auf eine kahle Felseninsel, wo Sie wochenlang festsitzen, obwohl Ihnen überhaupt nichts fehlt. Ich möchte heute erklären, weshalb Menschen auf diesen merkwürdigen Gedanken verfielen, warum er erstaunlich gut funktionierte und woran er dennoch immer wieder gescheitert ist. Die älteste erhaltene Verordnung stammt aus Ragusa, dem heutigen Dubrovnik, einer wohlhabenden Hafenstadt an der Adria. Seit dem ersten verheerenden Ausbruch der Pest waren knapp dreißig Jahre vergangen, und der Rat befand sich in einer Zwickmühle. Ließ man Schiffe aus verseuchten Gegenden herein, so kam die Krankheit mit Sicherheit zurück. Schloss man die Stadttore vollständig, so versiegte der Handel, von dem in Ragusa praktisch jeder lebte. Deshalb beschloss man im Sommer 1377 einen klugen Mittelweg. Wer aus einem betroffenen Gebiet eintraf, musste zunächst auf eine unbewohnte Insel oder in einen Nachbarort. Dort blieb man anfangs dreißig Tage, und die Maßnahme hieß dementsprechend auch noch anders. Unser heutiges Wort setzte sich erst durch, als Venedig und weitere Städte die Frist auf vierzig Tage verlängerten, auf Italienisch quaranta. Medizinisch begründen ließ sich diese Zahl keineswegs, doch vierzig Tage dauerte in der Bibel die Sintflut, vierzig Tage fastete Jesus in der Wüste, und vierzig Tage währt bis heute die Fastenzeit vor Ostern. Man vertraute also einer Zahl, die nach Reinigung klang. Dass sie für die Pest mehr als ausreichte, war ein glücklicher Zufall, der zahllosen Menschen das Leben gerettet hat. 1423 richtete Venedig auf einer Laguneninsel das erste dauerhafte Pestkrankenhaus ein, und einige Jahrzehnte später folgte eine zweite Insel eigens für Gesunde, die lediglich unter Verdacht standen. Besonders behaglich war es dort nicht, denn in Briefen und Tagebüchern schimpfen die Reisenden über entsetzliche Langeweile, über Ungeziefer und nicht zuletzt über die Preise, weil sie für Unterkunft und Verpflegung selbst aufkommen mussten. An den Wänden der Lagerhalle kann man bis heute nachlesen, was Kaufleute und Gepäckträger in ihrer Verzweiflung hinterlassen haben, nämlich Namen, Jahreszahlen, gezeichnete Schiffe und gelegentlich einen herzhaften Fluch. Abgesondert wurden übrigens nicht nur Menschen, sondern auch Gegenstände, allen voran die Post. Einen Brief aus Konstantinopel nahm man mit einer langen Zange entgegen, durchlöcherte ihn mit feinen Klingen und hielt ihn anschließend über Rauch oder tauchte ihn in Essig. Geschadet hat das vermutlich bloß der Leserlichkeit, denn erst gegen Ende des neunzehnten Jahrhunderts erkannte man, dass die Pest durch Flöhe und Ratten übertragen wird, die sich um Vorschriften bekanntlich wenig kümmern. Für Sammler sind solche durchstochenen, bräunlich verfärbten Umschläge heutzutage kleine Kostbarkeiten. Wie teuer eine einzige Ausnahme werden kann, erfuhr 1720 die Stadt Marseille, als dort im Mai die Grand-Saint-Antoine einlief, beladen mit kostbaren Stoffen aus dem Orient. Unterwegs waren an Bord bereits mehrere Menschen gestorben, und eigentlich hätte das Schiff vor einer abgelegenen Insel ankern müssen. Die Ladung gehörte allerdings zum Teil einflussreichen Bürgern, und die wollten sie unbedingt noch rechtzeitig auf der berühmten Messe von Beaucaire verkaufen. Also drückten die zuständigen Behörden beide Augen zu, die Ballen wurden vorzeitig ausgeladen, und innerhalb von zwei Jahren starb ungefähr die Hälfte der Einwohner. Am schwierigsten waren zu allen Zeiten diejenigen Fälle, in denen sich jemand kerngesund fühlte. In New York erkrankten Anfang des zwanzigsten Jahrhunderts auffallend viele wohlhabende Familien an Typhus, und jedes Mal hatte dort zuvor dieselbe Köchin gearbeitet, eine irische Einwanderin namens Mary Mallon. Sie trug die Bakterien in sich und gab sie über das Essen weiter, ohne selbst jemals Beschwerden zu haben. 1907 brachte man sie gegen ihren Willen auf eine Insel im East River. Drei Jahre später kam sie frei, weil sie versprach, nie wieder zu kochen, und 1915 entdeckte man sie unter falschem Namen in der Küche eines Krankenhauses. Insgesamt verbrachte sie sechsundzwanzig Jahre in der Isolation, länger als mancher Mörder im Gefängnis. Man kann das für unvermeidlich halten, man kann jedoch ebenso fragen, ob ihr jemals irgendjemand geduldig erklärt hat, wie eine gesunde Frau andere anstecken kann, und weshalb ihr niemand eine Beschäftigung verschaffte, von der sie genauso gut hätte leben können. Unter Hunderten vergleichbarer Fälle war sie jedenfalls die Einzige, die man derart hartnäckig einsperrte. Ihr Spitzname, Typhoid Mary, ist im Englischen noch immer ein Schimpfwort. Zuweilen trifft es allerdings auch Helden. Als Neil Armstrong, Buzz Aldrin und Michael Collins im Juli 1969 vom Mond zurückkehrten, durften sie weder ihre Ehefrauen umarmen noch dem Präsidenten die Hand schütteln. Man steckte sie in einen umgebauten Wohnwagen, weil niemand ausschließen konnte, dass sie unbekannte Keime mitgebracht hatten. Drei Wochen dauerte diese Vorsichtsmaßnahme, und gefunden wurde nicht das Geringste, obwohl man selbstverständlich sämtliche Proben gewissenhaft untersuchte. Aldrin erzählte später belustigt, er habe in der Unterkunft Ameisen beobachtet, die vollkommen ungehindert hinein- und wieder hinausspazierten. Heutzutage orientiert sich die Dauer nicht mehr an der Bibel, sondern an der Biologie. Entscheidend ist die Zeitspanne, die zwischen der Ansteckung und den ersten Beschwerden vergeht, in der Fachsprache Inkubationszeit genannt. Bei der Grippe beträgt sie ein bis zwei Tage, bei Masern ungefähr zehn und bei Tollwut mitunter mehrere Monate. Wer diese Frist unbeschadet übersteht, hat sich höchstwahrscheinlich nicht angesteckt. So einleuchtend das klingt, so schwer lässt sich jemandem vermitteln, dass er wegen einer bloßen Möglichkeit zu Hause bleiben soll. Damit bin ich bei der letzten und vielleicht wichtigsten Erkenntnis. Zu Beginn der Corona-Pandemie werteten britische Psychologinnen zahlreiche Untersuchungen darüber aus, wie Menschen eine solche Absonderung verkraften. Geld und gefüllte Vorratsschränke erleichtern sie, eine kurze Dauer selbstverständlich ebenfalls. Vor allem aber hielten diejenigen durch, denen man offen und verständlich gesagt hatte, worum es ging und wann es vorbei sein würde, während Strafandrohungen erheblich weniger bewirkten, und wer sich belogen fühlte, hielt sich irgendwann an überhaupt keine Vorschrift mehr. In den Hafenstädten der Adria ahnte man das offenbar schon. Wer seine Zeit abgesessen hatte, bekam ein versiegeltes Gesundheitszeugnis und durfte erhobenen Hauptes durch das Stadttor schreiten. Verdächtig war man nur vorübergehend, willkommen danach umso mehr. Vielleicht erinnern wir uns daran, wenn es irgendwann wieder so weit ist. Bis dahin wünsche ich Ihnen offene Häfen. Vielen Dank."
+        },
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Herzlichen Dank, Frau Neuhaus, für diesen überaus ansteckenden Vortrag. Nächste Woche beschäftigen wir uns mit der Geschichte der Hausapotheke, und jetzt freuen wir uns auf Ihre Fragen."
+          ],
+          "text": "Herzlichen Dank, Frau Neuhaus, für diesen überaus ansteckenden Vortrag. Nächste Woche beschäftigen wir uns mit der Geschichte der Hausapotheke, und jetzt freuen wir uns auf Ihre Fragen."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in C, Thema 2: Verbot privater Drohnen (334 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Letzten Sommer lag ich mit meiner Familie an einem See, weit weg von allem. Plötzlich hat es über uns gesummt wie eine Wespe, nur viel lauter. Ungefähr zehn Meter hoch stand eine Drohne in der Luft und hat uns einfach angeschaut. Mein kleiner Bruder ist sofort unter das Handtuch gekrochen, und meine Großmutter hat ihre Zeitung nach dem Ding geworfen. Deshalb möchte ich heute darüber sprechen, ob private Drohnen verboten werden sollten.",
+        "Ich erkläre dir zuerst, was viele Menschen daran stört, danach, wozu sie nützlich sind, und am Ende sage ich dir meine eigene Meinung.",
+        "Am meisten stört mich, dass man nie weiß, wer da zuschaut. Eine Kamera an einer Hauswand sehe ich, und ich kann mich beschweren. Bei einer Drohne ist niemand da, dem ich etwas sagen könnte. Dazu kommt die Sicherheit. An großen Flughäfen mussten schon mehrmals alle Maschinen am Boden bleiben, weil irgendjemand sein Spielzeug ausprobiert hat. Und für Vögel ist so ein Gerät einfach ein Raubvogel, manche verlassen danach sogar ihr Nest.",
+        "Andererseits habe ich im Mai etwas gesehen, was mich beeindruckt hat. Ein Bauer in unserem Dorf fliegt morgens um fünf mit einer Wärmekamera über seine Wiese, bevor er sie mäht. So findet er die kleinen Rehe, die im hohen Gras liegen und nicht weglaufen. Außerdem gibt es viele, die einfach gern Landschaften filmen und niemandem etwas tun. Denen würde man ihr Hobby wegnehmen, nur weil sich ein paar andere schlecht benehmen.",
+        "Ein Verbot halte ich deshalb für falsch, klare Regeln brauchen wir aber unbedingt. Wer fliegen will, sollte eine kleine Prüfung machen, so wie beim Angeln. Jede Drohne müsste eine Nummer tragen, die man von unten lesen kann. Und über Seen, Gärten und Spielplätzen hat sie nichts zu suchen, außer man fragt vorher.",
+        "Zum Schluss muss ich dir noch etwas gestehen. Mein Cousin hat meine Großmutter später selbst einmal fliegen lassen, und sie hat als Erstes nachgesehen, was bei den Nachbarn im Garten los ist. Genau deswegen brauchen wir Regeln. Danke fürs Zuhören. Welche Fragen hast du dazu?"
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Du hast darüber gesprochen, ob man private Drohnen verbieten sollte, und von einem Erlebnis am See erzählt. Dich stört, dass man nicht weiß, wer einen beobachtet. Außerdem hast du Flughäfen und Vögel erwähnt. Auf der anderen Seite helfen Drohnen zum Beispiel, junge Rehe vor dem Mähen zu retten, und viele Leute filmen damit nur Landschaften. Deshalb bist du gegen ein Verbot, aber für eine Prüfung, eine sichtbare Nummer und Orte, an denen man nicht fliegen darf. Besonders bemerkenswert fand ich das Beispiel mit den Rehen, davon hatte ich noch nie gehört."
+        },
+        {
+          "who": "A",
+          "text": "Ich habe aber noch eine Frage. Was machst du, wenn jemand ohne Prüfung fliegt? Das merkt doch keiner."
+        },
+        {
+          "who": "C",
+          "text": "Stimmt, ganz verhindern kann man das nicht. Aber man könnte beim Kauf nach der Prüfung fragen, dann hätten wenigstens die Neuen alle eine."
+        },
+        {
+          "who": "A",
+          "text": "Und würdest du selbst gern so ein Gerät besitzen?"
+        },
+        {
+          "who": "C",
+          "text": "Ehrlich gesagt ja. Ich fotografiere gern alte Burgen, und von oben sieht man erst, wie sie gebaut sind. Nur meine Großmutter dürfte davon nichts erfahren, sonst leiht sie es sich jeden Sonntag aus."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 3: „Die schlechtsten Früchte sind es nicht, woran die Wespen nagen.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "A",
+          "text": "„Die schlechtsten“, das klingt altmodisch, heute sagt man „die schlechtesten“. Ich verstehe es so: Wenn Leute auf dir herumhacken, dann vielleicht gerade deshalb, weil du etwas gut machst."
+        },
+        {
+          "who": "C",
+          "text": "Ja, die Wespen gehen ja auch an die süßen Pflaumen und nicht an die sauren. Ich finde das ein tröstliches Bild."
+        },
+        {
+          "who": "A",
+          "text": "Mir hat meine Lehrerin so etwas Ähnliches gesagt. Ich habe in der Schule gern Gedichte geschrieben, und ein paar aus der Klasse haben sich ständig darüber lustig gemacht. Später habe ich erfahren, dass zwei von ihnen heimlich selbst welche geschrieben haben."
+        },
+        {
+          "who": "C",
+          "text": "Das passt genau. Aber ein bisschen gefährlich ist der Satz auch. Wenn ich jede Kritik für Neid halte, lerne ich nichts mehr dazu."
+        },
+        {
+          "who": "A",
+          "text": "Das stimmt. Wer dreimal durch die Fahrprüfung fällt, kann schlecht sagen, der Prüfer sei eben eine Wespe."
+        },
+        {
+          "who": "C",
+          "text": "Woran merkt man dann den Unterschied? Ich glaube, eine gute Kritik ist genau. Jemand sagt mir, was ihm nicht gefällt und warum. Die Wespen stechen nur und fliegen weiter."
+        },
+        {
+          "who": "A",
+          "text": "Im Internet gibt es besonders viele davon. Meine Cousine backt Torten und zeigt sie dort, und unter dem schönsten Bild standen die gemeinsten Kommentare."
+        },
+        {
+          "who": "C",
+          "text": "Und was macht sie?"
+        },
+        {
+          "who": "A",
+          "text": "Sie löscht sie nicht einmal. Sie sagt, wo es summt, ist die Torte süß."
+        },
+        {
+          "who": "C",
+          "text": "Das heißt, man müsste eigentlich misstrauisch werden, wenn nie jemand etwas auszusetzen hat."
+        },
+        {
+          "who": "A",
+          "text": "Oder man hat zu höfliche Freunde. Meine Mitbewohner haben zwei Jahre lang meine Suppe gelobt, und dann habe ich gesehen, dass sie heimlich der Hund bekommt."
+        },
+        {
+          "who": "C",
+          "text": "Der war wenigstens ehrlich begeistert. Bürger hätte deine Cousine jedenfalls gefallen. Trotzdem würde ich ihr raten, ab und zu jemanden zu fragen, der sich wirklich auskennt."
+        },
+        {
+          "who": "A",
+          "text": "Einverstanden. Also hören wir auf die, die uns helfen wollen, und die anderen betrachten wir als Kompliment."
+        },
+        {
+          "who": "C",
+          "text": "Genau. Nur eine Wespenfalle würde ich trotzdem aufstellen, jedenfalls im Sommer."
+        }
+      ]
+    }
+  }
+}

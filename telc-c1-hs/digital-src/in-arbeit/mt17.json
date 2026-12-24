@@ -1,0 +1,1293 @@
+{
+  "id": 17,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden. Markieren Sie Ihre Lösungen für die Aufgaben 1–6 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "intro": "In einer Zeitschrift für Technikgeschichte lesen Sie den folgenden Artikel:",
+      "title": "Schach mit doppeltem Boden",
+      "paragraphs": [
+        "Im Frühjahr 1770 präsentierte der ungarische Hofbeamte Wolfgang von Kempelen der österreichischen Herrscherin Maria Theresia einen höchst sonderbaren Apparat. Hinter einem hölzernen Kasten voller Zahnräder saß eine lebensgroße Puppe mit Turban und langer Pfeife, die angeblich vollkommen selbstständig Schach spielte. Feierlich zog man sie mit einem großen Schlüssel auf wie ein gewöhnliches Uhrwerk. {{0}} Innerhalb weniger Wochen diskutierte halb Europa leidenschaftlich über den rätselhaften Automaten, der als Schachtürke berühmt werden sollte.",
+        "Vor jeder Vorführung öffnete Kempelen nacheinander sämtliche Türen des Kastens und leuchtete bereitwillig mit einer Kerze hinein. {{1}} In Wahrheit verbarg sich dort ein ausgezeichneter Schachspieler, der auf einem beweglichen Sitz geräuschlos von einer Seite zur anderen glitt, sobald irgendwo eine Klappe aufging.",
+        "Auch sämtliche übrigen Einzelheiten waren raffiniert durchdacht, denn die Spielfiguren enthielten kleine Magnete, unterhalb jedes Feldes hing ein winziges Metallplättchen, und dadurch erkannte der verborgene Spieler jederzeit, was oben auf dem Schachbrett geschah. {{2}} Damit dessen Qualm niemandem auffiel, platzierte man außen vorsichtshalber zwei mehrarmige Leuchter.",
+        "Kempelen selbst empfand die allgemeine Aufregung zunehmend als lästig. {{3}} Stolz war er vielmehr auf eine Sprechmaschine, die einzelne Wörter verständlich hervorbrachte und von der die Sprachforschung nachweislich profitierte. Als der Kaiser ihn 1783 trotzdem mit dem Schachspieler auf eine ausgedehnte Europareise schickte, gehorchte er ausgesprochen widerwillig.",
+        "Nach Kempelens Tod erwarb der geschäftstüchtige Mechaniker Johann Nepomuk Mälzel den Kasten. In Schönbrunn setzte sich 1809 sogar Napoleon persönlich davor und stellte die Maschine mit absichtlich regelwidrigen Zügen auf die Probe. {{4}} Beim dritten Versuch fegte sie mit einer einzigen Armbewegung das gesamte Schachbrett leer, worüber sich der französische Kaiser königlich amüsiert haben soll.",
+        "Später präsentierte Mälzel den Automaten jahrelang in den Vereinigten Staaten, wo ihn der Schriftsteller Edgar Allan Poe mehrfach aufmerksam beobachtete. {{5}} Falsch war allerdings ein erheblicher Teil seiner Begründung, denn eine echte Maschine, so glaubte Poe, müsste ausnahmslos jede Partie gewinnen.",
+        "1854 verbrannte der längst vergessene Kasten bei einem verheerenden Großfeuer in einem Museum in Philadelphia. {{6}} Erst drei Jahre danach veröffentlichte der Sohn des letzten Besitzers in einer Schachzeitschrift alle technischen Einzelheiten. Den Namen des Automaten trägt heutzutage eine amerikanische Internetplattform, auf der Menschen gegen geringfügige Bezahlung Aufgaben erledigen, an denen Computer scheitern. Wieder sitzt also jemand im Verborgenen, und wieder glaubt das Publikum, es bediene eine Maschine."
+      ],
+      "sentences": [
+        {
+          "letter": "a",
+          "text": "Licht spendete ihm dabei ein bescheidener Wachsstock, kaum größer als ein Daumen."
+        },
+        {
+          "letter": "b",
+          "text": "Sein Geheimnis war bis dahin niemals offiziell gelüftet worden."
+        },
+        {
+          "letter": "c",
+          "text": "Zunächst stellte die Puppe die Figur geduldig an ihren ursprünglichen Platz zurück."
+        },
+        {
+          "letter": "d",
+          "text": "Weil die zahlenden Besucher immer häufiger ausblieben, hatte man den Apparat kurz zuvor in seine Einzelteile zerlegt und für wenig Geld an verschiedene Museen verkauft."
+        },
+        {
+          "letter": "e",
+          "text": "In einem ausführlichen Aufsatz kam er zu dem richtigen Schluss, dass ein Mensch darin sitzen müsse."
+        },
+        {
+          "letter": "f",
+          "text": "Er sprach von einer bloßen Spielerei und behauptete zeitweise sogar, der Apparat sei defekt."
+        },
+        {
+          "letter": "g",
+          "text": "Bereitwillig führte er ihn deshalb jahrelang an sämtlichen Fürstenhöfen vor."
+        },
+        {
+          "letter": "h",
+          "text": "Das Publikum sollte sich davon überzeugen, dass im Inneren nichts als Mechanik steckte."
+        }
+      ],
+      "example": {
+        "letter": "z",
+        "text": "Verloren hat sie an diesem Abend kein einziges Mal."
+      },
+      "items": [
+        {
+          "no": "1",
+          "answer": "h"
+        },
+        {
+          "no": "2",
+          "answer": "a"
+        },
+        {
+          "no": "3",
+          "answer": "f"
+        },
+        {
+          "no": "4",
+          "answer": "c"
+        },
+        {
+          "no": "5",
+          "answer": "e"
+        },
+        {
+          "no": "6",
+          "answer": "b"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie den folgenden Text. In welchem Textabsatz a–e finden Sie die Antworten auf die Fragen 7–12? Es gibt jeweils nur eine richtige Lösung. Jeder Absatz kann Antworten auf mehrere Fragen enthalten. Markieren Sie Ihre Lösungen für die Aufgaben 7–12 auf dem Antwortbogen.",
+      "title": "Drei Kisten und ein Fondueset",
+      "sections": [
+        {
+          "letter": "a",
+          "text": "Meine Frau hat ein Buch über das Loslassen gelesen, und seither ist in unserem Haushalt nichts mehr sicher. Man solle, so lautet die wichtigste Empfehlung, jeden einzelnen Gegenstand in beide Hände nehmen und aufmerksam in sich hineinhorchen, ob er Glücksgefühle auslöse. Ich habe das gewissenhaft mit unserer Klobürste, meinem Führerschein und der Steuererklärung von 2019 durchgeführt und müsste demnach auf alle drei verzichten. Die Steuererklärung habe ich vorsichtshalber wieder abgeheftet. Anschließend stellten wir vorschriftsmäßig drei Umzugskisten in den Flur, eine zum Behalten, eine zum Verschenken und eine für den Sperrmüll. Am Sonntagabend war die erste bis zum Rand gefüllt, die beiden anderen enthielten zusammen eine defekte Taschenlampe. Dafür war im Laufe des Wochenendes heimlich eine vierte Kiste entstanden, auf der in meiner Handschrift das Wort „vielleicht“ stand. Zu ihrem Abtransport in den Keller benötigten wir später zwei erwachsene Männer."
+        },
+        {
+          "letter": "b",
+          "text": "Woran das liegt, ist erstaunlich gründlich untersucht worden. Amerikanische Verhaltensforscher schenkten einer Hälfte ihrer Studierenden eine gewöhnliche Kaffeetasse und erkundigten sich kurz darauf, für welchen Geldbetrag sie bereit wären, sich davon zu trennen. Die frischgebackenen Eigentümer verlangten ungefähr doppelt so viel, wie ihre leer ausgegangenen Kommilitonen dafür bezahlen wollten. Offenbar genügt es, einen Gegenstand wenige Minuten lang besessen zu haben, damit er in unserer Vorstellung beträchtlich wertvoller wird. Und meinen alten Wollpullover besitze ich immerhin seit dem Abitur. Bei manchen Dingen versagt allerdings jede Berechnung. In meinem Portemonnaie steckt eine vergilbte Straßenbahnfahrkarte aus Prag, entwertet am 4. Mai 1998 um 23.10 Uhr. Auf dem Flohmarkt bekäme ich dafür nicht einmal ein mitleidiges Lächeln, meine Frau und ich würden sie dagegen nicht für tausend Euro hergeben, denn genau in dieser Straßenbahn haben wir uns kennengelernt."
+        },
+        {
+          "letter": "c",
+          "text": "Misstrauisch macht mich jedoch, wie einträglich die neue Bescheidenheit inzwischen geworden ist. Wer sich von allem Überflüssigen befreien möchte, benötigt nämlich zunächst durchsichtige Kunststoffboxen, einheitliche Vorratsgläser, ein elektronisches Beschriftungsgerät und möglichst noch einen Wochenendkurs für vierhundert Euro. In den entsprechenden Zeitschriften sieht man anschließend lichtdurchflutete, beinahe leere Räume, in denen ein einziger Stuhl steht, der vermutlich mehr gekostet hat als unsere gesamte Kücheneinrichtung. Meine Großmutter hob Gummibänder, Geschenkpapier und jedes einzelne Marmeladenglas auf, und zwar nicht aus Mangel an innerer Klarheit. Sie hatte erlebt, dass es von einem Tag auf den anderen nichts mehr zu kaufen gab. Wer sorglos wegwirft, verlässt sich darauf, dass er sich alles jederzeit neu beschaffen könnte. Ein aufgeräumtes Regal beweist deshalb weniger einen freien Geist als ein beruhigendes Guthaben auf dem Konto."
+        },
+        {
+          "letter": "d",
+          "text": "Wohin das Aussortierte eigentlich verschwindet, möchte ohnehin niemand so genau wissen. „Weg“ klingt nach einem Ort, den man auf keiner Landkarte findet. Tatsächlich liegt er in unserem Fall drei Kilometer entfernt und heißt Sozialkaufhaus. Dessen Leiterin, eine Dame von bewundernswerter Geduld, führte mich zwischen Bergen von Kristallvasen, Heimtrainern und unvollständigen Puzzles hindurch und bat mich herzlich, unsere Brotbackmaschine wieder mitzunehmen, sie habe bereits neun davon. Vor einigen Jahrzehnten hätten die Leute noch gebracht, was andere gebrauchen könnten, inzwischen brächten sie hauptsächlich ihr schlechtes Gewissen. Ein erheblicher Teil der Spenden müsse auf Kosten des Hauses entsorgt werden, und manches, was hier keinen Abnehmer finde, lande schließlich auf überfüllten Märkten am anderen Ende der Welt. Aufgeräumt haben wir damit zwar unsere Kleiderschränke, das Durcheinander steht jetzt allerdings bloß bei jemand anderem."
+        },
+        {
+          "letter": "e",
+          "text": "Gerettet hat uns letztendlich das Treppenhaus. An einem verregneten Samstag stellten wir unsere Vielleicht-Kiste einfach neben die Briefkästen, dazu einen Teller selbst gebackener Kekse und den Hinweis, jeder dürfe sich nach Herzenslust bedienen. Bis zum Abend hatten sämtliche Nachbarn eigene Schätze danebengestellt, und ich musste mich beherrschen, um nicht mit einer zweiten Kiste zurückzukehren. Das Fondueset, ein Hochzeitsgeschenk, das wir in neunzehn Jahren niemals ausgepackt hatten, trug Herr Demir aus dem dritten Stock freudestrahlend davon. Vierzehn Tage später klingelte er und lud uns zum Abendessen ein. Um denselben Topf versammelt, den ich jahrelang von einem Regal ins andere geschoben hatte, verbrachten wir einen der vergnügtesten Abende des gesamten Jahres. Der Nachtisch kam in einer Glasschüssel, die mir verdächtig bekannt vorkam. Besitzen muss man die Dinge also offensichtlich gar nicht, um etwas davon zu haben. Den Wollpullover behalte ich trotzdem."
+        }
+      ],
+      "exampleLead": "In welchem Abschnitt …",
+      "example": {
+        "stem": "zeigt der Autor an einem Beispiel, dass auch Wertloses kostbar sein kann?",
+        "answer": "b"
+      },
+      "itemsLead": "In welchem Abschnitt …",
+      "items": [
+        {
+          "no": "7",
+          "stem": "bezeichnet der Autor den freiwilligen Verzicht als Vorrecht derer, denen es an nichts fehlt?",
+          "answer": "c"
+        },
+        {
+          "no": "8",
+          "stem": "gibt der Autor zu, dass sein erster Versuch gründlich misslungen ist?",
+          "answer": "a"
+        },
+        {
+          "no": "9",
+          "stem": "stellt der Autor fest, dass ihm etwas Weggegebenes unverhofft Freude bereitet?",
+          "answer": "e"
+        },
+        {
+          "no": "10",
+          "stem": "führt der Autor eine wissenschaftliche Erklärung dafür an, weshalb uns die Trennung schwerfällt?",
+          "answer": "b"
+        },
+        {
+          "no": "11",
+          "stem": "wirft der Autor uns allen vor, ein Problem lediglich an andere weiterzureichen?",
+          "answer": "d"
+        },
+        {
+          "no": "12",
+          "stem": "macht sich der Autor über die Empfehlung eines Ratgebers lustig?",
+          "answer": "a"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie den folgenden Text und die Aussagen 13–23. Welche der Aussagen sind richtig (r), falsch (f) oder gar nicht im Text enthalten (–)? Es gibt jeweils nur eine richtige Lösung. Markieren Sie Ihre Lösungen für die Aufgaben 13–23 auf dem Antwortbogen.",
+      "title": "",
+      "paragraphs": [
+        "„Ein Gerät, mit dessen Hilfe Seefahrer den Winkel zwischen einem Gestirn und dem Horizont bestimmen“, liest Carla Seidler langsam vor. Ruben Uhlig richtet sich ruckartig auf. Das wisse er, versichert der Sportstudent, das habe er schon einmal in einem Museum gesehen, es beginne mit einem S und bestehe aus zwei Silben. Er schließt die Augen, trommelt mit den Fingern auf die Tischplatte, murmelt „Seismograf“ und schüttelt sofort energisch den Kopf. Die Sprachpsychologin betrachtet ihn unterdessen mit unverkennbarer Zufriedenheit. Genau diesen quälenden Zustand möchte sie nämlich hervorrufen, und zwar möglichst zuverlässig und mehrmals pro Sitzung.",
+        "Fachleute sprechen vom Zungenspitzenphänomen, und die Bezeichnung ist weitaus treffender, als man vermuten würde. Der amerikanische Psychologe Bennett Schwartz bat Sprecher von einundfünfzig verschiedenen Sprachen, ihm die jeweils übliche Redewendung zu nennen. In fünfundvierzig davon kam tatsächlich die Zunge vor, in den übrigen sechs behilft man sich mit anderen Bildern. Im Deutschen liegt das verschwundene Wort darauf, im Koreanischen kreist es unablässig an ihrem vorderen Ende. Offenbar beschreiben Menschen auf der ganzen Welt dieselbe eigentümliche Mischung aus Gewissheit und Hilflosigkeit, ohne sich jemals darüber abgestimmt zu haben.",
+        "Wissenschaftlich untersucht wurde das Phänomen erstmals 1966 von den Psychologen Roger Brown und David McNeill. Sie lasen Studierenden die Bedeutungen seltener Wörter vor und befragten anschließend diejenigen, die sich sichtlich quälten. Mehr als die Hälfte konnte den Anfangsbuchstaben korrekt angeben, viele kannten außerdem die ungefähre Länge und sogar die Betonung. Bloßes Raten hätte dafür bei Weitem nicht ausgereicht. Die Betroffenen, notierten beide Forscher in ihrem berühmt gewordenen Aufsatz, wirkten wie jemand, der unmittelbar vor dem Niesen steht. Erst wenn das Gesuchte endlich gefunden war, entspannten sich ihre Gesichter merklich.",
+        "Weshalb wir überhaupt stecken bleiben, erklärt Seidler gern am Beispiel einer altmodischen Bibliothek. Wer spreche, müsse zunächst im Katalog die passende Bedeutung nachschlagen und danach das zugehörige Buch aus dem Regal holen, in dem die Lautgestalt verzeichnet sei. Üblicherweise vergehe zwischen beiden Schritten nicht einmal eine halbe Sekunde. Manchmal halte man die Karteikarte jedoch bereits in der Hand, während das entsprechende Regal vorübergehend unzugänglich bleibe. Das Ergebnis kenne jeder, der schon einmal händeringend vor einem guten Bekannten gestanden habe. Vergessen sei deshalb der falsche Ausdruck, denn verloren gegangen sei schließlich überhaupt nichts.",
+        "Am häufigsten trifft es bekanntlich Eigennamen, wofür ein raffiniertes Experiment die Begründung liefert. Man zeigte mehreren Versuchspersonen das Foto eines unbekannten Mannes und erklärte einem Teil von ihnen, er sei Bäcker, während die Übrigen erfuhren, er heiße Bäcker. Später erinnerten sich erheblich mehr Teilnehmer an den Beruf als an den vollkommen gleich lautenden Familiennamen. Ein Bäcker steht frühmorgens auf, duftet nach frischen Brötchen und trägt eine mehlbestäubte Schürze, Herr Bäcker dagegen heißt bloß so. Zu einem Namen führt gewissermaßen nur ein einziger schmaler Pfad. Unter Fachleuten heißt dieser verblüffende Unterschied scherzhaft Bäcker-Paradox.",
+        "Tagebuchstudien zufolge geraten Studierende ungefähr einmal pro Woche in diese Lage, Menschen jenseits der siebzig zwei- bis dreimal so häufig. Viele Ältere befürchten daraufhin sofort das Schlimmste, meistens jedoch vollkommen grundlos. Ihr Wortschatz schrumpft nämlich keineswegs, er wächst vielmehr bis ins hohe Alter, und wo mehr gelagert wird, dauert auch das Suchen länger. Eine beginnende Krankheit kündigt sich gewöhnlich anders an. Bedenklich sei es erst, erläutert Seidler, wenn jemandem alltägliche Bezeichnungen wie Gabel oder Fenster abhandenkämen oder wenn er sich an das Gesuchte selbst dann nicht erinnere, wenn man es ihm nenne.",
+        "Überdurchschnittlich oft bleiben auch Personen stecken, die in zwei oder drei Sprachen zu Hause sind. Mit mangelnder Beherrschung hat das nichts zu tun, selbst hervorragende Schriftsteller sind davor keineswegs geschützt. Wer morgens italienisch und abends deutsch spricht, benutzt jedes einzelne Wort zwangsläufig seltener als jemand, der ausschließlich mit einer Sprache auskommt, und wenig befahrene Wege wachsen bekanntlich schneller zu. Seidler, die selbst zweisprachig aufgewachsen ist, empfindet das übrigens als fairen Preis. Dafür kenne sie zwei Bezeichnungen, die ihr entfallen könnten.",
+        "Was aber hilft, wenn sich das Gesuchte hartnäckig verweigert? Die meisten Menschen strengen sich noch stärker an, und genau davon rät die Forschung neuerdings ausdrücklich ab. Kanadische Wissenschaftlerinnen ließen einen Teil ihrer Versuchspersonen zehn Sekunden lang angestrengt grübeln, einen anderen Teil dreißig, bevor sie die Lösung verrieten. Zwei Tage später scheiterten ausgerechnet diejenigen Teilnehmer, die sich länger gequält hatten, besonders häufig erneut am selben Begriff. Ihr Gehirn hatte sich in der Zwischenzeit sozusagen das Scheitern eingeprägt. Wer lange in die falsche Richtung marschiert, lernt offenbar hauptsächlich den Irrweg auswendig.",
+        "Wesentlich erfolgversprechender ist es, das Alphabet durchzugehen oder sich von verwandten Klängen führen zu lassen. In einem amerikanischen Versuch genügte es, dass die Teilnehmer beiläufig einige Begriffe mit derselben Anfangssilbe vorlasen, und schon fiel ihnen das Verschwundene deutlich häufiger wieder ein. Ist es endlich zurückgekehrt, so empfiehlt Seidler, es mehrmals laut auszusprechen, um den zugewachsenen Pfad gewissermaßen wieder freizutreten. Alternativ dürfe man selbstverständlich auch schlicht jemanden fragen, der es weiß. Schämen müsse sich dafür niemand, schließlich habe Sprache schon immer hauptsächlich aus gegenseitiger Unterstützung bestanden.",
+        "Merkwürdigerweise verändert die vergebliche Suche sogar unser übriges Verhalten. Personen, denen gerade etwas auf der Zunge lag, waren in einer Untersuchung eher bereit, bei einem Glücksspiel ein Risiko einzugehen. Offenbar hielten sie sich in diesem Augenblick insgesamt für vom Glück begünstigt. Neugieriger waren sie ebenfalls, denn vor die Wahl gestellt, entschieden sie sich häufiger dafür, die Auflösung zu erfahren, selbst wenn sie dafür an anderer Stelle auf Punkte verzichten mussten. Seidler vermutet, dass das berauschende Gefühl, unmittelbar vor dem Ziel zu stehen, auf sämtliche übrigen Entscheidungen abfärbt.",
+        "Für Seidler sind solche Aussetzer daher alles andere als eine peinliche Schwäche. Bemerkenswert sei vielmehr, dass unser Gehirn zuverlässig anzeige, welche Kenntnisse vorhanden seien, noch bevor es die betreffende Auskunft überhaupt herausgeben könne. Kein gedrucktes Wörterbuch melde sich mit dem Hinweis, die gewünschte Seite existiere, klemme aber leider gerade. Nur weil das Gedächtnis funktioniere, spüre man die Lücke so deutlich. Wer gelegentlich stecken bleibe, befinde sich folglich in allerbester Gesellschaft. Beunruhigen müsse uns eher, was wir vergessen hätten, ohne es jemals zu bemerken.",
+        "Uhlig hat inzwischen vierzig Begriffsbestimmungen überstanden und neunundzwanzig davon mühelos erkannt. Das Gerät der Seefahrer ist ihm allerdings nicht mehr eingefallen, und verraten möchte die Psychologin es ihm ausnahmsweise nicht, da er morgen noch einmal wiederkommt. Missmutig zieht er seine Trainingsjacke an, verabschiedet sich und verschwindet im Treppenhaus. Wenige Minuten später klingelt im Labor das Telefon. Er stehe an der Straßenbahnhaltestelle, ruft er atemlos, und einem vollkommen fremden Herrn neben ihm habe er soeben vor lauter Begeisterung das Wort „Sextant“ ins Ohr geschrien."
+      ],
+      "itemsLead": "Aussagen 13–23",
+      "items": [
+        {
+          "no": "13",
+          "text": "Das gesuchte Wort ist Uhlig vollkommen unbekannt.",
+          "answer": "f"
+        },
+        {
+          "no": "14",
+          "text": "Gesungene Wörter fallen den meisten Menschen leichter wieder ein als gesprochene.",
+          "answer": "n"
+        },
+        {
+          "no": "15",
+          "text": "Auch ohne die Lösung wussten viele Studierende bereits etwas über deren Form.",
+          "answer": "r"
+        },
+        {
+          "no": "16",
+          "text": "Nach Seidlers Vergleich ist der Inhalt schon gefunden, nur der Klang fehlt noch.",
+          "answer": "r"
+        },
+        {
+          "no": "17",
+          "text": "Ein Familienname prägt sich leichter ein als die gleich lautende Berufsbezeichnung.",
+          "answer": "f"
+        },
+        {
+          "no": "18",
+          "text": "Durch regelmäßiges Lösen von Kreuzworträtseln lässt sich die Zahl der Aussetzer verringern.",
+          "answer": "n"
+        },
+        {
+          "no": "19",
+          "text": "Wer mit mehreren Sprachen lebt, sucht häufiger vergeblich nach einem Ausdruck.",
+          "answer": "r"
+        },
+        {
+          "no": "20",
+          "text": "Ausdauerndes Nachdenken erhöht die Aussicht, das Wort beim nächsten Mal sofort zu finden.",
+          "answer": "f"
+        },
+        {
+          "no": "21",
+          "text": "Etwas Ähnlichklingendes kann den entscheidenden Anstoß geben.",
+          "answer": "r"
+        },
+        {
+          "no": "22",
+          "text": "Unter Zeitdruck, etwa in Prüfungen, tritt das Phänomen besonders häufig auf.",
+          "answer": "n"
+        },
+        {
+          "no": "23",
+          "text": "Die Forscherin deutet die Aussetzer als Hinweis auf ein nachlassendes Gedächtnis.",
+          "answer": "f"
+        }
+      ],
+      "headline": {
+        "instruction": "Welche der Überschriften a, b oder c trifft die Aussage des Textes am besten? Markieren Sie Ihre Lösung für die Aufgabe 24 auf dem Antwortbogen.",
+        "no": "24",
+        "options": {
+          "a": "Es liegt mir auf der Zunge – wie man verlorene Wörter durch Grübeln zurückholt",
+          "b": "Es liegt mir auf der Zunge – warum Vergesslichkeit im Alter ein Alarmzeichen ist",
+          "c": "Es liegt mir auf der Zunge – was Aussetzer über unser Gedächtnis verraten"
+        },
+        "answer": "c"
+      }
+    },
+    "sb": {
+      "instruction": "Lesen Sie den folgenden Text. Welche Lösung (a, b, c oder d) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 25–46 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "title": "Heimlich nach Pforzheim",
+      "paragraphs": [
+        "Das erste Automobil der Welt wäre beinahe daran gescheitert, {{0}} niemand es haben wollte. Zwar hatte der Ingenieur Carl Benz seinen dreirädrigen Motorwagen 1886 zum Patent {{25}}, doch auf den Straßen von Mannheim {{26}} er damit hauptsächlich Spott. Zwei Jahre später platzte seiner Frau Bertha, {{27}} Mitgift er in die Entwicklung gesteckt hatte, endgültig der {{28}}.",
+        "An einem Augustmorgen des Jahres 1888 schob sie das Fahrzeug unbemerkt aus der Werkstatt, {{29}} ihr Mann noch schlief, und machte sich mit ihren beiden halbwüchsigen Söhnen auf den Weg zu ihrer Mutter nach Pforzheim. Auf dem Küchentisch hinterließ sie lediglich eine kurze Nachricht. Eine Strecke von mehr als hundert Kilometern hatte bis {{30}} noch niemand in einem Wagen ohne Pferde {{31}}.",
+        "An Tankstellen war selbstverständlich noch nicht zu {{32}}, weshalb sie das benötigte Leichtbenzin in einer Apotheke in Wiesloch kaufte, wo es gewöhnlich als Fleckenmittel diente. Kühlwasser schöpfte man unterwegs aus Brunnen, Bächen und notfalls aus Straßengräben. Kleinere {{33}} erledigte die neununddreißigjährige Unternehmersgattin eigenhändig. Eine verstopfte Leitung reinigte sie {{34}} ihrer Hutnadel, ein durchgescheuertes Zündkabel isolierte sie {{35}} mit ihrem Strumpfband. {{36}} die Straße anstieg, mussten beide Jungen absteigen und schieben, {{37}} der Motor leistete mit seinem einzigen {{38}} kaum drei Pferdestärken.",
+        "Als besonders gefährlich erwiesen sich die langen Abfahrten, auf denen die hölzernen Bremsklötze beängstigend schnell {{39}}. Unterwegs ließ sie deshalb einen Schuster Lederstreifen darüberziehen und erfand auf diese Weise ganz {{40}} den Bremsbelag, ohne den heutzutage kein Kraftfahrzeug mehr zugelassen würde.",
+        "Bei Einbruch der Dunkelheit trafen die drei Reisenden erschöpft, {{41}} wohlbehalten in Pforzheim ein, und ein Telegramm {{42}} den überraschten Erfinder davon in Kenntnis. Auf Anregung seiner Frau baute dieser anschließend einen zusätzlichen Gang ein, der künftig jede Schiebehilfe entbehrlich machte. Für den Rückweg wählten die Ausflügler eine erheblich bequemere Strecke.",
+        "Ob ausgerechnet dieser Ausflug den wirtschaftlichen Durchbruch brachte, ist unter Historikern umstritten, {{43}} die ausführlichste Schilderung erst Jahrzehnte später veröffentlicht wurde. Unbestritten ist {{44}}, dass Benz wenige Wochen danach auf einer Münchner Ausstellung eine Goldmedaille erhielt. Seit 2008 erinnert eine eigene Ferienstraße {{45}} die erste Fernfahrt der Automobilgeschichte, und {{46}} sie nachfahren möchte, kann in Wiesloch bis heute vor derselben Apotheke halten, bekommt dort allerdings nur noch Hustensaft."
+      ],
+      "example": {
+        "options": {
+          "a": "dass",
+          "b": "ob",
+          "c": "was",
+          "d": "wenn"
+        },
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "25",
+          "options": {
+            "a": "abgemeldet",
+            "b": "angemeldet",
+            "c": "gemeldet",
+            "d": "vermeldet"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "brachte",
+            "b": "drosch",
+            "c": "erntete",
+            "d": "pflückte"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "der",
+            "b": "deren",
+            "c": "dessen",
+            "d": "die"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "Gürtel",
+            "b": "Hosenträger",
+            "c": "Knopf",
+            "d": "Kragen"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "ehe",
+            "b": "nachdem",
+            "c": "seit",
+            "d": "während"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "dahin",
+            "b": "demnächst",
+            "c": "dort",
+            "d": "jetzt"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "31",
+          "options": {
+            "a": "abgelegt",
+            "b": "hingelegt",
+            "c": "niedergelegt",
+            "d": "zurückgelegt"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "32",
+          "options": {
+            "a": "denken",
+            "b": "glauben",
+            "c": "hoffen",
+            "d": "rechnen"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "33",
+          "options": {
+            "a": "Reparaturen",
+            "b": "Reparraturen",
+            "c": "Reperaturen",
+            "d": "Reperraturen"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "34",
+          "options": {
+            "a": "angesichts",
+            "b": "infolge",
+            "c": "mithilfe",
+            "d": "zuliebe"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "35",
+          "options": {
+            "a": "allerhand",
+            "b": "kurzerhand",
+            "c": "rechterhand",
+            "d": "vorhanden"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "36",
+          "options": {
+            "a": "Bis",
+            "b": "Obgleich",
+            "c": "Sobald",
+            "d": "Zumal"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "37",
+          "options": {
+            "a": "da",
+            "b": "denn",
+            "c": "sodass",
+            "d": "weil"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "38",
+          "options": {
+            "a": "Zilinder",
+            "b": "Zillinder",
+            "c": "Zylinder",
+            "d": "Zyllinder"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "39",
+          "options": {
+            "a": "verblichen",
+            "b": "verkümmerten",
+            "c": "verschlissen",
+            "d": "verwelkten"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "40",
+          "options": {
+            "a": "beiläufig",
+            "b": "geläufig",
+            "c": "rückläufig",
+            "d": "vorläufig"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "41",
+          "options": {
+            "a": "als",
+            "b": "denn",
+            "c": "jedoch",
+            "d": "sondern"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "42",
+          "options": {
+            "a": "brachte",
+            "b": "setzte",
+            "c": "stellte",
+            "d": "versetzte"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "43",
+          "options": {
+            "a": "damit",
+            "b": "sodass",
+            "c": "soweit",
+            "d": "zumal"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "44",
+          "options": {
+            "a": "entgegen",
+            "b": "hingegen",
+            "c": "wogegen",
+            "d": "zugegen"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "45",
+          "options": {
+            "a": "an",
+            "b": "auf",
+            "c": "für",
+            "d": "von"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "46",
+          "options": {
+            "a": "der",
+            "b": "jemand",
+            "c": "welcher",
+            "d": "wer"
+          },
+          "answer": "d"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören die Meinungen von acht Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, welche Aussage (a–j) zu welcher Person (Sprecher/in 1–8) passt. Zwei Aussagen passen nicht. Markieren Sie Ihre Lösungen für die Aufgaben 47–54 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aussagen a–j. Sie haben dazu eine Minute Zeit.",
+      "title": "Blockseminare: drei Tage statt eines ganzen Semesters?",
+      "statements": [
+        {
+          "letter": "a",
+          "text": "Berufstätigen ermöglicht diese Form überhaupt erst das Studieren."
+        },
+        {
+          "letter": "b",
+          "text": "Auf diesem Weg kommen auch gefragte Fachleute an die Hochschule."
+        },
+        {
+          "letter": "c",
+          "text": "Wissen setzt sich nur, wenn dazwischen genügend Zeit vergeht."
+        },
+        {
+          "letter": "d",
+          "text": "Den Lehrenden beschert das geballte Format spürbar weniger Arbeit."
+        },
+        {
+          "letter": "e",
+          "text": "Ein gemeinsames Wochenende lässt aus Fremden eine Gruppe werden."
+        },
+        {
+          "letter": "f",
+          "text": "Samstags stehen die Gebäude ohnehin leer, da sollte man sie doch für Seminare nutzen."
+        },
+        {
+          "letter": "g",
+          "text": "Auch Studierende haben ein Recht auf ihre freien Tage."
+        },
+        {
+          "letter": "h",
+          "text": "Für manche Vorhaben braucht man mehrere zusammenhängende Stunden."
+        },
+        {
+          "letter": "i",
+          "text": "Irgendwann ist der Kopf voll, da hilft auch keine Pause mehr."
+        },
+        {
+          "letter": "j",
+          "text": "Eine einzige Erkältung genügt, und die ganze Veranstaltung ist verloren."
+        }
+      ],
+      "items": [
+        {
+          "no": "47",
+          "label": "Sprecherin 1",
+          "answer": "a"
+        },
+        {
+          "no": "48",
+          "label": "Sprecher 2",
+          "answer": "g"
+        },
+        {
+          "no": "49",
+          "label": "Sprecherin 3",
+          "answer": "c"
+        },
+        {
+          "no": "50",
+          "label": "Sprecher 4",
+          "answer": "i"
+        },
+        {
+          "no": "51",
+          "label": "Sprecherin 5",
+          "answer": "e"
+        },
+        {
+          "no": "52",
+          "label": "Sprecher 6",
+          "answer": "b"
+        },
+        {
+          "no": "53",
+          "label": "Sprecherin 7",
+          "answer": "j"
+        },
+        {
+          "no": "54",
+          "label": "Sprecher 8",
+          "answer": "h"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören eine Radiosendung. Sie hören die Sendung nur einmal. Entscheiden Sie beim Hören, welche Aussage (a, b oder c) am besten passt. Markieren Sie Ihre Lösungen für die Aufgaben 55–64 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 55–64. Sie haben dazu drei Minuten Zeit.",
+      "items": [
+        {
+          "no": "55",
+          "stem": "Auf Wale aufmerksam wurde Dr. Eickhoff durch",
+          "options": {
+            "a": "eine alte Schallplatte.",
+            "b": "eine Reise ans Meer.",
+            "c": "einen Ausflug in den Zoo."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "56",
+          "stem": "Von Gesang spricht man bei Walen, weil die Laute",
+          "options": {
+            "a": "für uns angenehm klingen.",
+            "b": "sich geordnet wiederholen.",
+            "c": "mehrstimmig vorgetragen werden."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "57",
+          "stem": "Die berühmten Lieder der Buckelwale",
+          "options": {
+            "a": "stammen nur von Männchen.",
+            "b": "sollen den Nachwuchs beruhigen.",
+            "c": "erklingen während der Jagd."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "58",
+          "stem": "Wozu die Tiere singen,",
+          "options": {
+            "a": "verrät das Verhalten der Weibchen.",
+            "b": "gilt seit Langem als bewiesen.",
+            "c": "lässt sich bislang nur vermuten."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "59",
+          "stem": "Während eines Liedes wird die Luft",
+          "options": {
+            "a": "durch das Maul gepresst.",
+            "b": "in Form von Blasen abgegeben.",
+            "c": "im Körper wiederverwendet."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "60",
+          "stem": "Vor dem Lärm der Schiffe können sich Buckelwale",
+          "options": {
+            "a": "in größerer Tiefe verbergen.",
+            "b": "nur unzureichend schützen.",
+            "c": "durch hohe Töne retten."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "61",
+          "stem": "In den ruhigen Tagen nach dem 11. September 2001",
+          "options": {
+            "a": "waren die Wale weniger angespannt.",
+            "b": "sangen die Wale länger als gewöhnlich.",
+            "c": "kamen mehr Wale in die Bucht."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "62",
+          "stem": "Neue Lieder wandern im Südpazifik",
+          "options": {
+            "a": "mit den warmen Strömungen.",
+            "b": "stets in dieselbe Richtung.",
+            "c": "von den Alten zu den Jungen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "63",
+          "stem": "Den „einsamsten Wal der Welt“ hält Dr. Eickhoff",
+          "options": {
+            "a": "für eine Erfindung der Medien.",
+            "b": "für ein schwer krankes Tier.",
+            "c": "für keineswegs isoliert."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "64",
+          "stem": "Am schnellsten wäre den Walen geholfen, wenn Schiffe",
+          "options": {
+            "a": "andere Strecken nähmen.",
+            "b": "ihr Tempo verringerten.",
+            "c": "leisere Schrauben erhielten."
+          },
+          "answer": "b"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören einen Vortrag. Sie hören den Vortrag nur einmal. Sie haben Handzettel mit den Folien der Präsentation erhalten. Schreiben Sie die fehlenden Informationen stichwortartig in die freien Zeilen 65–74 in der rechten Spalte.",
+      "exampleNote": "Die Lösung 0 ist ein Beispiel.",
+      "readNote": "Lesen Sie jetzt die Stichworte. Sie haben dazu eine Minute Zeit.",
+      "finalNote": "Sie haben jetzt fünf Minuten Zeit, Ihre Antworten zu den Aufgaben 65–74 auf den Antwortbogen zu übertragen.",
+      "exampleAnswer": "Ordnung muss sein",
+      "slides": [
+        {
+          "title": "Ringvorlesung",
+          "lines": [
+            {
+              "no": "0",
+              "bullet": false,
+              "dash": false,
+              "text": "„…“"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Thema heute: Normen, die Regeln des Alltags"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Referentin: Dr. Friederike Lorenzen, Historikerin"
+            }
+          ]
+        },
+        {
+          "title": "Ein Brand in Baltimore",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "1904: Hilfe aus Washington und Philadelphia"
+            },
+            {
+              "no": "65",
+              "bullet": true,
+              "dash": false,
+              "text": "was die Löscharbeiten behinderte: …"
+            }
+          ]
+        },
+        {
+          "title": "Das Blatt Papier",
+          "lines": [
+            {
+              "no": "66",
+              "bullet": true,
+              "dash": false,
+              "text": "von wem die Idee stammt (1786): …"
+            },
+            {
+              "no": "67",
+              "bullet": true,
+              "dash": false,
+              "text": "was beim Halbieren erhalten bleibt: …"
+            }
+          ]
+        },
+        {
+          "title": "Der Anfang",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "1917: ein Ausschuss für einheitliche Waffenteile"
+            },
+            {
+              "no": "68",
+              "bullet": true,
+              "dash": false,
+              "text": "Gegenstand der ersten deutschen Norm: …"
+            }
+          ]
+        },
+        {
+          "title": "Stecker und Kabel",
+          "lines": [
+            {
+              "no": "69",
+              "bullet": true,
+              "dash": false,
+              "text": "warum es bei vielen Steckdosentypen bleibt: …"
+            },
+            {
+              "no": "70",
+              "bullet": true,
+              "dash": false,
+              "text": "Geräte, für die in der EU ein Kabel genügt: …"
+            }
+          ]
+        },
+        {
+          "title": "Die Gurke",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "1988 bis 2009: Vorschrift aus Brüssel"
+            },
+            {
+              "no": "71",
+              "bullet": true,
+              "dash": false,
+              "text": "wer sie sich gewünscht hatte: …"
+            }
+          ]
+        },
+        {
+          "title": "Wer bestimmt?",
+          "lines": [
+            {
+              "no": "72",
+              "bullet": true,
+              "dash": false,
+              "text": "was Normen von Gesetzen unterscheidet: …"
+            },
+            {
+              "no": "73",
+              "bullet": true,
+              "dash": false,
+              "text": "Fachbegriff für die Angleichung in Europa: …"
+            },
+            {
+              "no": "74",
+              "bullet": true,
+              "dash": false,
+              "text": "an wen man beim Crashtest zu selten dachte: …"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "65",
+          "solution": "Schläuche passten nicht (an die Hydranten)"
+        },
+        {
+          "no": "66",
+          "solution": "(Georg Christoph) Lichtenberg (auch „Physiker aus Göttingen“)"
+        },
+        {
+          "no": "67",
+          "solution": "Verhältnis der Seiten (auch „Form“)"
+        },
+        {
+          "no": "68",
+          "solution": "Kegelstifte (kleine Metallstifte)"
+        },
+        {
+          "no": "69",
+          "solution": "Umstellung zu teuer"
+        },
+        {
+          "no": "70",
+          "solution": "Handys, Tablets, Kopfhörer, Kameras (2 von 4 erforderlich)"
+        },
+        {
+          "no": "71",
+          "solution": "Handel (Händler)"
+        },
+        {
+          "no": "72",
+          "solution": "Anwendung freiwillig"
+        },
+        {
+          "no": "73",
+          "solution": "Harmonisierung (Fachbegriff erforderlich)"
+        },
+        {
+          "no": "74",
+          "solution": "Frauen"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "instruction": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.",
+    "minWords": 350,
+    "minutes": 70,
+    "themes": [
+      {
+        "no": "1",
+        "paragraphs": [
+          "In einem Seminar zur Wissenschaftsethik wird diskutiert, ob diejenigen, die wissenschaftliche Aufsätze begutachten, künftig namentlich genannt werden sollten.",
+          "Erörtern Sie Argumente für und gegen diese Offenheit, greifen Sie die Zitate auf und beziehen Sie eigene Erfahrungen ein. Ziehen Sie ein begründetes Fazit."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Wer mit seinem Namen unterschreibt, urteilt sorgfältiger.“",
+          "„Offene Worte brauchen manchmal eine verschlossene Tür.“"
+        ],
+        "model": {
+          "title": "Urteilen mit offenem Visier?",
+          "paragraphs": [
+            "Bevor ein wissenschaftlicher Aufsatz erscheint, wird er gewöhnlich von mehreren Fachleuten geprüft, deren Namen die Verfasser niemals erfahren. Dieses Verfahren gilt seit Jahrzehnten als Qualitätssiegel, gerät jedoch zunehmend in die Kritik. Betroffen ist davon praktisch jedes Fach, von der Medizin bis zur Musikwissenschaft. Im Folgenden möchte ich untersuchen, ob Gutachten künftig unterschrieben werden sollten.",
+            "Für eine Offenlegung spricht zunächst das Argument, das im ersten Zitat anklingt. Wer mit seinem Namen für ein Urteil einsteht, wird es sorgfältiger begründen und verletzende Bemerkungen vermeiden. Außerdem ließen sich Interessenkonflikte leichter erkennen, etwa wenn ausgerechnet ein Konkurrent über die Veröffentlichung entscheidet oder das Verfahren monatelang verzögert. Nicht zuletzt steckt in einem guten Gutachten viel unbezahlte Arbeit, für die bislang niemand öffentlich Anerkennung erhält. Einige Fachzeitschriften drucken die Stellungnahmen deshalb bereits gemeinsam mit dem Aufsatz ab.",
+            "Dagegen lässt sich einwenden, dass Offenheit ihren Preis hat. Eine junge Forscherin, die den Aufsatz einer einflussreichen Professorin kritisiert, muss befürchten, dass diese eines Tages über ihre Bewerbung entscheidet. Auf diesen Umstand weist das zweite Zitat hin. Wahrscheinlich würden viele ihre Einwände abschwächen oder Gutachten von vornherein ablehnen, und die Redaktionen hätten noch größere Mühe, überhaupt jemanden zu finden. Schließlich begegnet man sich in vielen Disziplinen auf jeder Tagung wieder. Gerade die Schwächeren im Wissenschaftsbetrieb wären dann zur Höflichkeit gezwungen.",
+            "Im vergangenen Semester haben wir in einem Schreibkurs beides ausprobiert. Zuerst beurteilten wir die Hausarbeiten unserer Kommilitonen anonym, später mit Unterschrift. Die anonymen Rückmeldungen waren deutlich ehrlicher, zwei davon allerdings auch unverschämt. Unter den unterschriebenen fand ich dagegen kaum eine, in der nicht mindestens dreimal das Wort „interessant“ vorkam. Unter Freunden war die Zurückhaltung besonders groß, denn niemand wollte sich beim nächsten gemeinsamen Mittagessen rechtfertigen. Am meisten gelernt habe ich aus einem anonymen Kommentar, über den ich mich zunächst zwei Tage lang geärgert hatte.",
+            "Insgesamt überwiegen für mich daher die Argumente gegen eine Pflicht zur Namensnennung. Sinnvoll wäre meines Erachtens ein Mittelweg, bei dem die Gutachten vollständig veröffentlicht werden, die Namen jedoch nur auf Wunsch der Beteiligten. Auf diese Weise könnte jeder nachprüfen, wie gründlich geurteilt wurde, ohne dass jemand um seine berufliche Zukunft fürchten müsste. Beleidigende Stellungnahmen sollte eine Redaktion allerdings auch ohne Unterschrift nicht weiterleiten."
+          ],
+          "hint": "Textsorte Erörterung für ein Seminar. Aufbau: Einleitung mit Erläuterung des Verfahrens und Leitfrage – Argumente für die Namensnennung mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – eigene Erfahrung mit Vergleich – Fazit mit Mittelweg. Sprachliche Mittel: sachlicher Stil, Relativsätze (deren Namen die Verfasser niemals erfahren), Konjunktiv II (ließen sich erkennen, würden abschwächen, fürchten müsste), Passiv (wird geprüft, veröffentlicht werden), feste Verbindungen (in die Kritik geraten, für etwas einstehen, von vornherein), Konnektoren der Abwägung (zunächst, außerdem, nicht zuletzt, dagegen, allerdings, daher). Umfang: 358 Wörter."
+        }
+      },
+      {
+        "no": "2",
+        "paragraphs": [
+          "Vor dem Hauptgebäude Ihrer Hochschule soll für 300 000 Euro eine moderne Skulptur aufgestellt werden. Das Campusmagazin bittet um Beiträge.",
+          "Nehmen Sie persönlich Stellung: Legen Sie dar, was für und was gegen den Plan spricht, beziehen Sie die Zitate ein und begründen Sie Ihre Meinung."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Für das Geld könnte man tausend kaputte Stühle ersetzen.“",
+          "„Ein Campus ohne Kunst ist bloß ein Bürogebäude mit Cafeteria.“"
+        ],
+        "model": {
+          "title": "Das rostige Ding und wir",
+          "paragraphs": [
+            "Seit voriger Woche hängt neben dem Kopierraum der Entwurf, und seitdem wird bei uns gestritten. Vor dem Hauptgebäude soll ein neun Meter hoher Bogen aus rostigem Stahl stehen, Preis: 300 000 Euro. Mein Mitbewohner findet, das sehe aus wie ein verunglückter Regenbogen, und zuerst wollte ich ihm zustimmen.",
+            "Natürlich fällt mir nämlich sofort ein, was man mit dem Geld sonst anfangen könnte. In Raum 112 regnet es hinein, und im Sprachlabor funktionieren genau vier Kopfhörer. Auch Stühle, wie sie das erste Zitat erwähnt, besitzen wir wahrhaftig genug, auf denen man nur mit gutem Gleichgewichtssinn sitzt. Außerdem hat uns wieder einmal niemand gefragt. Eine Kommission habe getagt, steht auf dem Plakat, und darin saß, soweit ich weiß, eine einzige Studentin. Wer so etwas beschließt, ohne die Betroffenen einzubeziehen, braucht sich über Spott nicht zu wundern.",
+            "Trotzdem bin ich inzwischen dafür. Zum einen lässt sich das Geld gar nicht ohne Weiteres in Stühle verwandeln, denn bei öffentlichen Bauten ist häufig ein kleiner Anteil ausdrücklich für Kunst vorgesehen. Zum anderen gibt mir das zweite Zitat zu denken. In meiner Heimatstadt stand vor der Schule eine hässliche Betonkugel. Als Kinder haben wir uns darüber lustig gemacht, später haben wir uns dort verabredet, und als die Stadt sie entfernen wollte, haben wir Unterschriften gesammelt. Heute steht sie frisch gestrichen am selben Fleck, und hässlich ist sie immer noch. Für einen Bürostuhl sammelt kein Mensch Unterschriften. Ein Platz, über den man streitet, ist wenigstens einer, den man bemerkt.",
+            "Ich schlage deshalb vor, die Skulptur zu bauen, aber anders. Mehrere Künstlerinnen und Künstler könnten ihre Entwürfe eine Woche lang im Foyer vorstellen, und alle, die hier studieren oder arbeiten, würden darüber abstimmen. Man sollte darauf sitzen können, und eine kleine Tafel müsste erklären, was man da eigentlich sieht. Vielleicht fände sich sogar ein Metallbaubetrieb aus der Gegend, der dabei mit unseren Kunststudierenden zusammenarbeitet. Dann wäre es nicht mehr das rostige Ding der Universitätsleitung, sondern unseres.",
+            "Mein Mitbewohner bleibt übrigens bei seinem Regenbogen. Immerhin haben wir seit Monaten zum ersten Mal wieder beim Abendessen diskutiert, statt auf unsere Telefone zu schauen. Das hat vorher nicht einmal die Heizkostenabrechnung geschafft. Genau genommen wirkt die Kunst also schon, bevor sie überhaupt aufgebaut ist."
+          ],
+          "hint": "Textsorte persönliche Stellungnahme für das Campusmagazin. Aufbau: Einstieg mit der Streitfrage im Alltag – Einwände mit Bezug auf Zitat 1 – Argumente dafür mit Bezug auf Zitat 2 und einer Kindheitserinnerung – Gegenvorschlag – Pointe. Sprachliche Mittel: Ich-Perspektive, anschauliche Beispiele, Ironie in Maßen (nur mit gutem Gleichgewichtssinn), indirekte Rede (das sehe aus wie …, eine Kommission habe getagt), Konjunktiv II (könnten vorstellen, wäre), feste Wendungen (zu denken geben, ohne Weiteres), Verknüpfungen (nämlich, außerdem, trotzdem, zum einen – zum anderen, deshalb, immerhin). Umfang: 363 Wörter."
+        }
+      }
+    ]
+  },
+  "muendlich": {
+    "teil1": [
+      {
+        "who": "A",
+        "themes": [
+          "Erzählen Sie von einem Fehler, aus dem Sie etwas gelernt haben. Was ist geschehen, und was machen Sie seitdem anders?",
+          "Sollten in der Altenpflege Roboter eingesetzt werden? Begründen Sie Ihre Meinung und gehen Sie auch auf Gegenargumente ein."
+        ]
+      },
+      {
+        "who": "B",
+        "themes": [
+          "Stellen Sie eine Pflanze vor, die in Ihrem Heimatland eine besondere Bedeutung hat.",
+          "Sollten in Städten mehr Hochhäuser gebaut werden? Begründen Sie Ihre Meinung."
+        ]
+      },
+      {
+        "who": "C",
+        "themes": [
+          "Beschreiben Sie, wie Kinder in Ihrem Heimatland die Schulferien verbringen. Was hat sich daran in den letzten Jahrzehnten verändert?",
+          "Tragen Prominente eine besondere Verantwortung als Vorbilder? Begründen Sie Ihre Meinung."
+        ]
+      }
+    ],
+    "teil2": [
+      {
+        "no": "1",
+        "text": "„Fremd ist der Fremde nur in der Fremde.“",
+        "author": "Karl Valentin, 1882–1948, Komiker"
+      },
+      {
+        "no": "2",
+        "text": "„Der Maler soll nicht bloß malen, was er vor sich sieht, sondern auch, was er in sich sieht.“",
+        "author": "Caspar David Friedrich, 1774–1840, Maler"
+      },
+      {
+        "no": "3",
+        "text": "„Der eine fragt: Was kommt danach? Der andre fragt nur: Ist es recht?“",
+        "author": "Theodor Storm, 1817–1888, Schriftsteller"
+      }
+    ]
+  },
+  "notes": "Aus den Inhaltsdateien des Generators gebaut (portal.py, Modelltest XVII); hoertexte und muster stammen aus derselben Quelle.",
+  "index": {
+    "short": "Schach mit doppeltem Boden · Drei Kisten und ein Fondueset · Heimlich nach Pforzheim",
+    "lesen": {
+      "t1": "Schach mit doppeltem Boden",
+      "t2": "Drei Kisten und ein Fondueset",
+      "t3": "Es liegt mir auf der Zunge – was Aussetzer über unser Gedächtnis verraten",
+      "sb": "Heimlich nach Pforzheim"
+    },
+    "hoeren": {
+      "t1": "Blockseminare: drei Tage statt eines ganzen Semesters?",
+      "t2": "Walgesang",
+      "t3": "Normen – die unsichtbaren Regeln des Alltags"
+    },
+    "schreiben": {
+      "t1": "Gutachterinnen und Gutachter namentlich nennen?",
+      "t2": "Skulptur für 300 000 Euro?"
+    },
+    "sprechen": {
+      "t1": [
+        {
+          "who": "A",
+          "topics": [
+            "Lehrreicher Fehler",
+            "Roboter in der Altenpflege"
+          ]
+        },
+        {
+          "who": "B",
+          "topics": [
+            "Besondere Pflanze im Heimatland",
+            "Mehr Hochhäuser in Städten"
+          ]
+        },
+        {
+          "who": "C",
+          "topics": [
+            "Schulferien im Heimatland",
+            "Prominente als Vorbilder"
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "no": "1",
+          "author": "Karl Valentin"
+        },
+        {
+          "no": "2",
+          "author": "Caspar David Friedrich"
+        },
+        {
+          "no": "3",
+          "author": "Theodor Storm"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Blockseminare: drei Tage statt eines ganzen Semesters?“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Ich arbeite als Krankenpflegerin auf einer Intensivstation, früh, spät und nachts, immer schön abwechselnd. Ein Seminar jeden Dienstag um vierzehn Uhr könnte ich mir höchstens im Traum ansehen. Meinen Dienstplan bekomme ich vier Wochen im Voraus, und einen Dienstag, der jedes Mal frei wäre, hat es darauf in elf Jahren noch nicht gegeben. Drei aufeinanderfolgende Tage kann ich mir dagegen zusammentauschen, mit sehr viel Kuchen und noch mehr Versprechungen. Auf diese Weise habe ich mittlerweile sieben Veranstaltungen in Pflegewissenschaft geschafft. Eine Kollegin von der Chirurgie macht es genauso, und nachts um drei fragen wir uns gegenseitig ab. Ohne diese geballten Termine wären wir beide garantiert längst wieder exmatrikuliert. Oder wir hätten uns, ehrlich gesagt, niemals eingeschrieben."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Freitagnachmittag, Samstag, Sonntag, und am Montag um acht sitze ich wieder in der ganz normalen Vorlesung. Das macht zwölf Tage hintereinander ohne einen einzigen freien. Mein Vater ist Betriebsrat in einer Schraubenfabrik, und als ich ihm das erzählt habe, wollte er sofort irgendwo anrufen. Bei denen stünde nach einer solchen Woche jemand mit der Trillerpfeife vor dem Tor. Samstags ist bei uns im Hauptgebäude übrigens auch noch die Heizung abgestellt und die Cafeteria geschlossen, man sitzt da also im Mantel und isst Müsliriegel. An dem betreffenden Sonntag ist meine Großmutter neunzig geworden. Hundertzwanzig Gäste, eine Blaskapelle und sämtliche Cousins aus Kanada, und ich habe ihr aus Raum 214 eine Nachricht geschickt. So etwas holt man doch nicht nach."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "Am Freitag hatten wir Kant, am Samstag Hegel, am Sonntagvormittag Nietzsche. Am Sonntagabend war ich überzeugt davon, die gesamte deutsche Philosophie verstanden zu haben. Am Mittwoch war sie wieder weg. Dasselbe Programm habe ich später noch einmal gemacht, diesmal jede Woche anderthalb Stunden lang, und das war überhaupt kein Vergleich. Zwischendurch liest man etwas nach, man streitet sich mit der Mitbewohnerin, und unter der Dusche fällt einem plötzlich ein, dass Kant womöglich doch recht hatte. Mein Großvater ist Bäcker. Der sagt immer, das Wichtigste am Brot macht der Teig allein, und zwar in der Zeit, in der niemand ihn anfasst. Dem würde ein Blockseminar vollkommen einleuchten, aber nur als Beispiel dafür, wie man es nicht machen darf."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Bis zum Mittagessen war ich wirklich begeistert, das muss ich vorausschicken. Der Dozent war hervorragend, das Thema hätte ich mir nicht spannender wünschen können. Gegen vier Uhr nachmittags las ich denselben Satz dann zum dritten Mal. Wir hatten zwischendurch ausgiebig gelüftet, wir hatten Kniebeugen gemacht und waren sogar einmal gemeinsam um das Gebäude gelaufen. Genützt hat es nichts, ich hätte genauso gut ein nasses Handtuch auf den Stuhl legen können. Um halb sechs wollte jemand wissen, worüber wir eigentlich gerade reden, und niemand hat gelacht, nicht einmal der Dozent. Er hat nämlich kurz überlegen müssen. Von neun Stunden habe ich wahrscheinlich fünf erlebt und vier abgesessen, und die vier waren ausgerechnet die mit den Ergebnissen."
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "Nach zwei Semestern kannte ich von meinen Kommilitonen hauptsächlich die Hinterköpfe. Dann bot eine Dozentin ein Seminar über mittelalterliche Liebeslieder an, und zwar in einer abgelegenen Mühle im Harz, ohne Internetverbindung und mit einem Herd, den man mit Holz beheizen musste. Achtzehn Personen, ein einziger Kochtopf. Am ersten Abend sind die Nudeln angebrannt, am zweiten fiel überall der Strom aus, und wir haben die Texte bei Kerzenlicht gelesen, was erstaunlich gut dazu passte. Auf der Rückfahrt wusste ich von jedem Einzelnen, wovor er sich fürchtet und wie laut er schnarcht. Mit zwei Teilnehmerinnen teile ich mir seitdem eine Wohnung. Wenn ich heute einen Hörsaal betrete, winkt immer irgendjemand. Über die Liebeslieder könnte ich ehrlicherweise deutlich weniger erzählen."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "Ich stelle in unserem Fachbereich das Lehrprogramm zusammen. Glauben Sie bitte nicht, so ein Wochenende mache weniger Mühe, das Gegenteil ist der Fall, ich besorge Schlüssel, Hotelzimmer und glutenfreies Gebäck. Aber im Mai war bei uns eine Frau zu Gast, die in Genf vierhundert Mitarbeiter leitet und mit Regierungen über Impfstoffe verhandelt. Die setzt sich nicht vierzehnmal in den Zug, um in einer mittelgroßen Universitätsstadt anderthalb Stunden zu unterrichten. Für drei Tage hat sie sofort zugesagt. Die Studierenden haben Dinge erfahren, die in keinem Lehrbuch stehen und die ich hier lieber nicht wiederhole. Im Herbst kommt ein Kapitän, der dreißig Jahre lang auf Forschungsschiffen durch sämtliche Weltmeere gefahren ist. Den hätten wir als Professor niemals bezahlen können."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "Am Donnerstagabend kratzte mein Hals ein bisschen, und am Freitagmorgen hatte ich neununddreißig Grad Fieber und keinerlei Stimme mehr. Bei einem gewöhnlichen Kurs hätte ich einmal gefehlt, mir die Mitschriften einer Freundin ausgeliehen und in der darauffolgenden Woche wieder dabeigesessen. So war am Sonntagabend alles vorbei, während ich im Bett lag und Fotos von einer vollgeschriebenen Tafel geschickt bekam, auf denen man nichts entziffern konnte. Nachholen konnte ich das nicht, denn das Seminar wird nur alle zwei Semester angeboten, und ohne diesen Nachweis durfte ich mich zur nächsten Prüfung nicht anmelden. Ich war also genau drei Tage krank und habe dafür ein ganzes Jahr verloren. Seitdem trage ich vor jedem Blocktermin eine Woche lang vorsorglich einen Schal, auch im Juni."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Wir drehen Dokumentarfilme, jedenfalls möchten wir das gern lernen. In den ersten beiden Semestern hatten wir dafür jeden Montag neunzig Minuten. Die Kamera aufzubauen dauert zwanzig Minuten, die Beleuchtung noch einmal genauso lange, und abbauen muss man das alles schließlich auch wieder. Übrig blieb ungefähr eine Viertelstunde, und ausgerechnet dann fing es meistens an zu regnen. Seitdem wir uns für jedes Projekt drei volle Tage nehmen, ist das ein vollkommen anderes Arbeiten. Man wartet geduldig auf das richtige Licht, man verwirft seinen ursprünglichen Plan, man unterhält sich mit einer alten Fischverkäuferin, bis sie die Kamera vergessen hat. In der Mathematik mag das anders sein. Aber einen Hafen am frühen Morgen filmt man eben nicht zwischen zehn Uhr fünfzehn und elf Uhr fünfundvierzig."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Tiefgang“",
+      "cast": "Annika Reuter, Moderatorin · Dr. Jonas Eickhoff, Meeresbiologe",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Guten Abend und herzlich willkommen zu „Tiefgang“. Mein heutiger Gast verbringt mehrere Monate im Jahr auf einem Segelboot, trägt dabei beinahe ununterbrochen Kopfhörer und hört trotzdem keine Musik, oder vielleicht doch. Bei mir ist der Meeresbiologe Dr. Jonas Eickhoff. Herr Eickhoff, Sie sind vermutlich mit Blick auf das Meer aufgewachsen?"
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Eher mit Blick auf eine Kaninchenzucht im Thüringer Wald, das Meer habe ich erst mit neunzehn Jahren kennengelernt und wurde prompt seekrank. Im Wohnzimmer meiner Eltern stand jedoch ein Plattenspieler, zu dem eine Aufnahme aus dem Jahr 1970 gehörte, auf der ausschließlich Buckelwale zu hören waren. Andere Kinder schliefen bei einem Märchen ein, ich bei diesen geheimnisvollen Tönen. Dass die dazugehörigen Tiere größer sind als ein Omnibus, erfuhr ich später aus einem Lexikon, im Erfurter Zoo gab es sie bekanntlich nicht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das erklärt immerhin Ihre Vorliebe für Kopfhörer. Nun geben zahlreiche Tiere irgendwelche Geräusche von sich, weshalb spricht die Wissenschaft also ausgerechnet bei Walen von Gesang?"
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Jedenfalls nicht deshalb, weil es so hübsch klingt, da sind meine Nachbarn ausgesprochen geteilter Meinung. Entscheidend ist vielmehr der Aufbau, denn einzelne Laute bilden eine Phrase, mehrere gleichartige Phrasen ergeben ein Thema, und die Themen folgen in einer festgelegten Reihenfolge aufeinander. Nach ungefähr zwanzig Minuten beginnt das Ganze wieder von vorn, mitunter stundenlang. Im Chor singen die Tiere übrigens niemals, jedes trägt sein Lied allein vor."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Zwanzig Minuten am Stück, daran würden etliche Opernsänger verzweifeln. Vermutlich singen vor allem die Mütter, um ihren Nachwuchs in den Schlaf zu wiegen?"
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Mütter und Kälber verständigen sich im Gegenteil auffallend leise, um keine Schwertwale anzulocken. Sämtliche Sänger, deren Geschlecht sich zweifelsfrei bestimmen ließ, waren männlich. Zu hören sind sie hauptsächlich im Winter in warmen Gewässern, wo die Paarung stattfindet, während sie sich ihre Fettreserven im Sommer nahe den Polen anfressen. Mit der Nahrungssuche haben diese ausgedehnten Lieder demnach kaum etwas zu tun."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Winter, warme Gewässer, Paarungszeit, dann handelt es sich doch zweifellos um Liebeslieder."
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Das wäre ausgesprochen herzerwärmend, nur hat leider noch niemand zuverlässig beobachtet, dass ein Weibchen daraufhin begeistert herbeigeschwommen wäre. Wesentlich häufiger nähert sich ein zweites Männchen, woraufhin der Sänger verstummt. Möglicherweise möchte er also Rivalen einschüchtern, vielleicht dient ihm das Echo auch dazu, seine Umgebung zu erkunden. Mindestens fünf ernst zu nehmende Theorien stehen derzeit nebeneinander, und wer Ihnen eine davon als gesicherte Erkenntnis verkauft, weiß vermutlich weniger als ich."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Lassen wir die Gründe einmal beiseite und begeben uns gewissermaßen ins Innere des Sängers. Vor wenigen Jahren hat eine dänisch-österreichische Arbeitsgruppe die Kehlköpfe mehrerer gestrandeter Wale untersucht und damit eine Frage beantwortet, über die man seit einem halben Jahrhundert gestritten hatte. Was geschieht denn nun eigentlich im Körper dieser Riesen, sobald sie ihre Stimme erheben?"
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Die Tiere pressen Luft aus der Lunge an einem mächtigen Fettpolster vorbei, das dadurch in Schwingungen gerät. Bei uns Menschen entweicht sie danach durch den Mund, unter Wasser wäre das eine unverantwortliche Verschwendung, weshalb sie dort in einen dehnbaren Sack strömt und anschließend wieder zurück in die Lunge, sodass dieselbe Portion mehrfach zum Einsatz kommt. Das Maul bleibt währenddessen fest geschlossen, und aufsteigende Blasen sucht man ebenfalls vergeblich."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das klingt nach einer ausgesprochen eleganten Lösung. Nun ist es in den Weltmeeren durch die Schifffahrt mittlerweile unerträglich laut geworden. Kann ein Wal diesem Dröhnen nicht ausweichen, indem er einfach tiefer taucht oder in einer anderen Tonlage singt?"
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Genau das hat die Arbeitsgruppe ebenfalls untersucht, und das Ergebnis ist ernüchternd. In größeren Tiefen wird die Luft so stark zusammengedrückt, dass sich damit keinerlei Töne mehr erzeugen lassen, nach etwa hundert Metern ist endgültig Schluss. Auch höhere Tonlagen stehen ihnen nur sehr begrenzt zur Verfügung. Frachtschiffe dröhnen zu allem Überfluss genau in demjenigen Frequenzbereich, in dem sich die Tiere miteinander verständigen. Stellen Sie sich vor, Sie müssten sich ein Leben lang neben einem Presslufthammer unterhalten."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Einmal hat es jedoch eine unerwartete Ruhepause gegeben, und zwar nach den Anschlägen vom 11. September 2001, als der Schiffsverkehr vor der nordamerikanischen Ostküste vorübergehend einbrach. Was ließ sich damals beobachten?"
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Eine Forschungsgruppe untersuchte dort zufällig gerade die Stresshormone von Glattwalen, und zwar anhand ihres Kots, den ein eigens ausgebildeter Hund vom Boot aus erschnüffelte. Innerhalb weniger Tage wurde es in der gesamten Bucht deutlich stiller, und gleichzeitig gingen die Hormonwerte messbar zurück. Zusätzliche Tiere waren nicht erschienen, und ob die vorhandenen ausgiebiger gesungen haben, hat seinerzeit leider niemand aufgezeichnet. Seither wissen wir jedoch zuverlässig, dass der Lärm sie dauerhaft belastet."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Mich erinnern diese Lieder ein wenig an unsere Schlagermusik. Auch sie verändern sich, breiten sich aus, und irgendwann möchte niemand mehr die alten hören."
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Damit liegen Sie erstaunlich richtig. Sämtliche Männchen einer Gruppe singen nahezu dasselbe, und dennoch verwandelt sich das Lied von Jahr zu Jahr. Im Südpazifik lässt sich sogar verfolgen, wie ein neuer Titel vor Australien auftaucht und innerhalb von ungefähr zwei Jahren ostwärts bis nach Französisch-Polynesien gelangt, umgekehrt funktioniert das praktisch nie. Mit Meeresströmungen hat das nichts zu tun, die Tiere übernehmen es voneinander, und selbst altgediente Sänger lernen bereitwillig um."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Eine Geschichte hat Millionen von Menschen zu Tränen gerührt, nämlich diejenige vom einsamsten Wal der Welt. Seine Stimme soll so ungewöhnlich hoch sein, dass ihn kein einziger Artgenosse versteht. Was sagt der Fachmann dazu?"
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Aufgezeichnet wurde er tatsächlich, erstmals 1989, erfunden haben die Zeitungen also nichts. Seine Rufe liegen bei zweiundfünfzig Hertz, was für einen Blauwal außergewöhnlich hoch ist. Allerdings spricht überhaupt nichts dafür, dass ihn die übrigen nicht hören könnten. Seit Jahrzehnten benutzt er dieselben Wanderwege, und offensichtlich ist er kerngesund, sonst hätte er kaum so lange durchgehalten. Vielleicht hat er einfach einen fremdartigen Akzent, den habe ich ebenfalls und trotzdem zahlreiche Freunde."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das beruhigt mich ungemein, bleibt allerdings die Frage, was sich gegen den Unterwasserlärm unternehmen ließe. Kann man solche schwimmenden Ungetüme überhaupt leiser machen?"
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Selbstverständlich, geräuschärmere Schiffsschrauben sind längst entwickelt, allerdings bleibt ein Frachter gewöhnlich dreißig Jahre im Einsatz, und so lange möchte ich ungern warten. Umwege wiederum verlagern das Problem bloß zu den nächsten Tieren, während eine andere Maßnahme bereits morgen früh wirken würde. Führen alle Schiffe nur zehn Prozent langsamer, so wäre ein beträchtlicher Teil des Lärms verschwunden, und Treibstoff würde man obendrein einsparen. Ihr neuer Fernseher käme dann eben drei Tage später an."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Darauf könnte ich problemlos verzichten. Singen Sie eigentlich selbst auch?"
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Ausschließlich an Bord und nur bei Windstille, trotzdem hat mich meine Mannschaft bereits mehrfach schriftlich gebeten, damit aufzuhören. Einmal kam währenddessen sogar ein ausgewachsener Buckelwal längsseits, blieb eine halbe Stunde lang neben uns liegen und betrachtete mich mit einem Auge, das ungefähr so groß war wie eine Pampelmuse. Seitdem lasse ich mir von niemandem mehr einreden, ich träfe die Töne nicht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Wissenschaftlich betrachtet ist das freilich ein Einzelfall."
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Leider ja, wiederholen ließ sich der Versuch bislang nicht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Zum Schluss noch etwas für die Romantiker unter uns. An Bord der beiden Voyager-Sonden reist seit 1977 auch Walgesang durch das Weltall. Freut Sie das?"
+        },
+        {
+          "who": "Dr. Eickhoff",
+          "text": "Außerordentlich sogar, denn neben Mozart und Grußbotschaften in fünfundfünfzig Sprachen ist dort auch ein Buckelwal zu hören. Falls uns eines Tages jemand antwortet, sollten wir uns folglich nicht wundern, wenn diese Antwort zwanzig Minuten dauert und niemand sie versteht, außer vielleicht den Walen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herzlichen Dank für dieses Gespräch, Herr Eickhoff. Und Ihnen, liebe Hörerinnen und Hörer, wünsche ich einen ruhigen Abend, möglichst ohne Presslufthammer."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Normen – die unsichtbaren Regeln des Alltags“",
+      "cast": "Prof. Dr. Holger Wichmann, Moderator der Ringvorlesung · Dr. Friederike Lorenzen, Referentin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Guten Abend, liebe Studierende, liebe Gäste, ich begrüße Sie zur dritten Veranstaltung unserer Ringvorlesung „Ordnung muss sein“. Nach dem Alphabet und dem Kalender geht es heute um etwas, was Sie in den vergangenen Stunden bestimmt hundertmal benutzt und vermutlich kein einziges Mal bemerkt haben. Dr. Friederike Lorenzen ist Technikhistorikerin und erklärt uns, was es mit Normen auf sich hat. Frau Lorenzen, Sie haben das Wort."
+          ],
+          "text": "Guten Abend, liebe Studierende, liebe Gäste, ich begrüße Sie zur dritten Veranstaltung unserer Ringvorlesung „Ordnung muss sein“. Nach dem Alphabet und dem Kalender geht es heute um etwas, was Sie in den vergangenen Stunden bestimmt hundertmal benutzt und vermutlich kein einziges Mal bemerkt haben. Dr. Friederike Lorenzen ist Technikhistorikerin und erklärt uns, was es mit Normen auf sich hat. Frau Lorenzen, Sie haben das Wort."
+        },
+        {
+          "who": "Dr. Lorenzen",
+          "paragraphs": [
+            "Vielen Dank, Herr Wichmann, und guten Abend. Bestimmt haben Sie heute bereits eine Glühbirne eingeschaltet, einen Brief abgeheftet und an einem Automaten einen Kaffee bezahlt, und jedes Mal passte alles tadellos zusammen. Dahinter steckt keineswegs der Zufall, sondern eines von mehr als dreißigtausend Dokumenten, die in Deutschland festlegen, wie lang, wie dick oder wie belastbar etwas zu sein hat. Kaum ein Wort klingt langweiliger als Norm. Ich möchte Ihnen zeigen, dass sich dahinter Brände, Kriege, geniale Einfälle und überraschend viel Politik verbergen.",
+            "Beginnen wir mit einer Katastrophe. Im Februar 1904 brach in einem Lagerhaus in Baltimore ein Feuer aus, das sich in rasender Geschwindigkeit ausbreitete. Aus Washington, Philadelphia und weiteren Städten schickte man per Eisenbahn Verstärkung, und schon nach wenigen Stunden standen zahlreiche auswärtige Feuerwehrleute mit hervorragender Ausrüstung bereit. Helfen konnten sie trotzdem kaum. Ihre Schläuche ließen sich nämlich nicht an die städtischen Hydranten anschließen, weil jede Stadt ihr eigenes Gewinde benutzte. Mehr als fünfzehnhundert Gebäude brannten nieder, während die Retter fassungslos danebenstanden.",
+            "Wenden wir uns nun etwas Friedlicherem zu, einem gewöhnlichen Blatt Papier. Dass seine Maße alles andere als willkürlich sind, verdanken wir dem Göttinger Physiker Georg Christoph Lichtenberg, der heute eher für seine geistreichen Aphorismen bekannt ist. 1786 beschrieb er in einem Brief ein Format mit einer verblüffenden Eigenschaft. Faltet man es in der Mitte, so entsteht ein kleineres Blatt, dessen Seiten in genau demselben Verhältnis zueinander stehen, und das lässt sich beliebig oft wiederholen. Deshalb können Sie bis heute zwei Seiten nebeneinander verkleinern, ohne dass ein hässlicher weißer Rand entsteht. Lichtenberg selbst betrachtete das übrigens eher als hübsche Rechenaufgabe für einen seiner Schüler.",
+            "Beachtet hat das zunächst praktisch niemand. Behörden, Druckereien und Schulen arbeiteten weiterhin mit Hunderten von Formaten, die so klangvolle Namen trugen wie Großpatria oder Superroyal. Erst 1922 griff der Ingenieur Walter Porstmann den Gedanken wieder auf und verband ihn mit dem Quadratmeter. Seither wird jedes Papier dieser Reihe durch fortgesetztes Halbieren gewonnen. Als erste Behörde übernahm übrigens das Bezirksamt im fränkischen Wunsiedel die neue Ordnung, und bald darauf folgte der Rest der Welt, ausgenommen Nordamerika, wo man bis heute eigenwillig zuschneidet.",
+            "Entstanden ist das deutsche Normenwesen allerdings nicht aus Liebe zum Papier, sondern mitten im Ersten Weltkrieg. Waffenteile wurden damals in unzähligen Betrieben gefertigt, und was die eine Fabrik lieferte, passte häufig nicht zu den Erzeugnissen der anderen. Deshalb gründete man 1917 einen Ausschuss, dessen erstes Ergebnis denkbar bescheiden ausfiel. Es regelte die Abmessungen von Kegelstiften, das sind winzige Metallstifte, die zwei Maschinenteile zusammenhalten. Aus derselben Zeit stammt vermutlich auch unsere Redewendung nullachtfünfzehn, denn so hieß das Maschinengewehr, dessen Bauteile man vereinheitlichte. Heutzutage bezeichnen wir damit alles, was gewöhnlich und einfallslos ist.",
+            "Wie mühsam das Leben ohne gemeinsame Regeln bleibt, merken Sie spätestens auf Reisen. Weltweit sind ungefähr fünfzehn verschiedene Typen von Steckdosen in Gebrauch, weil jeder Hersteller anfangs seine eigene für die beste hielt. An Versuchen, sich zu einigen, hat es wahrhaftig nicht gefehlt. Man müsste jedoch Milliarden von Dosen aus den Wänden reißen und sämtliche Stecker austauschen, und das möchte verständlicherweise niemand bezahlen. Einmal getroffene Entscheidungen überleben also häufig, obwohl längst jeder weiß, dass es bessere gäbe.",
+            "Richtig teuer wurde ein solches Durcheinander 1999 für die amerikanische Raumfahrtbehörde. Eine Sonde, die den Mars umkreisen sollte, kam dem Planeten viel zu nahe und ging verloren. Die Untersuchung ergab, dass eine Mannschaft mit Newton gerechnet hatte, die andere dagegen mit Pfund, ohne dass es rechtzeitig jemandem aufgefallen wäre. Weit über hundert Millionen Dollar verglühten buchstäblich, weil hochqualifizierte Fachleute stillschweigend von unterschiedlichen Maßeinheiten ausgegangen waren.",
+            "Dass es auch anders geht, beweist ein kleiner ovaler Anschluss namens USB-C. Jahrelang besaß jeder Haushalt eine Schublade voller Ladekabel, von denen garantiert keines passte. Seit Ende 2024 müssen neue Handys, Tablets, Kopfhörer und Kameras in der Europäischen Union mit demselben Kabel aufgeladen werden können. Dabei ging es weniger um unsere Nerven als um Tausende Tonnen Elektroschrott, die jährlich im Müll landeten. Ein großer amerikanischer Hersteller sträubte sich übrigens bis zuletzt und warnte vor dem Ende jeglicher Erfindungskraft.",
+            "An dieser Stelle fragt gewöhnlich jemand nach der berühmten Gurke. Tatsächlich schrieb Brüssel seit 1988 vor, dass sich eine Gurke der besten Klasse auf zehn Zentimetern Länge höchstens zehn Millimeter krümmen dürfe. Seither gilt sie als Sinnbild bürokratischen Übereifers. Gefordert hatten die Regel allerdings keine gelangweilten Beamten, sondern die Händler, denn gerade Gurken lassen sich platzsparend verpacken und mühelos abzählen. Als die Vorschrift 2009 unter großem Beifall abgeschafft wurde, protestierten ausgerechnet die Verbände der Landwirtschaft und des Handels, und viele Abnehmer halten sich bis heute freiwillig daran.",
+            "Damit bin ich bei einem verbreiteten Missverständnis. Eine Norm ist kein Gesetz. Sie wird nicht vom Parlament beschlossen, sondern von Fachleuten aus Unternehmen, Forschung und Verbraucherschutz ausgehandelt, und ihre Anwendung ist grundsätzlich freiwillig. Entwürfe darf sogar jeder von uns im Internet lesen und kommentieren, was erstaunlich wenige wissen. Verbindlich wird eine Norm erst, wenn ein Vertrag oder eine staatliche Vorschrift ausdrücklich darauf verweist. Wer sich nicht daran hält, darf das also durchaus tun, sollte jedoch damit rechnen, dass seine Schrauben niemand kauft.",
+            "Die meisten Projekte entstehen heute nicht mehr in Berlin, sondern auf europäischer oder internationaler Ebene. Einigt man sich in Europa auf eine gemeinsame Lösung, so müssen abweichende nationale Bestimmungen zurückgezogen werden. Dieses Verfahren bezeichnet man als Harmonisierung, was angesichts mancher Sitzung ausgesprochen optimistisch klingt. Verhandelt wird schließlich über alles, sogar über die Zubereitung von Tee. Die entsprechende britische Norm umfasst sechs Seiten und erhielt 1999 einen satirischen Nobelpreis, dabei sollte sie lediglich dafür sorgen, dass Fachleute verschiedene Sorten unter gleichen Bedingungen verkosten.",
+            "Zum Schluss möchte ich Ihnen eine Frage mitgeben, die mir besonders am Herzen liegt, nämlich wer eigentlich als normal gilt. Jahrzehntelang prüfte man die Sicherheit von Autos mit Puppen, die einem durchschnittlichen Mann nachempfunden waren. Dass Frauen anders gebaut sind und meist näher am Lenkrad sitzen, spielte kaum eine Rolle, und so werden sie bei vergleichbaren Unfällen bis heute häufiger schwer verletzt. Erst seit wenigen Jahren gibt es eine Puppe, die das berücksichtigt. Hinter jeder Zahl steckt also jemand, der sie ausgesucht hat. Erkundigen Sie sich gelegentlich, wer dabei am Tisch saß und wer nicht. Vielen Dank."
+          ],
+          "text": "Vielen Dank, Herr Wichmann, und guten Abend. Bestimmt haben Sie heute bereits eine Glühbirne eingeschaltet, einen Brief abgeheftet und an einem Automaten einen Kaffee bezahlt, und jedes Mal passte alles tadellos zusammen. Dahinter steckt keineswegs der Zufall, sondern eines von mehr als dreißigtausend Dokumenten, die in Deutschland festlegen, wie lang, wie dick oder wie belastbar etwas zu sein hat. Kaum ein Wort klingt langweiliger als Norm. Ich möchte Ihnen zeigen, dass sich dahinter Brände, Kriege, geniale Einfälle und überraschend viel Politik verbergen. Beginnen wir mit einer Katastrophe. Im Februar 1904 brach in einem Lagerhaus in Baltimore ein Feuer aus, das sich in rasender Geschwindigkeit ausbreitete. Aus Washington, Philadelphia und weiteren Städten schickte man per Eisenbahn Verstärkung, und schon nach wenigen Stunden standen zahlreiche auswärtige Feuerwehrleute mit hervorragender Ausrüstung bereit. Helfen konnten sie trotzdem kaum. Ihre Schläuche ließen sich nämlich nicht an die städtischen Hydranten anschließen, weil jede Stadt ihr eigenes Gewinde benutzte. Mehr als fünfzehnhundert Gebäude brannten nieder, während die Retter fassungslos danebenstanden. Wenden wir uns nun etwas Friedlicherem zu, einem gewöhnlichen Blatt Papier. Dass seine Maße alles andere als willkürlich sind, verdanken wir dem Göttinger Physiker Georg Christoph Lichtenberg, der heute eher für seine geistreichen Aphorismen bekannt ist. 1786 beschrieb er in einem Brief ein Format mit einer verblüffenden Eigenschaft. Faltet man es in der Mitte, so entsteht ein kleineres Blatt, dessen Seiten in genau demselben Verhältnis zueinander stehen, und das lässt sich beliebig oft wiederholen. Deshalb können Sie bis heute zwei Seiten nebeneinander verkleinern, ohne dass ein hässlicher weißer Rand entsteht. Lichtenberg selbst betrachtete das übrigens eher als hübsche Rechenaufgabe für einen seiner Schüler. Beachtet hat das zunächst praktisch niemand. Behörden, Druckereien und Schulen arbeiteten weiterhin mit Hunderten von Formaten, die so klangvolle Namen trugen wie Großpatria oder Superroyal. Erst 1922 griff der Ingenieur Walter Porstmann den Gedanken wieder auf und verband ihn mit dem Quadratmeter. Seither wird jedes Papier dieser Reihe durch fortgesetztes Halbieren gewonnen. Als erste Behörde übernahm übrigens das Bezirksamt im fränkischen Wunsiedel die neue Ordnung, und bald darauf folgte der Rest der Welt, ausgenommen Nordamerika, wo man bis heute eigenwillig zuschneidet. Entstanden ist das deutsche Normenwesen allerdings nicht aus Liebe zum Papier, sondern mitten im Ersten Weltkrieg. Waffenteile wurden damals in unzähligen Betrieben gefertigt, und was die eine Fabrik lieferte, passte häufig nicht zu den Erzeugnissen der anderen. Deshalb gründete man 1917 einen Ausschuss, dessen erstes Ergebnis denkbar bescheiden ausfiel. Es regelte die Abmessungen von Kegelstiften, das sind winzige Metallstifte, die zwei Maschinenteile zusammenhalten. Aus derselben Zeit stammt vermutlich auch unsere Redewendung nullachtfünfzehn, denn so hieß das Maschinengewehr, dessen Bauteile man vereinheitlichte. Heutzutage bezeichnen wir damit alles, was gewöhnlich und einfallslos ist. Wie mühsam das Leben ohne gemeinsame Regeln bleibt, merken Sie spätestens auf Reisen. Weltweit sind ungefähr fünfzehn verschiedene Typen von Steckdosen in Gebrauch, weil jeder Hersteller anfangs seine eigene für die beste hielt. An Versuchen, sich zu einigen, hat es wahrhaftig nicht gefehlt. Man müsste jedoch Milliarden von Dosen aus den Wänden reißen und sämtliche Stecker austauschen, und das möchte verständlicherweise niemand bezahlen. Einmal getroffene Entscheidungen überleben also häufig, obwohl längst jeder weiß, dass es bessere gäbe. Richtig teuer wurde ein solches Durcheinander 1999 für die amerikanische Raumfahrtbehörde. Eine Sonde, die den Mars umkreisen sollte, kam dem Planeten viel zu nahe und ging verloren. Die Untersuchung ergab, dass eine Mannschaft mit Newton gerechnet hatte, die andere dagegen mit Pfund, ohne dass es rechtzeitig jemandem aufgefallen wäre. Weit über hundert Millionen Dollar verglühten buchstäblich, weil hochqualifizierte Fachleute stillschweigend von unterschiedlichen Maßeinheiten ausgegangen waren. Dass es auch anders geht, beweist ein kleiner ovaler Anschluss namens USB-C. Jahrelang besaß jeder Haushalt eine Schublade voller Ladekabel, von denen garantiert keines passte. Seit Ende 2024 müssen neue Handys, Tablets, Kopfhörer und Kameras in der Europäischen Union mit demselben Kabel aufgeladen werden können. Dabei ging es weniger um unsere Nerven als um Tausende Tonnen Elektroschrott, die jährlich im Müll landeten. Ein großer amerikanischer Hersteller sträubte sich übrigens bis zuletzt und warnte vor dem Ende jeglicher Erfindungskraft. An dieser Stelle fragt gewöhnlich jemand nach der berühmten Gurke. Tatsächlich schrieb Brüssel seit 1988 vor, dass sich eine Gurke der besten Klasse auf zehn Zentimetern Länge höchstens zehn Millimeter krümmen dürfe. Seither gilt sie als Sinnbild bürokratischen Übereifers. Gefordert hatten die Regel allerdings keine gelangweilten Beamten, sondern die Händler, denn gerade Gurken lassen sich platzsparend verpacken und mühelos abzählen. Als die Vorschrift 2009 unter großem Beifall abgeschafft wurde, protestierten ausgerechnet die Verbände der Landwirtschaft und des Handels, und viele Abnehmer halten sich bis heute freiwillig daran. Damit bin ich bei einem verbreiteten Missverständnis. Eine Norm ist kein Gesetz. Sie wird nicht vom Parlament beschlossen, sondern von Fachleuten aus Unternehmen, Forschung und Verbraucherschutz ausgehandelt, und ihre Anwendung ist grundsätzlich freiwillig. Entwürfe darf sogar jeder von uns im Internet lesen und kommentieren, was erstaunlich wenige wissen. Verbindlich wird eine Norm erst, wenn ein Vertrag oder eine staatliche Vorschrift ausdrücklich darauf verweist. Wer sich nicht daran hält, darf das also durchaus tun, sollte jedoch damit rechnen, dass seine Schrauben niemand kauft. Die meisten Projekte entstehen heute nicht mehr in Berlin, sondern auf europäischer oder internationaler Ebene. Einigt man sich in Europa auf eine gemeinsame Lösung, so müssen abweichende nationale Bestimmungen zurückgezogen werden. Dieses Verfahren bezeichnet man als Harmonisierung, was angesichts mancher Sitzung ausgesprochen optimistisch klingt. Verhandelt wird schließlich über alles, sogar über die Zubereitung von Tee. Die entsprechende britische Norm umfasst sechs Seiten und erhielt 1999 einen satirischen Nobelpreis, dabei sollte sie lediglich dafür sorgen, dass Fachleute verschiedene Sorten unter gleichen Bedingungen verkosten. Zum Schluss möchte ich Ihnen eine Frage mitgeben, die mir besonders am Herzen liegt, nämlich wer eigentlich als normal gilt. Jahrzehntelang prüfte man die Sicherheit von Autos mit Puppen, die einem durchschnittlichen Mann nachempfunden waren. Dass Frauen anders gebaut sind und meist näher am Lenkrad sitzen, spielte kaum eine Rolle, und so werden sie bei vergleichbaren Unfällen bis heute häufiger schwer verletzt. Erst seit wenigen Jahren gibt es eine Puppe, die das berücksichtigt. Hinter jeder Zahl steckt also jemand, der sie ausgesucht hat. Erkundigen Sie sich gelegentlich, wer dabei am Tisch saß und wer nicht. Vielen Dank."
+        },
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Herzlichen Dank, Frau Lorenzen, für diesen erfreulich ungenormten Vortrag. In zwei Wochen beschäftigen wir uns mit der Hausordnung, vorher freuen wir uns jedoch auf Ihre Fragen."
+          ],
+          "text": "Herzlichen Dank, Frau Lorenzen, für diesen erfreulich ungenormten Vortrag. In zwei Wochen beschäftigen wir uns mit der Hausordnung, vorher freuen wir uns jedoch auf Ihre Fragen."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in A, Thema 1: Ein Fehler, aus dem ich gelernt habe (332 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Ich möchte dir von einem Fehler erzählen, der genau eine Sekunde gedauert hat. So lange braucht man nämlich, um auf „Allen antworten“ zu klicken. Das war vor zwei Jahren, ich hatte gerade in einer kleinen Firma für Gartenmöbel angefangen, und seitdem bin ich ein vorsichtigerer Mensch.",
+        "Zuerst erzähle ich, was passiert ist. Danach geht es darum, was ich daraus gelernt habe, und am Ende möchte ich noch etwas Allgemeines über Fehler sagen.",
+        "Unser Chef hatte alle achtunddreißig Kollegen zu einem Grillabend eingeladen. Meine Kollegin Jana schrieb mir, ob ich mitkomme, und ich antwortete: „Nur wenn er diesmal nicht wieder singt.“ Leider ging das nicht an Jana, sondern an alle, auch an den Chef. Gemerkt habe ich es erst, als es im Büro plötzlich ganz still wurde und hinter der Trennwand jemand anfing zu lachen. Mir war heiß und kalt gleichzeitig. Im Kopf habe ich schon meine Kündigung geschrieben.",
+        "Dann bin ich aber direkt zu ihm gegangen und habe mich entschuldigt, und zwar vor allen anderen und ohne Ausrede. Das war das Schwerste und gleichzeitig das Beste, was ich machen konnte. Er hat mich lange angesehen und gesagt, seine Frau sei leider derselben Meinung. Am Grillabend hat er trotzdem gesungen, und ich musste mitsingen, das war meine Strafe.",
+        "Gelernt habe ich daraus drei Dinge. Erstens schreibe ich nichts mehr, was nicht jeder lesen dürfte. Zweitens lese ich jede Nachricht noch einmal, bevor ich sie abschicke, auch die ganz kurzen und auch die an Freunde. Und drittens, das ist mir am wichtigsten, gehe ich nach einem Fehler sofort zu den Leuten hin. Je länger man wartet, desto größer wird er, jedenfalls im eigenen Kopf.",
+        "Ich glaube, viele Menschen verstecken ihre Fehler, weil sie denken, sie wären die Einzigen. Das stimmt aber nie. In der Woche danach haben mir vier Kollegen erzählt, was ihnen schon alles passiert ist, und darunter war eine Bestellung über neunhundert Gartenzwerge statt neun. Seitdem fühle ich mich dort richtig zu Hause. Danke für deine Aufmerksamkeit. Was möchtest du noch wissen?"
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "B",
+          "text": "Du hast von einer Nachricht erzählt, die aus Versehen an die ganze Firma ging, auch an deinen Chef, über dessen Gesang du dich lustig gemacht hattest. Du hast dich dann persönlich entschuldigt, und er hat mit Humor reagiert. Gelernt hast du, dass man nichts schreiben soll, was nicht jeder lesen darf, dass man alles vor dem Abschicken prüft und dass man zu einem Fehler sofort steht. Besonders interessant fand ich deinen letzten Gedanken, nämlich dass so ein Fehler auch verbinden kann, weil plötzlich alle von ihren eigenen erzählen."
+        },
+        {
+          "who": "B",
+          "text": "Ich frage mich nur, ob das bei jedem Chef so gut ausgegangen wäre. Was hättest du gemacht, wenn er wütend geworden wäre?"
+        },
+        {
+          "who": "A",
+          "text": "Entschuldigt hätte ich mich trotzdem. Aber wahrscheinlich hätte ich mir danach eine andere Stelle gesucht. Mit jemandem, der so etwas nie verzeiht, möchte ich nicht arbeiten."
+        },
+        {
+          "who": "B",
+          "text": "Und schreibst du deiner Kollegin jetzt gar nichts Lustiges mehr?"
+        },
+        {
+          "who": "A",
+          "text": "Doch, aber das meiste erzähle ich ihr lieber in der Mittagspause. Das ist sicherer, und man sieht gleich, ob sie lacht."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 1: „Fremd ist der Fremde nur in der Fremde.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "B",
+          "text": "Beim ersten Lesen klingt das wie ein Zungenbrecher. Ich verstehe den Satz so, dass niemand von sich aus fremd ist. Man wird es erst, wenn man irgendwo ankommt, wo einen keiner kennt."
+        },
+        {
+          "who": "A",
+          "text": "Ja, und Valentin war Komiker, soweit ich weiß, in München. Er dreht das Wort so lange hin und her, bis man merkt, wie seltsam es eigentlich ist."
+        },
+        {
+          "who": "B",
+          "text": "Bei mir passt das genau. In Izmir bin ich der Sohn vom Apotheker, hier war ich am Anfang einfach „der Neue“. Dabei war ich ja noch derselbe Mensch."
+        },
+        {
+          "who": "A",
+          "text": "Du sagst „am Anfang“. Bei mir hat es ungefähr ein Jahr gedauert, bis die Bäckerin meine Bestellung auswendig wusste. An dem Morgen war ich nicht mehr fremd."
+        },
+        {
+          "who": "B",
+          "text": "Aber stimmt denn das „nur“ in dem Satz? Ich kenne das Gefühl auch von zu Hause. Als ich nach zwei Jahren zurückkam, hatten meine Freunde neue Witze, und ich musste jedes Mal nachfragen."
+        },
+        {
+          "who": "A",
+          "text": "Das ist ein gutes Gegenargument. Man kann also auch dort fremd werden, wo man aufgewachsen ist, ganz ohne Koffer."
+        },
+        {
+          "who": "B",
+          "text": "Oder auf einer Party, auf der alle anderen Jura studieren."
+        },
+        {
+          "who": "A",
+          "text": "Auf der war ich auch schon. Aber im Ernst, vielleicht kommt es weniger auf den Ort an als darauf, ob jemand auf einen zugeht und fragt, wer man ist."
+        },
+        {
+          "who": "B",
+          "text": "Dann hätten wir alle etwas damit zu tun, nicht nur derjenige, der ankommt. Das gefällt mir besser als die Vorstellung, man müsse sich einfach anpassen."
+        },
+        {
+          "who": "A",
+          "text": "Ein bisschen anpassen muss man sich schon, finde ich. Wer die Sprache nie lernt, macht es auch der freundlichsten Bäckerin schwer."
+        },
+        {
+          "who": "B",
+          "text": "Einverstanden, es braucht beide Seiten. Und ganz schlecht ist das Fremdsein ja auch nicht. Mir fallen hier Dinge auf, die ihr längst nicht mehr seht, zum Beispiel, dass nachts um drei alle an der roten Ampel stehen bleiben."
+        },
+        {
+          "who": "A",
+          "text": "Dann behalte dir bitte ein bisschen davon. Sonst merkt hier bald niemand mehr, wie komisch wir sind."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1279 @@
+{
+  "id": 14,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden. Markieren Sie Ihre Lösungen für die Aufgaben 1–6 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "intro": "In einer naturwissenschaftlichen Zeitschrift lesen Sie den folgenden Artikel:",
+      "title": "Sehen mit den Ohren",
+      "paragraphs": [
+        "Eigentlich wollte der italienische Naturforscher Lazzaro Spallanzani 1793 lediglich untersuchen, wie gut sich Eulen in der Finsternis zurechtfinden. Sobald er die letzte Kerze löschte, prallte seine zahme Eule allerdings hilflos gegen die Wände. {{0}} Selbst zwischen eng gespannten Fäden manövrierten sie so geschickt hindurch, dass die daran befestigten Glöckchen vollkommen stumm blieben.",
+        "Um auszuschließen, dass den Tieren vielleicht doch ein winziger Lichtschimmer genügte, griff der Forscher zu einem grausamen, seinerzeit jedoch durchaus üblichen Mittel und blendete mehrere von ihnen. {{1}} Als er einige der blinden Exemplare Tage später in einem Glockenturm wieder einfing und untersuchte, waren ihre Mägen ebenso prall mit Insekten gefüllt wie die ihrer sehenden Artgenossen.",
+        "Verwirrt wandte sich Spallanzani brieflich an Kollegen in ganz Europa und bat sie, seine Beobachtungen zu überprüfen. {{2}} Der Genfer Arzt Louis Jurine verstopfte seinen Fledermäusen nämlich die Ohren mit Wachs, und plötzlich stießen sie überall an, als wären sie betrunken. Spallanzani wiederholte den Versuch mehrmals und musste schließlich einräumen, dass sein Briefpartner recht hatte.",
+        "Damit war das Rätsel allerdings keineswegs gelöst, sondern eher noch verworrener geworden, denn für das menschliche Gehör flogen die Tiere völlig lautlos. {{3}} Der berühmte Pariser Zoologe Georges Cuvier erklärte die Angelegenheit kurzerhand für erledigt und behauptete, Fledermäuse würden Hindernisse mithilfe ihrer außerordentlich empfindlichen Flughäute ertasten.",
+        "Nicht einen einzigen Versuch hatte er dafür unternommen. {{4}} Mehr als ein Jahrhundert lang stand sie unangefochten in sämtlichen Lehrbüchern, während die beiden eigentlichen Entdecker allmählich in Vergessenheit gerieten.",
+        "Den entscheidenden Durchbruch erzielte 1938 der amerikanische Student Donald Griffin, der in seiner Freizeit Fledermäuse beringte. Im physikalischen Institut seiner Universität stand damals ein neuartiges Gerät, das unhörbar hohe Töne in hörbare umwandelte. {{5}} Aus dem Lautsprecher ertönte daraufhin ein ohrenbetäubendes Geknatter, und bald darauf begriff er, dass die vermeintlich stummen Tiere ununterbrochen riefen und sich am Widerhall ihrer eigenen Stimme orientierten.",
+        "Auf ungeteilte Begeisterung stieß diese Entdeckung trotzdem nicht. {{6}} Technische Verfahren zur Ortung mithilfe von Echos unterlagen damals noch strengster militärischer Geheimhaltung, und dass ausgerechnet ein pelziges Tierchen den Ingenieuren um Jahrmillionen voraus sein sollte, empfanden manche geradezu als Beleidigung. Heute lernt jedes Kind davon in der Schule, und einfache Geräte, mit denen sich die nächtlichen Rufe belauschen lassen, sind für wenig Geld im Internet zu haben."
+      ],
+      "sentences": [
+        {
+          "letter": "a",
+          "text": "Wozu brauchten sie dann ihre Ohren?"
+        },
+        {
+          "letter": "b",
+          "text": "Ein angesehener Fachkollege soll Griffins Mitarbeiter auf einer Tagung empört an den Schultern gepackt haben."
+        },
+        {
+          "letter": "c",
+          "text": "Zu seiner Verblüffung flogen sie anschließend genauso sicher umher wie zuvor."
+        },
+        {
+          "letter": "d",
+          "text": "Erst als man ihnen zusätzlich die Augen verband, fanden sie sich wieder einigermaßen zurecht."
+        },
+        {
+          "letter": "e",
+          "text": "Einer von ihnen kam auf einen Gedanken, der sich als bahnbrechend erweisen sollte."
+        },
+        {
+          "letter": "f",
+          "text": "Kurz entschlossen trug er einen Käfig voller Fledermäuse vor das Mikrofon."
+        },
+        {
+          "letter": "g",
+          "text": "Die Eule lernte es nach einigen Wochen schließlich doch noch, sich auch bei vollkommener Finsternis zuverlässig im Zimmer zurechtzufinden."
+        },
+        {
+          "letter": "h",
+          "text": "Dennoch setzte sich seine Vermutung durch, weil niemand einer solchen Autorität zu widersprechen wagte."
+        }
+      ],
+      "example": {
+        "letter": "z",
+        "text": "Fledermäuse hingegen, die er zum Vergleich fliegen ließ, wichen jedem Hindernis mühelos aus."
+      },
+      "items": [
+        {
+          "no": "1",
+          "answer": "c"
+        },
+        {
+          "no": "2",
+          "answer": "e"
+        },
+        {
+          "no": "3",
+          "answer": "a"
+        },
+        {
+          "no": "4",
+          "answer": "h"
+        },
+        {
+          "no": "5",
+          "answer": "f"
+        },
+        {
+          "no": "6",
+          "answer": "b"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie den folgenden Text. In welchem Textabsatz a–e finden Sie die Antworten auf die Fragen 7–12? Es gibt jeweils nur eine richtige Lösung. Jeder Absatz kann Antworten auf mehrere Fragen enthalten. Markieren Sie Ihre Lösungen für die Aufgaben 7–12 auf dem Antwortbogen.",
+      "title": "Vorne kostet extra",
+      "sections": [
+        {
+          "letter": "a",
+          "text": "Neunzig Minuten verkündete die Anzeigetafel über dem Eingang der Achterbahn, und meine Töchter fanden das vollkommen in Ordnung. Wir hatten belegte Brote dabei, die Sonne schien, und unmittelbar vor uns erklärte ein Junge aus Bielefeld seiner gesamten Verwandtschaft gerade die Schwerkraft. Nach ungefähr einer Dreiviertelstunde spazierte jedoch eine Familie mit goldfarbenen Armbändern an uns vorbei, freundlich grüßend und ohne die geringste Eile. Wohin die denn dürften, wollte die Jüngere wissen, und ich antwortete wahrheitsgemäß, nach vorne. Auf die unvermeidliche Anschlussfrage hätte ich erwidern müssen, dass diese Leute schlichtweg mehr bezahlt hatten, stattdessen hörte ich mich etwas von einer geheimen Abkürzung murmeln. Sie sah mich an, wie Kinder einen ansehen, wenn sie beschließen, vorerst nicht weiterzufragen. Siebenmal habe ich an diesem Nachmittag goldfarbene Armbänder vorbeiziehen sehen. Beim siebten Mal grüßte niemand mehr zurück, nicht einmal der Junge aus Bielefeld."
+        },
+        {
+          "letter": "b",
+          "text": "Nun ließe sich einwenden, dass derartige Unterschiede überhaupt nichts Neues sind. In der Bahn gibt es seit jeher zwei Klassen, im Theater sitzt man für zwölf Euro hinter einer Säule und für neunzig in der dritten Reihe, und niemand gründet deshalb eine Bürgerinitiative. Auch die Rechnung der Freizeitparks kann ich durchaus nachvollziehen. Personal, Energie und Versicherungen sind erheblich teurer geworden, und wer die Eintrittspreise für alle anhebt, vertreibt ausgerechnet diejenigen Familien, die ohnehin jeden Cent zweimal umdrehen müssen. Holt man sich das Geld stattdessen bei denen, die es übrig haben, so bleibt ein gewöhnlicher Besuch wenigstens halbwegs erschwinglich. Das klingt beinahe nach gesellschaftlicher Umverteilung, und an manchen Tagen, vorzugsweise solchen ohne Achterbahn, leuchtet es mir sogar ein. Gegen das Geldverdienen habe ich schließlich nichts, ich tue es selbst."
+        },
+        {
+          "letter": "c",
+          "text": "Trotzdem geht dabei etwas verloren, dessen Wert gewöhnlich unterschätzt wird. Die Warteschlange gehört zu den letzten Einrichtungen, in denen weder Titel noch Kontostand zählen, sondern allein die Frage, wer zuerst gekommen ist. Die Chefärztin steht hinter dem Lehrling und der Lehrling hinter der Rentnerin, die umständlich ihr Kleingeld zusammensucht. Wer sich vordrängelt, erntet böse Blicke, und zwar in jedem Land der Welt. Als im September 2022 der Sarg der britischen Königin aufgebahrt wurde, zog sich eine kilometerlange Menschenreihe durch die Londoner Innenstadt. Irgendwo mittendrin stand David Beckham mit Schiebermütze, mehr als zwölf Stunden lang, obwohl man ihn zweifellos bereitwillig durch einen Seiteneingang gelassen hätte. Er teilte Süßigkeiten mit seinen Nachbarn und erklärte hinterher, er sei stellvertretend für seine Großeltern gekommen. Für Fußball interessiere ich mich kein bisschen, doch seit diesem Tag halte ich große Stücke auf ihn."
+        },
+        {
+          "letter": "d",
+          "text": "Beunruhigend finde ich vor allem, welche Anreize dadurch entstehen. Wer Abkürzungen verkauft, verdient schließlich nur, solange der gewöhnliche Weg ausreichend unerfreulich ist. Dahinter steckt kein böser Wille, sondern schlichte Mathematik. Weshalb sollte ein Flughafen zusätzliche Kontrollspuren öffnen, wenn verzweifelte Reisende bereitwillig fünfzehn Euro zahlen, um an der einzigen vorbeizukommen? Am Ende wird die Langsamkeit nicht mehr beseitigt, sondern sorgfältig gepflegt, denn sie ist das eigentliche Produkt. Mittlerweile lassen sich sogar auf manchen Skipisten und an der Hotline meines Stromanbieters bevorzugte Behandlungen erwerben. Neulich hing ich dort vierzig Minuten lang fest und hörte elfmal, mein Anruf sei sehr wichtig. Und mit jedem, der vorne hineingelassen wird, rücken alle Übrigen unauffällig ein Stück nach hinten. Beschweren darf man sich darüber natürlich, allerdings nur, wenn man lange genug in der Warteschleife ausharrt."
+        },
+        {
+          "letter": "e",
+          "text": "Bevor nun jemand fragt, möchte ich es lieber gleich zugeben, denn für besonders standhaft halte ich mich selbst nicht. Im Februar bin ich als alleinreisende Mutter mit zwei übermüdeten Kindern, von denen eines fieberte, durch einen hoffnungslos überfüllten Flughafen gehetzt und habe für uns drei kurzerhand den schnellen Durchgang gebucht. Es dauerte vier Minuten, und es war herrlich. Protestiert hat niemand, und geschämt habe ich mich erst im Flugzeug, dafür dann allerdings bis Lissabon. Ich verlange deshalb keineswegs, dass sämtliche Armbänder verschwinden, und über seine Achterbahn mag jeder Betreiber entscheiden, wie er möchte. Wo es jedoch um Gesundheit, Sicherheit oder einen Termin beim Bürgeramt geht, darf die Reihenfolge niemals davon abhängen, was jemand auf dem Konto hat. Meinen Töchtern habe ich inzwischen übrigens die Wahrheit gesagt. Die Ältere überlegte kurz und meinte dann, die Leute mit den goldenen Armbändern hätten dafür ja auch die Schwerkraft verpasst."
+        }
+      ],
+      "exampleLead": "In welchem Abschnitt …",
+      "example": {
+        "stem": "schildert die Autorin eine Szene, die ihren Unmut ausgelöst hat?",
+        "answer": "a"
+      },
+      "itemsLead": "In welchem Abschnitt …",
+      "items": [
+        {
+          "no": "7",
+          "stem": "äußert die Autorin Verständnis für die Beweggründe der Betreiber?",
+          "answer": "b"
+        },
+        {
+          "no": "8",
+          "stem": "gesteht die Autorin, ihren eigenen Grundsätzen untreu geworden zu sein?",
+          "answer": "e"
+        },
+        {
+          "no": "9",
+          "stem": "würdigt die Autorin das Warten als seltene Gelegenheit zur Gleichbehandlung?",
+          "answer": "c"
+        },
+        {
+          "no": "10",
+          "stem": "warnt die Autorin davor, dass das normale Angebot absichtlich schlechter wird?",
+          "answer": "d"
+        },
+        {
+          "no": "11",
+          "stem": "lobt die Autorin eine prominente Person für ihren Verzicht auf Vorrechte?",
+          "answer": "c"
+        },
+        {
+          "no": "12",
+          "stem": "verlangt die Autorin, bestimmte Bereiche grundsätzlich vor Käuflichkeit zu schützen?",
+          "answer": "e"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie den folgenden Text und die Aussagen 13–23. Welche der Aussagen sind richtig (r), falsch (f) oder gar nicht im Text enthalten (–)? Es gibt jeweils nur eine richtige Lösung. Markieren Sie Ihre Lösungen für die Aufgaben 13–23 auf dem Antwortbogen.",
+      "title": "",
+      "paragraphs": [
+        "Auf dem Bildschirm erscheint eine schwarze Sieben, und Annika Dreyer schiebt den Farbregler ohne jedes Zögern auf ein kräftiges Olivgrün. Die Vier wird orange, der Dienstag hellgelb und das M dunkelrot. Mehr als hundertmal wiederholt sich das in zufälliger Reihenfolge, denn die Neurowissenschaftlerin Runa Kettler möchte überprüfen, wie zuverlässig die Angaben ihrer Versuchsperson sind. „Für mich ist das keine Entscheidung“, erklärt die angehende Architektin, „die Sieben ist grün, genauso wie Gras grün ist.“ Nach zwanzig Zeichen gähnt sie verstohlen. Dass andere Menschen Buchstaben und Zahlen farblos wahrnehmen, erfuhr sie erst mit vierzehn Jahren, und zwar beim gemeinsamen Frühstück, als ihr Bruder sie schallend auslachte.",
+        "Dreyer gehört zu den sogenannten Synästhetikern, also zu denjenigen Menschen, bei denen ein Sinneseindruck unwillkürlich einen zweiten hervorruft, der mit dem Auslöser eigentlich nichts zu tun hat. Ungefähr vier Prozent der Bevölkerung erleben irgendeine Form davon, und mehr als sechzig verschiedene Varianten wurden bislang beschrieben. Besonders verbreitet sind farbige Buchstaben und Wochentage, manche Betroffene sehen jedoch auch Musikstücke als bewegte Formen. Außerordentlich selten sind hingegen Fälle wie der des Briten James Wannerton, dem beim Hören bestimmter Wörter augenblicklich ein Geschmack auf der Zunge liegt und der auf diese Weise sämtliche Stationen der Londoner U-Bahn verkostet hat.",
+        "Erstmals dokumentiert wurde das Phänomen bereits 1812, wenn auch eher beiläufig. Georg Sachs, ein junger österreichischer Mediziner, widmete seine Doktorarbeit eigentlich dem Albinismus, von dem er selbst betroffen war, und erwähnte lediglich in einem kurzen Abschnitt, dass ihm Buchstaben, Zahlen und sogar Tonleitern farbig erschienen. Dass ausgerechnet diese wenigen Zeilen ihn berühmt machen würden, konnte er nicht ahnen. Für eine Krankheit hielt er das keineswegs, und auch heutzutage spricht niemand mehr von einer Störung. Die Wissenschaft interessierte sich allerdings jahrzehntelang kaum dafür, weil sich derart persönliche Empfindungen scheinbar nicht überprüfen ließen.",
+        "Genau dafür entwickelte man in den Achtzigerjahren ein verblüffend einfaches Verfahren. Kettler legt ihren Versuchspersonen sämtliche Zeichen mehrfach vor und lädt sie einige Monate später unter einem Vorwand noch einmal ein, ohne ihnen anzukündigen, was sie erwartet. Echte Synästhetiker treffen auch dann beinahe exakt denselben Farbton, während sich alle anderen schon nach wenigen Minuten widersprechen, selbst wenn sie sich die größte Mühe geben. Schummeln ist praktisch unmöglich. Hinzu kommen Aufnahmen aus dem Kernspintomografen. Betrachten Synästhetiker schwarze Buchstaben, so wird bei ihnen zusätzlich eine Hirnregion aktiv, die gewöhnlich ausschließlich für die Verarbeitung von Farben zuständig ist.",
+        "Weshalb das so ist, bleibt umstritten. Manche Fachleute vermuten zusätzliche Nervenverbindungen zwischen benachbarten Hirnregionen, die bei den meisten Menschen im Laufe der Kindheit verschwinden. Andere nehmen an, dass derartige Leitungen bei uns allen erhalten bleiben und gewöhnlich bloß gehemmt werden, wofür immerhin spricht, dass gewisse Drogen vorübergehend ähnliche Eindrücke hervorrufen. Endgültig entscheiden lässt sich das derzeit nicht, denn beide Erklärungen passen zu den vorliegenden Messungen. „Vermutlich haben beide Seiten teilweise recht“, sagt Kettler, „aber mit dieser Auffassung gewinnt man auf wissenschaftlichen Tagungen keine Freunde.“",
+        "Unbestritten ist hingegen, dass die Veranlagung in manchen Familien gehäuft auftritt. Ungefähr vier von zehn Betroffenen haben mindestens einen nahen Verwandten, dem es genauso ergeht. Vererbt wird allerdings nur die Neigung und nicht das Muster, weshalb sich Mütter und Kinder am Küchentisch erbittert darüber streiten können, ob das A nun rot oder blau sei. Einigen können sie sich nie. Lange galt die Synästhesie obendrein als überwiegend weibliche Eigenschaft. Dieser Eindruck beruhte aber hauptsächlich darauf, dass sich auf entsprechende Zeitungsaufrufe vor allem Frauen gemeldet hatten, und seitdem man die Teilnehmer nach dem Zufallsprinzip auswählt, ist der Unterschied nahezu verschwunden.",
+        "Woher die einzelnen Farben stammen, ließ sich bislang nur in Ausnahmefällen klären. Ein besonders anschauliches Beispiel beschrieben zwei Psychologen aus Kalifornien 2013. Unter ihren Versuchspersonen befanden sich elf, deren Alphabet auffällig ähnlich gefärbt war, und zwar in regelmäßig wiederkehrender Reihenfolge. Des Rätsels Lösung klebte an amerikanischen Kühlschränken, denn beinahe alle Betroffenen hatten in ihrer Kindheit mit denselben bunten Magnetbuchstaben gespielt. Erlernt war also die Zuordnung, nicht jedoch die Fähigkeit selbst, schließlich besaßen Millionen anderer Kinder dasselbe Spielzeug, ohne dass ihr Alphabet deshalb Farbe angenommen hätte.",
+        "Lässt sich Synästhesie womöglich trotzdem antrainieren? In einem britischen Versuch übten gewöhnliche Erwachsene neun Wochen lang werktags jeweils eine halbe Stunde, dreizehn Buchstaben mit bestimmten Farben zu verknüpfen. Am Ende berichteten die meisten tatsächlich, das Alphabet erscheine ihnen neuerdings bunt, sogar auf Verkehrsschildern und Speisekarten. Ob sie wirklich etwas sahen oder sich nur besonders gut erinnerten, weiß niemand genau. Drei Monate nach Abschluss der Übungen war davon allerdings nichts mehr zu bemerken.",
+        "Im Alltag bringt die Veranlagung überwiegend Vorteile mit sich. Dreyer merkt sich Telefonnummern als Farbstreifen und entdeckt jeden Zahlendreher sofort, weil dann das Muster nicht mehr stimmt. Auch Geburtstage vergisst sie nie. In Gedächtnistests schneiden Synästhetiker durchschnittlich etwas besser ab, Wunderdinge darf man von ihnen trotzdem nicht erwarten. Lästig wird die ungewöhnliche Wahrnehmung höchstens gelegentlich. Einen Kommilitonen namens Thomas konnte Dreyer anfangs kaum ertragen, weil dessen Vorname für sie ausgesprochen schlammig aussieht. Inzwischen sind die beiden verheiratet, und sie nennt ihn grundsätzlich Tom, was ihrer Auskunft nach wesentlich freundlicher leuchtet.",
+        "Weit verbreitet ist die Vorstellung, Synästhetiker seien zwangsläufig Künstler. Gern wird dafür der Maler Wassily Kandinsky angeführt, der Farben mit Klängen verglich, oder der Komponist Franz Liszt, der sein verdutztes Orchester angeblich bat, etwas bläulicher zu spielen. Bei beiden lässt sich rückblickend jedoch nicht mehr feststellen, ob sie tatsächlich etwas sahen oder lediglich in Bildern sprachen. Statistisch gesehen üben Synästhetiker immerhin etwas häufiger kreative Berufe aus als andere, doch die überwältigende Mehrheit arbeitet in Büros, Werkstätten und Arztpraxen wie jeder andere auch.",
+        "Eine Spur dieser Fähigkeit steckt vermutlich in uns allen. Schon die Sprache verrät das, schließlich gibt es schreiende Farben, warme Stimmen und spitze Bemerkungen. Hohe Töne empfinden wir als hell, tiefe dagegen als dunkel, und wer zwischen einer zackigen und einer rundlichen Fantasiefigur wählen soll, nennt die zackige beinahe immer Kiki und die rundliche Bouba. Dieses Ergebnis wiederholte sich in zahlreichen Sprachgemeinschaften und sogar bei Menschen, die niemals lesen gelernt haben. Möglicherweise unterscheiden sich Synästhetiker von allen anderen demnach nicht grundsätzlich, sondern lediglich im Ausmaß ihrer Empfindungen.",
+        "Nach vierzig Minuten hat Dreyer das letzte Zeichen eingefärbt. Ihre Abweichungen seien verschwindend gering, bestätigt Kettler und zeigt auf eine nahezu waagerechte Linie. Draußen dämmert es bereits. Beim Abschied notiert sich die Studentin den Termin für das nächste Treffen, einen Donnerstag im Februar. Ob ihr der passe, erkundigt sich die Forscherin beiläufig. „Natürlich“, antwortet Dreyer, „aber besonders schön ist er leider nicht. Braun war noch nie meine Farbe.“"
+      ],
+      "itemsLead": "Aussagen 13–23",
+      "items": [
+        {
+          "no": "13",
+          "text": "Annika Dreyer hat ihr Studienfach wegen ihrer Wahrnehmung gewählt.",
+          "answer": "n"
+        },
+        {
+          "no": "14",
+          "text": "Wörter schmecken zu können, kommt unter Synästhetikern vergleichsweise häufig vor.",
+          "answer": "f"
+        },
+        {
+          "no": "15",
+          "text": "Für Sachs waren die farbigen Zeichen in seiner Dissertation bloß ein Nebenthema.",
+          "answer": "r"
+        },
+        {
+          "no": "16",
+          "text": "Die Teilnehmenden wissen von vornherein, dass man sie ein zweites Mal prüfen wird.",
+          "answer": "f"
+        },
+        {
+          "no": "17",
+          "text": "Der vermeintlich höhere Frauenanteil ging auf die Auswahl der Befragten zurück.",
+          "answer": "r"
+        },
+        {
+          "no": "18",
+          "text": "Nach der Untersuchung verschwand das Spielzeug aus den Geschäften.",
+          "answer": "n"
+        },
+        {
+          "no": "19",
+          "text": "Was die Briten sich antrainiert hatten, blieb ihnen langfristig erhalten.",
+          "answer": "f"
+        },
+        {
+          "no": "20",
+          "text": "Beim Einprägen von Zahlen kommt Dreyer ihre Veranlagung zugute.",
+          "answer": "r"
+        },
+        {
+          "no": "21",
+          "text": "Kandinsky und Liszt waren nachweislich Synästhetiker.",
+          "answer": "f"
+        },
+        {
+          "no": "22",
+          "text": "Zwischen Synästhetikern und anderen besteht womöglich nur ein gradueller Unterschied.",
+          "answer": "r"
+        },
+        {
+          "no": "23",
+          "text": "Für ihre Mitwirkung erhält Dreyer eine Aufwandsentschädigung.",
+          "answer": "n"
+        }
+      ],
+      "headline": {
+        "instruction": "Welche der Überschriften a, b oder c trifft die Aussage des Textes am besten? Markieren Sie Ihre Lösung für die Aufgabe 24 auf dem Antwortbogen.",
+        "no": "24",
+        "options": {
+          "a": "Bunte Buchstaben – warum Synästhetiker fast immer Künstler werden",
+          "b": "Bunte Buchstaben – wie sich Erwachsene ein besseres Gedächtnis antrainieren",
+          "c": "Bunte Buchstaben – was die Forschung über verknüpfte Sinne weiß"
+        },
+        "answer": "c"
+      }
+    },
+    "sb": {
+      "instruction": "Lesen Sie den folgenden Text. Welche Lösung (a, b, c oder d) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 25–46 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "title": "Ein Stuhl für die ganze Welt",
+      "paragraphs": [
+        "Kaum ein Möbelstück ist so häufig verkauft worden {{0}} der schlichte Kaffeehausstuhl mit der geschwungenen Rückenlehne. Entworfen hat ihn der Tischlermeister Michael Thonet, der 1796 in Boppard am Rhein geboren wurde und sich jahrelang {{25}} den Kopf zerbrach, wie sich Holz dauerhaft biegen lässt, {{26}} zu splittern. Zunächst verleimte er dünne Holzstreifen miteinander, was technisch einen beachtlichen Fortschritt bedeutete, sich wirtschaftlich jedoch als {{27}} erwies, sodass Thonet zeitweise hoch verschuldet war.",
+        "Die entscheidende Wende brachte 1841 eine Gewerbeausstellung in Koblenz, auf der Fürst Metternich, seinerzeit der {{28}} Politiker Österreichs, von den eleganten Möbelstücken Notiz {{29}}. In Boppard werde er immer ein armer Mann {{30}}, soll Metternich dem Handwerker prophezeit haben. Thonet ließ sich das nicht zweimal sagen und siedelte mitsamt seiner Familie nach Wien {{31}}. In den folgenden Jahrzehnten gelang es ihm und seinen fünf Söhnen, auch massives Buchenholz zu verformen, {{32}} sie es stundenlang mit heißem Wasserdampf {{33}} und anschließend in eiserne Formen spannten.",
+        "1859 erschien schließlich das Modell Nummer 14, das {{34}} seiner Schlichtheit und seines günstigen Preises sämtliche {{35}} in den Schatten stellte. Es {{36}} aus sechs Holzteilen, zehn Schrauben und zwei Muttern und ließ sich von jedem {{37}} geschickten Laien zusammenbauen. Verschickt wurde es nämlich zerlegt, wobei in einer Transportkiste von einem Kubikmeter {{38}} als sechsunddreißig Stühle Platz fanden. Manche betrachten Thonet deshalb als Vorläufer jener Möbelhäuser, deren Kundschaft bis heute über rätselhafte Bauanleitungen {{39}}.",
+        "Ob in Wien, Paris oder Buenos Aires, überall saß man fortan auf Thonet, und bis 1930 waren bereits rund fünfzig Millionen Exemplare verkauft, {{40}} keineswegs nur an Kaffeehäuser. Angeblich stürzte beim Einrichten des Restaurants auf dem Eiffelturm sogar einmal ein Stuhl in die Tiefe und überstand den Aufprall {{41}}. Ob diese Geschichte stimmt, {{42}} sich nicht mehr überprüfen, als Werbung war sie jedenfalls unbezahlbar.",
+        "Selbst strenge Architekten der Moderne wussten den Stuhl zu {{43}}, obwohl sie sonst an der Wohnungseinrichtung des 19. Jahrhunderts kaum ein gutes Haar ließen. Seine Form verdankt er weniger einem ausgeprägten Sinn für {{44}} als vielmehr der Sparsamkeit, denn was nicht unbedingt notwendig war, ließ Thonet grundsätzlich {{45}}. Hergestellt wird das Modell bis heute, und wer eines der ursprünglichen Exemplare auf dem Dachboden entdeckt, ist gut {{46}}, es nicht vorschnell zum Sperrmüll zu geben."
+      ],
+      "example": {
+        "options": {
+          "a": "als",
+          "b": "denn",
+          "c": "ob",
+          "d": "wie"
+        },
+        "answer": "d"
+      },
+      "items": [
+        {
+          "no": "25",
+          "options": {
+            "a": "darüber",
+            "b": "davon",
+            "c": "dazu",
+            "d": "deswegen"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "außer",
+            "b": "ohne",
+            "c": "trotz",
+            "d": "um"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "Anschlag",
+            "b": "Fehlschlag",
+            "c": "Paukenschlag",
+            "d": "Ratschlag"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "mächtiger",
+            "b": "mächtigere",
+            "c": "mächtigste",
+            "d": "mächtigsten"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "fasste",
+            "b": "machte",
+            "c": "nahm",
+            "d": "schöpfte"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "bleiben",
+            "b": "bleibt",
+            "c": "geblieben",
+            "d": "verbleibt"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "31",
+          "options": {
+            "a": "an",
+            "b": "ein",
+            "c": "nieder",
+            "d": "über"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "32",
+          "options": {
+            "a": "dadurch",
+            "b": "indem",
+            "c": "nachdem",
+            "d": "wodurch"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "33",
+          "options": {
+            "a": "behandelten",
+            "b": "betrieben",
+            "c": "handelten",
+            "d": "verhandelten"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "34",
+          "options": {
+            "a": "dank",
+            "b": "mangels",
+            "c": "nebst",
+            "d": "samt"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "35",
+          "options": {
+            "a": "Konkorenten",
+            "b": "Konkorrenten",
+            "c": "Konkurenten",
+            "d": "Konkurrenten"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "36",
+          "options": {
+            "a": "beruhte",
+            "b": "bestand",
+            "c": "betrug",
+            "d": "enthielt"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "37",
+          "options": {
+            "a": "anderthalb",
+            "b": "beiderseits",
+            "c": "halbwegs",
+            "d": "keineswegs"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "38",
+          "options": {
+            "a": "nicht länger",
+            "b": "nicht weniger",
+            "c": "nichts anderes",
+            "d": "umso mehr"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "39",
+          "options": {
+            "a": "grübelt",
+            "b": "prüft",
+            "c": "studiert",
+            "d": "vertieft"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "40",
+          "options": {
+            "a": "oder aber",
+            "b": "sondern",
+            "c": "und zwar",
+            "d": "zumal"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "41",
+          "options": {
+            "a": "unbeirrt",
+            "b": "unverkennbar",
+            "c": "unversehrt",
+            "d": "unverwandt"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "42",
+          "options": {
+            "a": "lässt",
+            "b": "muss",
+            "c": "soll",
+            "d": "vermag"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "43",
+          "options": {
+            "a": "einschätzen",
+            "b": "gönnen",
+            "c": "rechnen",
+            "d": "schätzen"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "44",
+          "options": {
+            "a": "Simetrie",
+            "b": "Simmetrie",
+            "c": "Symetrie",
+            "d": "Symmetrie"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "45",
+          "options": {
+            "a": "ab",
+            "b": "her",
+            "c": "nach",
+            "d": "weg"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "46",
+          "options": {
+            "a": "bedient",
+            "b": "beraten",
+            "c": "bestellt",
+            "d": "gemeint"
+          },
+          "answer": "b"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören die Meinungen von acht Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, welche Aussage (a–j) zu welcher Person (Sprecher/in 1–8) passt. Zwei Aussagen passen nicht. Markieren Sie Ihre Lösungen für die Aufgaben 47–54 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aussagen a–j. Sie haben dazu eine Minute Zeit.",
+      "title": "Groß- oder Kleinstadt – wo studiert es sich besser?",
+      "statements": [
+        {
+          "letter": "a",
+          "text": "Wo wenige mitmachen, wächst man schneller in Aufgaben hinein."
+        },
+        {
+          "letter": "b",
+          "text": "Entscheidend ist weniger der Ort als die eigene Initiative."
+        },
+        {
+          "letter": "c",
+          "text": "Vom kulturellen Überangebot habe ich kaum Gebrauch gemacht."
+        },
+        {
+          "letter": "d",
+          "text": "In der Masse der Studierenden bleibt der Einzelne leicht unbemerkt."
+        },
+        {
+          "letter": "e",
+          "text": "Kurze Wege zu möglichen Arbeitgebern haben mir den Berufseinstieg geebnet."
+        },
+        {
+          "letter": "f",
+          "text": "Abseits der Metropolen mangelt es an qualifiziertem Lehrpersonal."
+        },
+        {
+          "letter": "g",
+          "text": "Abends auszugehen, ist in einer kleinen Stadt so gut wie unmöglich, und das fehlt mir."
+        },
+        {
+          "letter": "h",
+          "text": "Bei kleinen Jahrgängen entsteht ein engerer Austausch mit den Lehrenden."
+        },
+        {
+          "letter": "i",
+          "text": "Aus finanziellen Gründen schied die Großstadt für mich aus."
+        },
+        {
+          "letter": "j",
+          "text": "Bis einen die Einheimischen akzeptieren, braucht man einen langen Atem."
+        }
+      ],
+      "items": [
+        {
+          "no": "47",
+          "label": "Sprecherin 1",
+          "answer": "i"
+        },
+        {
+          "no": "48",
+          "label": "Sprecher 2",
+          "answer": "c"
+        },
+        {
+          "no": "49",
+          "label": "Sprecherin 3",
+          "answer": "e"
+        },
+        {
+          "no": "50",
+          "label": "Sprecher 4",
+          "answer": "a"
+        },
+        {
+          "no": "51",
+          "label": "Sprecherin 5",
+          "answer": "j"
+        },
+        {
+          "no": "52",
+          "label": "Sprecher 6",
+          "answer": "d"
+        },
+        {
+          "no": "53",
+          "label": "Sprecherin 7",
+          "answer": "h"
+        },
+        {
+          "no": "54",
+          "label": "Sprecher 8",
+          "answer": "b"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören eine Radiosendung. Sie hören die Sendung nur einmal. Entscheiden Sie beim Hören, welche Aussage (a, b oder c) am besten passt. Markieren Sie Ihre Lösungen für die Aufgaben 55–64 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 55–64. Sie haben dazu drei Minuten Zeit.",
+      "items": [
+        {
+          "no": "55",
+          "stem": "Alte Schriften berührt Dr. Nolting am liebsten",
+          "options": {
+            "a": "mit weißen Handschuhen.",
+            "b": "mit einer feinen Pinzette.",
+            "c": "mit sauberen Fingern."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "56",
+          "stem": "Um die durchnässten Bücher in Weimar zu retten, wurden sie",
+          "options": {
+            "a": "an der frischen Luft getrocknet.",
+            "b": "vollständig abfotografiert.",
+            "c": "schnellstmöglich eingefroren."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "57",
+          "stem": "Verkohlte Buchseiten werden bei der Restaurierung",
+          "options": {
+            "a": "mit durchsichtigem Papier verstärkt.",
+            "b": "um den verlorenen Text ergänzt.",
+            "c": "an den Rändern sorgfältig beschnitten."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "58",
+          "stem": "Klebstoffe müssen nach Dr. Noltings Ansicht vor allem",
+          "options": {
+            "a": "möglichst dauerhaft halten.",
+            "b": "wieder ablösbar sein.",
+            "c": "vollkommen unsichtbar sein."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "59",
+          "stem": "Die Löcher in Bachs Handschriften entstanden durch",
+          "options": {
+            "a": "die verwendete Tinte.",
+            "b": "gefräßige Insektenlarven.",
+            "c": "allzu trockene Raumluft."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "60",
+          "stem": "In besonders schlechtem Zustand sind häufig Bücher",
+          "options": {
+            "a": "aus dem Mittelalter.",
+            "b": "aus dem 16. Jahrhundert.",
+            "c": "aus der Zeit um 1900."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "61",
+          "stem": "Digitalisierte Fassungen hält Dr. Nolting für",
+          "options": {
+            "a": "einen echten Ersatz.",
+            "b": "eine nützliche Ergänzung.",
+            "c": "eine überflüssige Ausgabe."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "62",
+          "stem": "Die Arbeiten an den Kölner Dokumenten werden",
+          "options": {
+            "a": "noch Jahrzehnte beanspruchen.",
+            "b": "demnächst beendet sein.",
+            "c": "aus Kostengründen eingestellt."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "63",
+          "stem": "Familienpapieren schadet am meisten",
+          "options": {
+            "a": "ständiges Sonnenlicht.",
+            "b": "gewöhnliches Klebeband.",
+            "c": "häufiges Zusammenfalten."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "64",
+          "stem": "Alte Briefe bewahrt man am besten",
+          "options": {
+            "a": "in einem Kellerregal auf.",
+            "b": "auf einem luftigen Dachboden auf.",
+            "c": "im Schlafzimmerschrank auf."
+          },
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören einen Vortrag. Sie hören den Vortrag nur einmal. Sie haben Handzettel mit den Folien der Präsentation erhalten. Schreiben Sie die fehlenden Informationen stichwortartig in die freien Zeilen 65–74 in der rechten Spalte.",
+      "exampleNote": "Die Lösung 0 ist ein Beispiel.",
+      "readNote": "Lesen Sie jetzt die Stichworte. Sie haben dazu eine Minute Zeit.",
+      "finalNote": "Sie haben jetzt fünf Minuten Zeit, Ihre Antworten zu den Aufgaben 65–74 auf den Antwortbogen zu übertragen.",
+      "exampleAnswer": "Architektur und Alltag",
+      "slides": [
+        {
+          "title": "Ringvorlesung",
+          "lines": [
+            {
+              "no": "0",
+              "bullet": false,
+              "dash": false,
+              "text": "„…“"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Thema heute: Der Aufzug – eine Kabine verändert die Stadt"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Referent: Dr. Arndt Bachem, Technikhistoriker"
+            }
+          ]
+        },
+        {
+          "title": "Häuser ohne Aufzug",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "beste Lage: Beletage im ersten Stock"
+            },
+            {
+              "no": "65",
+              "bullet": true,
+              "dash": false,
+              "text": "wer ganz oben untergebracht war: …"
+            }
+          ]
+        },
+        {
+          "title": "Sicher nach oben",
+          "lines": [
+            {
+              "no": "66",
+              "bullet": true,
+              "dash": false,
+              "text": "was Elisha Otis eigentlich erfand: …"
+            },
+            {
+              "no": "67",
+              "bullet": true,
+              "dash": false,
+              "text": "Antrieb bei Siemens (1880): …"
+            }
+          ]
+        },
+        {
+          "title": "Die Umkehrung des Hauses",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "New York: Penthouse seit den Zwanzigerjahren"
+            },
+            {
+              "no": "68",
+              "bullet": true,
+              "dash": false,
+              "text": "was plötzlich für die oberen Stockwerke sprach: …"
+            }
+          ]
+        },
+        {
+          "title": "Geduld und Ungeduld",
+          "lines": [
+            {
+              "no": "69",
+              "bullet": true,
+              "dash": false,
+              "text": "Mittel gegen Beschwerden über das Warten: …"
+            },
+            {
+              "no": "70",
+              "bullet": true,
+              "dash": false,
+              "text": "Taste, die oft keinerlei Wirkung hat: …"
+            }
+          ]
+        },
+        {
+          "title": "Der Paternoster",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Kabinen ohne Türen, ständig in Bewegung"
+            },
+            {
+              "no": "71",
+              "bullet": true,
+              "dash": false,
+              "text": "wer 2015 nur noch mitfahren durfte: …"
+            }
+          ]
+        },
+        {
+          "title": "Hoch hinaus",
+          "lines": [
+            {
+              "no": "72",
+              "bullet": true,
+              "dash": false,
+              "text": "was die Fahrthöhe bislang begrenzt: …"
+            },
+            {
+              "no": "73",
+              "bullet": true,
+              "dash": false,
+              "text": "Fachbegriff für die Stockwerkseingabe auf dem Flur: …"
+            },
+            {
+              "no": "74",
+              "bullet": true,
+              "dash": false,
+              "text": "was in Rottweil an die Stelle der Seile tritt: …"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "65",
+          "solution": "Dienstboten (auch „Arme“)"
+        },
+        {
+          "no": "66",
+          "solution": "(automatische) Bremse („Aufzug“ ist falsch)"
+        },
+        {
+          "no": "67",
+          "solution": "Strom (elektrisch)"
+        },
+        {
+          "no": "68",
+          "solution": "mehr Licht, weniger Lärm, Aussicht (2 von 3 erforderlich)"
+        },
+        {
+          "no": "69",
+          "solution": "Spiegel (neben den Türen)"
+        },
+        {
+          "no": "70",
+          "solution": "„Tür schließen“"
+        },
+        {
+          "no": "71",
+          "solution": "eingewiesene Beschäftigte"
+        },
+        {
+          "no": "72",
+          "solution": "Gewicht der Stahlseile"
+        },
+        {
+          "no": "73",
+          "solution": "Zielwahlsteuerung (Fachbegriff erforderlich)"
+        },
+        {
+          "no": "74",
+          "solution": "Magnete"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "instruction": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.",
+    "minWords": 350,
+    "minutes": 70,
+    "themes": [
+      {
+        "no": "1",
+        "paragraphs": [
+          "In einem Seminar zur Zukunft der Universität wird diskutiert, ob alle Studierenden verpflichtet werden sollten, auch Veranstaltungen aus einem vollkommen fremden Fach zu besuchen.",
+          "Erörtern Sie Argumente für und gegen eine solche Pflicht, greifen Sie die Zitate auf und beziehen Sie eigene Erfahrungen ein. Ziehen Sie ein begründetes Fazit."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Bildung beginnt dort, wo das eigene Fach aufhört.“",
+          "„Für Umwege fehlt im Bachelor die Zeit.“"
+        ],
+        "model": {
+          "title": "Pflicht zum Blick über den Tellerrand?",
+          "paragraphs": [
+            "An vielen Hochschulen dürfen Studierende freiwillig Veranstaltungen anderer Fächer besuchen, doch nur wenige machen davon Gebrauch. In einer Zeit, in der sich Probleme wie der Klimawandel kaum noch einer einzelnen Disziplin zuordnen lassen, erscheint das bedenklich. Deshalb wird gefordert, solche Besuche verbindlich vorzuschreiben. Ob ein derartiger Zwang sinnvoll wäre, soll im Folgenden erörtert werden.",
+            "Für eine Pflicht spricht, dass jedes Fach seine eigene Art zu denken hat. Wer Jura studiert, lernt, Begriffe genau zu unterscheiden, während in der Biologie Beobachtung und Experiment im Mittelpunkt stehen. Erst im Vergleich wird sichtbar, was an der eigenen Denkweise nur scheinbar selbstverständlich ist. In diesem Sinne lässt sich das erste Zitat verstehen. Hinzu kommt der praktische Nutzen. Im Beruf arbeiten Ingenieurinnen mit Kaufleuten und Ärzte mit Informatikern zusammen, und wer die Sprache der anderen wenigstens in Grundzügen beherrscht, vermeidet teure Missverständnisse.",
+            "Dagegen lässt sich einwenden, dass die meisten Studiengänge schon jetzt überladen sind. Das zweite Zitat weist zu Recht auf diesen Zeitdruck hin. Kämen mehrere Pflichtveranstaltungen hinzu, so müsste entweder etwas anderes entfallen oder das Studium verlängert werden, was vor allem diejenigen träfe, die nebenbei arbeiten. Außerdem ist fraglich, ob sich Interesse verordnen lässt. Sitzen in einer Vorlesung über mittelalterliche Kunst zweihundert angehende Maschinenbauer, die nur auf ihren Leistungsnachweis warten, ist weder ihnen noch den Lehrenden geholfen.",
+            "Meine eigene Erfahrung ist zwiespältig. Im dritten Semester musste ich als Informatiker einen Kurs in Ethik belegen und ging mit erheblichem Widerwillen hin. Nach vier Wochen stritt ich dort mit einer Philosophiestudentin darüber, wer haftet, wenn ein selbstfahrendes Auto einen Unfall verursacht, und daraus entstand später das Thema meiner Bachelorarbeit. Ohne Zwang hätte ich diesen Raum vermutlich nie betreten. Zwei Kommilitonen haben in derselben Veranstaltung allerdings nur geschlafen und die Prüfung mit Mühe bestanden.",
+            "Zusammenfassend halte ich eine maßvolle Verpflichtung für vertretbar, einen umfassenden Zwang hingegen nicht. Eine einzige fachfremde Veranstaltung im gesamten Bachelorstudium würde genügen, sofern sie frei gewählt werden darf, Leistungspunkte bringt und unbenotet bleibt. Auf diese Weise bliebe der Aufwand überschaubar, und niemand müsste um seinen Notendurchschnitt fürchten. Wer danach in sein eigenes Fach zurückkehrt, hat vielleicht nicht viel Kunstgeschichte gelernt, aber immerhin erfahren, dass man dieselbe Frage auch ganz anders stellen kann."
+          ],
+          "hint": "Textsorte Erörterung für ein Seminar. Aufbau: Einleitung mit Problemlage und Leitfrage – Argumente für die Pflicht mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – eigene, zwiespältige Erfahrung – Fazit mit Bedingungen. Sprachliche Mittel: sachlicher Stil, uneingeleitete Konditionalsätze (Kämen … hinzu, so …; Sitzen in einer Vorlesung …), Konjunktiv II (wäre, müsste, träfe, würde, bliebe), Nominalstil (Beobachtung, Verpflichtung, Aufwand), feste Verbindungen (Gebrauch machen von, im Mittelpunkt stehen, zu Recht hinweisen auf), Konnektoren der Abwägung (hinzu kommt, dagegen, außerdem, entweder … oder, allerdings, sofern). Umfang: 359 Wörter."
+        }
+      },
+      {
+        "no": "2",
+        "paragraphs": [
+          "Eine Supermarktkette bietet Ihrer Hochschule 200 000 Euro, wenn im größten Hörsaal fünf Jahre lang vor jeder Vorlesung ein Werbefilm läuft. Die Studierendenzeitung sammelt Meinungen.",
+          "Nehmen Sie persönlich Stellung: Legen Sie dar, was für und was gegen das Angebot spricht, beziehen Sie die Zitate ein und begründen Sie Ihre Meinung."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Eine halbe Minute Werbung tut niemandem weh.“",
+          "„Unabhängigkeit lässt sich nicht zurückkaufen.“"
+        ],
+        "model": {
+          "title": "Vorlesung im Sonderangebot",
+          "paragraphs": [
+            "In unserem größten Hörsaal stehen bei Regen vier Eimer. Ich weiß das so genau, weil ich einmal eine ganze Vorlesung über Wahrscheinlichkeitsrechnung damit verbracht habe, die Tropfen zu zählen. Nun will eine Supermarktkette das Dach bezahlen, und dafür soll fünf Jahre lang vor jeder Vorlesung ein Werbefilm laufen. Mein erster Gedanke war ehrlich gesagt, dass ich mir jeden Film ansehe, solange mir nichts mehr in den Nacken tropft. Der zweite Gedanke kam auf dem Heimweg, und er war weniger bequem.",
+            "Das erste Zitat hätte nämlich von mir stammen können. Zweihunderttausend Euro sind viel Geld, und das Land wird sie uns in absehbarer Zeit nicht überweisen. Ein paar Tomaten auf der Leinwand verderben schließlich noch keine Vorlesung. Niemand muss die Angebote der Woche auswendig lernen, und im Kino haben wir uns an Werbung längst gewöhnt, ohne dass deshalb jemand den Hauptfilm verpassen würde.",
+            "Trotzdem ist eine Universität kein Kino. Hier soll darüber nachgedacht werden, wie Unternehmen mit ihren Beschäftigten und Lieferanten umgehen, auch diese Kette. Würde eine Doktorandin ihre kritische Studie über Milchpreise wirklich gern vorstellen, nachdem auf derselben Leinwand gerade eine glückliche Kuh über die Wiese gehüpft ist? Vermutlich würde ihr niemand etwas verbieten. Aber man überlegt eben zweimal, bevor man seinem Gastgeber auf die Füße tritt. Deshalb trifft das zweite Zitat für mich einen wunden Punkt. Außerdem frage ich mich, was wir als Nächstes hergeben, wenn auch das Dach der Bibliothek undicht wird.",
+            "Ganz ablehnen würde ich das Geld dennoch nicht. Mein Vorschlag lautet, die Spende anzunehmen, aber nicht den Film. Eine schlichte Tafel im Eingangsbereich, auf der steht, wer das Dach bezahlt hat, wäre für mich vollkommen in Ordnung, denn wer hilft, darf auch genannt werden. Der Vertrag müsste öffentlich einsehbar sein, und auf Forschung und Lehre dürfte das Unternehmen keinerlei Einfluss haben. Lehnt die Kette unter diesen Bedingungen ab, dann wissen wir wenigstens, worum es ihr ging.",
+            "Falls wir am Ende trotzdem ohne Spender dastehen, hätte ich noch eine andere Idee. Drehen wir doch selbst einen Film, und zwar über die Frau, die dort seit elf Jahren jeden Morgen die Eimer ausleert. Sie heißt Jankowski, und ohne sie säßen wir längst alle mit den Füßen im Wasser."
+          ],
+          "hint": "Textsorte persönliche Stellungnahme für die Studierendenzeitung. Aufbau: Einstieg mit einer eigenen Erlebnisszene – Verständnis für das Angebot mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – Gegenvorschlag mit Bedingungen – Pointe, die zum Einstieg zurückkehrt. Sprachliche Mittel: Ich-Perspektive, rhetorische Frage, Ironie in Maßen (die Angebote der Woche auswendig lernen), Redewendungen (jemandem auf die Füße treten, einen wunden Punkt treffen), Konjunktiv II (hätte, würde, wäre, müsste, dürfte, säßen), Verknüpfungen (nämlich, schließlich, trotzdem, deshalb, außerdem, dennoch). Umfang: 360 Wörter."
+        }
+      }
+    ]
+  },
+  "muendlich": {
+    "teil1": [
+      {
+        "who": "A",
+        "themes": [
+          "Stellen Sie ein Getränk vor, das in Ihrem Heimatland eine besondere Rolle spielt. Wann und mit wem trinkt man es?",
+          "Sollten Eltern Fotos ihrer Kinder im Internet veröffentlichen dürfen? Begründen Sie Ihre Meinung und gehen Sie auch auf Gegenargumente ein."
+        ]
+      },
+      {
+        "who": "B",
+        "themes": [
+          "Welches Tier hat in Ihrem Heimatland eine symbolische Bedeutung? Erklären Sie, woher sie stammt und wo sie einem im Alltag begegnet.",
+          "Sollten Bürgerinnen und Bürger gesetzlich verpflichtet sein, an Wahlen teilzunehmen? Begründen Sie Ihre Meinung."
+        ]
+      },
+      {
+        "who": "C",
+        "themes": [
+          "Stellen Sie ein Verkehrsmittel vor, das in Ihrem Heimatland zum Straßenbild gehört. Wer benutzt es, und wofür?",
+          "Sollten Computerspiele als olympische Sportart anerkannt werden? Begründen Sie Ihre Meinung."
+        ]
+      }
+    ],
+    "teil2": [
+      {
+        "no": "1",
+        "text": "„Der Mensch ist der erste Freigelassene der Schöpfung.“",
+        "author": "Johann Gottfried Herder, 1744–1803, Philosoph und Schriftsteller"
+      },
+      {
+        "no": "2",
+        "text": "„Wenn es Wirklichkeitssinn gibt, muss es auch Möglichkeitssinn geben.“",
+        "author": "Robert Musil, 1880–1942, Schriftsteller"
+      },
+      {
+        "no": "3",
+        "text": "„Ich will wirken in dieser Zeit.“",
+        "author": "Käthe Kollwitz, 1867–1945, Künstlerin"
+      }
+    ]
+  },
+  "notes": "Aus den Inhaltsdateien des Generators gebaut (portal.py, Modelltest XIV); hoertexte und muster stammen aus derselben Quelle.",
+  "index": {
+    "short": "Sehen mit den Ohren · Vorne kostet extra · Ein Stuhl für die ganze Welt",
+    "lesen": {
+      "t1": "Sehen mit den Ohren",
+      "t2": "Vorne kostet extra",
+      "t3": "Bunte Buchstaben – was die Forschung über verknüpfte Sinne weiß",
+      "sb": "Ein Stuhl für die ganze Welt"
+    },
+    "hoeren": {
+      "t1": "Groß- oder Kleinstadt – wo studiert es sich besser?",
+      "t2": "Papierrestaurierung",
+      "t3": "Der Aufzug – eine Kabine verändert die Stadt"
+    },
+    "schreiben": {
+      "t1": "Pflicht zu Veranstaltungen aus fremden Fächern?",
+      "t2": "Werbefilm vor jeder Vorlesung?"
+    },
+    "sprechen": {
+      "t1": [
+        {
+          "who": "A",
+          "topics": [
+            "Besonderes Getränk im Heimatland",
+            "Kinderfotos im Internet"
+          ]
+        },
+        {
+          "who": "B",
+          "topics": [
+            "Tier mit symbolischer Bedeutung",
+            "Wahlpflicht"
+          ]
+        },
+        {
+          "who": "C",
+          "topics": [
+            "Typisches Verkehrsmittel im Heimatland",
+            "Computerspiele als olympische Sportart"
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "no": "1",
+          "author": "Johann Gottfried Herder"
+        },
+        {
+          "no": "2",
+          "author": "Robert Musil"
+        },
+        {
+          "no": "3",
+          "author": "Käthe Kollwitz"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Groß- oder Kleinstadt – wo studiert es sich besser?“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Einen Studienplatz in München hatte ich schon in der Tasche, und gefreut habe ich mich wie verrückt. Dann habe ich angefangen, ein Zimmer zu suchen. Zwölf Quadratmeter im Keller, mit Blick auf die Mülltonnen, sollten achthundertfünfzig Euro kosten, und vor der Tür standen sechzig andere Bewerber. Meine Eltern haben eine kleine Bäckerei, da muss ich nicht lange rechnen. Jetzt wohne ich in einem Städtchen mit dreißigtausend Einwohnern in einem wunderschönen Altbau, für zweihundertneunzig Euro, und brauche neben dem Studium keine drei Nebenjobs. Ausgehen kann man hier übrigens auch. Es gibt zwei Kneipen, und in beiden weiß man nach einer Woche, was ich trinke. Nach München fahre ich trotzdem gern, zweimal im Jahr, und übernachte bei einer Freundin auf dem Fußboden."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Für mich kam damals ausschließlich Berlin infrage. Drei Opernhäuser, über hundertfünfzig Museen, jeden Abend irgendwo ein Konzert, davon hatte ich in meinem Dorf jahrelang geträumt. Neulich musste ich für ein Seminar aufschreiben, welche Einrichtungen ich seit meinem Umzug tatsächlich besucht habe. Das war ehrlich gesagt ein bisschen peinlich. In vier Jahren war ich ein einziges Mal in der Oper, und zwar mit meinen Eltern, weil die zu Besuch waren und Karten mitgebracht hatten. Ansonsten bewege ich mich zwischen meiner Wohnung, der Universität und demselben Imbiss an der Ecke, alles innerhalb von zwei Kilometern. Ein Dorf habe ich also wieder, nur die Miete ist höher. Manchmal stehe ich vor den riesigen Plakaten in der U-Bahn und denke, da müsste man eigentlich mal hingehen."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "Ich studiere Medienwirtschaft in Frankfurt, und zwar ganz bewusst. Im zweiten Semester saß bei uns im Seminar eine Frau aus einer Werbeagentur, die erwähnte nebenbei, dass sie dringend jemanden für die Nachmittage sucht. Am nächsten Morgen stand ich dort vor der Tür, mit der Straßenbahn waren das vierzehn Minuten. Inzwischen arbeite ich seit zwei Jahren zwölf Stunden pro Woche in der Agentur, und der Vertrag für die Zeit nach dem Abschluss liegt schon in meiner Schublade. Eine Freundin von mir studiert dasselbe Fach an einer hervorragenden Hochschule auf dem Land. Für jedes Vorstellungsgespräch fährt sie vier Stunden hin und vier zurück. Fachlich ist sie mir wahrscheinlich sogar voraus. Aber mich kennt man in der Branche eben schon, und zwar beim Vornamen."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Bei uns an der Hochschule gibt es achthundert Studierende, da bleibt vieles an denselben zehn Leuten hängen. Im ersten Semester habe ich bei der Theatergruppe vorbeigeschaut, eigentlich nur, um zuzusehen. Drei Wochen später war ich der Regisseur, weil der alte seinen Abschluss gemacht hatte und sonst niemand wollte. Mittlerweile sitze ich außerdem im Studierendenrat und moderiere jeden Donnerstag eine Sendung beim Stadtradio. In Köln, wo ich vorher eingeschrieben war, hätte ich mich das alles niemals getraut. Da gab es für jede Aufgabe hundert Bewerber, und neunundneunzig davon waren lauter als ich. Hier fragt keiner, ob du das kannst. Die drücken dir einfach den Schlüssel in die Hand und sagen, schließ hinterher bitte ab."
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "Als ich aus Hamburg hierherkam, habe ich beim Bäcker jeden Morgen freundlich gegrüßt und jeden Morgen dasselbe Nicken bekommen. Mehr nicht. Unhöflich war das keineswegs, man wollte offenbar erst einmal abwarten, ob sich die Mühe überhaupt lohnt. Im zweiten Winter habe ich mich bei der Freiwilligen Feuerwehr angemeldet, obwohl ich vor Leitern furchtbare Angst habe. Nach einem halben Jahr hat mich der Kommandant dann zum Geburtstag seiner Mutter eingeladen, und am nächsten Tag lag in meiner Brötchentüte plötzlich ein Stück Kuchen. Heute kann ich nicht mehr einkaufen gehen, ohne dreimal stehen zu bleiben. Aber diese anderthalb Jahre davor, die hat mir niemand angekündigt. Die meisten aus meinem Semester sind in der Zeit jedes Wochenende nach Hause gefahren."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "Meine Universität hat fünfundvierzigtausend Studierende, das stand ganz groß in der Broschüre, als wäre es ein Vorteil. In der Einführungsvorlesung saßen wir auf den Treppenstufen. Neben mir saß jede Woche jemand anderes, und wenn man sich hinterher unterhalten wollte, strömten sämtliche Kommilitonen bereits zur nächsten U-Bahn. Im November hatte ich eine schwere Grippe und war beinahe drei Wochen verschwunden. Als ich zurückkam, hatte es niemand mitbekommen, kein Dozent, keine Kommilitonin, nicht einmal der freundliche Mann in der Cafeteria. Meine Mitbewohner kenne ich hauptsächlich durch ihre Zettel am Kühlschrank. Andere sind mit ihrer halben Abiturklasse hergezogen, die haben es natürlich leichter. Ich rufe sonntags meine Großmutter an und erzähle ihr, dass hier immer etwas los ist. Gelogen ist das nicht."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "Fünfzehn Jahre lang habe ich in Stuttgart gelehrt, vor sechshundert Leuten, mit einem Mikrofon am Kragen. An der Qualität lag es nicht, hervorragende Kolleginnen habe ich hier genauso viele wie dort. Aber heute sitzen vierzig Studierende in meinem Jahrgang, und ich kenne jeden mit Namen. Wenn jemand zweimal fehlt, fällt mir das auf, und dann schreibe ich ihm eine kurze Nachricht. Vergangene Woche stand eine Studentin vor meinem Büro, die eigentlich nur ein Buch zurückbringen wollte. Daraus wurde ein anderthalbstündiges Gespräch, und am Ende hatten wir gemeinsam das Thema ihrer Abschlussarbeit gefunden. Früher hätte sie dafür einen Termin in fünf Wochen bekommen, höchstens zehn Minuten, und ich hätte nebenbei ungeduldig auf die Uhr geschaut. Stolz bin ich darauf nicht."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Jedes Frühjahr sitzen bei mir in der Studienberatung Schulabgänger mit Ranglisten auf dem Handy und wollen wissen, in welcher Stadt man am glücklichsten wird. Ich mache das jetzt seit zwanzig Jahren. Mir sind Menschen begegnet, die in Hamburg todunglücklich waren und nach zwei Semestern ihre Koffer gepackt haben. Andere sind in irgendeinem Nest im Harz gelandet, weil sonst nirgendwo etwas frei war, haben dort einen Chor gegründet und wollten nie wieder weg. Umgekehrt gibt es das natürlich genauso häufig. Wenn mich also jemand um Rat bittet, dann frage ich zurück, was er an einem verregneten Dienstagabend vorhat. Wer darauf eine Antwort weiß, den kann man praktisch überall hinschicken. Die übrigen schauen mich misstrauisch an und fragen, ob das eine Fangfrage ist."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Werkstattgespräch“",
+      "cast": "Benedikt Frings, Moderator · Dr. Henrike Nolting, Papierrestauratorin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Guten Abend und herzlich willkommen beim „Werkstattgespräch“. Wenn jahrhundertealte Bücher durchnässt, verkohlt oder von Schimmel befallen sind, landen sie früher oder später auf dem Arbeitstisch unserer heutigen Gesprächspartnerin, der Papierrestauratorin Dr. Henrike Nolting. Frau Nolting, im Fernsehen sieht man Menschen in Ihrem Beruf grundsätzlich mit blütenweißen Baumwollhandschuhen, die tragen Sie vermutlich von morgens bis abends?"
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Die trage ich ausschließlich dann, wenn ein Kamerateam darauf besteht. Mit Handschuhen verliert man das Gefühl in den Fingerspitzen, bleibt an brüchigen Rändern hängen und reißt womöglich genau das ein, was man eigentlich schützen wollte. Auch eine Pinzette richtet mehr Schaden an, als man glaubt. Ich wasche mir also gründlich die Hände, trockne sie sorgfältig ab und verzichte auf Handcreme, und das entspricht mittlerweile der Empfehlung zahlreicher bedeutender Bibliotheken."
+        },
+        {
+          "who": "Moderator",
+          "text": "Einer breiten Öffentlichkeit bekannt geworden ist Ihr Beruf durch eine Katastrophe. Im September 2004 brannte in Weimar die Herzogin Anna Amalia Bibliothek, und Zehntausende Bände wurden vom Löschwasser durchnässt. Was unternimmt man in einer solchen Nacht zuallererst?"
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Man besorgt Kühltransporter. Feuchtes Papier beginnt nämlich innerhalb von achtundvierzig Stunden zu schimmeln, und so viele Bücher gleichzeitig an der Luft zu trocknen, wäre vollkommen aussichtslos gewesen. Deshalb hat man sie umgehend in Folie gewickelt, nach Leipzig gebracht und bei zwanzig Grad minus gewissermaßen angehalten. Fürs Fotografieren blieb überhaupt keine Zeit, das geschah erst Jahre später. Anschließend wurde ihnen das Eis im Vakuum entzogen, ohne dass es jemals wieder flüssig geworden wäre."
+        },
+        {
+          "who": "Moderator",
+          "text": "Rund 50 000 Bände sind trotzdem unwiederbringlich verbrannt, und von zahlreichen weiteren blieben lediglich verkohlte Blöcke übrig. Bei diesen sogenannten Aschebüchern ergänzen Sie die fehlenden Zeilen wahrscheinlich anhand anderer Exemplare?"
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Um Himmels willen, das wäre beinahe schon eine Fälschung. Unsere Aufgabe besteht ausschließlich darin, dasjenige zu bewahren, was noch vorhanden ist. Dafür wird jedes einzelne Blatt gewässert und anschließend mit einem hauchdünnen Japanpapier überzogen, das kaum zwei Gramm pro Quadratmeter wiegt und durch das man mühelos hindurchlesen kann. Abgeschnitten wird dabei übrigens nichts, denn selbst der schwärzeste Rand gehört zur Geschichte des Buches."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das klingt nach einer Tätigkeit, bei der kein einziger Handgriff danebengehen darf. Zu Ihrem Handwerkszeug gehört sicherlich auch Klebstoff, benötigt man dafür eine besonders starke Spezialmischung?"
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Ganz im Gegenteil, wir verwenden gekochte Weizenstärke, wie man sie in Japan seit Jahrhunderten kennt. Dauerhaft haltbar soll die Verbindung gerade nicht sein, denn mit etwas Wasser muss man sie jederzeit rückgängig machen können. Womöglich weiß es die nächste Generation besser als wir und möchte noch einmal von vorne anfangen. Vollständig verstecken wollen wir unsere Eingriffe ebenso wenig, bei genauem Hinsehen dürfen sie durchaus erkennbar bleiben."
+        },
+        {
+          "who": "Moderator",
+          "text": "Bislang haben wir über Katastrophen gesprochen. Manche Schäden entstehen allerdings ohne Feuer und Wasser, geradezu lautlos im Regal. In den Handschriften Johann Sebastian Bachs beispielsweise klaffen zahlreiche Löcher, und zwar ausgerechnet dort, wo einst Noten standen. Da hat sich offensichtlich der sprichwörtliche Bücherwurm bedient."
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Der hat sich in diesem Fall nichts zuschulden kommen lassen, obwohl es ihn tatsächlich gibt, nämlich als Larve eines Käfers. Bach schrieb wie sämtliche Zeitgenossen mit einer Mischung aus Galläpfeln und Eisensalzen. Enthält sie zu viel Eisen, so entsteht im Laufe der Zeit eine Säure, die das Papier von innen zerfrisst, und am Ende fallen die Notenköpfe wie ausgestanzt heraus. Trockene Luft bremst diesen Vorgang übrigens, gefährlich ist hingegen Feuchtigkeit."
+        },
+        {
+          "who": "Moderator",
+          "text": "Von der Handschrift zum gedruckten Buch: Welche Bestände bereiten Ihnen denn im Alltag die größten Sorgen?"
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Erstaunlicherweise nicht die ältesten. Im Mittelalter und noch zu Luthers Zeiten stellte man Papier aus Leinenlumpen her, und manche dieser Bögen sehen aus, als wären sie gestern entstanden. Ab der Mitte des 19. Jahrhunderts verwendete man dagegen billigen Holzschliff und saure Zusatzstoffe, weil der Bedarf an Zeitungen und Büchern geradezu explodierte. Was damals und in den folgenden Jahrzehnten gedruckt wurde, zerbröselt mittlerweile beim bloßen Umblättern. Ausgerechnet das Zeitalter, das so stolz auf seinen Fortschritt war, hat uns die schlechtesten Bücher hinterlassen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Mittlerweile werden weltweit ganze Bibliotheken digitalisiert. Vermutlich lässt sich ein altes Buch trotzdem nicht vollständig ersetzen, indem man es einfach einscannt."
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Das sehen Sie richtig, obwohl ich das Digitalisieren ausdrücklich befürworte und das Geld dafür ausgezeichnet angelegt finde. Es schont die Originale, weil sie seltener angefasst werden, und eine Forscherin in Seoul kann darin lesen, ohne in ein Flugzeug zu steigen. Eine Datei verrät mir jedoch weder das Wasserzeichen noch die Heftung oder den Weinfleck auf Seite zwölf, und außerdem veralten Speicherformate erheblich schneller als jedes ordentliche Papier."
+        },
+        {
+          "who": "Moderator",
+          "text": "2009 stürzte in Köln das Historische Archiv der Stadt ein und begrub Dokumente aus mehr als tausend Jahren unter sich. Nach so langer Zeit dürften die Arbeiten daran weitgehend abgeschlossen sein."
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Schön wäre es. Geborgen wurden zwar erstaunliche fünfundneunzig Prozent, allerdings vielfach in Schnipseln, und die mussten erst einmal gereinigt, sortiert und verzeichnet werden. Eine Software hilft inzwischen beim Zusammensetzen, stößt jedoch an ihre Grenzen, wenn zwei Teile desselben Briefes in verschiedenen Kartons stecken. Aufgeben möchte trotzdem niemand, und finanziert wird das Vorhaben weiterhin. Wer heute dort anfängt, wird damit vermutlich sein gesamtes Berufsleben verbringen, und seine Nachfolgerin ebenfalls."
+        },
+        {
+          "who": "Moderator",
+          "text": "Viele unserer Hörerinnen und Hörer besitzen selbst alte Briefe oder Urkunden. Womit richtet man zu Hause den größten Schaden an?"
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Mit einer gut gemeinten Rolle Klebeband. Es hält ein paar Jahre, danach löst sich die Folie, während der Klebstoff ins Papier wandert und dort braune Flecken hinterlässt, die selbst wir kaum noch herausbekommen. Ein Knick lässt sich dagegen glätten, und wer das Blatt nicht jahrelang ans Fenster hängt, braucht sich auch vor der Sonne nicht übermäßig zu fürchten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Dann bleibt noch die Frage nach dem geeigneten Ort. Wo sind Urgroßmutters Liebesbriefe am besten aufgehoben?"
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Jedenfalls nicht dort, wo die meisten Familien sie hinräumen. Im Keller ist es zu feucht, und unter dem Dach herrschen im Sommer vierzig Grad und im Winter Frost. Nahezu ideal ist dagegen der Kleiderschrank neben dem Bett, denn dort bleibt es dunkel, kühl und verhältnismäßig gleichmäßig. Eine Schachtel aus säurefreiem Karton kostet wenige Euro, und mehr braucht es eigentlich nicht."
+        },
+        {
+          "who": "Moderator",
+          "text": "Gibt es unter den Tausenden von Stücken, die Sie in den Händen gehalten haben, eines, das Ihnen besonders in Erinnerung geblieben ist?"
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Ein Kochbuch aus dem Jahr 1923, vollkommen wertlos und übersät mit Fettflecken. Eine ältere Dame brachte es mir, und ich wollte die Flecken schon vorsichtig behandeln. Da rief sie, auf keinen Fall, das sei die Buttercreme ihrer Mutter. Seitdem erkundige ich mich immer zuerst, was verschwinden soll und was unbedingt bleiben muss."
+        },
+        {
+          "who": "Moderator",
+          "text": "Angenommen, eine Schülerin hört uns gerade zu und möchte Ihren Beruf ergreifen. Was sollte sie unbedingt mitbringen?"
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Eine ruhige Hand, solide Kenntnisse in Chemie und die Bereitschaft, an einem Arbeitstag manchmal nur vier Quadratzentimeter voranzukommen. Wer abends gern sieht, was er geschafft hat, sollte lieber Maurer werden."
+        },
+        {
+          "who": "Moderator",
+          "text": "Können Sie ein gewöhnliches Taschenbuch überhaupt noch unbeschwert lesen?"
+        },
+        {
+          "who": "Dr. Nolting",
+          "text": "Selbstverständlich, sogar in der Badewanne. Meine eigenen Bücher haben Eselsohren und Kaffeeränder, denn irgendjemand muss schließlich dafür sorgen, dass es auch in zweihundert Jahren noch Arbeit für uns gibt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Herzlichen Dank für diesen anschaulichen Einblick, Frau Nolting. Ihnen, liebe Hörerinnen und Hörer, empfehlen wir heute Abend einen prüfenden Blick in den eigenen Keller."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Der Aufzug – eine Kabine verändert die Stadt“",
+      "cast": "Prof. Dr. Gesine Petersen, Moderatorin der Ringvorlesung · Dr. Arndt Bachem, Referent",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "paragraphs": [
+            "Liebe Studierende, liebe Gäste, ich begrüße Sie zur dritten Sitzung unserer Ringvorlesung „Architektur und Alltag“. Nachdem wir uns in der vergangenen Woche ausführlich mit Treppenhäusern beschäftigt haben, kommt heute deren erfolgreichste Konkurrenz an die Reihe. Unser Referent, der Technikhistoriker Dr. Arndt Bachem, hat darüber ein viel gelesenes Buch geschrieben. Herr Bachem, Sie haben das Wort."
+          ],
+          "text": "Liebe Studierende, liebe Gäste, ich begrüße Sie zur dritten Sitzung unserer Ringvorlesung „Architektur und Alltag“. Nachdem wir uns in der vergangenen Woche ausführlich mit Treppenhäusern beschäftigt haben, kommt heute deren erfolgreichste Konkurrenz an die Reihe. Unser Referent, der Technikhistoriker Dr. Arndt Bachem, hat darüber ein viel gelesenes Buch geschrieben. Herr Bachem, Sie haben das Wort."
+        },
+        {
+          "who": "Dr. Bachem",
+          "paragraphs": [
+            "Vielen Dank, Frau Petersen, und guten Abend. Wir befinden uns hier im achten Stockwerk, und trotzdem ist niemand von Ihnen außer Atem. Genau darum soll es heute gehen, denn kaum eine Maschine hat unsere Städte so gründlich verändert wie diese unscheinbare Kabine, in der wir schweigend auf leuchtende Zahlen starren und möglichst niemanden berühren möchten. Nachgedacht wird über sie gewöhnlich erst, wenn sie zwischen zwei Etagen stecken bleibt. Ich möchte Ihnen zeigen, dass der Aufzug nicht bloß Menschen befördert, sondern ganze Häuser buchstäblich auf den Kopf gestellt hat.",
+            "Beginnen wir mit einem großstädtischen Wohnhaus um 1850. Im ersten Stock, der sogenannten Beletage, residierte selbstverständlich die Herrschaft, denn dort waren die Zimmerdecken am höchsten und die Treppen angenehm kurz. Mit jedem weiteren Stockwerk nahmen Miete, Ansehen und Zimmergröße ab, und unmittelbar unter dem Dach hausten schließlich die Dienstboten, im Sommer bei unerträglicher Hitze, im Winter bei Frost. Wer arm war, musste eben klettern, und auch Hotels verlangten für die oberen Zimmer erheblich weniger, weil sich kein zahlungskräftiger Gast freiwillig in den fünften Stock schleppen wollte.",
+            "Aufzüge kannte man damals durchaus, allerdings beinahe ausschließlich für Kohlensäcke und Baumaterial, weil die Seile regelmäßig rissen. Das änderte sich 1854 auf einer Ausstellung in New York, wo sich der Mechaniker Elisha Otis auf einer offenen Plattform in die Höhe ziehen ließ und seinem Assistenten befahl, vor den Augen des entsetzten Publikums das Tragseil zu durchtrennen. Die Plattform sackte ein paar Zentimeter ab und blieb stehen. Otis hatte nämlich keineswegs den Aufzug erfunden, wie man häufig liest, sondern eine Bremse, die im Notfall automatisch einrastet. Drei Jahre später nahm ein Kaufhaus am Broadway den ersten sicheren Personenaufzug der Welt in Betrieb, allerdings ohne den erhofften Erfolg, denn die misstrauische Kundschaft nahm vorsichtshalber weiterhin die Treppe.",
+            "Angetrieben wurden diese frühen Anlagen mit Dampf oder Wasserdruck, was einen beträchtlichen Aufwand erforderte. Den Ausweg fand 1880 Werner von Siemens, der auf einer Gewerbeausstellung in Mannheim den ersten elektrischen Aufzug vorstellte. Innerhalb weniger Wochen ließen sich mehr als achttausend Besucher auf einen zwanzig Meter hohen Aussichtsturm befördern. Damit war der Weg frei für Gebäude, die man bis dahin für vollkommen sinnlos gehalten hätte, weil niemand freiwillig zwanzig Stockwerke hinaufgestiegen wäre. Mit Stahl und Beton allein hätte sich jedenfalls kein einziger Wolkenkratzer vermieten lassen.",
+            "Nun geschah etwas Merkwürdiges, denn die gesellschaftliche Ordnung des Hauses kehrte sich um. Sobald es keine Mühe mehr machte, nach oben zu gelangen, entdeckte man plötzlich die Vorzüge der Höhe. Dort gab es mehr Licht, weniger Straßenlärm und obendrein eine großartige Aussicht. In den Zwanzigerjahren ließen sich wohlhabende New Yorker auf den Dächern ihrer Hochhäuser luxuriöse Wohnungen errichten, und zwar ausgerechnet dort, wo zuvor die Wäsche getrocknet und der Hausmeister geschlafen hatte. Das Wort Penthouse, das ursprünglich einen bescheidenen Anbau bezeichnete, klang auf einmal nach Champagner. Die Kammer des Dienstmädchens von einst ist heutzutage häufig die teuerste Wohnung im ganzen Gebäude.",
+            "Geheuer war die neue Bequemlichkeit längst nicht allen. Ärzte warnten gegen Ende des 19. Jahrhunderts vor einer angeblichen Aufzugkrankheit, die durch das abrupte Anhalten entstehe und Übelkeit sowie Nervenleiden hervorrufe. Für ängstliche Fahrgäste beschäftigte man jahrzehntelang uniformierte Fahrstuhlführer, die eigentlich nur einen Hebel bedienten, vor allem jedoch Ruhe ausstrahlen sollten. Statistisch betrachtet lebt man in der Kabine allerdings erheblich sicherer als im Treppenhaus. Wesentlich lästiger als jede Gefahr war den meisten Menschen ohnehin das Warten.",
+            "Damit komme ich zu meiner Lieblingsgeschichte. In einem New Yorker Bürogebäude beschwerten sich die Angestellten unaufhörlich über die langsamen Aufzüge, und Ingenieure schlugen vor, für sehr viel Geld einen zusätzlichen Schacht einzubauen. Ein Psychologe empfahl stattdessen, neben den Türen große Spiegel anzubringen, woraufhin die Beschwerden nahezu augenblicklich verstummten. Die Leute warteten genauso lange wie vorher, nur waren sie jetzt beschäftigt. Ob sich das tatsächlich so zugetragen hat, lässt sich nicht mehr überprüfen, die Spiegel hängen jedoch bis heute in zahlreichen Eingangshallen. Ebenso aufschlussreich ist der Knopf, mit dem man angeblich die Tür schließt. In vielen Anlagen, vor allem in den Vereinigten Staaten, ist er überhaupt nicht angeschlossen, gedrückt wird er trotzdem, und zwar mit großer Überzeugung.",
+            "Eine deutsche Liebesgeschichte ist der Paternoster, bei dem türlose Kabinen unaufhörlich an einer Kette umlaufen, sodass man im richtigen Moment hinein- und wieder hinausspringen muss. Seit den Siebzigerjahren dürfen keine neuen mehr gebaut werden. Als das Arbeitsministerium 2015 auch noch verfügte, dass künftig ausschließlich eigens eingewiesene Beschäftigte mitfahren dürften, gingen die Liebhaber auf die Barrikaden. Zeitungen spotteten über einen Paternosterführerschein, und wenige Wochen später machte die Ministerin einen Rückzieher. Mehr als zweihundert dieser wunderbar unvernünftigen Anlagen sollen bis heute in Betrieb sein.",
+            "Und wie geht es weiter? Nach oben stößt die herkömmliche Technik an eine überraschend einfache Grenze. Ab ungefähr fünfhundert Metern wird ein Stahlseil nämlich so schwer, dass es hauptsächlich damit beschäftigt ist, sich selbst zu tragen, weshalb man in den höchsten Türmen der Welt unterwegs umsteigen muss. Verbessern lässt sich außerdem die Verteilung der Fahrgäste. Vielleicht haben Sie schon einmal vor einem modernen Aufzug gestanden, bei dem man das gewünschte Stockwerk bereits auf dem Flur eingibt und anschließend einer bestimmten Kabine zugewiesen wird. In der Fachsprache bezeichnet man das als Zielwahlsteuerung, und in großen Bürogebäuden verkürzt sie die Wartezeiten beträchtlich.",
+            "Noch einen Schritt weiter geht man in Rottweil. Am Rand dieser schwäbischen Kleinstadt steht seit 2017 ein 246 Meter hoher Turm, in dem niemand wohnt, weil er ausschließlich zum Testen von Aufzügen errichtet wurde. Erprobt hat man dort unter anderem Kabinen, die vollkommen ohne Seile auskommen. Stattdessen werden sie von Magneten bewegt, ähnlich wie eine Magnetschwebebahn, und könnten deshalb nicht bloß auf- und abwärts fahren, sondern ebenso seitwärts. Durchgesetzt hat sich diese kostspielige Technik bislang nicht, aber vielleicht steigen unsere Enkelkinder eines Tages im Wohnzimmer ein und in der Nachbarstraße wieder aus.",
+            "Falls Sie nachher hinunterfahren, achten Sie doch einmal aufmerksam darauf, was mit Ihnen geschieht. Wahrscheinlich werden Sie verstummen, sich zur Tür drehen und konzentriert die Anzeige betrachten, obwohl Sie ganz genau wissen, wo Sie sich befinden. Nirgendwo sonst stehen Unbekannte so eng beieinander und geben sich solche Mühe, es nicht zu bemerken. Ich selbst nehme übrigens grundsätzlich die Treppe, mein Arzt besteht darauf. Herzlichen Dank für Ihre Aufmerksamkeit."
+          ],
+          "text": "Vielen Dank, Frau Petersen, und guten Abend. Wir befinden uns hier im achten Stockwerk, und trotzdem ist niemand von Ihnen außer Atem. Genau darum soll es heute gehen, denn kaum eine Maschine hat unsere Städte so gründlich verändert wie diese unscheinbare Kabine, in der wir schweigend auf leuchtende Zahlen starren und möglichst niemanden berühren möchten. Nachgedacht wird über sie gewöhnlich erst, wenn sie zwischen zwei Etagen stecken bleibt. Ich möchte Ihnen zeigen, dass der Aufzug nicht bloß Menschen befördert, sondern ganze Häuser buchstäblich auf den Kopf gestellt hat. Beginnen wir mit einem großstädtischen Wohnhaus um 1850. Im ersten Stock, der sogenannten Beletage, residierte selbstverständlich die Herrschaft, denn dort waren die Zimmerdecken am höchsten und die Treppen angenehm kurz. Mit jedem weiteren Stockwerk nahmen Miete, Ansehen und Zimmergröße ab, und unmittelbar unter dem Dach hausten schließlich die Dienstboten, im Sommer bei unerträglicher Hitze, im Winter bei Frost. Wer arm war, musste eben klettern, und auch Hotels verlangten für die oberen Zimmer erheblich weniger, weil sich kein zahlungskräftiger Gast freiwillig in den fünften Stock schleppen wollte. Aufzüge kannte man damals durchaus, allerdings beinahe ausschließlich für Kohlensäcke und Baumaterial, weil die Seile regelmäßig rissen. Das änderte sich 1854 auf einer Ausstellung in New York, wo sich der Mechaniker Elisha Otis auf einer offenen Plattform in die Höhe ziehen ließ und seinem Assistenten befahl, vor den Augen des entsetzten Publikums das Tragseil zu durchtrennen. Die Plattform sackte ein paar Zentimeter ab und blieb stehen. Otis hatte nämlich keineswegs den Aufzug erfunden, wie man häufig liest, sondern eine Bremse, die im Notfall automatisch einrastet. Drei Jahre später nahm ein Kaufhaus am Broadway den ersten sicheren Personenaufzug der Welt in Betrieb, allerdings ohne den erhofften Erfolg, denn die misstrauische Kundschaft nahm vorsichtshalber weiterhin die Treppe. Angetrieben wurden diese frühen Anlagen mit Dampf oder Wasserdruck, was einen beträchtlichen Aufwand erforderte. Den Ausweg fand 1880 Werner von Siemens, der auf einer Gewerbeausstellung in Mannheim den ersten elektrischen Aufzug vorstellte. Innerhalb weniger Wochen ließen sich mehr als achttausend Besucher auf einen zwanzig Meter hohen Aussichtsturm befördern. Damit war der Weg frei für Gebäude, die man bis dahin für vollkommen sinnlos gehalten hätte, weil niemand freiwillig zwanzig Stockwerke hinaufgestiegen wäre. Mit Stahl und Beton allein hätte sich jedenfalls kein einziger Wolkenkratzer vermieten lassen. Nun geschah etwas Merkwürdiges, denn die gesellschaftliche Ordnung des Hauses kehrte sich um. Sobald es keine Mühe mehr machte, nach oben zu gelangen, entdeckte man plötzlich die Vorzüge der Höhe. Dort gab es mehr Licht, weniger Straßenlärm und obendrein eine großartige Aussicht. In den Zwanzigerjahren ließen sich wohlhabende New Yorker auf den Dächern ihrer Hochhäuser luxuriöse Wohnungen errichten, und zwar ausgerechnet dort, wo zuvor die Wäsche getrocknet und der Hausmeister geschlafen hatte. Das Wort Penthouse, das ursprünglich einen bescheidenen Anbau bezeichnete, klang auf einmal nach Champagner. Die Kammer des Dienstmädchens von einst ist heutzutage häufig die teuerste Wohnung im ganzen Gebäude. Geheuer war die neue Bequemlichkeit längst nicht allen. Ärzte warnten gegen Ende des 19. Jahrhunderts vor einer angeblichen Aufzugkrankheit, die durch das abrupte Anhalten entstehe und Übelkeit sowie Nervenleiden hervorrufe. Für ängstliche Fahrgäste beschäftigte man jahrzehntelang uniformierte Fahrstuhlführer, die eigentlich nur einen Hebel bedienten, vor allem jedoch Ruhe ausstrahlen sollten. Statistisch betrachtet lebt man in der Kabine allerdings erheblich sicherer als im Treppenhaus. Wesentlich lästiger als jede Gefahr war den meisten Menschen ohnehin das Warten. Damit komme ich zu meiner Lieblingsgeschichte. In einem New Yorker Bürogebäude beschwerten sich die Angestellten unaufhörlich über die langsamen Aufzüge, und Ingenieure schlugen vor, für sehr viel Geld einen zusätzlichen Schacht einzubauen. Ein Psychologe empfahl stattdessen, neben den Türen große Spiegel anzubringen, woraufhin die Beschwerden nahezu augenblicklich verstummten. Die Leute warteten genauso lange wie vorher, nur waren sie jetzt beschäftigt. Ob sich das tatsächlich so zugetragen hat, lässt sich nicht mehr überprüfen, die Spiegel hängen jedoch bis heute in zahlreichen Eingangshallen. Ebenso aufschlussreich ist der Knopf, mit dem man angeblich die Tür schließt. In vielen Anlagen, vor allem in den Vereinigten Staaten, ist er überhaupt nicht angeschlossen, gedrückt wird er trotzdem, und zwar mit großer Überzeugung. Eine deutsche Liebesgeschichte ist der Paternoster, bei dem türlose Kabinen unaufhörlich an einer Kette umlaufen, sodass man im richtigen Moment hinein- und wieder hinausspringen muss. Seit den Siebzigerjahren dürfen keine neuen mehr gebaut werden. Als das Arbeitsministerium 2015 auch noch verfügte, dass künftig ausschließlich eigens eingewiesene Beschäftigte mitfahren dürften, gingen die Liebhaber auf die Barrikaden. Zeitungen spotteten über einen Paternosterführerschein, und wenige Wochen später machte die Ministerin einen Rückzieher. Mehr als zweihundert dieser wunderbar unvernünftigen Anlagen sollen bis heute in Betrieb sein. Und wie geht es weiter? Nach oben stößt die herkömmliche Technik an eine überraschend einfache Grenze. Ab ungefähr fünfhundert Metern wird ein Stahlseil nämlich so schwer, dass es hauptsächlich damit beschäftigt ist, sich selbst zu tragen, weshalb man in den höchsten Türmen der Welt unterwegs umsteigen muss. Verbessern lässt sich außerdem die Verteilung der Fahrgäste. Vielleicht haben Sie schon einmal vor einem modernen Aufzug gestanden, bei dem man das gewünschte Stockwerk bereits auf dem Flur eingibt und anschließend einer bestimmten Kabine zugewiesen wird. In der Fachsprache bezeichnet man das als Zielwahlsteuerung, und in großen Bürogebäuden verkürzt sie die Wartezeiten beträchtlich. Noch einen Schritt weiter geht man in Rottweil. Am Rand dieser schwäbischen Kleinstadt steht seit 2017 ein 246 Meter hoher Turm, in dem niemand wohnt, weil er ausschließlich zum Testen von Aufzügen errichtet wurde. Erprobt hat man dort unter anderem Kabinen, die vollkommen ohne Seile auskommen. Stattdessen werden sie von Magneten bewegt, ähnlich wie eine Magnetschwebebahn, und könnten deshalb nicht bloß auf- und abwärts fahren, sondern ebenso seitwärts. Durchgesetzt hat sich diese kostspielige Technik bislang nicht, aber vielleicht steigen unsere Enkelkinder eines Tages im Wohnzimmer ein und in der Nachbarstraße wieder aus. Falls Sie nachher hinunterfahren, achten Sie doch einmal aufmerksam darauf, was mit Ihnen geschieht. Wahrscheinlich werden Sie verstummen, sich zur Tür drehen und konzentriert die Anzeige betrachten, obwohl Sie ganz genau wissen, wo Sie sich befinden. Nirgendwo sonst stehen Unbekannte so eng beieinander und geben sich solche Mühe, es nicht zu bemerken. Ich selbst nehme übrigens grundsätzlich die Treppe, mein Arzt besteht darauf. Herzlichen Dank für Ihre Aufmerksamkeit."
+        },
+        {
+          "who": "Moderatorin",
+          "paragraphs": [
+            "Herr Bachem, herzlichen Dank für diese aufschlussreiche Fahrt durch die Geschichte. Bevor sich vor den Aufzügen eine Schlange bildet, ist jetzt noch ausreichend Zeit für Ihre Fragen."
+          ],
+          "text": "Herr Bachem, herzlichen Dank für diese aufschlussreiche Fahrt durch die Geschichte. Bevor sich vor den Aufzügen eine Schlange bildet, ist jetzt noch ausreichend Zeit für Ihre Fragen."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in A, Thema 2: Kinderfotos im Internet (350 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Mein Thema ist die Frage, ob es Eltern erlaubt sein sollte, Fotos ihrer Kinder im Internet zu veröffentlichen. Darauf gekommen bin ich, weil meine Cousine letztes Jahr Mutter geworden ist. Ihr Sohn ist jetzt elf Monate alt, und ich habe ihn erst zweimal gesehen. Trotzdem weiß ich, was er zum Frühstück isst, wie er weint und dass er Angst vor dem Staubsauger hat. Das wissen außer mir noch vierhundert andere Leute.",
+        "Ich nenne zuerst, was für die Veröffentlichung spricht, dann, was dagegenspricht, und am Schluss sage ich dir meine Meinung.",
+        "Zunächst einmal kann ich die Eltern verstehen. Sie sind stolz, und früher hat man eben Fotos aus der Brieftasche gezogen. Außerdem leben viele Familien heute weit voneinander entfernt. Für meine Großmutter ist so ein Bild am Morgen das Schönste am ganzen Tag. Und Mütter oder Väter, die viel allein zu Hause sind, bekommen dadurch Zuspruch und merken, dass es anderen genauso geht.",
+        "Auf der anderen Seite steht aber ein Mensch, den niemand gefragt hat. Ein Kind hat ein Recht am eigenen Bild, nur kann es dieses Recht noch nicht verteidigen. Was einmal im Netz ist, lässt sich kaum zurückholen. Stell dir vor, du bewirbst dich mit fünfundzwanzig um eine Stelle, und die Personalabteilung findet ein Video, in dem du mit drei Jahren schreiend auf dem Boden eines Supermarkts liegst. Dazu kommen Gefahren, an die viele nicht denken, zum Beispiel, dass Fremde solche Bilder kopieren und missbrauchen.",
+        "Ein vollständiges Verbot halte ich trotzdem für übertrieben, weil es niemand kontrollieren könnte. Ich würde lieber eine klare Grenze ziehen. Bilder in einer geschlossenen Familiengruppe finde ich in Ordnung, öffentliche Profile dagegen nicht, solange das Kind nicht selbst entscheiden kann. Wer mit solchen Aufnahmen sogar Geld verdient, sollte meiner Meinung nach eine Genehmigung brauchen, so wie beim Film.",
+        "Mein Fazit lautet also: Zeigen ja, aber nicht der ganzen Welt. Meiner Cousine habe ich das neulich vorsichtig gesagt. Sie hat ihr Profil tatsächlich auf privat gestellt und mich zum Essen eingeladen, damit ich ihren Sohn endlich richtig kennenlerne. Er ist übrigens viel lauter als auf den Bildern. Danke fürs Zuhören. Möchtest du etwas dazu fragen?"
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "B",
+          "text": "In deiner Präsentation ging es darum, ob Eltern Kinderfotos ins Internet stellen sollten. Angefangen hast du mit deiner Cousine, von deren Baby schon vierhundert Leute Bilder gesehen haben. Verständlich findest du den Stolz der Eltern und den Wunsch, die Familie teilhaben zu lassen. Problematisch ist für dich, dass das Kind nicht gefragt wird, dass die Bilder nie wieder verschwinden und dass man sie missbrauchen kann. Ein Verbot lehnst du ab, aber öffentliche Profile möchtest du nicht. Bemerkenswert fand ich den Gedanken, dass man für bezahlte Bilder eine Genehmigung brauchen sollte wie beim Film."
+        },
+        {
+          "who": "B",
+          "text": "Dazu habe ich auch gleich eine Frage. Ab welchem Alter könnte ein Kind denn deiner Meinung nach selbst entscheiden?"
+        },
+        {
+          "who": "A",
+          "text": "Schwierig. Mit sechs kann es sagen, ob ihm ein Bild peinlich ist, und das sollte man dann auch respektieren. Allein entscheiden lassen würde ich es frühestens mit vierzehn."
+        },
+        {
+          "who": "B",
+          "text": "Und wie ist es mit Klassenfotos, die die Schule veröffentlicht?"
+        },
+        {
+          "who": "A",
+          "text": "Da müssen die Eltern vorher unterschreiben, jedenfalls war das bei meinem Bruder so. Komisch, dass es in der eigenen Familie nicht einmal diese Unterschrift gibt."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 2: „Wenn es Wirklichkeitssinn gibt, muss es auch Möglichkeitssinn geben.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Musil stellt hier zwei Fähigkeiten nebeneinander. Mit Wirklichkeitssinn meint er wohl, dass man die Dinge so sieht, wie sie sind. Und Möglichkeitssinn wäre dann die Fähigkeit, sich vorzustellen, dass alles auch ganz anders sein könnte."
+        },
+        {
+          "who": "B",
+          "text": "So verstehe ich das auch. Mein Vater ist zum Beispiel ein typischer Wirklichkeitsmensch. Wenn ich ihm eine Idee erzähle, fragt er als Erstes, was sie kostet."
+        },
+        {
+          "who": "A",
+          "text": "Das ist aber doch eine berechtigte Frage, oder?"
+        },
+        {
+          "who": "B",
+          "text": "Natürlich, nur kommt sie oft zu früh. Wenn man jede Idee sofort nach dem Preis beurteilt, bleibt am Ende alles, wie es ist. Ich glaube, darauf will Musil hinaus."
+        },
+        {
+          "who": "A",
+          "text": "Einverstanden, aber ich sehe auch eine Gefahr. Ich hatte einen Mitbewohner mit ständig neuen Plänen, ein Café, ein Podcast, eine Weltreise. Angefangen hat er nichts davon. Vor lauter Möglichkeiten hat er nicht einmal den Müll hinuntergebracht."
+        },
+        {
+          "who": "B",
+          "text": "Ein schönes Beispiel. Dann braucht man wohl beides, und zwar in der richtigen Reihenfolge. Erst träumen, dann rechnen."
+        },
+        {
+          "who": "A",
+          "text": "Oder man verteilt es auf zwei Personen. In guten Teams ist es doch häufig so, dass die eine verrückte Ideen hat und der andere fragt, wie das bis Freitag gehen soll."
+        },
+        {
+          "who": "B",
+          "text": "Da stimme ich dir zu. In der Schule kommt der Möglichkeitssinn übrigens viel zu kurz. Dort wird fast immer gefragt, was richtig ist, und nur selten, was denkbar wäre."
+        },
+        {
+          "who": "A",
+          "text": "Halten wir also fest: Wer nur die Wirklichkeit sieht, verändert nichts, und wer nur Möglichkeiten sieht, bringt nichts zu Ende. Am besten streiten sich die beiden regelmäßig."
+        }
+      ]
+    }
+  }
+}

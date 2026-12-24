@@ -1,0 +1,1280 @@
+{
+  "id": 20,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden. Markieren Sie Ihre Lösungen für die Aufgaben 1–6 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "intro": "In einem Magazin für Geschichte lesen Sie den folgenden Artikel:",
+      "title": "Der Gärtner mit dem falschen Zopf",
+      "paragraphs": [
+        "Im Herbst 1848 bestieg in Schanghai ein auffallend großer Herr mit seidenem Gewand und frisch rasiertem Schädel, an dessen Hinterkopf ein künstlicher Zopf befestigt war, ein gemietetes Boot. {{0}} In Wirklichkeit stammte er aus Schottland, hieß Robert Fortune und verdiente sein Geld als Botaniker.",
+        "Ausländer durften sich damals nur in fünf Hafenstädten bewegen, und wer heimlich in die Anbaugebiete des Landesinneren vordrang, riskierte Haft oder Schlimmeres. {{1}} Das Angebot kam von der mächtigen Ostindien-Kompanie, die unbedingt ein lästiges Monopol brechen wollte. Tee lieferte nämlich nahezu ausschließlich China, und Großbritannien war regelrecht süchtig danach. Für die getrockneten Blätter zahlte das Land seit Jahrzehnten Unsummen in Silber und schließlich sogar in Opium.",
+        "Fortune sollte gesunde Pflanzen, keimfähige Samen und möglichst viel handwerkliches Wissen beschaffen. {{2}} Grüner und schwarzer Tee, so bestätigte sich in den Werkstätten, die er besichtigte, stammen von derselben Pflanze und unterscheiden sich lediglich in der Verarbeitung. Außerdem fielen ihm Arbeiter mit leuchtend blauen Fingern auf. {{3}} Die Fremden, so erklärte man ihm treuherzig, wollten nun einmal ein möglichst kräftiges Grün. Er steckte vorsichtshalber eine Probe des bedenklichen Pulvers ein und schickte sie nach London, wo sie beträchtliches Aufsehen erregte.",
+        "Weitaus schwieriger war der Transport, denn auf der langen Seereise gingen junge Pflanzen meist schon nach wenigen Wochen an Salzwasser oder Trockenheit zugrunde. {{4}} In seinen luftdichten Glaskästen versorgten sich die Gewächse monatelang selbst mit Wasser, das innen an den Scheiben herablief und wieder im Boden versickerte. Die erste Lieferung endete trotzdem in einer Katastrophe, weil ein übereifriger Beamter unterwegs alle Deckel öffnete und die Pflanzen eigenhändig goss. {{5}} Daraufhin säte Fortune die Samen gleich in die Erde der Kästen, sodass sie erst während der Überfahrt keimten.",
+        "Im Frühjahr 1851 erreichte er schließlich Kalkutta, begleitet von mehreren Tausend Pflänzchen und acht chinesischen Fachleuten, die er mit verlockenden Verträgen angeworben hatte. Vier Jahrzehnte später verkaufte Indien den Briten bereits mehr Tee als China. {{6}} Im feuchtheißen Assam gediehen seine empfindlichen Schützlinge nämlich schlecht, während dort seit jeher eine robuste einheimische Sorte wuchs, die ein anderer Schotte längst entdeckt hatte. Nur an den kühleren Hängen von Darjeeling stehen bis heute Nachkommen der geschmuggelten Sträucher. Wer dort eine Tasse bestellt, trinkt also gewissermaßen Diebesgut, und zwar meistens zu einem stolzen Preis."
+      ],
+      "sentences": [
+        {
+          "letter": "a",
+          "text": "Bereits nach wenigen Tagen durchschauten misstrauische Dorfbewohner seine Verkleidung, sodass er das gesamte Unternehmen abbrechen und unverrichteter Dinge zurückkehren musste."
+        },
+        {
+          "letter": "b",
+          "text": "Abhilfe versprach die verblüffend einfache Erfindung eines Londoner Arztes."
+        },
+        {
+          "letter": "c",
+          "text": "Für dieses Wagnis bot man ihm das Fünffache seines bisherigen Gehalts."
+        },
+        {
+          "letter": "d",
+          "text": "Um Kosten zu sparen, verzichtete er für die gesamte Rückreise auf diese zerbrechlichen Behälter."
+        },
+        {
+          "letter": "e",
+          "text": "Ausschließlich für ausländische Kunden färbten sie die Teeblätter nämlich mit Gips und Berliner Blau."
+        },
+        {
+          "letter": "f",
+          "text": "So entscheidend, wie häufig behauptet wird, war sein Beitrag dazu allerdings nicht."
+        },
+        {
+          "letter": "g",
+          "text": "Nebenbei räumte er mit einem hartnäckigen Irrtum der europäischen Gelehrten auf."
+        },
+        {
+          "letter": "h",
+          "text": "Von rund dreizehntausend Setzlingen überstanden die Strapazen gerade einmal achtzig."
+        }
+      ],
+      "example": {
+        "letter": "z",
+        "text": "Neugierigen stellte er sich als Kaufmann aus einer entlegenen Provinz vor."
+      },
+      "items": [
+        {
+          "no": "1",
+          "answer": "c"
+        },
+        {
+          "no": "2",
+          "answer": "g"
+        },
+        {
+          "no": "3",
+          "answer": "e"
+        },
+        {
+          "no": "4",
+          "answer": "b"
+        },
+        {
+          "no": "5",
+          "answer": "h"
+        },
+        {
+          "no": "6",
+          "answer": "f"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie den folgenden Text. In welchem Textabsatz a–e finden Sie die Antworten auf die Fragen 7–12? Es gibt jeweils nur eine richtige Lösung. Jeder Absatz kann Antworten auf mehrere Fragen enthalten. Markieren Sie Ihre Lösungen für die Aufgaben 7–12 auf dem Antwortbogen.",
+      "title": "Ich habe gelesen und stimme zu",
+      "sections": [
+        {
+          "letter": "a",
+          "text": "Eigentlich wollte ich nur eine Eieruhr. Das Programm war kostenlos, klingelte laut Beschreibung wie ein echter Hahn und verlangte vor dem ersten Frühstücksei lediglich einen winzigen Klick. Neugierig geworden, öffnete ich zur Abwechslung einmal das dazugehörige Dokument, blätterte, blätterte weiter und landete schließlich auf Seite vierunddreißig, irgendwo zwischen Haftungsausschluss und Gerichtsstand. Zu diesem Zeitpunkt waren die Eier hart und der Kaffee war kalt. Also tat ich, was ich in solchen Fällen grundsätzlich tue, ich setzte mein Häkchen und versicherte feierlich, alles gelesen und verstanden zu haben. Das war glatt gelogen, und zwar nicht zum ersten Mal. Dabei halte ich mich für eine ausgesprochen ehrliche Person, ich gebe zu viel erhaltenes Wechselgeld zurück und melde selbst kleinste Kratzer an fremden Stoßstangen. Im Internet hingegen beginnt beinahe jede meiner Geschäftsbeziehungen mit derselben Unwahrheit, durchschnittlich zweimal wöchentlich und ohne das geringste Schamgefühl."
+        },
+        {
+          "letter": "b",
+          "text": "Mit meiner Nachlässigkeit befinde ich mich immerhin in zahlreicher Gesellschaft. Ein britischer Händler für Computerspiele ergänzte am 1. April 2010 seine Geschäftsbedingungen um eine Klausel, durch die ihm die Kundschaft unwiderruflich ihre unsterbliche Seele übertrug. Ungefähr siebentausendfünfhundert Menschen willigten an diesem einen Tag ein, obwohl man die Übertragung mühelos ablehnen konnte und dafür sogar einen Gutschein erhielt. Die Seelen gab das Unternehmen anschließend großzügig zurück, es wollte sie ohnehin nicht behalten. Eine amerikanische Softwarefirma versteckte dagegen in ihren Lizenzbestimmungen den unscheinbaren Hinweis, wer sich unter der angegebenen Adresse melde, erhalte eine finanzielle Belohnung. Vier Monate lang geschah überhaupt nichts, obwohl das Programm mehr als dreitausendmal heruntergeladen worden war. Dann schrieb endlich ein einzelner Nutzer, vermutlich ein pensionierter Notar oder ein Mensch mit sehr viel Zeit, und kassierte tausend Dollar."
+        },
+        {
+          "letter": "c",
+          "text": "Natürlich könnte man uns allen mangelnde Sorgfalt vorwerfen. Vorher bitte ich jedoch um Ihre Aufmerksamkeit für ein wenig Mathematik. Zwei amerikanische Wissenschaftlerinnen haben ausgerechnet, wie lange ein durchschnittlicher Nutzer beschäftigt wäre, wenn er sämtliche Datenschutzerklärungen, die ihm innerhalb eines Jahres begegnen, auch nur ein einziges Mal läse. Herausgekommen sind sechsundsiebzig volle Arbeitstage, also mehr als drei Monate, Urlaub und Krankheit nicht mitgerechnet. Die Untersuchung stammt übrigens von 2008, und seither dürften die Texte kaum kürzer geworden sein. Norwegische Verbraucherschützer haben vor einigen Jahren die Probe aufs Exempel gemacht und die Bedingungen von gut dreißig gewöhnlichen Anwendungen öffentlich vorgelesen, pausenlos und mit bewundernswerter Geduld. Nach knapp zweiunddreißig Stunden waren sie fertig, und zwar in doppelter Hinsicht. Wer also behauptet, er lese grundsätzlich alles, der besitzt entweder kein Telefon oder keine Familie, oder er sagt ebenfalls die Unwahrheit."
+        },
+        {
+          "letter": "d",
+          "text": "Beunruhigt hat mich das Ganze trotzdem. Was, wenn auf Seite einundzwanzig steht, dass mein Auto künftig dem Hersteller der Eieruhr gehört oder wenigstens der Beifahrersitz? Mein Cousin Konstantin, von Beruf Rechtsanwalt und von Natur aus gelassen, lachte herzlich über diese Befürchtung. Solche Texte, erklärte er mir, würden überhaupt nicht für Leser verfasst, sondern für Richter, und zwar für den unwahrscheinlichen Fall, dass es irgendwann Streit gebe. Obendrein genösse ich hierzulande einen beachtlichen Schutz. Klauseln, mit denen vernünftigerweise niemand rechnen muss, sind nach deutschem Recht nämlich schlicht unwirksam, gleichgültig, wie oft ich mein Häkchen daruntergesetzt habe. Meine Seele, mein Auto und meine Kinder darf ich folglich unbesorgt behalten. Meine Daten freilich, fügte er nach einer nachdenklichen Pause hinzu, seien eine vollkommen andere Geschichte. Seither schlafe ich wieder einigermaßen ruhig, wenn auch mit ausgeschaltetem Telefon."
+        },
+        {
+          "letter": "e",
+          "text": "Inzwischen habe ich das Verfahren zu Hause ausprobiert. Wer bei uns den Kaffeeautomaten benutzen möchte, unterschreibt seit Februar ein achtseitiges Dokument, das direkt daneben hängt. Auf Seite sechs verpflichtet man sich, unverzüglich den Geschirrspüler auszuräumen, und zwar lebenslang. Mein Mann und beide Söhne haben anstandslos unterzeichnet, ohne ein einziges Mal umzublättern, und reagierten auf meine freundliche Erinnerung mit aufrichtiger Empörung. So etwas müsse man doch deutlich sagen! Genau das finde ich ebenfalls, und nicht nur in unserer Küche. Niemand verlangt, dass Unternehmen auf juristische Absicherung verzichten. Man sollte sie jedoch verpflichten, auf einer einzigen Seite in verständlichem Deutsch mitzuteilen, was sie von mir bekommen, was ich von ihnen bekomme und wie ich die Angelegenheit wieder loswerde. Eier koche ich übrigens längst wieder nach Gefühl. Die Bedingungen dafür stehen in einem alten Kochbuch und umfassen genau eine Zeile."
+        }
+      ],
+      "exampleLead": "In welchem Abschnitt …",
+      "example": {
+        "stem": "berichtet die Autorin von einem Scherz, auf den zahlreiche Kunden hereinfielen?",
+        "answer": "b"
+      },
+      "itemsLead": "In welchem Abschnitt …",
+      "items": [
+        {
+          "no": "7",
+          "stem": "gibt die Autorin eine Auskunft wieder, die ihr eine Sorge genommen hat?",
+          "answer": "d"
+        },
+        {
+          "no": "8",
+          "stem": "belegt die Autorin, dass man vollständige Lektüre von niemandem erwarten kann?",
+          "answer": "c"
+        },
+        {
+          "no": "9",
+          "stem": "beschreibt die Autorin, wie sie ihre Angehörigen überlistet hat?",
+          "answer": "e"
+        },
+        {
+          "no": "10",
+          "stem": "gesteht die Autorin ein Verhalten, das nicht zu ihrem Selbstbild passt?",
+          "answer": "a"
+        },
+        {
+          "no": "11",
+          "stem": "erwähnt die Autorin, dass sich Gründlichkeit gelegentlich bezahlt macht?",
+          "answer": "b"
+        },
+        {
+          "no": "12",
+          "stem": "macht die Autorin einen Vorschlag zugunsten der Verbraucher?",
+          "answer": "e"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie den folgenden Text und die Aussagen 13–23. Welche der Aussagen sind richtig (r), falsch (f) oder gar nicht im Text enthalten (–)? Es gibt jeweils nur eine richtige Lösung. Markieren Sie Ihre Lösungen für die Aufgaben 13–23 auf dem Antwortbogen.",
+      "title": "",
+      "paragraphs": [
+        "Vierzig Meter über einer Duisburger Baustelle führt Ruth Ostermann seit elf Jahren ausgesprochen lebhafte Unterhaltungen. Die Kranführerin lobt sich für gelungene Manöver, ermahnt sich bei Seitenwind zur Vorsicht und beschimpft gelegentlich einen Betonkübel, der nicht so pendelt, wie er soll. Zuhörer hatte sie in ihrer verglasten Kabine naturgemäß keine, jedenfalls glaubte sie das. Erst beim letzten Richtfest überreichte ihr der Bauleiter eine Mappe mit den schönsten Zitaten, säuberlich abgetippt und alphabetisch sortiert. Wochenlang hatte die Sprechtaste ihres Funkgeräts geklemmt, sodass jedes einzelne Wort auf sämtliche Helme der Baustelle übertragen worden war.",
+        "Peinlich war ihr das zunächst außerordentlich, und damit reagierte sie vollkommen durchschnittlich. Wer in der Öffentlichkeit hörbar mit sich selbst redet, gilt rasch als wunderlich, überfordert oder einsam, allenfalls Kleinkindern und zerstreuten Professoren sieht man dergleichen nach. Immerhin hat sich die Lage für Betroffene neuerdings entspannt, denn seit halbe Innenstädte über winzige Kopfhörer telefonieren, fällt ein einsamer Redner überhaupt nicht mehr auf. Belächelt werde diese Angewohnheit ohnehin zu Unrecht, sagt der Psychologe Tobias Findeisen, der das Phänomen seit Langem erforscht. Das laute Selbstgespräch sei lediglich die hörbare Spitze von etwas, das sich gewöhnlich lautlos abspiele.",
+        "Wie häufig wir innerlich mit uns reden, ist erstaunlich schwierig zu ermitteln. Fragt man die Leute direkt, so versichern viele, in ihrem Kopf werde ununterbrochen geplaudert. Ein amerikanischer Psychologe misstraute solchen Auskünften und stattete seine Versuchspersonen mit kleinen Geräten aus, die mehrmals täglich zu zufälligen Zeitpunkten piepsten. Sofort mussten die Teilnehmer notieren, was unmittelbar vorher in ihnen vorgegangen war. Innere Rede fand sich durchschnittlich nur in ungefähr einem Viertel dieser Augenblicke, häufig handelte es sich stattdessen um Bilder, Empfindungen oder schlicht um nichts. Etliche Freiwillige, die sich für besonders gesprächig gehalten hatten, waren von ihren eigenen Aufzeichnungen sichtlich verblüfft.",
+        "Bei manchen Menschen bleibt es sogar nahezu vollständig still. Eine dänische Sprachwissenschaftlerin und ihr amerikanischer Kollege befragten mehr als tausend Personen und luden anschließend sowohl die innerlich Gesprächigsten als auch diejenigen ein, die kaum etwas von einer solchen Stimme berichtet hatten. Im Labor schnitten Letztere schlechter ab, sobald sie sich Wortlisten einprägen oder allein anhand von Abbildungen entscheiden sollten, ob sich zwei Begriffe reimen. Behalfen sie sich dabei jedoch mit lautem Sprechen, verschwand der Unterschied zu den übrigen Teilnehmern beinahe vollständig. Unumstritten ist die 2024 veröffentlichte Untersuchung allerdings nicht, denn manche Fachleute bezweifeln, dass sich ein lautloses Innenleben mithilfe von Fragebögen überhaupt nachweisen lässt.",
+        "Woher die Stimme ursprünglich stammt, beschäftigte bereits vor hundert Jahren zwei Berühmtheiten der Entwicklungspsychologie. Jean Piaget hatte beobachtet, dass Kindergartenkinder beim Spielen fortwährend vor sich hin reden, ohne eine Antwort zu erwarten, und hielt dies für ein vorübergehendes Zeichen von Unreife. Sein sowjetischer Kollege Lew Wygotski widersprach energisch. Er stellte seinen kleinen Versuchspersonen absichtlich Hindernisse in den Weg, ließ beispielsweise den passenden Buntstift verschwinden und zählte anschließend die Wörter. Je kniffliger die Lage wurde, desto mehr wurde geredet. Das Kind schwätze keineswegs, folgerte Wygotski, es denke nach, und zwar vorläufig noch mit dem Mund.",
+        "Im Grundschulalter wird aus dem Gemurmel allmählich ein Flüstern und schließlich Stille. Verschwunden sind die Wörter damit nicht, sie sind lediglich nach innen gewandert und haben sich dabei verändert. Innere Rede kommt mit Bruchstücken aus, schließlich braucht man sich selbst keine Zusammenhänge zu erläutern. Umgerechnet auf ausformulierte Sätze erreiche sie einer vielfach zitierten Schätzung zufolge ein Tempo von mehreren Tausend Wörtern pro Minute, erzählt Findeisen, da könne kein Auktionator mithalten. Sobald es allerdings schwierig wird, kehrt die Stimme häufig nach außen zurück, etwa beim Einparken, beim Kopfrechnen oder beim Zusammenbau schwedischer Bücherregale.",
+        "Dass sich das lohnen kann, zeigte ein Experiment mit gewöhnlichen Supermarktprodukten. Die Teilnehmer sollten auf überfüllten Fotografien möglichst rasch einen bestimmten Gegenstand entdecken, und zwar einmal schweigend und einmal, indem sie dessen Namen wiederholt vor sich hin sagten. Wer laut „Banane“ murmelte, fand die Banane tatsächlich schneller, offenbar weil das ausgesprochene Wort ein besonders scharfes inneres Bild hervorruft. Sobald das Gesuchte jedoch anders aussah als erwartet, kehrte sich die Wirkung um, und das Murmeln erwies sich als hinderlich. Seinen verschwundenen Schlüsselbund darf man also ruhig beim Namen rufen, vorausgesetzt, man weiß noch, wie er aussieht.",
+        "Entscheidend ist obendrein, wie man sich selbst anredet. Eine Forschergruppe aus Michigan kündigte Freiwilligen an, sie müssten in fünf Minuten eine Rede vor kritischem Publikum halten, und bat sie, sich in Gedanken darauf vorzubereiten. Die einen sollten dabei wie gewöhnlich „ich“ sagen, die anderen ihren eigenen Vornamen verwenden, als sprächen sie mit einem guten Bekannten. Letztere wirkten anschließend überzeugender, schämten sich weniger und grübelten hinterher seltener über ihren Auftritt nach. Der unscheinbare grammatische Kunstgriff schaffe Abstand, vermuten die Autoren. Schließlich wissen wir meistens ausgezeichnet, was unsere Freunde tun sollten, nur in eigener Sache versagt diese Klarsicht.",
+        "Auch bei körperlicher Anstrengung sind solche Wirkungen vielfach belegt, wobei es auf die Art der Belastung ankommt. Wer eine Bewegung präzise ausführen muss, beispielsweise beim Tennisaufschlag, profitiert am stärksten von knappen Anweisungen. Geht es hingegen um Ausdauer, helfen schlichte Ermunterungen. In einer britischen Untersuchung legten sich Radfahrer passende Sätze zurecht und hielten zwei Wochen später bei gleichbleibendem Widerstand durchschnittlich achtzehn Prozent länger durch als zuvor, während sich eine Vergleichsgruppe überhaupt nicht verbesserte. „Körperlich waren die Fahrer dieselben“, sagt Findeisen, „sie befanden sich lediglich in besserer Gesellschaft.“",
+        "Eine Garantie für Wohlbefinden ist die innere Stimme allerdings nicht. Ebenso gut wie ermuntern kann sie nörgeln, drohen und nachts um drei längst vergangene Blamagen wiederholen. Wer in solchen Schleifen gefangen sei, dem nütze es wenig, sich Schweigen zu verordnen, betont Findeisen, denn unterdrückte Gedanken kehrten bekanntlich umso hartnäckiger zurück. Bedenklich werde es freilich erst, wenn jemand die Stimme nicht mehr als seine eigene empfinde. In allen übrigen Fällen helfe es, den Tonfall zu überprüfen. Seinen Patienten stellt er deshalb gern die Frage, ob sie in derselben Weise auch mit einem Kind reden würden, das gerade hingefallen ist. Die meisten schwiegen daraufhin eine ganze Weile.",
+        "Ruth Ostermann hat die Mappe übrigens aufgehoben. Ihr Funkgerät wurde noch am selben Nachmittag repariert, doch bereits nach einer Woche erschienen drei Eisenflechter am Fuß des Krans und erkundigten sich verlegen, ob es nicht wieder klemmen könne. Unten sei es seither entsetzlich still, außerdem habe man sich angewöhnt, den Arbeitstag nach ihren Warnungen vor dem Wind einzurichten. Sie erbat sich Bedenkzeit, kletterte in ihre Kabine hinauf und besprach die Angelegenheit gründlich mit der einzigen Person, auf deren Urteil sie sich uneingeschränkt verlässt. Am nächsten Morgen knackte es pünktlich um sechs in sämtlichen Helmen. „Guten Morgen, Ruth“, sagte eine vertraute Stimme, „heute reißt du dich aber zusammen.“"
+      ],
+      "itemsLead": "Aussagen 13–23",
+      "items": [
+        {
+          "no": "13",
+          "text": "Ruth Ostermann wusste von Anfang an, dass ihre Kollegen mithören konnten.",
+          "answer": "f"
+        },
+        {
+          "no": "14",
+          "text": "Ein Versuch bestätigte, dass Menschen in nahezu jedem Augenblick innerlich sprechen.",
+          "answer": "f"
+        },
+        {
+          "no": "15",
+          "text": "Bei Aufgaben mit Wörtern sind Menschen ohne innere Stimme benachteiligt.",
+          "answer": "r"
+        },
+        {
+          "no": "16",
+          "text": "In künstlerischen Berufen findet man besonders viele Menschen ohne innere Stimme.",
+          "answer": "n"
+        },
+        {
+          "no": "17",
+          "text": "Kinder führen umso mehr Selbstgespräche, je stärker eine Aufgabe sie fordert.",
+          "answer": "r"
+        },
+        {
+          "no": "18",
+          "text": "Lautes Benennen kann die Suche nach einem Gegenstand auch erschweren.",
+          "answer": "r"
+        },
+        {
+          "no": "19",
+          "text": "Vor einem Auftritt sollte man möglichst in der Ichform mit sich sprechen.",
+          "answer": "f"
+        },
+        {
+          "no": "20",
+          "text": "Wer mehrere Sprachen beherrscht, redet mit sich überwiegend in der Muttersprache.",
+          "answer": "n"
+        },
+        {
+          "no": "21",
+          "text": "Radfahrer steigerten ihre Ausdauer nur, wenn sie auch körperlich trainierten.",
+          "answer": "f"
+        },
+        {
+          "no": "22",
+          "text": "Findeisens Patienten führen auf seinen Rat hin ein Tagebuch ihrer Selbstgespräche.",
+          "answer": "n"
+        },
+        {
+          "no": "23",
+          "text": "Ostermann lässt die anderen künftig bewusst an ihren Selbstgesprächen teilhaben.",
+          "answer": "r"
+        }
+      ],
+      "headline": {
+        "instruction": "Welche der Überschriften a, b oder c trifft die Aussage des Textes am besten? Markieren Sie Ihre Lösung für die Aufgabe 24 auf dem Antwortbogen.",
+        "no": "24",
+        "options": {
+          "a": "Gespräch unter zwei Augen – was wir gewinnen, wenn wir mit uns reden",
+          "b": "Gespräch unter zwei Augen – weshalb in jedem Kopf pausenlos geplaudert wird",
+          "c": "Gespräch unter zwei Augen – woran man erkennt, dass jemand vereinsamt ist"
+        },
+        "answer": "a"
+      }
+    },
+    "sb": {
+      "instruction": "Lesen Sie den folgenden Text. Welche Lösung (a, b, c oder d) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 25–46 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "title": "Der Rechner im Wohnzimmer",
+      "paragraphs": [
+        "{{0}} täglich endlose Gleichungssysteme auszurechnen, konstruierte der junge {{25}} Konrad Zuse lieber einen Apparat, der ihm diese stumpfsinnige Tätigkeit {{26}} sollte. Allen Warnungen {{27}} kündigte er 1936 seine sichere Stelle in einem Berliner Flugzeugwerk und verwandelte das elterliche Wohnzimmer in eine Werkstatt. Befreundete Studenten sägten dort nächtelang Tausende von Blechstreifen {{28}}, obwohl kaum einer von ihnen begriff, {{29}} das Vorhaben eigentlich hinauslaufen sollte. Das erforderliche Kapital liehen ihm hauptsächlich Verwandte und Bekannte.",
+        "Das erste Modell von 1938 nahm beinahe das gesamte Zimmer ein und {{30}} fortwährend. Es bestand aus rund dreißigtausend Einzelteilen, und sobald sich ein einziges verzog, stand alles still. Entmutigen ließ sich der hartnäckige Tüftler davon {{31}}, und im Mai 1941 präsentierte er einigen Fachleuten die sogenannte Z3, die heute als erster programmgesteuerter Computer der Welt {{32}}. Ihr Herz bildeten zweitausend Relais, die er größtenteils gebraucht erworben hatte. Mitten im Krieg nahm von der ratternden Apparatur allerdings kaum jemand {{33}}. Die Befehle lieferten gelochte Filmstreifen aus dem Kino, {{34}} das ausgemusterte Material nichts kostete. Ende 1943 {{35}} die gesamte Anlage einem Bombenangriff zum Opfer.",
+        "Ihre Nachfolgerin rettete Zuse in den letzten Kriegswochen mit knapper {{36}} in ein Allgäuer Bergdorf, {{37}} sie zunächst unter Heu und Stroh verborgen blieb. 1949 besuchte ihn in seiner neuen Heimat ein Zürcher Mathematiker, diktierte eine anspruchsvolle Aufgabe und beobachtete verblüfft, {{38}} das Gerät selbstständig das richtige Ergebnis auswarf. {{39}} laut es dabei auch arbeitete, seine Hochschule mietete es für fünf Jahre und ließ es häufig sogar nachts unbeaufsichtigt weiterrechnen. Zuse scherzte später, {{40}} habe das verschlafene Zürich wenigstens ein bescheidenes Nachtleben bekommen.",
+        "Weniger vergnüglich verlief der jahrzehntelange Kampf um die Anerkennung als Erfinder. Das bereits 1941 beantragte Patent wurde ihm 1967 {{41}} ausreichender „Erfindungshöhe“ endgültig {{42}}. Ohnehin vergingen Jahrzehnte, {{43}} die Fachwelt seine Leistung angemessen würdigte. Seine Firma, die zeitweise mehr als tausend Menschen beschäftigte, war da längst in fremdem Besitz. Weder Verbitterung {{44}} Langeweile kamen im Ruhestand jedoch auf: Er malte Hunderte von Ölbildern, von denen selbstverständlich keines {{45}} entstanden ist. Einen Nachbau des ersten Modells kann man heute in Berlin besichtigen. Sorge bereitete ihm zuletzt übrigens nicht, dass Computer eines Tages menschliche Züge annehmen könnten, {{46}} dass sich Menschen allmählich in Computer verwandeln."
+      ],
+      "example": {
+        "options": {
+          "a": "Seit",
+          "b": "Statt",
+          "c": "Trotz",
+          "d": "Während"
+        },
+        "answer": "b"
+      },
+      "items": [
+        {
+          "no": "25",
+          "options": {
+            "a": "Ingeneur",
+            "b": "Ingenieur",
+            "c": "Ingineur",
+            "d": "Inginieur"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "abnehmen",
+            "b": "aufnehmen",
+            "c": "einnehmen",
+            "d": "vornehmen"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "gemäß",
+            "b": "zufolge",
+            "c": "zuliebe",
+            "d": "zum Trotz"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "zugute",
+            "b": "zunichte",
+            "c": "zurecht",
+            "d": "zuteil"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "woran",
+            "b": "worauf",
+            "c": "worüber",
+            "d": "wozu"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "haftete",
+            "b": "klebte",
+            "c": "klemmte",
+            "d": "steckte"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "31",
+          "options": {
+            "a": "keinerlei",
+            "b": "keineswegs",
+            "c": "nichts",
+            "d": "niemand"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "32",
+          "options": {
+            "a": "gilt",
+            "b": "heißt",
+            "c": "scheint",
+            "d": "zeigt"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "33",
+          "options": {
+            "a": "Anteil",
+            "b": "Einsicht",
+            "c": "Notiz",
+            "d": "Rücksicht"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "34",
+          "options": {
+            "a": "allemal",
+            "b": "diesmal",
+            "c": "manchmal",
+            "d": "zumal"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "35",
+          "options": {
+            "a": "fiel",
+            "b": "ging",
+            "c": "kam",
+            "d": "wurde"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "36",
+          "options": {
+            "a": "Mühe",
+            "b": "Not",
+            "c": "Sorge",
+            "d": "Zeit"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "37",
+          "options": {
+            "a": "wo",
+            "b": "woher",
+            "c": "wohin",
+            "d": "wovon"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "38",
+          "options": {
+            "a": "als",
+            "b": "wann",
+            "c": "wie",
+            "d": "wo"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "39",
+          "options": {
+            "a": "Derart",
+            "b": "Je",
+            "c": "So",
+            "d": "Zu"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "40",
+          "options": {
+            "a": "dadurch",
+            "b": "daran",
+            "c": "darin",
+            "d": "darüber"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "41",
+          "options": {
+            "a": "anhand",
+            "b": "mangels",
+            "c": "mithilfe",
+            "d": "zwecks"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "42",
+          "options": {
+            "a": "entzogen",
+            "b": "geweigert",
+            "c": "verheimlicht",
+            "d": "verweigert"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "43",
+          "options": {
+            "a": "als",
+            "b": "bis",
+            "c": "dass",
+            "d": "seit"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "44",
+          "options": {
+            "a": "aber",
+            "b": "doch",
+            "c": "noch",
+            "d": "oder"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "45",
+          "options": {
+            "a": "maschienel",
+            "b": "maschienell",
+            "c": "maschinel",
+            "d": "maschinell"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "46",
+          "options": {
+            "a": "aber",
+            "b": "doch",
+            "c": "hingegen",
+            "d": "sondern"
+          },
+          "answer": "d"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören die Meinungen von acht Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, welche Aussage (a–j) zu welcher Person (Sprecher/in 1–8) passt. Zwei Aussagen passen nicht. Markieren Sie Ihre Lösungen für die Aufgaben 47–54 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aussagen a–j. Sie haben dazu eine Minute Zeit.",
+      "title": "Abschlussarbeit in einem Unternehmen",
+      "statements": [
+        {
+          "letter": "a",
+          "text": "Erst dort wurde mir klar, dass ich diesen Beruf nicht ausüben möchte."
+        },
+        {
+          "letter": "b",
+          "text": "Aus der Zusammenarbeit ist unmittelbar ein Arbeitsvertrag geworden."
+        },
+        {
+          "letter": "c",
+          "text": "Den Ausschlag gab für mich, dass man im Betrieb Geld bekommt."
+        },
+        {
+          "letter": "d",
+          "text": "Mein wichtigstes Ergebnis durfte ich nicht öffentlich machen."
+        },
+        {
+          "letter": "e",
+          "text": "Man hat mich vor allem als günstige Aushilfe betrachtet."
+        },
+        {
+          "letter": "f",
+          "text": "Zwei Betreuer mit gegensätzlichen Erwartungen haben mir das Leben schwer gemacht."
+        },
+        {
+          "letter": "g",
+          "text": "An der Hochschule werden Arbeiten aus der Wirtschaft strenger beurteilt als rein theoretische."
+        },
+        {
+          "letter": "h",
+          "text": "Mich spornte an, dass meine Arbeit jemandem tatsächlich half."
+        },
+        {
+          "letter": "i",
+          "text": "Mit meinen Vorschlägen hat sich anschließend niemand befasst."
+        },
+        {
+          "letter": "j",
+          "text": "Nur dort fand ich die nötigen Geräte und Daten vor."
+        }
+      ],
+      "items": [
+        {
+          "no": "47",
+          "label": "Sprecherin 1",
+          "answer": "f"
+        },
+        {
+          "no": "48",
+          "label": "Sprecher 2",
+          "answer": "b"
+        },
+        {
+          "no": "49",
+          "label": "Sprecherin 3",
+          "answer": "i"
+        },
+        {
+          "no": "50",
+          "label": "Sprecher 4",
+          "answer": "d"
+        },
+        {
+          "no": "51",
+          "label": "Sprecherin 5",
+          "answer": "h"
+        },
+        {
+          "no": "52",
+          "label": "Sprecher 6",
+          "answer": "e"
+        },
+        {
+          "no": "53",
+          "label": "Sprecherin 7",
+          "answer": "a"
+        },
+        {
+          "no": "54",
+          "label": "Sprecher 8",
+          "answer": "j"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören eine Radiosendung. Sie hören die Sendung nur einmal. Entscheiden Sie beim Hören, welche Aussage (a, b oder c) am besten passt. Markieren Sie Ihre Lösungen für die Aufgaben 55–64 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 55–64. Sie haben dazu drei Minuten Zeit.",
+      "items": [
+        {
+          "no": "55",
+          "stem": "Zu ihrem Beruf kam Frau Leitner, weil",
+          "options": {
+            "a": "plötzlich jemand erkrankte.",
+            "b": "sie sich erfolgreich bewarb.",
+            "c": "ihr Vater sie empfahl."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "56",
+          "stem": "Echte Geräusche nimmt sie selten auf, weil diese",
+          "options": {
+            "a": "viel zu teuer wären.",
+            "b": "schwer aufzunehmen sind.",
+            "c": "unglaubwürdig klingen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "57",
+          "stem": "Um Schritte im Schnee nachzuahmen, benutzt sie",
+          "options": {
+            "a": "zerknülltes Papier.",
+            "b": "etwas aus der Küche.",
+            "c": "feinen, trockenen Sand."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "58",
+          "stem": "Bei Schritten beschäftigt sie vor allem",
+          "options": {
+            "a": "die Wahl der richtigen Schuhe.",
+            "b": "die Stimmung der Figur.",
+            "c": "der passende Bodenbelag."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "59",
+          "stem": "Dem Film hat das Hörspiel voraus, dass",
+          "options": {
+            "a": "jeder sich selbst ein Bild macht.",
+            "b": "sich damit viel Geld sparen lässt.",
+            "c": "kleine Fehler unbemerkt bleiben."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "60",
+          "stem": "Die Massenpanik von 1938",
+          "options": {
+            "a": "erfasste weite Teile Amerikas.",
+            "b": "war vom Sender beabsichtigt.",
+            "c": "ist weitgehend erfunden."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "61",
+          "stem": "Fertige Aufnahmen aus dem Archiv verwendet sie",
+          "options": {
+            "a": "als akustischen Hintergrund.",
+            "b": "aus Überzeugung niemals.",
+            "c": "zunehmend statt eigener Klänge."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "62",
+          "stem": "Stille im Hörspiel hält Frau Leitner",
+          "options": {
+            "a": "für einen technischen Fehler.",
+            "b": "für ein wirksames Mittel.",
+            "c": "für reine Verschwendung."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "63",
+          "stem": "Am meisten Mühe bereitete ihr",
+          "options": {
+            "a": "eine rasante Verfolgungsjagd.",
+            "b": "das Knarren einer alten Tür.",
+            "c": "ein kaum hörbarer Vorgang."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "64",
+          "stem": "Den Hörern empfiehlt sie,",
+          "options": {
+            "a": "weniger Musik laufen zu lassen.",
+            "b": "auf Alltägliches zu achten.",
+            "c": "Klänge selbst aufzunehmen."
+          },
+          "answer": "b"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören einen Vortrag. Sie hören den Vortrag nur einmal. Sie haben Handzettel mit den Folien der Präsentation erhalten. Schreiben Sie die fehlenden Informationen stichwortartig in die freien Zeilen 65–74 in der rechten Spalte.",
+      "exampleNote": "Die Lösung 0 ist ein Beispiel.",
+      "readNote": "Lesen Sie jetzt die Stichworte. Sie haben dazu eine Minute Zeit.",
+      "finalNote": "Sie haben jetzt fünf Minuten Zeit, Ihre Antworten zu den Aufgaben 65–74 auf den Antwortbogen zu übertragen.",
+      "exampleAnswer": "Wie Wissen entsteht",
+      "slides": [
+        {
+          "title": "Ringvorlesung",
+          "lines": [
+            {
+              "no": "0",
+              "bullet": false,
+              "dash": false,
+              "text": "„…“"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Thema heute: Glückliche Zufälle in der Forschung"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Referentin: Prof. Dr. Annegret Sommerfeld, Wissenschaftshistorikerin"
+            }
+          ]
+        },
+        {
+          "title": "Ein Wort aus dem Märchen",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Horace Walpole: Brief von 1754"
+            },
+            {
+              "no": "65",
+              "bullet": true,
+              "dash": false,
+              "text": "Fachbegriff für unverhoffte Funde: …"
+            }
+          ]
+        },
+        {
+          "title": "Alexander Fleming, 1928",
+          "lines": [
+            {
+              "no": "66",
+              "bullet": true,
+              "dash": false,
+              "text": "woher er ins Labor zurückkehrte: …"
+            },
+            {
+              "no": "67",
+              "bullet": true,
+              "dash": false,
+              "text": "Echo auf seine Veröffentlichung: …"
+            }
+          ]
+        },
+        {
+          "title": "Eine leere Flasche?",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Roy Plunkett und die Kühlgase"
+            },
+            {
+              "no": "68",
+              "bullet": true,
+              "dash": false,
+              "text": "was gegen „leer“ sprach: …"
+            }
+          ]
+        },
+        {
+          "title": "Glück im Unglück",
+          "lines": [
+            {
+              "no": "69",
+              "bullet": true,
+              "dash": false,
+              "text": "von Spencer Silver gesuchter Stoff: …"
+            },
+            {
+              "no": "70",
+              "bullet": true,
+              "dash": false,
+              "text": "wofür ein Kollege ihn brauchte: …"
+            }
+          ]
+        },
+        {
+          "title": "Rauschen aus dem All",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "rätselhaftes Signal in der Antenne"
+            },
+            {
+              "no": "71",
+              "bullet": true,
+              "dash": false,
+              "text": "zuerst verdächtigt: …"
+            }
+          ]
+        },
+        {
+          "title": "Zufall und Methode",
+          "lines": [
+            {
+              "no": "72",
+              "bullet": true,
+              "dash": false,
+              "text": "Anteil unerwarteter Ergebnisse: …"
+            },
+            {
+              "no": "73",
+              "bullet": true,
+              "dash": false,
+              "text": "erste Reaktion der Forscher darauf: …"
+            },
+            {
+              "no": "74",
+              "bullet": true,
+              "dash": false,
+              "text": "was man für das Glück braucht: …"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "65",
+          "solution": "Serendipität (Fachbegriff erforderlich)"
+        },
+        {
+          "no": "66",
+          "solution": "(aus dem) Urlaub (auch „Sommerferien“)"
+        },
+        {
+          "no": "67",
+          "solution": "kaum Interesse"
+        },
+        {
+          "no": "68",
+          "solution": "(unverändertes) Gewicht"
+        },
+        {
+          "no": "69",
+          "solution": "besonders starker Klebstoff"
+        },
+        {
+          "no": "70",
+          "solution": "Lesezeichen (im Gesangbuch)"
+        },
+        {
+          "no": "71",
+          "solution": "Tauben (auch „Vogelkot“)"
+        },
+        {
+          "no": "72",
+          "solution": "ungefähr die Hälfte"
+        },
+        {
+          "no": "73",
+          "solution": "eigenen Fehler vermuten (auch „Messfehler“)"
+        },
+        {
+          "no": "74",
+          "solution": "Fachwissen, Neugier, Zeit (2 von 3 erforderlich)"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "instruction": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.",
+    "minWords": 350,
+    "minutes": 70,
+    "themes": [
+      {
+        "no": "1",
+        "paragraphs": [
+          "In einem bildungspolitischen Seminar wird diskutiert, ob Hochschulen herausragende Prüfungsergebnisse künftig mit Geldprämien belohnen sollten.",
+          "Erörtern Sie Argumente für und gegen solche Prämien, greifen Sie die Zitate auf und beziehen Sie eigene Erfahrungen ein. Ziehen Sie ein begründetes Fazit."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Leistung muss sich auch im Studium auszahlen.“",
+          "„Wer nur für Geld lernt, hört ohne Geld damit auf.“"
+        ],
+        "model": {
+          "title": "Prämien für Spitzenergebnisse?",
+          "paragraphs": [
+            "Sportlerinnen erhalten für Medaillen Prämien, Verkäufer für gute Abschlüsse, nur im Hörsaal gibt es für außergewöhnliche Leistungen allenfalls einen Händedruck. In unserem Seminar wurde deshalb die Frage aufgeworfen, ob Hochschulen herausragende Prüfungsergebnisse finanziell belohnen sollten. Ich stelle zunächst dar, was dafür spricht, und wende mich anschließend den Bedenken zu.",
+            "Auf den ersten Blick leuchtet der Vorschlag ein. Das erste Zitat bringt zum Ausdruck, was viele empfinden: Anstrengung verdient Anerkennung, und diese darf sich auch auf dem Konto bemerkbar machen. Gerade Studierende, die ihren Lebensunterhalt selbst verdienen, könnten eine Prämie gut gebrauchen. Wer für ein Semester auf die Arbeit im Café verzichten kann, gewinnt Zeit für die Bibliothek. Darüber hinaus würden Hochschulen zeigen, dass ihnen gute Lehre und engagierte Lernende ebenso wichtig sind wie große Forschungsprojekte.",
+            "Allerdings stehen dem gewichtige Einwände gegenüber. Erstens käme das Geld vermutlich vor allem denen zugute, die es am wenigsten benötigen. Wer in Ruhe lernen kann, weil die Eltern die Miete bezahlen, erzielt leichter Spitzenergebnisse als jemand, der nachts Regale einräumt. Zweitens ließen sich Prüfungen verschiedener Fächer kaum gerecht vergleichen. Drittens verändert eine Belohnung das Lernen selbst. Das zweite Zitat spitzt diese Sorge zu, und Untersuchungen mit Kindern stützen sie zumindest teilweise: Wer für etwas bezahlt wird, das er zuvor gern getan hat, verliert mitunter das Interesse, sobald die Bezahlung ausbleibt.",
+            "Etwas Ähnliches habe ich als Schülerin in Tiflis erlebt. Mein Großvater versprach mir für jedes gelesene Buch eine kleine Summe. In jenem Sommer las ich einundzwanzig Bücher, und zwar ausschließlich die dünnsten, die unsere Bücherei zu bieten hatte. Als die Ferien vorbei waren und die Zahlungen eingestellt wurden, rührte ich monatelang keinen Roman mehr an. Erst als mir eine Freundin von einer Familiengeschichte mit achthundert Seiten vorschwärmte, kehrte die Lust zurück, und zwar vollkommen kostenlos.",
+            "Nach Abwägung aller Argumente halte ich Geldprämien für gute Ergebnisse nicht für sinnvoll, so verständlich der Wunsch nach ihnen auch ist. Hilfreicher wäre es, Bedürftige so zu unterstützen, dass alle unter vergleichbaren Bedingungen studieren können. Herausragende Leistungen sollten dennoch sichtbar gewürdigt werden, etwa durch eine Veröffentlichung, eine Reise zu einer Fachtagung oder die Mitarbeit in einem Forschungsteam. Solche Anreize haben den Vorteil, dass sie nicht vom Fach wegführen, sondern tiefer hinein."
+          ],
+          "hint": "Textsorte Erörterung für ein Seminar. Aufbau: Einleitung mit Vergleich und Leitfrage – Argumente für die Prämien mit Bezug auf Zitat 1 – drei Einwände mit Bezug auf Zitat 2 – Beispiel aus der Kindheit – Fazit mit Gegenvorschlag. Sprachliche Mittel: sachlicher Stil, gliedernde Aufzählung (erstens, zweitens, drittens), Konjunktiv II (könnten gebrauchen, käme zugute, ließen sich vergleichen), Passiv (wurde aufgeworfen, eingestellt wurden, gewürdigt werden), feste Verbindungen (zum Ausdruck bringen, die Frage aufwerfen, jemandem zugutekommen), Konnektoren (deshalb, darüber hinaus, allerdings, sobald, dennoch). Umfang: 361 Wörter."
+        }
+      },
+      {
+        "no": "2",
+        "paragraphs": [
+          "Ihre Hochschule möchte im kommenden Semester sämtliche Drucker abbauen und Skripte, Aushänge und Formulare nur noch digital anbieten. Das Campusmagazin bittet um Beiträge.",
+          "Nehmen Sie persönlich Stellung: Legen Sie dar, was für und was gegen den Plan spricht, beziehen Sie die Zitate ein und begründen Sie Ihre Meinung."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Papier gehört ins Museum, nicht in den Hörsaal.“",
+          "„Auf dem Bildschirm lese ich, auf Papier denke ich.“"
+        ],
+        "model": {
+          "title": "Rettet Gerhard!",
+          "paragraphs": [
+            "Der Drucker im dritten Stock der Bibliothek hat einen Namen. Er heißt Gerhard, er verschluckt jedes siebte Blatt, und wer bei Gerhard in der Schlange steht, lernt mehr Menschen kennen als auf jeder Semesterparty. Angeblich stammt er noch aus der Zeit, in der man im Lesesaal rauchen durfte. Nun soll er verschwinden, gemeinsam mit allen Skripten, Aushängen und Formularen aus Papier. Ich habe darüber länger nachgedacht, als ich erwartet hatte.",
+            "Zunächst das Vernünftige: Vieles spricht für den Plan. Im vergangenen Semester habe ich einen Antrag ausgedruckt, unterschrieben, eingescannt und verschickt, woraufhin ihn das Sekretariat wieder ausgedruckt hat. Das ist kein Vorgang, das ist ein Theaterstück. Auch die Stapel vergessener Skripte neben den Geräten sind kein schöner Anblick, und digitale Unterlagen lassen sich vergrößern, durchsuchen und in drei Sekunden an kranke Kommilitonen weiterleiten. Wer das erste Zitat geschrieben hat, stand vermutlich gerade vor einem solchen Stapel, und da hätte ich ihm sogar zugestimmt.",
+            "Trotzdem hat mich das zweite Zitat erwischt, denn genauso geht es mir. Auf dem Bildschirm überfliege ich Texte, springe hin und her und habe nach zehn Minuten vier Nachrichten beantwortet. Auf Papier male ich Pfeile, setze wütende Fragezeichen an den Rand und weiß noch Wochen später, dass der entscheidende Satz links unten neben dem Kaffeefleck stand. In dieser Hinsicht bin ich ein Kind des vorigen Jahrhunderts, obwohl ich 2004 geboren bin. Außerdem besitzt nicht jeder ein Tablet. Meine Mitbewohnerin liest Fachartikel auf einem Telefon mit gesprungenem Display, und für sie bedeutet „nur noch digital“ schlicht „nur noch winzig“.",
+            "Mein Vorschlag lautet daher: Schafft das Papier dort ab, wo es niemand vermisst, also bei Formularen, Anträgen und Aushängen. Lasst aber in jedem Gebäude mindestens ein Gerät stehen, an dem alle Studierenden pro Semester zweihundert Seiten kostenlos ausdrucken dürfen. Wer mehr möchte, bezahlt eben. Auf diese Weise überlegt man sich vorher, ob ein Text den Ausdruck verdient hat, und das ist meiner Meinung nach die beste Frage, die man einem Text überhaupt stellen kann.",
+            "Diesen Beitrag habe ich übrigens am Computer geschrieben, danach ausgedruckt und mit dem Bleistift um ein Drittel gekürzt. Die zweite Seite hat Gerhard behalten. Vermutlich wollte er in Ruhe nachlesen, was über ihn beschlossen wird."
+          ],
+          "hint": "Textsorte persönliche Stellungnahme für das Campusmagazin. Aufbau: Einstieg mit einem Gerät, das einen Namen trägt – Verständnis für den Plan mit Bezug auf Zitat 1 – Widerspruch mit Bezug auf Zitat 2 und einem sozialen Argument – abgestufter Vorschlag – humorvolle Pointe. Sprachliche Mittel: Ich-Perspektive, Personifizierung (Gerhard verschluckt Blätter), Aufzählungen (ausgedruckt, unterschrieben, eingescannt und verschickt), direkte Anrede im Imperativ (Schafft ab, Lasst stehen), kurze Sätze als Zuspitzung (Das ist ein Theaterstück), Verknüpfungen (woraufhin, trotzdem, außerdem, daher, auf diese Weise, übrigens). Umfang: 359 Wörter."
+        }
+      }
+    ]
+  },
+  "muendlich": {
+    "teil1": [
+      {
+        "who": "A",
+        "themes": [
+          "Beschreiben Sie, welche Bedeutung Farben in Ihrem Heimatland haben, zum Beispiel bei Festen, bei der Kleidung oder in Redensarten.",
+          "Sollten Angestellte ihre Vorgesetzten selbst wählen dürfen? Begründen Sie Ihre Meinung und gehen Sie auch auf Gegenargumente ein."
+        ]
+      },
+      {
+        "who": "B",
+        "themes": [
+          "Beschreiben Sie Ihren idealen Arbeitsplatz. Was brauchen Sie, um gut arbeiten zu können?",
+          "Sollte das Telefonieren in Zügen verboten werden? Begründen Sie Ihre Meinung."
+        ]
+      },
+      {
+        "who": "C",
+        "themes": [
+          "Erzählen Sie, wie Sie sich auf eine wichtige Aufgabe vorbereiten. Was hilft Ihnen dabei, und was stört Sie?",
+          "Sollte man für Straßenmusik eine Genehmigung benötigen? Begründen Sie Ihre Meinung."
+        ]
+      }
+    ],
+    "teil2": [
+      {
+        "no": "1",
+        "text": "„Schlage die Trommel und fürchte dich nicht!“",
+        "author": "Heinrich Heine, 1797–1856, Schriftsteller"
+      },
+      {
+        "no": "2",
+        "text": "„Wir spielen immer, wer es weiß, ist klug.“",
+        "author": "Arthur Schnitzler, 1862–1931, Schriftsteller"
+      },
+      {
+        "no": "3",
+        "text": "„Ich bin Ich, und hoffe, es immer mehr zu werden.“",
+        "author": "Paula Modersohn-Becker, 1876–1907, Malerin"
+      }
+    ]
+  },
+  "notes": "Aus den Inhaltsdateien des Generators gebaut (portal.py, Modelltest XX); hoertexte und muster stammen aus derselben Quelle.",
+  "index": {
+    "short": "Der Gärtner mit dem falschen Zopf · Ich habe gelesen und stimme zu · Der Rechner im Wohnzimmer",
+    "lesen": {
+      "t1": "Der Gärtner mit dem falschen Zopf",
+      "t2": "Ich habe gelesen und stimme zu",
+      "t3": "Gespräch unter zwei Augen – was wir gewinnen, wenn wir mit uns reden",
+      "sb": "Der Rechner im Wohnzimmer"
+    },
+    "hoeren": {
+      "t1": "Abschlussarbeit in einem Unternehmen",
+      "t2": "Geräusche für das Hörspiel",
+      "t3": "Glückliche Zufälle in der Forschung"
+    },
+    "schreiben": {
+      "t1": "Geldprämien für Prüfungsergebnisse?",
+      "t2": "Hochschule ohne Drucker und Papier?"
+    },
+    "sprechen": {
+      "t1": [
+        {
+          "who": "A",
+          "topics": [
+            "Bedeutung von Farben im Heimatland",
+            "Vorgesetzte selbst wählen"
+          ]
+        },
+        {
+          "who": "B",
+          "topics": [
+            "Idealer Arbeitsplatz",
+            "Telefonverbot in Zügen"
+          ]
+        },
+        {
+          "who": "C",
+          "topics": [
+            "Vorbereitung auf eine wichtige Aufgabe",
+            "Genehmigung für Straßenmusik"
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "no": "1",
+          "author": "Heinrich Heine"
+        },
+        {
+          "no": "2",
+          "author": "Arthur Schnitzler"
+        },
+        {
+          "no": "3",
+          "author": "Paula Modersohn-Becker"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Abschlussarbeit in einem Unternehmen“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Mein Professor und Herr Brandis aus der Firma sind sich genau zweimal begegnet, und beide Male musste ich hinterher Schokolade essen. Der Professor wollte eine saubere Theorie, vierzig Seiten Forschungsstand und bitte keine voreiligen Empfehlungen. Herr Brandis wollte eine Empfehlung, und zwar bis Donnerstag, auf einer einzigen Folie, möglichst mit einem Pfeil nach oben. Also habe ich im Grunde zwei Arbeiten geschrieben, eine mit Fußnoten und eine mit Pfeilen. Jedes Mal, wenn der eine zufrieden war, runzelte der andere die Stirn. Im Juni habe ich sie dann an einen gemeinsamen Tisch gesetzt, mit selbst gebackenem Kuchen. Nach zwei Stunden waren sie sich in einem einzigen Punkt einig, nämlich dass ich das bestimmt hinbekomme. Das hat mir natürlich ungemein weitergeholfen."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Eigentlich wollte ich nach dem Abschluss erst einmal ein halbes Jahr durch Südamerika reisen, der Rucksack stand schon im Flur. Dann habe ich im Betrieb meine Ergebnisse vorgestellt, zwölf Minuten, leicht verschwitzt, und hinterher kam die Abteilungsleiterin auf mich zu und fragte, ob ich am ersten Oktober schon etwas vorhätte. Sie hatte mich fünf Monate lang jeden Tag erlebt, sie wusste, wie ich arbeite und dass ich vor zehn Uhr morgens nicht ansprechbar bin. Einen Lebenslauf wollte sie niemals sehen, ich habe bis heute keinen geschrieben. Meine früheren Kommilitonen verschicken gerade ihre sechzigste Bewerbung und bekommen freundliche Absagen. Südamerika läuft Ihnen nicht davon, sagt meine Chefin. Der Rucksack steht übrigens immer noch im Flur, jeden Morgen stolpere ich auf dem Weg ins Büro darüber."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "Hundertzwölf Seiten, fest gebunden, mit Schutzumschlag, und in der Danksagung standen neun Namen. Ich habe untersucht, weshalb in der Kantine eines Versicherungskonzerns jeden Tag achtzig Kilo Essen im Abfall landen, und ich hatte drei wirklich brauchbare Ideen, zwei davon vollkommen kostenlos. Zu meinem Vortrag waren vierzehn Leute eingeladen. Gekommen sind genau zwei, und einer davon hatte sich in der Tür geirrt. Das gebundene Exemplar habe ich trotzdem feierlich überreicht. Ein Jahr später war ich noch einmal dort, um eine Kollegin abzuholen, und da lag es, unter einem wackelnden Kopiergerät, damit es gerade steht. Aufgeschlagen hatte es, vorsichtig geschätzt, keiner von den neun aus der Danksagung. Das Kopiergerät steht seitdem tadellos, insofern hat meine Forschung durchaus etwas bewirkt."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Ich darf Ihnen erzählen, dass ich bei einem Hersteller von Zahnpasta war, und ich darf Ihnen erzählen, dass ich etwas entdeckt habe. Was genau, darf ich Ihnen nicht erzählen. Kurz vor der Abgabe erschienen zwei Juristen mit einem dicken schwarzen Stift, und danach sah mein viertes Kapitel aus wie ein Zebra. Ausgerechnet das vierte, auf das ich wirklich stolz bin. In der Universitätsbibliothek steht jetzt eine Fassung, in der nach den Worten „Daraus folgt überraschenderweise“ anderthalb leere Seiten kommen. Meine Eltern fragen bis heute, was denn nun daraus folgt. Gesperrt ist das Ganze für fünf Jahre, danach weiß es vermutlich ohnehin jeder Drogeriemarkt. Unterschrieben hatte ich das selbstverständlich selbst, gleich am ersten Tag, gemeinsam mit dem Formular für den Parkplatz."
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "An der Universität hatte ich sechs Semester lang Aufgaben gerechnet, in denen jede Kuh kugelförmig und jede Straße unendlich lang war. Dann saß ich plötzlich in einem kleinen Betrieb, der Prothesen herstellt, und jeden Mittwoch kam Herr Albrecht, dem beim Treppensteigen das künstliche Knie wegknickte. Er nahm das mit viel Humor, ich nicht. Das war mein Thema, das Knie von Herrn Albrecht. Wenn ich mich verrechnet hatte, dann sah ich das nicht am Rand meines Heftes, sondern auf der dritten Stufe. Ich habe noch nie so gründlich gearbeitet und so schlecht geschlafen. Im August ist er zum ersten Mal ohne Geländer hinaufgegangen, ganz langsam, und oben hat er sich umgedreht und gewinkt. Welche Note ich bekommen habe, müsste ich ehrlich gesagt nachschauen."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "In der Ausschreibung stand etwas von einer spannenden Fragestellung mit eigener Verantwortung. Die Verantwortung bestand darin, dass ich den Schlüssel für das Lager hatte. Am Anfang fand ich das noch lustig. Vormittags habe ich Kartons beschriftet, nachmittags Anrufe entgegengenommen, weil die zuständige Kollegin im Urlaub war, und zwar von April bis September. Eine richtige Angestellte hätte das Fünffache gekostet, das hat mir der Buchhalter sogar vorgerechnet, und zwar sichtlich begeistert. Für die eigentliche Untersuchung blieben mir die Abende. Wenn ich vorsichtig nachfragte, hieß es, Praxiserfahrung sei schließlich unbezahlbar, und da hatten sie vollkommen recht, sie haben sie ja auch kaum bezahlt. Meinem Nachfolger habe ich den Lagerschlüssel mitsamt einem kleinen Zettel übergeben. Darauf stand in großen Buchstaben nur ein einziges Wort, und zwar „Lauf“."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "Seit ich zwölf bin, wollte ich in die Werbung, früher habe ich sogar Anzeigen aus Zeitschriften ausgeschnitten und benotet. Für die Abschlussarbeit bin ich dann in eine Agentur gegangen, eine ziemlich berühmte, mit Bürohund und Tischkicker. Nach drei Wochen saß ich in einer Besprechung, in der elf erwachsene Menschen zwei Stunden lang darüber stritten, ob ein Joghurt eher mutig oder eher sinnlich sei. Ich habe in die Runde geschaut und gedacht, dreiundvierzig Jahre, so lange müsste ich das machen. Nett waren sie alle, der Hund ebenfalls, und die Arbeit ist richtig gut geworden. Aber seit Oktober studiere ich Lehramt. Manche Leute finden, ich hätte fünf Monate verschwendet. Ich finde, ich habe zweiundvierzig Jahre und sieben Monate gespart."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Mein Thema war, wie sich winzige Risse in Eisenbahnschienen ausbreiten. An unserer Hochschule existiert dafür genau ein Apparat, Baujahr 1987, den sich zwölf Studierende teilen und der bei feuchtem Wetter nicht funktioniert. Bei der Bahngesellschaft stand ich dann vor einem Messwagen, der so viel kostet wie ein Einfamilienhaus, und der zuständige Kollege sagte, probieren Sie ruhig ein bisschen herum. Außerdem besitzen die dort Aufzeichnungen aus dreißig Jahren, Kilometer für Kilometer, so etwas finden Sie in keiner Bibliothek. Mein Professor war regelrecht neidisch und hat mich zweimal besucht, angeblich meinetwegen. Geld gab es keins, und mein Büro hatte kein Fenster. Das war mir beides so etwas von egal. An der Hochschule würde ich heute noch darauf warten, dass es aufhört zu regnen."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Ganz Ohr“",
+      "cast": "Carsten Riemann, Moderator · Dorothea Leitner, Geräuschemacherin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Herzlich willkommen zu „Ganz Ohr“, liebe Hörerinnen und Hörer. Was Sie soeben vernommen haben, war kein galoppierendes Pferd, sondern eine sorgfältig geleerte Kokosnuss. Zerlegt hat sie Dorothea Leitner, die seit mehr als zwanzig Jahren für Hörspiele knistert, knarrt und klappert. Frau Leitner, Ihr Vater war beim Rundfunk beschäftigt, vermutlich hat er Ihnen die Tür geöffnet?"
+        },
+        {
+          "who": "Frau Leitner",
+          "text": "Geöffnet hat er dort tatsächlich ununterbrochen Türen, er war nämlich Pförtner, das Studio hat er allerdings niemals von innen gesehen. Ich selbst war als Sprecherin engagiert, eine Krankenschwester mit genau zwei Sätzen. Am Aufnahmetag lag der Geräuschemacher dann mit einem Hexenschuss im Bett, und der Regisseur fragte verzweifelt in die Runde, wer wenigstens eine knarrende Treppe zustande bringe. Beworben habe ich mich also nicht, sondern lediglich gemeldet, und mit einem altersschwachen Korbstuhl hat es funktioniert, bloß meine beiden Sätze sind hinterher gestrichen worden."
+        },
+        {
+          "who": "Moderator",
+          "text": "Ein Korbstuhl als Treppe, darauf muss man erst einmal kommen. Weshalb haben Sie das Mikrofon nicht einfach neben eine wirkliche Treppe gestellt? War das mit den damaligen Geräten technisch zu kompliziert?"
+        },
+        {
+          "who": "Frau Leitner",
+          "text": "Technisch wäre das überhaupt kein Problem gewesen, und gekostet hätte es ebenfalls nichts. Bloß nimmt es einem hinterher niemand ab, denn ein kräftiger Regenschauer hört sich in der Aufnahme an wie Speck in der Pfanne, eine schallende Ohrfeige wie ein zugeklapptes Taschenbuch und ein Pistolenschuss wie ein platzender Luftballon. Wir tragen alle eine genaue Vorstellung davon im Kopf, wie etwas zu klingen hat, und genau die muss ich bedienen, während die Wirklichkeit in meinem Beruf meistens eine herbe Enttäuschung bleibt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Dann verraten Sie unseren Hörerinnen und Hörern bitte ein paar Berufsgeheimnisse. Angenommen, jemand stapft nachts mutterseelenallein durch eine verschneite Landschaft. Wonach greifen Sie?"
+        },
+        {
+          "who": "Frau Leitner",
+          "text": "Nach einem Lederbeutel mit Kartoffelstärke, denn die knirscht beim Zusammendrücken wunderbar trocken, während echter Schnee im Studio schon nach wenigen Minuten bloß noch tropft. Anfänger versuchen es gern mit Sand, das hört sich jedoch unweigerlich nach Strandurlaub an. Zerknülltes Zeitungspapier ergibt dafür ein ordentliches Lagerfeuer, gebrochene Knochen gewinne ich aus Stangensellerie, und für einen auffliegenden Vogelschwarm genügen zwei Paar Lederhandschuhe. Nach anstrengenden Kriminalgeschichten bringe ich meiner Familie häufig Suppengemüse mit."
+        },
+        {
+          "who": "Moderator",
+          "text": "Damit ist mir mein nächster Krimiabend gründlich verdorben. In Ihrem Arbeitsraum sollen mehr als hundert Paar Schuhe stehen, womit also verbringen Sie die meiste Zeit, wenn jemand lediglich durch ein Zimmer gehen soll?"
+        },
+        {
+          "who": "Frau Leitner",
+          "text": "Die Schuhe sind bloß die Voraussetzung, ebenso wie Kies, Parkett oder Fliesen, das lernt man in einem halben Jahr. Wesentlich schwieriger ist die Frage, in welcher Verfassung jemand den Raum betritt. Eine Frau, die soeben ihre Kündigung erhalten hat, durchquert denselben Flur vollkommen anders als eine, die gleich heiraten wird. Ich lese deshalb das gesamte Manuskript, bevor ich einen einzigen Schritt mache, und überlege, was dieser Mensch gerade verheimlicht. Manche treten energisch mit der Ferse auf, bei anderen hört man förmlich das schlechte Gewissen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Davon möchte ich am Ende unserer Sendung unbedingt eine Kostprobe bekommen. Treten wir aber zunächst einen Schritt zurück und betrachten das Ganze etwas grundsätzlicher. Seit hundert Jahren wird dem Hörspiel regelmäßig der baldige Tod vorausgesagt, anfangs wegen des Kinos, später wegen des Fernsehens und neuerdings wegen der Streamingdienste. Trotzdem erreichen manche Produktionen ein Millionenpublikum. Was hat das Radio den bewegten Bildern eigentlich voraus?"
+        },
+        {
+          "who": "Frau Leitner",
+          "text": "Dass es keine liefert. Wenn ein Regisseur im Film eine unheimliche Villa benötigt, dann steht da eben eine Villa, und sämtliche Zuschauer sehen dieselbe. Bei mir knarrt bloß ein Gartentor, und schon hat jeder Einzelne ein vollkommen anderes Gebäude vor sich, meistens übrigens das unheimlichste, das er jemals betreten hat, und dagegen kommt keine Requisite der Welt an. Billiger, wie häufig behauptet wird, ist das keineswegs, an zehn Minuten arbeite ich mitunter zwei vollständige Tage. Und Nachlässigkeiten fallen ohne Bilder erst recht auf."
+        },
+        {
+          "who": "Moderator",
+          "text": "Kommen wir zur wahrscheinlich berühmtesten Hörspielsendung der Rundfunkgeschichte. 1938 ließ Orson Welles im amerikanischen Radio die Marsmenschen landen, und angeblich flohen daraufhin Millionen von Menschen aus ihren Häusern. Was ist an dieser schönen Geschichte eigentlich dran?"
+        },
+        {
+          "who": "Frau Leitner",
+          "text": "Es ist jedenfalls unsere liebste Legende, heutige Medienhistoriker gehen nämlich davon aus, dass die allermeisten Leute an jenem Abend eine beliebte Unterhaltungsshow auf einem anderen Sender verfolgten. Einige Verängstigte riefen tatsächlich bei der Polizei an, von einer landesweiten Flucht kann jedoch keine Rede sein. Aufgeblasen haben die Geschichte vor allem die Zeitungen, denen das Radio damals die Werbekunden abspenstig machte. Welles selbst beteuerte hinterher zerknirscht, nichts dergleichen beabsichtigt zu haben."
+        },
+        {
+          "who": "Moderator",
+          "text": "Kehren wir in die Gegenwart zurück, in der sich aus umfangreichen Sammlungen Tausende fertiger Geräusche herunterladen lassen, häufig sogar kostenlos. Werden Sie demnächst durch einen Mausklick ersetzt?"
+        },
+        {
+          "who": "Frau Leitner",
+          "text": "Das prophezeit man mir seit meinem ersten Arbeitstag, und für Brandung, Straßenverkehr oder ein fernes Gewitter greife ich selbstverständlich auf solche Sammlungen zurück. Sobald jedoch ein Mensch etwas anfasst, hilft mir keine Datei der Welt. Eine Tasse, die jemand wütend abstellt, muss genau in dem Augenblick aufsetzen, in dem ihm die Stimme versagt, und zwar jedes Mal ein wenig anders. Aus der Konserve wirkt dergleichen wie ein geliehener Wintermantel, vorhanden, aber niemals passend."
+        },
+        {
+          "who": "Moderator",
+          "text": "In Ihrer letzten Produktion hört man an einer Stelle sekundenlang überhaupt nichts. Ich gebe zu, ich habe nachgesehen, ob mein Radio noch angeschlossen ist. Oder steckte dahinter am Ende doch eine Absicht?"
+        },
+        {
+          "who": "Frau Leitner",
+          "text": "Selbstverständlich, und bei Ihnen hat sie offenbar bestens funktioniert. Vier Sekunden ohne jeden Laut sind im Radio eine Ewigkeit, und selbst wer gerade Kartoffeln schält, hält unwillkürlich inne. Pausen setze ich mittlerweile ebenso sorgfältig wie Geräusche, denn nach einem heftigen Streit erzählt eine zufallende Tür verhältnismäßig wenig, das Schweigen danach hingegen alles. Den Redaktionen muss ich das allerdings jedes Mal aufs Neue abringen, weil dort irgendjemand grundsätzlich eine Störung vermutet und vorsichtshalber Musik darunterlegen möchte."
+        },
+        {
+          "who": "Moderator",
+          "text": "Nach so vielen Berufsjahren bringt Sie vermutlich nichts mehr in Verlegenheit, oder gibt es etwas, woran Sie bis heute verzweifeln? Ich tippe auf quietschende Reifen."
+        },
+        {
+          "who": "Frau Leitner",
+          "text": "Reifen sind ausgesprochen dankbar, dafür genügen eine alte Wärmflasche und eine Glasplatte, und knarrende Türen führe ich Ihnen in vierzehn Varianten vor. Verzweifelt bin ich an einer Umarmung, denn im wirklichen Leben vernimmt man dabei so gut wie nichts, vielleicht einen Ärmel, vielleicht einen Atemzug. Nimmt man zu wenig, bekommt niemand mit, dass überhaupt etwas geschieht, nimmt man zu viel, denkt das Publikum an einen Umzug. An vier Sekunden Versöhnung habe ich neulich einen kompletten Vormittag gearbeitet, gemeinsam mit zwei Wollpullovern."
+        },
+        {
+          "who": "Moderator",
+          "text": "Angenommen, jemand ist durch unsere Unterhaltung neugierig geworden. Sollte er sich als Nächstes ein ordentliches Mikrofon anschaffen?"
+        },
+        {
+          "who": "Frau Leitner",
+          "text": "Verboten ist das nicht, notwendig freilich ebenso wenig. Wesentlich mehr hätte er davon, sich einmal zehn Minuten lang mit geschlossenen Augen in die eigene Küche zu setzen und aufmerksam auf den Kühlschrank, die Heizung und die Schritte der Nachbarin zu horchen, also auf lauter Dinge, die man gewöhnlich seit Jahren überhört. Das Lieblingslied darf hinterher gern wieder laufen. Meine Tochter erkennt inzwischen bereits am Klang der Haustür, in welcher Laune ich nach Hause komme, leider."
+        },
+        {
+          "who": "Moderator",
+          "text": "Bekommen wir jetzt noch die versprochene Kostprobe, also das schlechte Gewissen auf Parkett?"
+        },
+        {
+          "who": "Frau Leitner",
+          "text": "Sehr gern, achten Sie bitte auf die linke Ferse. So, das war jemand, der heimlich das letzte Stück Kuchen gegessen hat."
+        },
+        {
+          "who": "Moderator",
+          "text": "Eindeutig schuldig. Und Ihr persönliches Lieblingsgeräusch?"
+        },
+        {
+          "who": "Frau Leitner",
+          "text": "Das leise Klicken, wenn im Studio das rote Licht erlischt, denn danach darf ich endlich wieder stolpern, ohne jemanden überzeugen zu müssen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Vielen Dank, Frau Leitner. Und Ihnen, liebe Hörerinnen und Hörer, wünsche ich einen Abend mit ausgesprochen interessanten Kühlschränken."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Glückliche Zufälle in der Forschung“",
+      "cast": "Dr. Philipp Hinrichs, Moderator der Ringvorlesung · Prof. Dr. Annegret Sommerfeld, Referentin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Guten Abend und herzlich willkommen zur fünften Veranstaltung unserer Ringvorlesung „Wie Wissen entsteht“. Bisher haben wir über Experimente, Statistiken und Gutachter gesprochen, also über alles, was sich in der Wissenschaft planen lässt. Heute geht es um den Rest. Prof. Dr. Annegret Sommerfeld lehrt Wissenschaftsgeschichte und sammelt seit vielen Jahren Entdeckungen, mit denen niemand gerechnet hatte. Frau Sommerfeld, wir sind gespannt."
+          ],
+          "text": "Guten Abend und herzlich willkommen zur fünften Veranstaltung unserer Ringvorlesung „Wie Wissen entsteht“. Bisher haben wir über Experimente, Statistiken und Gutachter gesprochen, also über alles, was sich in der Wissenschaft planen lässt. Heute geht es um den Rest. Prof. Dr. Annegret Sommerfeld lehrt Wissenschaftsgeschichte und sammelt seit vielen Jahren Entdeckungen, mit denen niemand gerechnet hatte. Frau Sommerfeld, wir sind gespannt."
+        },
+        {
+          "who": "Prof. Sommerfeld",
+          "paragraphs": [
+            "Vielen Dank, Herr Hinrichs. Meine Großmutter fand beim Suchen ihrer Brille regelmäßig verschollene Rechnungen, Schlüssel und einmal sogar einen Verlobungsring. Unordnung, behauptete sie, sei eben auch eine Methode. Als junge Historikerin habe ich darüber gelächelt, denn Wissenschaft stellte ich mir als sorgfältig geplante Angelegenheit vor, mit Fragestellung, Versuch und Ergebnis, stets in dieser Reihenfolge, jedenfalls hatte man es uns im Studium so beigebracht. Inzwischen weiß ich, dass erstaunlich viele bedeutende Entdeckungen eher in der Handtasche meiner Großmutter hätten stattfinden können.",
+            "Das passende Wort dafür verdanken wir einem englischen Schriftsteller. Horace Walpole berichtete 1754 in einem Brief von einem persischen Märchen, in dem drei Prinzen aus Serendip, so hieß früher Sri Lanka, unterwegs fortwährend Dinge entdecken, nach denen sie überhaupt nicht gesucht haben. Diese Begabung taufte er Serendipity, und in der deutschen Fachsprache sagt man heute Serendipität. Gemeint ist damit weit mehr als bloßes Glück, denn die Prinzen stolpern nicht über einen Schatz, sondern bemerken winzige Spuren am Wegesrand und ziehen daraus die richtigen Schlüsse.",
+            "Das berühmteste Beispiel kennen Sie vermutlich. Im September 1928 kehrte Alexander Fleming aus dem Sommerurlaub in sein Londoner Labor zurück, das selbst wohlwollende Kollegen als unaufgeräumt bezeichneten. Vor der Abreise hatte er einen ganzen Stapel Schalen mit Bakterien stehen gelassen, und in einer davon war unterdessen Schimmel gewachsen. Auf den ersten Blick handelte es sich um einen gewöhnlichen Fall für den Abfalleimer, und die meisten von uns hätten das verdorbene Exemplar kurzerhand weggeworfen. Fleming hingegen stutzte, denn rings um den Pilz waren sämtliche Bakterien verschwunden.",
+            "An dieser Stelle enden die meisten Erzählungen, obwohl der interessantere Teil erst beginnt. Fleming veröffentlichte seine Beobachtung pflichtbewusst, bloß interessierte sich kaum jemand dafür. Ihm selbst gelang es nicht, den empfindlichen Wirkstoff in brauchbaren Mengen herzustellen, sodass er sich schließlich anderen Fragen zuwandte. Erst zehn Jahre später stieß eine Arbeitsgruppe in Oxford auf den vergessenen Aufsatz und entwickelte daraus mit gewaltigem Aufwand ein Medikament, zumal der Zweite Weltkrieg den Bedarf an wirksamen Mitteln gegen entzündete Wunden dramatisch steigerte. Der Zufall hatte vielleicht fünf Minuten gedauert, die eigentliche Arbeit beanspruchte mehr als ein Jahrzehnt.",
+            "Dasselbe Muster begegnet uns 1938 in New Jersey. Der Chemiker Roy Plunkett experimentierte mit Gasen für Kühlschränke, und eines Morgens strömte aus einer angeblich vollen Stahlflasche nichts mehr heraus. Naheliegend wäre es gewesen, den Behälter zurückzugeben und einen neuen zu bestellen. Plunkett stellte ihn jedoch auf die Waage, und die zeigte noch genauso viel an wie vorher. Irgendetwas musste sich also darin befinden, weshalb er die Flasche kurz entschlossen aufsägen ließ und ein weißes, wachsartiges Pulver entdeckte, an dem einfach nichts haften wollte. Heutzutage liegt darauf vermutlich Ihr Spiegelei.",
+            "Mitunter besteht das Glück sogar in einem handfesten Misserfolg. Spencer Silver sollte 1968 bei einem amerikanischen Konzern einen besonders starken Klebstoff entwickeln, geeignet für den Flugzeugbau. Heraus kam das genaue Gegenteil, nämlich eine Masse, die zwar überall haftete, sich aber mühelos wieder ablösen ließ. Jahrelang pries er seine merkwürdige Erfindung vergeblich in sämtlichen Abteilungen an. Dann erinnerte sich ein Kollege daran, der im Kirchenchor sang und dem ständig die Lesezeichen aus dem Gesangbuch fielen. Aus den klebenden Zettelchen wurde ein Produkt, ohne das heute wahrscheinlich keine einzige Abschlussarbeit fertig würde.",
+            "Noch eindrucksvoller finde ich einen Fall aus der Astronomie. 1964 ärgerten sich Arno Penzias und Robert Wilson über ein schwaches Rauschen in ihrer Antenne, das weder tagsüber noch nachts verschwand, gleichgültig, in welche Richtung sie das Gerät drehten. Zunächst verdächtigten sie ein Taubenpaar, das sich darin häuslich eingerichtet hatte. Also wurden die Vögel umgesiedelt, und zwei künftige Nobelpreisträger schrubbten eigenhändig deren Hinterlassenschaften weg. Das Rauschen blieb. Eine andere Arbeitsgruppe, nur eine knappe Autostunde entfernt, bereitete währenddessen die gezielte Suche nach genau diesem Signal vor, dem Nachhall des Urknalls. Gefunden hatten es ausgerechnet diejenigen, die es unbedingt loswerden wollten.",
+            "Handelt es sich dabei um seltene Ausnahmen? Ein kanadischer Psychologe wollte es genauer wissen und setzte sich ein Jahr lang in vier biologische Labore, um sämtliche Besprechungen aufzuzeichnen. Ungefähr die Hälfte aller Ergebnisse, so stellte sich heraus, widersprach den Erwartungen. Noch aufschlussreicher war allerdings, wie die Beteiligten damit umgingen. Beinahe automatisch nahmen sie an, sie selbst hätten etwas falsch gemacht, eine Probe verunreinigt oder ein Gerät verkehrt eingestellt. Meistens stimmte das ja auch, und erst wenn sich die Abweichung hartnäckig wiederholte, begannen sie über eine neue Erklärung nachzudenken.",
+            "Was also braucht man, um in der Forschung Glück zu haben? Zunächst einmal gründliches Fachwissen, denn wer nicht weiß, was normal ist, dem fällt auch nichts Ungewöhnliches auf. Bereits 1854 behauptete Louis Pasteur, der Zufall begünstige nur den vorbereiteten Geist. Hinzukommen muss eine Neugier, die stärker ist als der verständliche Wunsch, endlich fertig zu werden. Und schließlich benötigt man etwas, das sich mit keinem Geld der Welt nachträglich kaufen lässt, nämlich Zeit. Wer unter ständigem Druck arbeitet, wirft die verschimmelte Schale weg und fängt von vorn an.",
+            "Gerade daran mangelt es heutzutage vielerorts. In Förderanträgen sollen Wissenschaftler auf zwanzig Seiten darlegen, was sie in drei Jahren herausgefunden haben werden. Fleming hätte vermutlich ankündigen müssen, er plane, im Sommer nicht aufzuräumen. Wer dagegen ehrlich zugibt, dass er selbst noch nicht weiß, wonach er eigentlich sucht, hat gegenüber der Konkurrenz ausgesprochen geringe Aussichten. Einige Stiftungen haben daraus Konsequenzen gezogen und finanzieren mittlerweile ausdrücklich auch Vorhaben ohne festgelegtes Ziel, wenn auch in bescheidenem Umfang.",
+            "Überschätzen sollte man den Zufall trotzdem nicht. Solche Geschichten sind beliebt, weil sie so tröstlich klingen, als könnte jedem von uns jederzeit dasselbe widerfahren. Von den unzähligen verschimmelten Proben, die völlig zu Recht im Abfall gelandet sind, erzählt natürlich niemand. Außerdem besteht Forschung zum weitaus größten Teil aus geduldiger Kleinarbeit, und ohne diese Kleinarbeit hätte Fleming überhaupt nicht gewusst, wie eine gewöhnliche Bakterienschale auszusehen hat. Der Zufall klopft zwar gelegentlich an, die Tür öffnen muss man ihm allerdings selbst.",
+            "Zum Schluss gebe ich Ihnen eine kleine Hausaufgabe mit. Achten Sie in dieser Woche auf eine einzige Sache, die anders verläuft als erwartet, und fragen Sie sich fünf Minuten lang, weshalb, bevor Sie sich ärgern. Meine Großmutter hat ihre Brille übrigens doch noch gefunden, und zwar im Kühlschrank, gleich neben der Butter, nach der sie seit drei Tagen gesucht hatte. Herzlichen Dank."
+          ],
+          "text": "Vielen Dank, Herr Hinrichs. Meine Großmutter fand beim Suchen ihrer Brille regelmäßig verschollene Rechnungen, Schlüssel und einmal sogar einen Verlobungsring. Unordnung, behauptete sie, sei eben auch eine Methode. Als junge Historikerin habe ich darüber gelächelt, denn Wissenschaft stellte ich mir als sorgfältig geplante Angelegenheit vor, mit Fragestellung, Versuch und Ergebnis, stets in dieser Reihenfolge, jedenfalls hatte man es uns im Studium so beigebracht. Inzwischen weiß ich, dass erstaunlich viele bedeutende Entdeckungen eher in der Handtasche meiner Großmutter hätten stattfinden können. Das passende Wort dafür verdanken wir einem englischen Schriftsteller. Horace Walpole berichtete 1754 in einem Brief von einem persischen Märchen, in dem drei Prinzen aus Serendip, so hieß früher Sri Lanka, unterwegs fortwährend Dinge entdecken, nach denen sie überhaupt nicht gesucht haben. Diese Begabung taufte er Serendipity, und in der deutschen Fachsprache sagt man heute Serendipität. Gemeint ist damit weit mehr als bloßes Glück, denn die Prinzen stolpern nicht über einen Schatz, sondern bemerken winzige Spuren am Wegesrand und ziehen daraus die richtigen Schlüsse. Das berühmteste Beispiel kennen Sie vermutlich. Im September 1928 kehrte Alexander Fleming aus dem Sommerurlaub in sein Londoner Labor zurück, das selbst wohlwollende Kollegen als unaufgeräumt bezeichneten. Vor der Abreise hatte er einen ganzen Stapel Schalen mit Bakterien stehen gelassen, und in einer davon war unterdessen Schimmel gewachsen. Auf den ersten Blick handelte es sich um einen gewöhnlichen Fall für den Abfalleimer, und die meisten von uns hätten das verdorbene Exemplar kurzerhand weggeworfen. Fleming hingegen stutzte, denn rings um den Pilz waren sämtliche Bakterien verschwunden. An dieser Stelle enden die meisten Erzählungen, obwohl der interessantere Teil erst beginnt. Fleming veröffentlichte seine Beobachtung pflichtbewusst, bloß interessierte sich kaum jemand dafür. Ihm selbst gelang es nicht, den empfindlichen Wirkstoff in brauchbaren Mengen herzustellen, sodass er sich schließlich anderen Fragen zuwandte. Erst zehn Jahre später stieß eine Arbeitsgruppe in Oxford auf den vergessenen Aufsatz und entwickelte daraus mit gewaltigem Aufwand ein Medikament, zumal der Zweite Weltkrieg den Bedarf an wirksamen Mitteln gegen entzündete Wunden dramatisch steigerte. Der Zufall hatte vielleicht fünf Minuten gedauert, die eigentliche Arbeit beanspruchte mehr als ein Jahrzehnt. Dasselbe Muster begegnet uns 1938 in New Jersey. Der Chemiker Roy Plunkett experimentierte mit Gasen für Kühlschränke, und eines Morgens strömte aus einer angeblich vollen Stahlflasche nichts mehr heraus. Naheliegend wäre es gewesen, den Behälter zurückzugeben und einen neuen zu bestellen. Plunkett stellte ihn jedoch auf die Waage, und die zeigte noch genauso viel an wie vorher. Irgendetwas musste sich also darin befinden, weshalb er die Flasche kurz entschlossen aufsägen ließ und ein weißes, wachsartiges Pulver entdeckte, an dem einfach nichts haften wollte. Heutzutage liegt darauf vermutlich Ihr Spiegelei. Mitunter besteht das Glück sogar in einem handfesten Misserfolg. Spencer Silver sollte 1968 bei einem amerikanischen Konzern einen besonders starken Klebstoff entwickeln, geeignet für den Flugzeugbau. Heraus kam das genaue Gegenteil, nämlich eine Masse, die zwar überall haftete, sich aber mühelos wieder ablösen ließ. Jahrelang pries er seine merkwürdige Erfindung vergeblich in sämtlichen Abteilungen an. Dann erinnerte sich ein Kollege daran, der im Kirchenchor sang und dem ständig die Lesezeichen aus dem Gesangbuch fielen. Aus den klebenden Zettelchen wurde ein Produkt, ohne das heute wahrscheinlich keine einzige Abschlussarbeit fertig würde. Noch eindrucksvoller finde ich einen Fall aus der Astronomie. 1964 ärgerten sich Arno Penzias und Robert Wilson über ein schwaches Rauschen in ihrer Antenne, das weder tagsüber noch nachts verschwand, gleichgültig, in welche Richtung sie das Gerät drehten. Zunächst verdächtigten sie ein Taubenpaar, das sich darin häuslich eingerichtet hatte. Also wurden die Vögel umgesiedelt, und zwei künftige Nobelpreisträger schrubbten eigenhändig deren Hinterlassenschaften weg. Das Rauschen blieb. Eine andere Arbeitsgruppe, nur eine knappe Autostunde entfernt, bereitete währenddessen die gezielte Suche nach genau diesem Signal vor, dem Nachhall des Urknalls. Gefunden hatten es ausgerechnet diejenigen, die es unbedingt loswerden wollten. Handelt es sich dabei um seltene Ausnahmen? Ein kanadischer Psychologe wollte es genauer wissen und setzte sich ein Jahr lang in vier biologische Labore, um sämtliche Besprechungen aufzuzeichnen. Ungefähr die Hälfte aller Ergebnisse, so stellte sich heraus, widersprach den Erwartungen. Noch aufschlussreicher war allerdings, wie die Beteiligten damit umgingen. Beinahe automatisch nahmen sie an, sie selbst hätten etwas falsch gemacht, eine Probe verunreinigt oder ein Gerät verkehrt eingestellt. Meistens stimmte das ja auch, und erst wenn sich die Abweichung hartnäckig wiederholte, begannen sie über eine neue Erklärung nachzudenken. Was also braucht man, um in der Forschung Glück zu haben? Zunächst einmal gründliches Fachwissen, denn wer nicht weiß, was normal ist, dem fällt auch nichts Ungewöhnliches auf. Bereits 1854 behauptete Louis Pasteur, der Zufall begünstige nur den vorbereiteten Geist. Hinzukommen muss eine Neugier, die stärker ist als der verständliche Wunsch, endlich fertig zu werden. Und schließlich benötigt man etwas, das sich mit keinem Geld der Welt nachträglich kaufen lässt, nämlich Zeit. Wer unter ständigem Druck arbeitet, wirft die verschimmelte Schale weg und fängt von vorn an. Gerade daran mangelt es heutzutage vielerorts. In Förderanträgen sollen Wissenschaftler auf zwanzig Seiten darlegen, was sie in drei Jahren herausgefunden haben werden. Fleming hätte vermutlich ankündigen müssen, er plane, im Sommer nicht aufzuräumen. Wer dagegen ehrlich zugibt, dass er selbst noch nicht weiß, wonach er eigentlich sucht, hat gegenüber der Konkurrenz ausgesprochen geringe Aussichten. Einige Stiftungen haben daraus Konsequenzen gezogen und finanzieren mittlerweile ausdrücklich auch Vorhaben ohne festgelegtes Ziel, wenn auch in bescheidenem Umfang. Überschätzen sollte man den Zufall trotzdem nicht. Solche Geschichten sind beliebt, weil sie so tröstlich klingen, als könnte jedem von uns jederzeit dasselbe widerfahren. Von den unzähligen verschimmelten Proben, die völlig zu Recht im Abfall gelandet sind, erzählt natürlich niemand. Außerdem besteht Forschung zum weitaus größten Teil aus geduldiger Kleinarbeit, und ohne diese Kleinarbeit hätte Fleming überhaupt nicht gewusst, wie eine gewöhnliche Bakterienschale auszusehen hat. Der Zufall klopft zwar gelegentlich an, die Tür öffnen muss man ihm allerdings selbst. Zum Schluss gebe ich Ihnen eine kleine Hausaufgabe mit. Achten Sie in dieser Woche auf eine einzige Sache, die anders verläuft als erwartet, und fragen Sie sich fünf Minuten lang, weshalb, bevor Sie sich ärgern. Meine Großmutter hat ihre Brille übrigens doch noch gefunden, und zwar im Kühlschrank, gleich neben der Butter, nach der sie seit drei Tagen gesucht hatte. Herzlichen Dank."
+        },
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Herzlichen Dank, Frau Sommerfeld, für diesen Fund, mit dem ich tatsächlich gerechnet hatte. Nächste Woche sprechen wir über berühmte Irrtümer, und jetzt sind Sie an der Reihe, liebe Gäste."
+          ],
+          "text": "Herzlichen Dank, Frau Sommerfeld, für diesen Fund, mit dem ich tatsächlich gerechnet hatte. Nächste Woche sprechen wir über berühmte Irrtümer, und jetzt sind Sie an der Reihe, liebe Gäste."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in A, Thema 1: Farben in Korea (346 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "In meiner ersten Woche in Deutschland hat mir eine sehr nette Kommilitonin eine Geburtstagskarte geschenkt. Darauf stand mein Name, groß und in leuchtendem Rot. Ich bin blass geworden und habe nur leise Danke gesagt. Bei uns in Korea schreibt man nämlich nach altem Brauch einen Namen nur dann in Rot, wenn die Person gestorben ist.",
+        "Deshalb möchte ich dir heute von Farben erzählen. Zuerst geht es um Rot und Weiß, danach um die Farben, die man bei Festen trägt, und am Ende um das, was sich gerade verändert.",
+        "Fangen wir mit Rot an. Das ist eigentlich keine böse Farbe, im Gegenteil. Rot soll Unglück vertreiben, und deshalb isst man bei uns in der längsten Nacht des Jahres eine Suppe aus roten Bohnen. Nur bei Namen ist man vorsichtig. Viele junge Leute halten das für Aberglauben, aber ausprobieren möchte es trotzdem niemand. Mit Weiß ist es ähnlich kompliziert. Früher war Weiß bei uns die Farbe der Trauer. Heute geht man zu einer Beerdigung in Schwarz, so wie hier, aber die Blumen sind immer noch weiß.",
+        "Auch bei Festen spielen Farben eine große Rolle. Zum ersten Geburtstag trägt ein Kind oft Kleidung mit bunten Streifen, und bei Hochzeiten erkennt man die Mütter sofort: Die Mutter der Braut trägt meistens Rosa, die Mutter des Bräutigams Hellblau. Das ist sehr praktisch, weil man gleich weiß, bei wem man sich vorstellen muss. Auf der Hochzeit meiner Cousine hatten die beiden allerdings vorher nicht miteinander telefoniert und kamen beide in Rosa. Darüber spricht unsere Familie bis heute.",
+        "Und was verändert sich? Der Alltag in Seoul ist ziemlich grau geworden. Fast alle Autos sind weiß, grau oder schwarz, und im Winter tragen viele dieselben langen schwarzen Jacken. Wenn jemand in einem gelben Mantel in die U-Bahn steigt, schauen alle kurz auf. Ich finde das schade, denn Farben sind die billigste Art, anderen den Tag zu verschönern.",
+        "Meiner Kommilitonin habe ich die Geschichte mit der Karte erst nach einem Jahr erzählt. Seitdem schreibt sie meinen Namen in Grün, Blau und Lila, zur Sicherheit mit drei verschiedenen Stiften. Vielen Dank, dass du mir zugehört hast."
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "B",
+          "text": "Du hast mit einer Geburtstagskarte angefangen, auf der dein Name in Rot stand, und das bedeutet in Korea nichts Gutes. Dann hast du erklärt, dass Rot sonst Unglück vertreibt und dass Weiß früher die Farbe der Trauer war. Bei Hochzeiten tragen die Mütter Rosa und Hellblau, damit man sie unterscheiden kann. Zum Schluss hast du bedauert, dass der Alltag immer grauer wird. Besonders gut hat mir gefallen, dass Farben für dich die billigste Art sind, anderen den Tag zu verschönern."
+        },
+        {
+          "who": "B",
+          "text": "Mich würde interessieren, ob du selbst an die Sache mit dem roten Stift glaubst."
+        },
+        {
+          "who": "A",
+          "text": "Eigentlich nicht. Aber als ich neulich nur noch einen roten Kugelschreiber hatte, habe ich die Postkarte an meinen Bruder lieber erst am nächsten Tag geschrieben. Man weiß ja nie."
+        },
+        {
+          "who": "B",
+          "text": "Und gab es umgekehrt deutsche Farben, die dich überrascht haben?"
+        },
+        {
+          "who": "A",
+          "text": "Ja, die Mülltonnen. Ich habe zwei Monate gebraucht, bis ich Gelb, Blau, Braun und Schwarz auswendig konnte. Mein Nachbar nimmt das mindestens so ernst wie meine Großmutter die roten Namen."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 3: „Ich bin Ich, und hoffe, es immer mehr zu werden.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "B",
+          "text": "Ich finde den Satz auf den ersten Blick komisch. Entweder ich bin ich, oder ich bin es nicht. Wie soll man das denn immer mehr werden?"
+        },
+        {
+          "who": "A",
+          "text": "Ich verstehe ihn so, dass man am Anfang vieles nur übernimmt, von den Eltern, von der Schule, von Freunden. Und erst mit der Zeit merkt man, was davon wirklich zu einem passt."
+        },
+        {
+          "who": "B",
+          "text": "Dann müsste man eigentlich nicht mehr werden, sondern weniger. Man lässt weg, was nicht zu einem gehört."
+        },
+        {
+          "who": "A",
+          "text": "Das ist ein schöner Gedanke. So wie bei einem Bildhauer, der so lange Stein wegnimmt, bis man die Figur sieht."
+        },
+        {
+          "who": "B",
+          "text": "Aber ist das nicht ein bisschen egoistisch? Wenn jeder nur damit beschäftigt ist, er selbst zu werden, wer bringt dann den Müll raus?"
+        },
+        {
+          "who": "A",
+          "text": "Den kann man auch als man selbst rausbringen. Außerdem hat sie das vor über hundert Jahren geschrieben, als Malerin. Damals war eine Frau zuerst die Tochter von jemandem und danach die Ehefrau von jemandem."
+        },
+        {
+          "who": "B",
+          "text": "Stimmt, daran hatte ich nicht gedacht. Dann ist der Satz sogar ziemlich mutig."
+        },
+        {
+          "who": "A",
+          "text": "Und gleichzeitig bescheiden. Sie sagt ja nicht, ich bin fertig. Sie sagt, ich hoffe."
+        },
+        {
+          "who": "B",
+          "text": "Mir ging es so ähnlich, als ich hierhergekommen bin. In der neuen Sprache konnte ich zuerst nur höflich sein, aber nicht witzig. Da hat mir ein Stück von mir gefehlt."
+        },
+        {
+          "who": "A",
+          "text": "Und jetzt bist du wieder witzig?"
+        },
+        {
+          "who": "B",
+          "text": "Auf Deutsch ungefähr zu sechzig Prozent."
+        },
+        {
+          "who": "A",
+          "text": "Dann passt der Satz doch genau zu dir. Du bist du, und die restlichen vierzig Prozent werden bestimmt auch noch."
+        }
+      ]
+    }
+  }
+}

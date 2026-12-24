@@ -1,0 +1,1289 @@
+{
+  "id": 10,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden. Markieren Sie Ihre Lösungen für die Aufgaben 1–6 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "intro": "In einem Naturmagazin lesen Sie den folgenden Artikel:",
+      "title": "Das Rätsel der Aale",
+      "paragraphs": [
+        "Kaum ein Tier hat sich der Wissenschaft hartnäckiger widersetzt als der Europäische Aal. Der griechische Gelehrte Aristoteles schnitt zahllose Exemplare auf, ohne jemals Eier oder Fortpflanzungsorgane zu entdecken. {{0}} Diese Erklärung hielt sich, so abenteuerlich sie heute anmutet, beinahe zweitausend Jahre lang.",
+        "Erst 1777 identifizierte der Anatom Carlo Mondini in Bologna die unscheinbaren Eierstöcke eines Weibchens. {{1}} Auf der Suche nach ihnen sezierte 1876 in Triest ein knapp zwanzigjähriger Student rund vierhundert Aale, gelangte jedoch zu keinem eindeutigen Ergebnis. Sein Name war Sigmund Freud, und später wandte er sich lieber den Abgründen der menschlichen Seele zu.",
+        "Ebenso unerklärlich erschien, weshalb offenbar niemand jemals Aallarven zu Gesicht bekommen hatte. {{2}} Zwei italienische Zoologen hielten einige dieser durchsichtigen Geschöpfe im Aquarium und erlebten 1896 eine Überraschung, denn innerhalb weniger Wochen verwandelten sich die vermeintlichen Meeresfische in junge Aale.",
+        "Ungeklärt blieb allerdings, an welchem Ort die lange Reise der Larven beginnt. 1904 fing der dänische Biologe Johannes Schmidt in der Nähe der Färöer, also weit draußen im Atlantik, ein einzelnes Exemplar. {{3}} Sein Gedankengang war ebenso einfach wie überzeugend: Je kleiner die gefangenen Larven, desto näher musste ihr Geburtsort liegen.",
+        "1922 zog Schmidt schließlich Bilanz und teilte mit, dass die winzigsten Exemplare ausnahmslos aus der Sargassosee stammten, einem algenreichen Meeresgebiet südlich der Bermudainseln, mehrere Tausend Kilometer von den europäischen Flüssen entfernt. {{4}} Auch dort hat nämlich bis heute niemand laichende Aale beobachtet oder auch nur ein einziges Ei gefunden.",
+        "Einen entscheidenden Schritt weiter kam man erst 2022. Ein internationales Forschungsteam hatte auf den Azoren 26 wanderbereite Weibchen mit Satellitensendern ausgestattet, die sich nach einer festgelegten Frist selbstständig ablösten, an die Oberfläche trieben und ihre Position übermittelten. {{5}} Erstmals war somit unmittelbar nachgewiesen, dass ausgewachsene Tiere das vermutete Laichgebiet tatsächlich ansteuern.",
+        "Für die Aale selbst könnte diese Erkenntnis allerdings zu spät kommen. {{6}} Verantwortlich dafür sind verbaute Flüsse, eingeschleppte Parasiten und nicht zuletzt Schmuggler, die den gläsernen Nachwuchs zu Höchstpreisen nach Asien verkaufen. Da eine Nachzucht in größerem Maßstab trotz jahrzehntelanger Bemühungen bislang nicht gelungen ist, hängt das Überleben der Art von einer Wanderung ab, die ihre letzten Geheimnisse noch immer nicht preisgegeben hat."
+      ],
+      "sentences": [
+        {
+          "letter": "a",
+          "text": "Streng genommen handelte es sich dabei jedoch um einen bloßen Indizienbeweis."
+        },
+        {
+          "letter": "b",
+          "text": "Wenige Monate später gelang es ihm sogar, die ausgewachsenen Tiere dort beim Laichen zu beobachten."
+        },
+        {
+          "letter": "c",
+          "text": "Der Zufallsfund ließ ihn nicht mehr los, weshalb er fast zwei Jahrzehnte lang den gesamten Nordatlantik durchkämmte."
+        },
+        {
+          "letter": "d",
+          "text": "Seit den Achtzigerjahren ist die Zahl der Jungtiere, die Europas Küsten erreichen, um weit über neunzig Prozent eingebrochen."
+        },
+        {
+          "letter": "e",
+          "text": "Geräuchert oder in Gelee eingelegt, gilt der fettreiche Fisch nicht nur in Norddeutschland seit Jahrhunderten als Delikatesse für besondere Anlässe."
+        },
+        {
+          "letter": "f",
+          "text": "Dabei waren sie längst beschrieben worden, nur hatte man die glasklaren Wesen irrtümlich für eine eigenständige Fischart gehalten."
+        },
+        {
+          "letter": "g",
+          "text": "Einige davon meldeten sich nach monatelangem Schweigen mitten aus der Sargassosee."
+        },
+        {
+          "letter": "h",
+          "text": "Männliche Geschlechtsorgane blieben der Forschung dagegen noch fast ein Jahrhundert lang verborgen."
+        }
+      ],
+      "example": {
+        "letter": "z",
+        "text": "Daraus schloss er, dass die Tiere elternlos aus dem Schlamm der Gewässer entstehen müssten."
+      },
+      "items": [
+        {
+          "no": "1",
+          "answer": "h"
+        },
+        {
+          "no": "2",
+          "answer": "f"
+        },
+        {
+          "no": "3",
+          "answer": "c"
+        },
+        {
+          "no": "4",
+          "answer": "a"
+        },
+        {
+          "no": "5",
+          "answer": "g"
+        },
+        {
+          "no": "6",
+          "answer": "d"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie den folgenden Text. In welchem Textabsatz a–e finden Sie die Antworten auf die Fragen 7–12? Es gibt jeweils nur eine richtige Lösung. Jeder Absatz kann Antworten auf mehrere Fragen enthalten. Markieren Sie Ihre Lösungen für die Aufgaben 7–12 auf dem Antwortbogen.",
+      "title": "Meine Vorfahren aus dem Labor",
+      "sections": [
+        {
+          "letter": "a",
+          "text": "Zu meinem fünfzigsten Geburtstag überreichten mir meine Geschwister ein flaches Päckchen, in dem sich ein Plastikröhrchen für eine Speichelprobe befand. Sechs Wochen nach der Einsendung erfuhr ich anhand einer farbenfrohen Landkarte, dass meine Vorfahren zu 21 Prozent aus Skandinavien stammten. Einen ganzen Abend lang fühlte ich mich als später Nachkomme der Wikinger, betrachtete mein schütteres Haar mit ungewohnter Nachsicht und ertappte mich dabei, wie ich im Internet die Preise für handgeschnitzte Trinkhörner verglich. Meine Frau fand das alles sehr komisch. Im Büro erzählte ich jedem davon, ob er es hören wollte oder nicht. Im Jahr darauf aktualisierte der Anbieter seine Datenbank und setzte mich per E-Mail davon in Kenntnis, dass sich meine Herkunft geändert habe. Von den Wikingern war keine Rede mehr. An ihre Stelle waren über Nacht 19 Prozent Osteuropa getreten, und ich begann mich zu fragen, wofür meine Geschwister eigentlich bezahlt hatten."
+        },
+        {
+          "letter": "b",
+          "text": "Die Antwort fällt ernüchternd aus. Geworben wird vorzugsweise mit einer Reise in die eigene Vergangenheit, doch genau diese Reise findet überhaupt nicht statt. In Wirklichkeit vergleicht das Labor einige Hunderttausend Stellen des Erbguts mit den Daten von Menschen, die heute in einer bestimmten Region zu Hause sind und deren Großeltern nach eigener Auskunft ebenfalls von dort stammten. Wo sich die Ahnen dieser Menschen vor tausend Jahren aufgehalten haben, lässt sich daraus bestenfalls erahnen. Wie beliebig die Prozentzahlen ausfallen, führten 2019 zwei kanadische Zwillingsschwestern vor. Obwohl sich ihr Erbgut praktisch nicht unterscheidet, bescheinigte ihnen ein und derselbe Anbieter voneinander abweichende Wurzeln, und insgesamt fünf Unternehmen gelangten zu fünf verschiedenen Ergebnissen. Welches davon stimmte, wusste niemand zu sagen. Gemessen wird in den Laboren durchaus sorgfältig; fragwürdig ist allein, was man der zahlenden Kundschaft daraus zusammendichtet."
+        },
+        {
+          "letter": "c",
+          "text": "Selbst ein fehlerfreier Test würde mir allerdings wenig über mich verraten. Geht man zehn Generationen zurück, besitzt jeder Mensch rechnerisch bereits 1024 Vorfahren, und längst nicht alle haben in seinem Erbgut überhaupt Spuren hinterlassen. Geprägt hat mich ohnehin etwas anderes, nämlich das schlesische Wiegenlied meiner Großmutter, die Sturheit meines Vaters und eine Kleinstadt, in der jeder jeden kannte und niemand nach Ahnentafeln fragte. Umso mehr beunruhigt mich die Vorstellung, Zugehörigkeit lasse sich in Prozentpunkten ausdrücken. Wer Menschen erneut nach ihrer Abstammung sortiert, und sei es mithilfe bunter Landkarten, belebt ein Denken, das ich längst für überwunden hielt und das in diesem Land schon einmal in die Katastrophe geführt hat. Niemand ist deutscher, weil ihm ein Rechenprogramm Mitteleuropa bescheinigt, und niemand ist es weniger, weil seine Großeltern aus Anatolien eingewandert sind."
+        },
+        {
+          "letter": "d",
+          "text": "Erst spät habe ich mich erkundigt, was mit den eingesandten Proben eigentlich geschieht, nachdem das Ergebnis verschickt worden ist. Das bekannteste Unternehmen der Branche, 23andMe, verwaltete die Daten von rund 14 Millionen Menschen, als Kriminelle 2023 die persönlichen Angaben von beinahe der Hälfte erbeuteten. Anderthalb Jahre später war die Firma zahlungsunfähig, und die gewaltige Datenbank stand zum Verkauf wie das Mobiliar eines geschlossenen Restaurants. Ein gestohlenes Passwort ersetze ich innerhalb weniger Minuten, mein Erbgut hingegen begleitet mich unverändert bis ans Lebensende. Hinzu kommt, dass ich mit meiner Speichelprobe nicht nur über mich selbst Auskunft gegeben habe. Auch mein Cousin, der solche Angebote entschieden ablehnt, ist durch meine Daten auffindbar geworden, und seine Kinder sind es ebenfalls. Um Erlaubnis gebeten hat sie vorher niemand, auch ich nicht."
+        },
+        {
+          "letter": "e",
+          "text": "Wer die eigenen Eltern nie kennengelernt hat oder wessen Familie durch Krieg und Vertreibung auseinandergerissen wurde, wird das womöglich anders beurteilen. Auf diesem Weg haben sich Halbgeschwister noch nach Jahrzehnten gefunden, und niemandem, der in einer solchen Lage nach Angehörigen sucht, würde ich davon abraten. Allen Übrigen empfehle ich eine Methode, die weniger kostet und mehr zutage fördert. Besuchen Sie die älteste Person Ihrer Verwandtschaft, bringen Sie Kuchen mit und stellen Sie Fragen, solange dazu noch Gelegenheit besteht. Zeit haben diese Menschen meistens, nur gefragt werden sie selten. Ich selbst habe im Frühjahr zwei lange Nachmittage bei einer neunzigjährigen Großtante verbracht und dabei mehr über meine Herkunft erfahren als aus sämtlichen Diagrammen. Die Löschung meiner Daten habe ich inzwischen beantragt. Bestätigt wurde sie umgehend, und mir bleibt nichts anderes übrig, als daran zu glauben."
+        }
+      ],
+      "exampleLead": "In welchem Abschnitt …",
+      "example": {
+        "stem": "erwähnt der Autor, wem er den Anstoß zu seinem Test verdankt?",
+        "answer": "a"
+      },
+      "itemsLead": "In welchem Abschnitt …",
+      "items": [
+        {
+          "no": "7",
+          "stem": "macht der Autor auf Folgen für Menschen aufmerksam, die nie eingewilligt haben?",
+          "answer": "d"
+        },
+        {
+          "no": "8",
+          "stem": "wirft der Autor den Anbietern irreführende Versprechen vor?",
+          "answer": "b"
+        },
+        {
+          "no": "9",
+          "stem": "bringt der Autor Verständnis für eine bestimmte Personengruppe auf?",
+          "answer": "e"
+        },
+        {
+          "no": "10",
+          "stem": "macht sich der Autor über seinen anfänglichen Stolz lustig?",
+          "answer": "a"
+        },
+        {
+          "no": "11",
+          "stem": "betont der Autor, dass sich ein Verlust nicht rückgängig machen lässt?",
+          "answer": "d"
+        },
+        {
+          "no": "12",
+          "stem": "warnt der Autor vor der Wiederkehr einer überwunden geglaubten Denkweise?",
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie den folgenden Text und die Aussagen 13–23. Welche der Aussagen sind richtig (r), falsch (f) oder gar nicht im Text enthalten (–)? Es gibt jeweils nur eine richtige Lösung. Markieren Sie Ihre Lösungen für die Aufgaben 13–23 auf dem Antwortbogen.",
+      "title": "",
+      "paragraphs": [
+        "Mit verbundenen Augen sitzt die Studentin Nele Hagedorn in einem fensterlosen Kellerraum der Universität und lässt ihre Fingerspitzen über eine Kunststoffplatte wandern. In die Oberfläche ist ein verschlungenes Linienmuster eingefräst, das sie anschließend aus dem Gedächtnis aufzeichnen soll. Nebenan verfolgt der Haptikforscher Ruben Stadler auf zwei Bildschirmen, wie ihr Gehirn die ungewohnte Aufgabe bewältigt. „Die meisten zeichnen hinterher etwas vollkommen anderes, sind von ihrer Leistung aber felsenfest überzeugt“, sagt er, ohne die zitternden Kurven aus den Augen zu lassen.",
+        "Stadler erforscht seit zwei Jahrzehnten einen Sinn, dem kaum jemand Beachtung schenkt. Auf die Frage, welchen Sinn sie keinesfalls entbehren könnten, nennen die meisten Menschen das Sehen und danach das Hören. Verwunderlich findet Stadler diese Rangfolge nicht, denn Blindheit und Gehörlosigkeit lassen sich zumindest ansatzweise nachempfinden, indem man die Augen schließt oder sich die Ohren verstopft. Den Tastsinn kann dagegen niemand probeweise abschalten, und folglich ahnt auch niemand, was er ihm verdankt.",
+        "Dabei steht der Tastsinn am Anfang jeder menschlichen Entwicklung. Ungefähr in der achten Schwangerschaftswoche, wenn von funktionsfähigen Augen oder Ohren noch keine Rede sein kann, reagiert der winzige Embryo bereits auf Berührungen seiner Lippen. Später greift das Ungeborene nach der Nabelschnur, lutscht am Daumen und ertastet die Grenzen des eigenen Körpers. „Es gibt Kinder, die ohne Augenlicht oder Gehör zur Welt kommen“, erklärt Stadler, „von einem Neugeborenen ohne jeglichen Tastsinn habe ich hingegen in meiner gesamten Laufbahn noch nie gehört.“",
+        "Wie leistungsfähig dieses unterschätzte System arbeitet, verdeutlichen einige Zahlen. Allein in der Innenfläche einer Hand registrieren rund 17 000 Sinneskörperchen Druck, Vibration und Dehnung, unterstützt von unzähligen Nervenendigungen, die auf Temperatur und Schmerz spezialisiert sind. Schwedische Forschende ließen Versuchspersonen 2013 Oberflächen vergleichen, deren Erhebungen lediglich 13 Nanometer betrugen, also den winzigen Bruchteil eines Haardurchmessers. Selbst diese Unterschiede wurden zuverlässig wahrgenommen, obwohl sie unter einem gewöhnlichen Lichtmikroskop unsichtbar geblieben wären. Ein Finger von der Größe der Erdkugel könnte demnach, wie einer der Beteiligten anschaulich vorrechnete, mühelos Häuser von Autos unterscheiden.",
+        "Was geschieht, wenn der Tastsinn ausfällt, zeigt der Fall des Briten Ian Waterman. 1971 verlor der damals neunzehnjährige Metzger infolge einer Infektion unterhalb des Halses jedes Gefühl für Berührungen und, weitaus folgenreicher, für die Stellung seiner Gliedmaßen. Gelähmt war er nicht, dennoch sackte er bei jedem Versuch aufzustehen in sich zusammen, weil sein Gehirn schlicht nicht mehr erfuhr, wo sich Arme und Beine gerade befanden. Die Ärzte prophezeiten ihm ein Leben im Rollstuhl, womit sich Waterman jedoch keineswegs abfand. In jahrelangem Training lernte er, jede einzelne Bewegung mit den Augen zu überwachen, sodass er seither wieder gehen kann, allerdings nur bei ausreichender Beleuchtung.",
+        "Im Alltag bedienen wir uns des Tastsinns meist, ohne es zu bemerken. Zwischen vierhundert- und achthundertmal täglich berührt sich ein Erwachsener unwillkürlich im Gesicht. Dass diese flüchtigen Gesten keineswegs sinnlos sind, legen Messungen der Hirnströme nahe. In entsprechenden Experimenten sollten sich Versuchspersonen Muster einprägen, während unangenehme Geräusche sie ablenkten. Je stärker die Störung, desto häufiger wanderte eine Hand ins Gesicht, und unmittelbar danach stabilisierten sich diejenigen Hirnströme, die mit dem Arbeitsgedächtnis zusammenhängen. Offenbar beruhigt sich der Mensch auf diese Weise selbst.",
+        "Wie aus einer mechanischen Berührung überhaupt ein elektrisches Signal entsteht, das sich über die Nervenbahnen weiterleiten lässt, blieb erstaunlich lange ungeklärt. Der Durchbruch gelang erst 2010 dem in Beirut geborenen Molekularbiologen Ardem Patapoutian, und zwar mit bewundernswerter Beharrlichkeit. Sein Team schaltete in druckempfindlichen Zellen ein verdächtiges Gen nach dem anderen aus und stupste sie anschließend mit einer feinen Glasspitze an. Nach Dutzenden von Fehlschlägen blieb die erwartete Reaktion endlich aus, und der gesuchte Sensor war gefunden. 2021 erhielt Patapoutian dafür gemeinsam mit einem Kollegen den Nobelpreis.",
+        "Nicht jede Berührung dient freilich der Orientierung. In der behaarten Haut verlaufen Nervenfasern, die beim Menschen erst spät nachgewiesen wurden und vor allem auf langsames, sanftes Streicheln ansprechen. Am zuverlässigsten reagieren sie bei einer Geschwindigkeit von wenigen Zentimetern pro Sekunde, und genau dieses Tempo wählen Eltern instinktiv, sobald man sie bittet, ihr Kind zu liebkosen. Über den genauen Ort oder die Beschaffenheit des Reizes geben die Fasern kaum Auskunft; vermittelt wird vielmehr ein Gefühl der Geborgenheit.",
+        "Wie lebenswichtig diese Botschaft sein kann, erkannte die Medizin in den Achtzigerjahren. Frühgeborene lagen damals weitgehend unberührt in ihren Brutkästen, weil man Infektionen befürchtete. Die amerikanische Psychologin Tiffany Field ließ einige von ihnen dreimal täglich eine Viertelstunde lang massieren und stellte fest, dass sie bei gleicher Nahrungsmenge um 47 Prozent stärker zunahmen als die übrigen und das Krankenhaus durchschnittlich sechs Tage früher verlassen konnten. Inzwischen legt man Frühgeborene ihren Eltern ganz selbstverständlich auf die nackte Brust.",
+        "Dass sich der Tastsinn schulen lässt, beweisen Menschen, die Brailleschrift lesen. Während ihre Finger über die erhabenen Punkte gleiten, arbeitet in ihrem Gehirn ausgerechnet jene Region mit, die bei Sehenden für die Verarbeitung von Bildern zuständig ist. Eine amerikanische Arbeitsgruppe verband Freiwilligen ohne Sehbehinderung fünf Tage lang ununterbrochen die Augen und beobachtete schon nach dieser kurzen Zeit etwas Vergleichbares. Kaum war die Binde entfernt, verschwand der Effekt allerdings innerhalb eines Tages wieder, was Stadler als Beleg für die enorme Anpassungsfähigkeit des Gehirns wertet.",
+        "Längst hat auch die Industrie entdeckt, wie sehr Berührungen unsere Urteile beeinflussen. Hersteller tüfteln jahrelang an Drehknöpfen, Verpackungen und Lenkrädern, bis sich ein Erzeugnis hochwertig anfühlt, unabhängig davon, ob es das tatsächlich ist. Stadler berät gelegentlich Unternehmen, warnt jedoch vor überzogenen Erwartungen. Berühmt wurde etwa ein Experiment, in dem Bewerbungsunterlagen auf einem schweren Klemmbrett einen seriöseren Eindruck hinterließen als auf einem leichten. „Eine hübsche Geschichte“, kommentiert er, „nur ließ sie sich bei einer gründlichen Wiederholung leider nicht bestätigen.“",
+        "Nachdenklich stimmt ihn eher die Entwicklung in den Kinderzimmern. Eine Glasscheibe fühlt sich immer gleich an, einerlei, ob darunter eine Katze, ein Kaktus oder ein Vulkan erscheint. Verbote hält Stadler trotzdem für den falschen Weg. Entscheidend sei, dass Kinder daneben ausgiebig kneten, klettern und im Matsch wühlen dürften, denn räumliches Vorstellungsvermögen entstehe zuerst in den Händen. Auch Erwachsenen verordnet er regelmäßige Handarbeit, weshalb die Belegschaft seines Instituts einmal im Monat gemeinsam Brot backt.",
+        "Inzwischen hat Nele Hagedorn die Augenbinde abgenommen und vergleicht ihre Zeichnung mit der Vorlage. Aus dem verschlungenen Linienmuster ist auf dem Papier eine schlichte Schleife geworden, und die Enttäuschung steht ihr ins Gesicht geschrieben. Stadler gibt tröstend zu bedenken, dass sie sich fünf Minuten lang ausschließlich auf ihre Fingerspitzen habe verlassen müssen, während ihre Augen seit über zwanzig Jahren täglich trainieren. Gedankenverloren streicht sie sich über die Stirn, greift noch einmal nach der Platte und schließt die Augen."
+      ],
+      "itemsLead": "Aussagen 13–23",
+      "items": [
+        {
+          "no": "13",
+          "text": "Wer an der Untersuchung teilnimmt, erhält dafür eine finanzielle Entschädigung.",
+          "answer": "n"
+        },
+        {
+          "no": "14",
+          "text": "Dass der Tastsinn so geringe Wertschätzung genießt, leuchtet Stadler durchaus ein.",
+          "answer": "r"
+        },
+        {
+          "no": "15",
+          "text": "Im Mutterleib geht das Tasten dem Sehen und dem Hören voraus.",
+          "answer": "r"
+        },
+        {
+          "no": "16",
+          "text": "Winzigste Höhenunterschiede im Nanometerbereich entziehen sich der menschlichen Wahrnehmung.",
+          "answer": "f"
+        },
+        {
+          "no": "17",
+          "text": "Eine Infektion beraubte Waterman seines Körpergefühls und machte ihn dauerhaft zum Rollstuhlfahrer.",
+          "answer": "f"
+        },
+        {
+          "no": "18",
+          "text": "Bei Kindern lässt sich die unbewusste Berührung des Gesichts noch häufiger beobachten.",
+          "answer": "n"
+        },
+        {
+          "no": "19",
+          "text": "Dem gesuchten Drucksensor kam man durch ein schrittweises Ausschlussverfahren auf die Spur.",
+          "answer": "r"
+        },
+        {
+          "no": "20",
+          "text": "Wo genau man gestreichelt wird, melden die dafür zuständigen Nervenfasern zuverlässig.",
+          "answer": "f"
+        },
+        {
+          "no": "21",
+          "text": "Die massierten Frühgeborenen legten mehr Gewicht zu, ohne reichlicher ernährt zu werden.",
+          "answer": "r"
+        },
+        {
+          "no": "22",
+          "text": "Seit es Vorleseprogramme gibt, wird die Brailleschrift immer seltener erlernt.",
+          "answer": "n"
+        },
+        {
+          "no": "23",
+          "text": "Den Befund zum schweren Klemmbrett betrachtet Stadler als wissenschaftlich gesichert.",
+          "answer": "f"
+        }
+      ],
+      "headline": {
+        "instruction": "Welche der Überschriften a, b oder c trifft die Aussage des Textes am besten? Markieren Sie Ihre Lösung für die Aufgabe 24 auf dem Antwortbogen.",
+        "no": "24",
+        "options": {
+          "a": "Fingerspitzengefühl zahlt sich aus – was die Industrie vom Tastsinn lernt",
+          "b": "Der verkannte Sinn – warum wir auf Berührung angewiesen sind",
+          "c": "Sehen, hören, tasten – auf welchen Sinn der Mensch notfalls verzichten kann"
+        },
+        "answer": "b"
+      }
+    },
+    "sb": {
+      "instruction": "Lesen Sie den folgenden Text. Welche Lösung (a, b, c oder d) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 25–46 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "title": "Die Hose mit den Nieten",
+      "paragraphs": [
+        "Löb Strauß wurde 1829 im oberfränkischen Buttenheim als jüngster Sohn {{0}} jüdischen Hausierers geboren. Die Familie lebte bescheiden und unterlag diskriminierenden Vorschriften, {{25}} in Bayern war damals die Anzahl jüdischer Haushalte gesetzlich begrenzt. Nach dem Tod des Familienoberhaupts trat die Mutter 1847 mit ihren jüngsten Kindern die beschwerliche Überfahrt nach New York {{26}}, wo zwei ältere Söhne bereits Textilhandel betrieben.",
+        "Sechs Jahre später siedelte Strauss, inzwischen unter dem Vornamen Levi, nach San Francisco über, {{27}} der Goldrausch Zehntausende abenteuerlustiger Glücksritter gelockt hatte. Statt eigenhändig zu graben, belieferte er Einzelhändler im gesamten Westen mit Stoffen, Wolldecken und Kleidungsstücken und {{28}} es damit zu beträchtlichem Wohlstand. Einer hartnäckigen Legende {{29}} nähte er den Goldgräbern höchstpersönlich strapazierfähige Hosen aus Zeltplanen. Dafür fehlt allerdings jeder {{30}}, zumal er das Schneiderhandwerk niemals erlernt hatte.",
+        "Den entscheidenden {{31}} gab vielmehr Jacob Davis, ein Schneider aus Nevada. Um einem Holzfäller das ständige Ausbessern seiner Arbeitshose zu ersparen, hatte er deren aufgerissene Taschen mit Kupfernieten verstärkt und konnte sich seither vor Bestellungen kaum noch {{32}}. Weil eine Patentanmeldung seine finanziellen Möglichkeiten überstieg, verfasste er 1872 einen {{33}} Brief an seinen Stofflieferanten Strauss. Darin {{34}} er ihm vor, sämtliche Kosten zu übernehmen und den Gewinn anschließend zu teilen.",
+        "Strauss willigte unverzüglich ein, und am 20. Mai 1873 wurde den Geschäftspartnern das gemeinsame Patent {{35}}. Die {{36}} Nietenhosen fanden reißenden {{37}}, insbesondere bei Bergleuten, Eisenbahnarbeitern und Viehtreibern. Um 1890 erhielt die bekannteste Ausführung die Nummer 501, {{38}} ursprüngliche Bedeutung sich nicht mehr rekonstruieren lässt. Die Bezeichnung Jeans setzte sich überraschend spät durch, nämlich {{39}} um 1960, als rebellische Jugendliche die Arbeitskleidung ihrer Großväter längst für sich entdeckt hatten.",
+        "Strauss selbst {{40}} niemals Nietenhosen getragen haben, denn als angesehener Geschäftsmann erschien er grundsätzlich im dunklen Anzug. Als er 1902 unverheiratet starb, übernahmen vier Neffen das Unternehmen. Beim Erdbeben von 1906 {{41}} das gesamte Firmenarchiv in Flammen auf, {{42}} zahlreiche Einzelheiten der Unternehmensgeschichte bis heute ungeklärt sind. In Buttenheim beherbergt sein Geburtshaus inzwischen ein Museum, das dem berühmtesten Sohn der Gemeinde {{43}} ist.",
+        "{{44}} sein Vorname mittlerweile Millionen von Hosenbünden ziert, ist der eigentliche Erfinder weitgehend in Vergessenheit geraten. Hätte Davis die Patentgebühr von 68 Dollar selbst {{45}} können, {{46}} das berühmteste Kleidungsstück der Welt heutzutage womöglich seinen Namen."
+      ],
+      "example": {
+        "options": {
+          "a": "einem",
+          "b": "einen",
+          "c": "einer",
+          "d": "eines"
+        },
+        "answer": "d"
+      },
+      "items": [
+        {
+          "no": "25",
+          "options": {
+            "a": "da",
+            "b": "denn",
+            "c": "weil",
+            "d": "zumal"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "an",
+            "b": "auf",
+            "c": "ein",
+            "d": "vor"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "wodurch",
+            "b": "woher",
+            "c": "wohin",
+            "d": "wonach"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "brachte",
+            "b": "führte",
+            "c": "machte",
+            "d": "verschaffte"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "hinsichtlich",
+            "b": "infolge",
+            "c": "laut",
+            "d": "zufolge"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "Beitrag",
+            "b": "Belag",
+            "c": "Beleg",
+            "d": "Betrag"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "31",
+          "options": {
+            "a": "Anschluss",
+            "b": "Anspruch",
+            "c": "Anstieg",
+            "d": "Anstoß"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "32",
+          "options": {
+            "a": "erwehren",
+            "b": "flüchten",
+            "c": "hüten",
+            "d": "retten"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "33",
+          "options": {
+            "a": "detailierten",
+            "b": "detaillierten",
+            "c": "detalierten",
+            "d": "detallierten"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "34",
+          "options": {
+            "a": "hielt",
+            "b": "schlug",
+            "c": "stellte",
+            "d": "warf"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "35",
+          "options": {
+            "a": "aufgeteilt",
+            "b": "beurteilt",
+            "c": "eingeteilt",
+            "d": "erteilt"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "36",
+          "options": {
+            "a": "widerstandsfähigen",
+            "b": "widerstandsfehigen",
+            "c": "wiederstandsfähigen",
+            "d": "wiederstandsfehigen"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "37",
+          "options": {
+            "a": "Abnahme",
+            "b": "Absatz",
+            "c": "Anklang",
+            "d": "Zuspruch"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "38",
+          "options": {
+            "a": "deren",
+            "b": "derer",
+            "c": "dessen",
+            "d": "welcher"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "39",
+          "options": {
+            "a": "bereits",
+            "b": "erst",
+            "c": "noch",
+            "d": "schon"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "40",
+          "options": {
+            "a": "darf",
+            "b": "durfte",
+            "c": "dürfte",
+            "d": "vermochte"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "41",
+          "options": {
+            "a": "brach",
+            "b": "fiel",
+            "c": "ging",
+            "d": "stand"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "42",
+          "options": {
+            "a": "demzufolge",
+            "b": "nachdem",
+            "c": "wenngleich",
+            "d": "weshalb"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "43",
+          "options": {
+            "a": "angewiesen",
+            "b": "geläufig",
+            "c": "gewidmet",
+            "d": "zugeneigt"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "44",
+          "options": {
+            "a": "Dennoch",
+            "b": "Obwohl",
+            "c": "Sofern",
+            "d": "Trotz"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "45",
+          "options": {
+            "a": "aufbringen",
+            "b": "durchbringen",
+            "c": "hervorbringen",
+            "d": "unterbringen"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "46",
+          "options": {
+            "a": "ertrüge",
+            "b": "trägt",
+            "c": "trug",
+            "d": "trüge"
+          },
+          "answer": "d"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören die Meinungen von acht Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, welche Aussage (a–j) zu welcher Person (Sprecher/in 1–8) passt. Zwei Aussagen passen nicht. Markieren Sie Ihre Lösungen für die Aufgaben 47–54 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aussagen a–j. Sie haben dazu eine Minute Zeit.",
+      "title": "Vorlesungen aufzeichnen – sinnvoll oder schädlich?",
+      "statements": [
+        {
+          "letter": "a",
+          "text": "Eine Aufzeichnung setzt das ausdrückliche Einverständnis der Betroffenen voraus."
+        },
+        {
+          "letter": "b",
+          "text": "Nachweislich führen die Aufnahmen zu schwächeren Prüfungsergebnissen."
+        },
+        {
+          "letter": "c",
+          "text": "Sprachliche Verständnislücken kann ich auf diese Weise nachträglich schließen."
+        },
+        {
+          "letter": "d",
+          "text": "Was jederzeit verfügbar ist, schiebe ich erfahrungsgemäß endlos vor mir her."
+        },
+        {
+          "letter": "e",
+          "text": "Der Austausch am Rande der Vorlesung bedeutet mir mehr als ihr Inhalt."
+        },
+        {
+          "letter": "f",
+          "text": "Am liebsten wäre mir, sämtliche Veranstaltungen fänden künftig ausschließlich im Internet statt."
+        },
+        {
+          "letter": "g",
+          "text": "Ohne die Aufnahmen hätte ich mein Studium vermutlich abgebrochen."
+        },
+        {
+          "letter": "h",
+          "text": "Das Wissen um die Kamera hemmt die Bereitschaft, sich zu Wort zu melden."
+        },
+        {
+          "letter": "i",
+          "text": "Statt über Kameras sollte man über das Format der Vorlesung nachdenken."
+        },
+        {
+          "letter": "j",
+          "text": "Ohne ein lebendiges Gegenüber lässt die Qualität des Vortrags nach."
+        }
+      ],
+      "items": [
+        {
+          "no": "47",
+          "label": "Sprecherin 1",
+          "answer": "g"
+        },
+        {
+          "no": "48",
+          "label": "Sprecher 2",
+          "answer": "d"
+        },
+        {
+          "no": "49",
+          "label": "Sprecherin 3",
+          "answer": "j"
+        },
+        {
+          "no": "50",
+          "label": "Sprecher 4",
+          "answer": "c"
+        },
+        {
+          "no": "51",
+          "label": "Sprecherin 5",
+          "answer": "h"
+        },
+        {
+          "no": "52",
+          "label": "Sprecher 6",
+          "answer": "a"
+        },
+        {
+          "no": "53",
+          "label": "Sprecherin 7",
+          "answer": "e"
+        },
+        {
+          "no": "54",
+          "label": "Sprecher 8",
+          "answer": "i"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören eine Radiosendung. Sie hören die Sendung nur einmal. Entscheiden Sie beim Hören, welche Aussage (a, b oder c) am besten passt. Markieren Sie Ihre Lösungen für die Aufgaben 55–64 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 55–64. Sie haben dazu drei Minuten Zeit.",
+      "items": [
+        {
+          "no": "55",
+          "stem": "Für einen Stimmenvergleich benötigt Dr. Reinders",
+          "options": {
+            "a": "eine möglichst große Datenbank.",
+            "b": "neuerdings nur noch einen Knopfdruck.",
+            "c": "viel Zeit und ein geschultes Gehör."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "56",
+          "stem": "Am Begriff „Stimmabdruck“ bemängelt Dr. Reinders, dass er",
+          "options": {
+            "a": "in der Öffentlichkeit kaum geläufig ist.",
+            "b": "eine nicht vorhandene Beständigkeit vortäuscht.",
+            "c": "allenfalls auf die Stimmen von Geschwistern zutrifft."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "57",
+          "stem": "Die Gutachten von Dr. Reinders",
+          "options": {
+            "a": "enthalten niemals ein endgültiges Urteil.",
+            "b": "klären die Schuld der Verdächtigen.",
+            "c": "berücksichtigen alle übrigen Beweismittel."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "58",
+          "stem": "Aus einer anonymen Aufnahme lässt sich am ehesten",
+          "options": {
+            "a": "das ungefähre Lebensalter ermitteln.",
+            "b": "die regionale Prägung erkennen.",
+            "c": "auf die Körpergröße schließen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "59",
+          "stem": "Über Menschen, die einen Täter nur gehört haben, sagt Dr. Reinders, dass",
+          "options": {
+            "a": "die Todesangst ihr Gedächtnis schärft.",
+            "b": "ihre Selbstsicherheit für richtige Angaben bürgt.",
+            "c": "ihre Angaben mit der Zeit an Wert verlieren."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "60",
+          "stem": "Bei Telefonaufnahmen erschwert die Arbeit vor allem, dass",
+          "options": {
+            "a": "meist zu wenig gesprochen wird.",
+            "b": "hohe Töne abgeschnitten werden.",
+            "c": "störender Straßenlärm zu hören ist."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "61",
+          "stem": "Wer seine Stimme am Telefon verstellt,",
+          "options": {
+            "a": "macht jede Untersuchung von vornherein aussichtslos.",
+            "b": "ahmt am besten einen ausländischen Akzent nach.",
+            "c": "hält das in der Regel nicht lange durch."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "62",
+          "stem": "Bei einem verdächtigen Anruf rät Dr. Reinders,",
+          "options": {
+            "a": "genau auf den Klang der Stimme zu achten.",
+            "b": "aufzulegen und selbst zurückzurufen.",
+            "c": "die anrufende Person mit Fangfragen zu testen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "63",
+          "stem": "Die eigene Stimme klingt auf Aufnahmen fremd, weil",
+          "options": {
+            "a": "viele Mikrofone den Klang verfälschen.",
+            "b": "ein gewohnter Übertragungsweg wegfällt.",
+            "c": "man sie bei der Aufnahme unbewusst verstellt."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "64",
+          "stem": "Als wichtigsten Fortschritt ihres Fachs betrachtet Dr. Reinders",
+          "options": {
+            "a": "den Schutz vor Voreingenommenheit.",
+            "b": "die Auswertung gedruckter Diagramme.",
+            "c": "den Einsatz leistungsfähigerer Software."
+          },
+          "answer": "a"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören einen Vortrag. Sie hören den Vortrag nur einmal. Sie haben Handzettel mit den Folien der Präsentation erhalten. Schreiben Sie die fehlenden Informationen stichwortartig in die freien Zeilen 65–74 in der rechten Spalte.",
+      "exampleNote": "Die Lösung 0 ist ein Beispiel.",
+      "readNote": "Lesen Sie jetzt die Stichworte. Sie haben dazu eine Minute Zeit.",
+      "finalNote": "Sie haben jetzt fünf Minuten Zeit, Ihre Antworten zu den Aufgaben 65–74 auf den Antwortbogen zu übertragen.",
+      "exampleAnswer": "Erfindungen und ihre Folgen",
+      "slides": [
+        {
+          "title": "Ringvorlesung",
+          "lines": [
+            {
+              "no": "0",
+              "bullet": false,
+              "dash": false,
+              "text": "„…“"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Thema heute: Kälte auf Knopfdruck – eine Geschichte des Kühlens"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Referent: Dr. Leonhard Orth, Technikhistoriker"
+            }
+          ]
+        },
+        {
+          "title": "Der Handel mit Natureis",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Boston 1806: Frederic Tudor verschifft Teicheis"
+            },
+            {
+              "no": "65",
+              "bullet": true,
+              "dash": false,
+              "text": "Schlüssel zum Erfolg: …"
+            }
+          ]
+        },
+        {
+          "title": "Die Kältemaschine",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Carl Linde, Durchbruch 1876"
+            },
+            {
+              "no": "66",
+              "bullet": true,
+              "dash": false,
+              "text": "Geldgeber: …"
+            },
+            {
+              "no": "67",
+              "bullet": true,
+              "dash": false,
+              "text": "Fachbegriff für das genutzte Prinzip: …"
+            }
+          ]
+        },
+        {
+          "title": "Folgen und Gefahren",
+          "lines": [
+            {
+              "no": "68",
+              "bullet": true,
+              "dash": false,
+              "text": "wem die Kühlschiffe schadeten: …"
+            },
+            {
+              "no": "69",
+              "bullet": true,
+              "dash": false,
+              "text": "warum Einstein einen Kühlschrank entwickelte: …"
+            }
+          ]
+        },
+        {
+          "title": "Ein angebliches Wundergas",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "USA 1930: Fluorchlorkohlenwasserstoffe (FCKW)"
+            },
+            {
+              "no": "70",
+              "bullet": true,
+              "dash": false,
+              "text": "wie Midgley die Ungefährlichkeit vorführte: …"
+            },
+            {
+              "no": "71",
+              "bullet": true,
+              "dash": false,
+              "text": "was die Politik 1985 zum Handeln bewegte: …"
+            }
+          ]
+        },
+        {
+          "title": "Der Neuanfang",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Sachsen 1992: erster Kühlschrank ohne FCKW"
+            },
+            {
+              "no": "72",
+              "bullet": true,
+              "dash": false,
+              "text": "Kältemittel dieses Geräts: …"
+            }
+          ]
+        },
+        {
+          "title": "Kühlen heute",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "weltweit rund zwei Milliarden Klimaanlagen"
+            },
+            {
+              "no": "73",
+              "bullet": true,
+              "dash": false,
+              "text": "Wirkung ihrer Abwärme in Städten: …"
+            },
+            {
+              "no": "74",
+              "bullet": true,
+              "dash": false,
+              "text": "schlichte Maßnahme mit der größten Wirkung: …"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "65",
+          "solution": "Verpackung in Sägemehl (als Isolierung)"
+        },
+        {
+          "no": "66",
+          "solution": "(Münchner) Brauereien"
+        },
+        {
+          "no": "67",
+          "solution": "Verdunstungskälte (Fachbegriff erforderlich)"
+        },
+        {
+          "no": "68",
+          "solution": "europäischen Landwirten/Bauern"
+        },
+        {
+          "no": "69",
+          "solution": "Zeitungsbericht über einen tödlichen Unfall mit giftigem Kältemittel („defekter Kühlschrank“ allein genügt nicht)"
+        },
+        {
+          "no": "70",
+          "solution": "atmete das Gas ein und blies damit eine Kerze aus"
+        },
+        {
+          "no": "71",
+          "solution": "Entdeckung/Nachweis des Ozonlochs (über der Antarktis) („Berechnungen“ (1974) ist falsch)"
+        },
+        {
+          "no": "72",
+          "solution": "Propan und Butan (Feuerzeuggas)"
+        },
+        {
+          "no": "73",
+          "solution": "nachts über ein Grad wärmer (auch „höhere Temperaturen“)"
+        },
+        {
+          "no": "74",
+          "solution": "Schatten (Bäume, Fensterläden) („Klimaanlage“ ist falsch)"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "instruction": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.",
+    "minWords": 350,
+    "minutes": 70,
+    "themes": [
+      {
+        "no": "1",
+        "paragraphs": [
+          "In einem Seminar zur Hochschulpolitik wird diskutiert, ob alle Lehrenden eine didaktische Ausbildung abschließen sollten, bevor sie an einer Hochschule unterrichten dürfen.",
+          "Erörtern Sie Vor- und Nachteile einer solchen Verpflichtung, greifen Sie die Zitate auf und beziehen Sie eigene Erfahrungen ein. Ziehen Sie ein begründetes Fazit."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Wer viel weiß, kann es noch lange nicht vermitteln.“",
+          "„Gute Lehre entsteht im Hörsaal, nicht im Pflichtkurs.“"
+        ],
+        "model": {
+          "title": "Wer bringt den Lehrenden das Lehren bei?",
+          "paragraphs": [
+            "Wer an einer Schule unterrichten möchte, durchläuft ein mehrjähriges Studium mit anschließendem Vorbereitungsdienst. Wer an einer Hochschule lehrt, benötigt dagegen häufig nicht mehr als einen ausgezeichneten Studienabschluss. Angesichts voller Hörsäle und hoher Durchfallquoten wird deshalb gefordert, Lehrende vor ihrer ersten Veranstaltung didaktisch auszubilden. Ob eine solche Verpflichtung sinnvoll wäre, soll im Folgenden erörtert werden.",
+            "Für eine verbindliche Ausbildung spricht zunächst der Gedanke, der im ersten Zitat anklingt: Fachwissen und die Fähigkeit, es verständlich weiterzugeben, sind zwei verschiedene Dinge. Bei Bewerbungen auf eine Professur zählen jedoch vor allem Veröffentlichungen, während die Qualität des Unterrichts allenfalls am Rande berücksichtigt wird. Eine didaktische Grundausbildung könnte dieses Ungleichgewicht abmildern. Auch die Lehrenden selbst würden davon profitieren, denn wer weiß, wie man eine Sitzung gliedert oder eine stockende Diskussion in Gang bringt, geht gelassener in den Hörsaal. Langfristig ließen sich womöglich sogar Kosten sparen, wenn weniger Studierende an schlecht erklärten Grundlagen scheiterten.",
+            "Gegen eine Pflicht lassen sich allerdings gewichtige Einwände vorbringen. Vor allem der wissenschaftliche Nachwuchs arbeitet meist auf befristeten Stellen und steht unter erheblichem Zeitdruck. Ein zusätzlicher Kurs ginge entweder zulasten der Forschung oder der Freizeit. Hinzu kommt, worauf das zweite Zitat hinweist: Unterrichten lernt man zu einem großen Teil durch die Praxis, und ein lustlos abgesessenes Seminar macht niemanden zu einer besseren Lehrkraft. Schließlich unterscheiden sich die Fächer so stark voneinander, dass allgemeine Regeln mitunter wenig weiterhelfen. Eine Übung in Mathematik folgt anderen Gesetzen als ein Seminar in Philosophie.",
+            "Dass etwas Vorbereitung dennoch nicht schadet, habe ich selbst erfahren. Im vergangenen Jahr durfte ich ein Tutorium leiten, für das man mir lediglich einen Raumschlüssel und einen Stapel Aufgaben in die Hand gedrückt hatte. In den ersten Wochen redete ich ununterbrochen und wunderte mich, dass niemand Fragen stellte. Erst ein eintägiger Workshop, zu dem ich mich freiwillig angemeldet hatte, öffnete mir die Augen. Seither plane ich feste Pausen ein, in denen ausschließlich die anderen sprechen.",
+            "Insgesamt überwiegen für mich die Vorteile, sofern die Ausbildung vernünftig gestaltet wird. Statt eines langen theoretischen Lehrgangs empfiehlt sich eine kurze Einführung vor dem ersten Semester, ergänzt durch gegenseitige Unterrichtsbesuche im laufenden Betrieb. Voraussetzung wäre freilich, dass die dafür aufgewendete Zeit als Arbeitszeit anerkannt wird. So würde das Gelernte unmittelbar dort erprobt, wo gute Lehre tatsächlich entsteht, nämlich im Hörsaal."
+          ],
+          "hint": "Textsorte Erörterung für ein Seminar. Aufbau: Einleitung mit Vergleich Schule – Hochschule und Fragestellung – Argumente dafür mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – eigene Erfahrung als Tutorin oder Tutor – Fazit mit einem Vorschlag, der beide Zitate verbindet. Sprachliche Mittel: sachlicher Stil mit Passiv und passivähnlichen Formen (soll … erörtert werden, lassen sich … vorbringen), Konjunktiv II (könnte, würden, ginge, wäre), Nominalstil (Verpflichtung, Vorbereitungsdienst, Grundausbildung), feste Verbindungen (in Gang bringen, zulasten, die Augen öffnen), Konnektoren der Abwägung (zunächst, allerdings, hinzu kommt, schließlich, dennoch, insgesamt). Umfang: 371 Wörter."
+        }
+      },
+      {
+        "no": "2",
+        "paragraphs": [
+          "Ihre Hochschule überlegt, das Studienjahr in drei kürzere Abschnitte zu teilen und dafür die Semesterferien stark zu verkürzen. Die Hochschulzeitung bittet um Beiträge.",
+          "Nehmen Sie persönlich Stellung: Legen Sie dar, was für und was gegen solche Trimester spricht, beziehen Sie die Zitate ein und begründen Sie Ihre Meinung."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Kürzere Etappen bringen Schwung ins Studium.“",
+          "„Auch das Gehirn braucht Ferien.“"
+        ],
+        "model": {
+          "title": "Rettet den September",
+          "paragraphs": [
+            "Im vergangenen September habe ich drei Wochen lang Äpfel geerntet, zwei Hausarbeiten geschrieben und meine Großeltern besucht, die neun Flugstunden entfernt wohnen. Erholt habe ich mich dabei übrigens auch noch. Für all das gibt es einen sehr deutschen Ausdruck, nämlich „vorlesungsfreie Zeit“. Geht es nach den Plänen unserer Hochschule, wird von ihr bald nicht mehr viel übrig sein, denn künftig soll das Studienjahr aus drei Trimestern bestehen.",
+            "Zugegeben, die Idee hat ihren Reiz. Vierzehn Wochen Vorlesungen und danach sechs Klausuren innerhalb von zehn Tagen, das ist weder gesund noch besonders klug. In kürzeren Abschnitten müsste man sich auf weniger Fächer gleichzeitig konzentrieren und bekäme schneller eine Rückmeldung. Am ersten Zitat ist also durchaus etwas dran: Ein Zwischenziel, das man sehen kann, motiviert mehr als eines hinter dem Horizont. An manchen ausländischen Universitäten ist ein solches System außerdem seit Langem üblich, und niemand behauptet, dort lerne man weniger.",
+            "Trotzdem bin ich dagegen, und zwar aus drei Gründen. Erstens arbeiten viele von uns in den Ferien, weil das Geld sonst nicht reicht. Wer nur noch drei Wochen am Stück freihat, findet dafür kaum einen Arbeitgeber. Zweitens werden Hausarbeiten nicht besser, wenn man sie neben vier neuen Veranstaltungen schreibt. Und drittens brauchen Gedanken Zeit, um sich zu setzen. Genau das meint wohl auch das zweite Zitat. Die beste Idee für meine Bachelorarbeit kam mir jedenfalls nicht am Schreibtisch, sondern auf einer Leiter zwischen zwei Apfelbäumen.",
+            "Hinzu kommt etwas, das in der Diskussion bisher kaum erwähnt wurde. Viele von uns stammen nicht aus Deutschland. Für ein Wochenende fliegt niemand nach Hanoi oder Bogotá, und wer seine Familie wenigstens einmal im Jahr für ein paar Wochen sehen möchte, ist auf den langen Sommer angewiesen. Eine Hochschule, die sich international nennt, sollte daran denken.",
+            "Mein Vorschlag lautet deshalb, die Semester zu behalten, die Prüfungen aber besser zu verteilen. Ein Teil der Klausuren könnte schon nach der Hälfte der Vorlesungszeit stattfinden, sodass am Ende niemand mehr sechs auf einmal schreiben muss. So hätten wir die kürzeren Etappen, ohne die langen Pausen zu opfern. Bleibt die Hochschule trotzdem bei ihren Plänen, sollte sie uns wenigstens vorher abstimmen lassen. Ich hätte im Februar Zeit, im September allerdings nicht. Da sind die Äpfel reif."
+          ],
+          "hint": "Textsorte persönliche Stellungnahme für eine Hochschulzeitung. Aufbau: persönlicher Einstieg mit einer Aufzählung – Zugeständnis mit Bezug auf Zitat 1 – drei Gegengründe mit Bezug auf Zitat 2 – ein bisher übersehener Gesichtspunkt – eigener Vorschlag – Rückgriff auf den Einstieg im Schluss. Sprachliche Mittel: Ich-Perspektive und wertende Ausdrücke (Zugegeben, die Idee hat ihren Reiz; ist durchaus etwas dran), Aufzählung mit erstens … zweitens … drittens, uneingeleitete Nebensätze (Geht es nach …, Bleibt die Hochschule …), Konjunktiv II (müsste, bekäme, könnte, hätte), Konjunktiv I in der Redewiedergabe (lerne), kurze Schlusssätze als Pointe. Umfang: 364 Wörter."
+        }
+      }
+    ]
+  },
+  "muendlich": {
+    "teil1": [
+      {
+        "who": "A",
+        "themes": [
+          "Stellen Sie eine Sportart vor, die in Ihrem Heimatland besonders beliebt ist. Wie erklären Sie sich ihre Beliebtheit?",
+          "Sollten Bilder, die mit künstlicher Intelligenz erzeugt wurden, immer gekennzeichnet werden müssen? Begründen Sie Ihre Meinung und gehen Sie auch auf Gegenargumente ein."
+        ]
+      },
+      {
+        "who": "B",
+        "themes": [
+          "Stellen Sie ein Kunstwerk oder eine Künstlerin bzw. einen Künstler aus Ihrem Heimatland vor. Was schätzen Sie daran?",
+          "Sollte das Rauchen auch im Freien verboten werden, zum Beispiel in Parks und an Haltestellen? Begründen Sie Ihre Meinung."
+        ]
+      },
+      {
+        "who": "C",
+        "themes": [
+          "Vergleichen Sie das Leben junger Menschen in Ihrem Heimatland mit dem ihrer Eltern in demselben Alter. Was hat sich verändert?",
+          "Sollte das Sitzenbleiben in der Schule abgeschafft werden? Begründen Sie Ihre Meinung."
+        ]
+      }
+    ],
+    "teil2": [
+      {
+        "no": "1",
+        "text": "„Hypothesen sind Netze, nur der wird fangen, der auswirft.“",
+        "author": "Novalis, 1772–1801, Schriftsteller"
+      },
+      {
+        "no": "2",
+        "text": "„Interessiere dich für andere, wenn du willst, dass andere sich für dich interessieren sollen.“",
+        "author": "Adolph Freiherr Knigge, 1752–1796, Schriftsteller"
+      },
+      {
+        "no": "3",
+        "text": "„Nichts ist dauernd als der Wechsel.“",
+        "author": "Ludwig Börne, 1786–1837, Journalist und Schriftsteller"
+      }
+    ]
+  },
+  "notes": "Aus den Inhaltsdateien des Generators gebaut (portal.py, Modelltest X); hoertexte und muster stammen aus derselben Quelle.",
+  "index": {
+    "short": "Das Rätsel der Aale · Meine Vorfahren aus dem Labor · Die Hose mit den Nieten",
+    "lesen": {
+      "t1": "Das Rätsel der Aale",
+      "t2": "Meine Vorfahren aus dem Labor",
+      "t3": "Der verkannte Sinn – warum wir auf Berührung angewiesen sind",
+      "sb": "Die Hose mit den Nieten"
+    },
+    "hoeren": {
+      "t1": "Vorlesungen aufzeichnen – sinnvoll oder schädlich?",
+      "t2": "Forensische Phonetik",
+      "t3": "Kälte auf Knopfdruck – eine Geschichte des Kühlens"
+    },
+    "schreiben": {
+      "t1": "Didaktische Ausbildung für alle Lehrenden?",
+      "t2": "Trimester statt Semester?"
+    },
+    "sprechen": {
+      "t1": [
+        {
+          "who": "A",
+          "topics": [
+            "Beliebte Sportart im Heimatland",
+            "Kennzeichnung von KI-Bildern"
+          ]
+        },
+        {
+          "who": "B",
+          "topics": [
+            "Kunstwerk oder Künstler/in aus dem Heimatland",
+            "Rauchverbot im Freien"
+          ]
+        },
+        {
+          "who": "C",
+          "topics": [
+            "Leben junger Menschen früher und heute",
+            "Abschaffung des Sitzenbleibens"
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "no": "1",
+          "author": "Novalis"
+        },
+        {
+          "no": "2",
+          "author": "Adolph Freiherr Knigge"
+        },
+        {
+          "no": "3",
+          "author": "Ludwig Börne"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Vorlesungen aufzeichnen – sinnvoll oder schädlich?“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Ich studiere Soziale Arbeit und habe zwei Kinder, von denen das jüngere noch in die Krippe geht. Sobald eines von beiden Fieber bekommt, ist meine gesamte Planung hinfällig. Im vorletzten Semester stand ich kurz davor, alles hinzuschmeißen, weil ich in drei Fächern hoffnungslos im Rückstand war. Dann hat unser Fachbereich angefangen, die großen Vorlesungen mitzuschneiden. Seitdem hole ich abends nach, was ich tagsüber verpasst habe. Das ist anstrengend, aber es funktioniert. Eine reine Fernhochschule käme für mich trotzdem nicht infrage, denn wenn es irgendwie geht, sitze ich lieber mit den anderen im Hörsaal. Nur muss ich eben nicht mehr jedes Mal verzweifeln, wenn vormittags die Krippe anruft. Im Frühjahr schreibe ich meine Abschlussarbeit, und damit hatte ich ehrlich gesagt nicht mehr gerechnet."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Auf dem Papier ist das eine großartige Sache. Am Anfang des Semesters habe ich mir sogar einen genauen Plan gemacht, dienstags Statistik nachholen, donnerstags Mikroökonomie. In der vierten Woche lagen dann schon neun Vorlesungen auf der Festplatte, und bei jeder habe ich mir gesagt, am Wochenende sei immer noch genug Zeit. War es natürlich nicht. Kurz vor der Klausur habe ich mir schließlich sechsundzwanzig Stunden Stoff in doppelter Geschwindigkeit angeschaut, nachts, mit Tiefkühlpizza. Hängen geblieben ist davon so gut wie nichts. Eine Vorlesung, die um zehn Uhr anfängt und danach unwiederbringlich vorbei ist, finde ich inzwischen beinahe angenehm. Da stehe ich wenigstens auf. Andere kommen mit dem Angebot bestimmt besser zurecht, aber ich kenne mich."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "Ich halte seit achtzehn Jahren Vorlesungen in Kunstgeschichte, und ich tue das ausgesprochen gern. Wenn ich ein Bild zeige und in der dritten Reihe jemand die Stirn runzelt, weiß ich sofort, dass ich noch einmal anders ansetzen muss. Manchmal werfe ich dann mein ganzes Konzept um, und meistens wird es dadurch besser. Seit alles aufgezeichnet wird, sitzen von zweihundert Eingeschriebenen vielleicht noch fünfundzwanzig da, weit verstreut und möglichst weit hinten. Ich merke selbst, dass ich schneller rede, weniger Beispiele bringe und kaum noch einen Scherz versuche. Schaue ich mir das hinterher an, erkenne ich mich fast nicht wieder. Gegen die Technik an sich habe ich überhaupt nichts einzuwenden. Aber ein Gespräch mit einem Objektiv ist eben keines."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Ich komme aus Georgien und studiere hier im dritten Semester Elektrotechnik. Auf die Fachbegriffe hatte ich mich gründlich vorbereitet. Die sind ja meistens international, und den Rest habe ich im Sommer auswendig gelernt. Womit ich nicht gerechnet hatte, war unser Professor für Mechanik, der aus Niederbayern stammt und die Endungen grundsätzlich verschluckt. In der Vorlesung schreibe ich deshalb nur Stichworte mit. Zu Hause höre ich mir die schwierigen Stellen dann so oft an, bis ich jeden Satz begriffen habe, manche fünf- oder sechsmal. Fragen könnte ich ihn auch, aber ich kann ihn ja schlecht alle zwei Minuten unterbrechen. Meinen deutschen Kommilitonen geht es übrigens ähnlich, sie geben es nur ungern zu. Ohne diese Möglichkeit hätte ich für den Stoff bestimmt doppelt so lange gebraucht."
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "In unserer Vorlesung zur politischen Philosophie wurde früher heftig gestritten, und genau das war der Reiz daran. Der Dozent hat eine gewagte These in den Raum gestellt, und dann flogen die Argumente hin und her. Seit diesem Semester hängt unter der Decke ein kleines Gerät mit einem roten Lämpchen. Verboten ist damit nichts, und angeblich werden Beiträge aus dem Publikum sogar herausgeschnitten. Trotzdem ist es von einem Tag auf den anderen still geworden. Ich ertappe mich selbst dabei, dass ich mir jeden Satz dreimal überlege und ihn am Ende lieber für mich behalte. Wer weiß denn, wer sich das in fünf Jahren anschaut, mein späterer Chef vielleicht oder irgendwelche Leute im Netz. Dabei lernt man gerade durch unfertige Gedanken am meisten."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "Eigentlich bin ich bei so etwas eher neugierig als ängstlich. Vor sechs Jahren war ich sogar einer der Ersten, die da überhaupt mitgemacht haben. Im vergangenen Jahr bin ich allerdings auf einer Videoplattform über einen zweiminütigen Ausschnitt aus meinem eigenen Unterricht gestolpert, von einem Unbekannten hochgeladen, mit reißerischer Überschrift und ohne jeden Zusammenhang. Ich hatte lediglich eine fremde Position erläutert, im Video wirkte sie wie meine eigene Überzeugung. Bis das endlich gelöscht war, hat es vier Wochen und drei Anwaltsbriefe gedauert. Deshalb unterschreibe ich nichts mehr, was mich pauschal zur Aufzeichnung verpflichtet. Erklärt mir jemand vorher, wer Zugriff bekommt und wie lange, stimme ich in der Regel zu. Aber gefragt werden möchte ich schon."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "Rein fachlich bräuchte ich vermutlich gar nicht hinzugehen, denn die Folien stehen im Netz, und das Lehrbuch ist ohnehin verständlicher. Ich gehe trotzdem jeden Mittwoch hin. Als ich vor zwei Jahren hergezogen bin, kannte ich in dieser Stadt keinen Menschen. Meine Lerngruppe, meine jetzige Mitbewohnerin und sogar meinen Nebenjob habe ich in der Viertelstunde vor oder nach dieser Vorlesung gefunden. Wenn man gemeinsam über einen umständlichen Satz stöhnt, verbindet das mehr als jede Einführungswoche. Das alles kommt auf keinem Video vor. Wer lieber zu Hause zuschaut, etwa wegen einer weiten Anfahrt, hat dafür mein vollstes Verständnis. Nur wundern sich manche von denen nach drei Semestern, dass sie noch immer allein in der Mensa sitzen."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Ich sitze im Präsidium unserer Hochschule und werde ständig gefragt, ob die Aufnahmen der Lehre schaden. Dass die Noten dadurch schlechter würden, lässt sich bislang jedenfalls nicht eindeutig belegen. Mich interessiert eine ganz andere Frage. Wenn sich neunzig Minuten Unterricht ohne jeden Verlust durch ein Video ersetzen lassen, was genau ist dann in diesen neunzig Minuten eigentlich passiert? Offenbar hat vorn jemand geredet, und alle anderen haben zugehört. Um Wissen einfach nur weiterzugeben, braucht man heute keinen Hörsaal mehr. Viel sinnvoller wäre es, den Stoff schon vorher ins Netz zu stellen und die gemeinsame Zeit zum Ausprobieren, zum Nachfragen und für knifflige Aufgaben zu nutzen. Dann wäre der Streit um die Kamera ganz von allein erledigt."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Die Wissensstunde“",
+      "cast": "Moritz Engelbrecht, Moderator · Dr. Silvia Reinders, forensische Phonetikerin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Guten Tag und herzlich willkommen zur „Wissensstunde“. In Fernsehkrimis genügt gewöhnlich ein kurzer Anruf, der Computer gleicht die Stimme mit einer Datenbank ab, und schon erscheint das Foto des Täters auf dem Bildschirm. Wie es in Wirklichkeit zugeht, erfahren wir heute von Dr. Silvia Reinders, die als forensische Phonetikerin Stimmen im Auftrag von Polizei und Gerichten untersucht. Frau Reinders, ärgern Sie sich beim Fernsehen?"
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Inzwischen amüsiere ich mich eher, denn Unterhaltung darf schließlich übertreiben. Eine Datenbank, in der sämtliche Stimmen des Landes gespeichert wären, existiert ebenso wenig wie ein Knopf, der mir auf Wunsch einen Namen ausgibt. Mit einem Stimmenvergleich bin ich mitunter mehrere Wochen beschäftigt, weil ich die Aufnahmen Wort für Wort abhöre, Tonhöhe und Sprechtempo vermesse und außerdem auf Dialektmerkmale, Atempausen oder persönliche Angewohnheiten achte."
+        },
+        {
+          "who": "Moderator",
+          "text": "Gelegentlich liest man vom sogenannten Stimmabdruck, was die Vermutung nahelegt, dass eine Stimme ebenso unverwechselbar ist wie ein Fingerabdruck. Trifft das zu?"
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Dieses Wort, das sich leider allgemeiner Beliebtheit erfreut, würde ich am liebsten abschaffen. Ein Fingerabdruck bleibt ein Leben lang unverändert, eine Stimme dagegen klingt morgens anders als abends und im Streit anders als beim Vorlesen. Selbst wenn Sie denselben Satz zweimal unmittelbar hintereinander sprechen, erhalten Sie niemals zwei identische Aufnahmen. Hinzu kommt, dass sich verschiedene Menschen, insbesondere Geschwister, zum Verwechseln ähnlich anhören können."
+        },
+        {
+          "who": "Moderator",
+          "text": "Wie können Sie dann vor Gericht überhaupt feststellen, ob ein Verdächtiger am Telefon war oder nicht?"
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Mit absoluter Gewissheit kann ich das gar nicht, und wer etwas anderes behauptet, arbeitet unseriös. In meinem Gutachten steht, wie gut die Übereinstimmungen zu der Annahme passen, dass beide Aufnahmen von derselben Person stammen, und wie gut zur gegenteiligen Annahme. Daraus ergibt sich lediglich eine Wahrscheinlichkeit, während über Schuld oder Unschuld allein das Gericht entscheidet, dem ja noch weitere Beweismittel vorliegen, die ich überhaupt nicht kenne."
+        },
+        {
+          "who": "Moderator",
+          "text": "Und wenn es noch gar keinen Verdächtigen gibt, beispielsweise bei einer anonymen Drohung oder einer Erpressung?"
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Dann erstelle ich ein Sprecherprofil, denn schon aus wenigen Sätzen lässt sich häufig ableiten, in welcher Gegend jemand aufgewachsen ist und ob er frei spricht oder einen Text abliest. Beim Alter bin ich dagegen vorsichtig, weil man sich leicht um zehn Jahre verschätzt, und vom Klang auf die Körpergröße zu schließen, wäre reine Spekulation. In mehreren Fällen hat uns ein einziges Wort weitergeholfen, das ausschließlich in einem bestimmten Landkreis gebräuchlich ist."
+        },
+        {
+          "who": "Moderator",
+          "text": "Damit haben wir einen ersten Eindruck von Ihrem Arbeitsalltag gewonnen, der mit den Vorabendserien im Fernsehen offenbar erstaunlich wenig gemeinsam hat. Nun stützen sich Gerichte nicht nur auf Fachleute, sondern auch auf Menschen, die einen Täter lediglich gehört haben, etwa weil er maskiert war. Ich stelle mir vor, dass man eine Stimme, die einen in Todesangst versetzt hat, sein Leben lang nicht vergisst. Kann man sich auf solche Zeugen verlassen?"
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Das glauben fast alle, und gerade deshalb ist die Sache so heikel. Die amerikanische Psychologin Frances McGehee ließ bereits 1937 Studierende einen Text hören, vorgelesen von einem Unbekannten, und prüfte später, ob sie dessen Stimme wiedererkannten. Am nächsten Tag gelang das noch 83 Prozent, nach fünf Monaten lediglich 13 Prozent. Todesangst verbessert das Gedächtnis übrigens nicht zuverlässig, und selbst Zeugen, die sich vollkommen sicher sind, irren sich erstaunlich häufig. Eine Gegenüberstellung sollte deshalb möglichst rasch erfolgen und niemals nur aus einer einzigen Stimme bestehen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Erschwert es Ihre Arbeit, dass die meisten Aufnahmen vom Telefon stammen?"
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Erheblich sogar. Herkömmliche Telefonleitungen schneiden die tiefsten und die höchsten Töne ab, sodass „f“ und „s“ nahezu gleich klingen, und häufig rauscht im Hintergrund der Straßenverkehr. Beides bekommen wir mittlerweile einigermaßen in den Griff, weitaus schlimmer ist jedoch, dass sich viele Täter ausgesprochen kurzfassen. Wer lediglich „Morgen um acht“ in den Hörer flüstert, liefert mir praktisch kein verwertbares Material."
+        },
+        {
+          "who": "Moderator",
+          "text": "Nun sind Täter ja nicht dumm, sondern sprechen durch ein Taschentuch oder ahmen einen ausländischen Akzent nach, sodass Sie vermutlich kaum noch eine Chance haben."
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Sie überschätzen die Selbstbeherrschung der meisten Menschen. Ein nachgeahmter Akzent überzeugt höchstens ein paar Sätze lang und ist obendrein selten fehlerfrei. Da verwechselt ein angeblicher Franzose dann ständig die Artikel, während ihm komplizierte Nebensätze mühelos gelingen. Sobald er sich aufregt oder eine unerwartete Frage beantworten muss, fällt er in seine gewohnte Sprechweise zurück."
+        },
+        {
+          "who": "Moderator",
+          "text": "Derzeit häufen sich Berichte über Betrüger, die Stimmen mithilfe künstlicher Intelligenz nachbilden und anschließend weinend als angebliche Tochter bei den Eltern anrufen. Ist das Panikmache oder eine reale Gefahr?"
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Die Gefahr ist real, denn für eine täuschend echte Kopie genügen inzwischen wenige Sekunden Tonmaterial, wie man es in jedem sozialen Netzwerk findet. Verlassen Sie sich deshalb niemals auf Ihr Gehör. Auch Fangfragen helfen nur bedingt, weil sich viele persönliche Einzelheiten im Internet recherchieren lassen. Beenden Sie das Gespräch lieber sofort, und wählen Sie anschließend die Ihnen bekannte Nummer der Tochter. Bewährt hat sich außerdem ein Kennwort, das die Familie vorher vereinbart hat."
+        },
+        {
+          "who": "Moderator",
+          "text": "Darüber werden wir heute Abend beim Essen sprechen. Können Sie mir außerdem erklären, warum ich meine eigene Stimme auf Aufnahmen so entsetzlich finde, obwohl ich mich als Radiomoderator eigentlich längst daran gewöhnt haben müsste?"
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Damit befinden Sie sich in bester Gesellschaft. Normalerweise hören Sie sich auf zwei Wegen gleichzeitig, nämlich durch die Luft wie alle anderen Menschen und zusätzlich durch die Schädelknochen, die vor allem die tiefen Frequenzen weiterleiten. Auf der Aufnahme fehlt dieser zweite Anteil, sodass die Stimme ungewohnt hoch und dünn erscheint. Mit minderwertigen Mikrofonen hat das nichts zu tun, und verstellt haben Sie sich ebenfalls nicht. Ihre Mitmenschen kennen Sie seit jeher genau so, wie die Aufnahme klingt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das beruhigt mich nur mäßig. Wie zuverlässig arbeitet Ihr Fach insgesamt, und hat sich die Stimmenanalyse womöglich auch schon einmal geirrt?"
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Fehlurteile hat es durchaus gegeben, vor allem in den Sechzigerjahren, als man Stimmen lediglich anhand ausgedruckter Diagramme miteinander verglich. Heute gilt in unserem Institut eine strenge Regel. Ich erfahre nicht, welches Ergebnis sich die Polizei erhofft, und jeder Fall wird zusätzlich von einer zweiten Fachkraft begutachtet. Diese Errungenschaft ist für mich bedeutsamer als jedes noch so leistungsfähige Computerprogramm, denn auch Gutachterinnen hören gern, was sie hören wollen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Wie wird man eigentlich forensische Phonetikerin? Die Berufsberatung hat Ihnen das vermutlich nicht vorgeschlagen."
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Bestimmt nicht, denn ursprünglich wollte ich Opernsängerin werden, hatte allerdings bedeutend mehr Gehör als Stimme. Während des Studiums der Sprachwissenschaft hörte ich dann eine Aufnahme, die zur Aufklärung einer Entführung beigetragen hatte, und danach stand mein Entschluss fest."
+        },
+        {
+          "who": "Moderator",
+          "text": "Können Sie sich privat überhaupt noch unterhalten, ohne Ihr Gegenüber sofort zu analysieren?"
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Auf Familienfeiern gebe ich mir wenigstens Mühe, es zu lassen. Im Zug errate ich dagegen heimlich, woher die Mitreisenden stammen, und lag erst neulich bei einem Herrn, den ich eindeutig für einen Schwaben hielt, gründlich daneben. Er war Däne und hatte sein Deutsch in Stuttgart gelernt."
+        },
+        {
+          "who": "Moderator",
+          "text": "Was sollten unsere Hörerinnen und Hörer aus diesem Gespräch mitnehmen?"
+        },
+        {
+          "who": "Dr. Reinders",
+          "text": "Dass eine Stimme weniger über einen Menschen verrät, als viele befürchten, und zugleich mehr, als die meisten vermuten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das nehme ich mir zu Herzen. Frau Reinders, vielen Dank für das Gespräch, und Ihnen zu Hause herzlichen Dank für Ihre Aufmerksamkeit."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Kälte auf Knopfdruck – eine Geschichte des Kühlens“",
+      "cast": "Prof. Dr. Cordula Hensel, Moderatorin der Ringvorlesung · Dr. Leonhard Orth, Referent",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "paragraphs": [
+            "Liebe Studierende, sehr geehrte Gäste, herzlich willkommen zur fünften Sitzung unserer Ringvorlesung „Erfindungen und ihre Folgen“. Heute beschäftigen wir uns mit einer Technik, die in jeder Küche leise vor sich hin brummt und trotzdem kaum beachtet wird. Unser Referent, Dr. Leonhard Orth, ist Technikhistoriker und hat für seine Recherchen Museumskeller und Brauereien in halb Europa besichtigt. Herr Orth, wir sind gespannt."
+          ],
+          "text": "Liebe Studierende, sehr geehrte Gäste, herzlich willkommen zur fünften Sitzung unserer Ringvorlesung „Erfindungen und ihre Folgen“. Heute beschäftigen wir uns mit einer Technik, die in jeder Küche leise vor sich hin brummt und trotzdem kaum beachtet wird. Unser Referent, Dr. Leonhard Orth, ist Technikhistoriker und hat für seine Recherchen Museumskeller und Brauereien in halb Europa besichtigt. Herr Orth, wir sind gespannt."
+        },
+        {
+          "who": "Dr. Orth",
+          "paragraphs": [
+            "Vielen Dank, Frau Hensel, und guten Abend. Bevor Sie hergekommen sind, haben Sie vermutlich mindestens einmal Ihren Kühlschrank geöffnet, ohne auch nur einen Gedanken daran zu verschwenden. Genau das kennzeichnet eine wirklich erfolgreiche Technik, nämlich dass man sie erst bemerkt, wenn sie ausfällt. Feuer entfachen kann der Mensch seit Hunderttausenden von Jahren, Kälte dagegen erzeugt er erst seit ungefähr hundertfünfzig. Ich möchte Ihnen zeigen, wem wir diese Fähigkeit verdanken und warum uns ihre Folgen noch lange beschäftigen werden.",
+            "Am Anfang stand ein Kaufmann, den seine Zeitgenossen für verrückt erklärten. 1806 ließ der Bostoner Frederic Tudor gefrorene Teiche zersägen und verschiffte das Eis auf die Karibikinsel Martinique. Das erste Geschäft endete mit einem schmerzlichen Verlust, weil dort niemand wusste, was man mit Eis überhaupt anfangen sollte. Entscheidend war schließlich die richtige Verpackung. Tudor umgab die Blöcke mit Sägemehl, das in den Sägewerken kostenlos anfiel und hervorragend isolierte. 1833 erreichte eine Ladung nach viermonatiger Seereise sogar das indische Kalkutta, und mehr als die Hälfte war unterwegs nicht geschmolzen.",
+            "In Europa trieben vor allem die Brauereien den Fortschritt voran. Bestimmte Biersorten benötigen während der Gärung niedrige Temperaturen, und in Bayern war das Brauen in den Sommermonaten jahrhundertelang sogar gesetzlich verboten, unter anderem wegen der Brandgefahr. Die Münchner Betriebe sägten deshalb jeden Winter gewaltige Mengen Natureis aus den Seen und lagerten sie in tiefen Kellern. Blieb der Frost einmal aus, war im folgenden Sommer die gesamte Produktion gefährdet.",
+            "Dann rechnete ein junger Professor namens Carl Linde nach und stellte fest, dass die vorhandenen Kältemaschinen kaum ein Fünftel der theoretisch möglichen Leistung erbrachten. Mehrere Brauereien finanzierten daraufhin seine kostspieligen Versuche, und 1876 gelang ihm mit Ammoniak als Kältemittel der Durchbruch. Das physikalische Prinzip können Sie jederzeit am eigenen Körper überprüfen. Wenn Sie im Sommer aus einem See steigen, frieren Sie, weil das verdunstende Wasser Ihrer Haut Wärme entzieht. Fachleute sprechen von Verdunstungskälte. Streng genommen erzeugt eine Kältemaschine also gar keine Kälte, sondern transportiert lediglich Wärme von innen nach außen, weshalb sich die Rückseite Ihres Kühlschranks auch warm anfühlt.",
+            "Die wirtschaftlichen Folgen waren gewaltig, denn auf einmal ließ sich Fleisch über die Weltmeere transportieren, ohne unterwegs zu verderben. Schon Ende der Siebzigerjahre des 19. Jahrhunderts erreichten Schiffe mit gefrorenem Hammelfleisch aus Argentinien die französische Küste. In Südamerika, Australien und Neuseeland entstanden ganze Industriezweige. Die Verbraucher freuten sich über erschwingliches Fleisch, die europäischen Landwirte dagegen mussten plötzlich mit Preisen konkurrieren, bei denen sie nicht mithalten konnten.",
+            "In die Privathaushalte gelangte die neue Technik nur zögerlich, und das aus gutem Grund. Als Kältemittel dienten nämlich giftige oder brennbare Gase, die aus undichten Geräten entweichen konnten. In den Zwanzigerjahren las Albert Einstein in der Zeitung von einer Berliner Familie, die auf diese Weise im Schlaf ums Leben gekommen war. Erschüttert entwickelte er gemeinsam mit dem Physiker Leó Szilárd einen Kühlschrank ohne bewegliche Teile, an dem kaum noch etwas undicht werden konnte. Die beiden meldeten Dutzende von Patenten an, in den Handel gelangte ihr Modell allerdings nie, unter anderem weil ihnen eine andere Lösung zuvorkam.",
+            "Diese Lösung stammte aus den Vereinigten Staaten. Dort präsentierte der Chemiker Thomas Midgley 1930 ein Gas, das weder giftig noch brennbar war. Zum Beweis atmete er es vor versammeltem Publikum tief ein und blies damit anschließend eine Kerze aus. Die sogenannten Fluorchlorkohlenwasserstoffe, abgekürzt FCKW, galten fortan als ideal und steckten bald in Kühlschränken, Klimaanlagen und Sprühdosen. Was aus den Gasen wird, nachdem sie entwichen sind, fragte jahrzehntelang niemand. Dabei sollte sich ausgerechnet ihre viel gerühmte Beständigkeit als verhängnisvoll erweisen.",
+            "1974 berechneten Mario Molina und Sherwood Rowland, dass FCKW bis in die obere Atmosphäre aufsteigen und dort die Ozonschicht zersetzen, die uns vor gefährlicher ultravioletter Strahlung schützt. Die Hersteller bezeichneten das als Hirngespinst. Erst als britische Forscher 1985 über der Antarktis tatsächlich ein Ozonloch nachwiesen, handelte die Politik, dann allerdings erstaunlich rasch. Bereits zwei Jahre später wurde in Montreal ein Abkommen unterzeichnet, dem inzwischen sämtliche Staaten der Erde angehören. Seither erholt sich die Ozonschicht langsam, und für mich ist das der schönste Beleg dafür, dass internationale Umweltpolitik funktionieren kann.",
+            "Auch die Industrie musste umdenken, wobei der Anstoß von unerwarteter Seite kam. Im sächsischen Scharfenstein stand 1992 ein ehemaliger DDR-Betrieb kurz vor der Schließung, als eine Umweltorganisation dort mehrere Versuchsgeräte ohne FCKW in Auftrag gab. Gekühlt wurde stattdessen mit einem Gemisch aus Propan und Butan, also gewissermaßen mit Feuerzeuggas. Die westdeutsche Konkurrenz warnte zunächst vor Explosionen, bot wenig später jedoch selbst solche Geräte an. Heute arbeitet weltweit die Mehrzahl aller neuen Kühlschränke nach diesem Verfahren. Dem sächsischen Hersteller hat das leider nicht geholfen, er ging schon wenige Jahre darauf in Konkurs.",
+            "Sorgen bereitet uns mittlerweile weniger der Kühlschrank als die Klimaanlage. Weltweit sind schätzungsweise zwei Milliarden Geräte in Betrieb, und auf die Kühlung von Gebäuden entfällt bereits ungefähr ein Zehntel des gesamten Stromverbrauchs. Nach Berechnungen der Internationalen Energieagentur könnten es bis 2050 mehr als fünf Milliarden Geräte werden. Hinzu kommt die Abwärme, die sämtliche Geräte auf die Straße blasen. In manchen Großstädten steigt die nächtliche Temperatur allein dadurch um mehr als ein Grad an. So entsteht ein Teufelskreis, denn je heißer es wird, desto mehr wird gekühlt, und je mehr gekühlt wird, desto heißer wird es.",
+            "Auf Kühlung zu verzichten, ist trotzdem keine Lösung, schließlich hängen Impfstoffe, Lebensmittel und in heißen Regionen auch Menschenleben davon ab. Es gibt allerdings Alternativen, und einige sind sogar uralt. Im Iran leiten Windtürme seit Jahrhunderten kühle Luft in die Wohnhäuser. Paris versorgt zahlreiche Gebäude, darunter den Louvre, über ein unterirdisches Leitungsnetz mit Kälte, für deren Erzeugung auch das Wasser der Seine genutzt wird. Am wirksamsten ist jedoch häufig das Einfachste, nämlich Schatten, sei es durch Bäume oder durch altmodische Fensterläden.",
+            "Damit komme ich zum Schluss. Beinahe jede Lösung in dieser Geschichte hat ein neues Problem hervorgebracht, vom giftigen Ammoniak über das angebliche Wundergas bis zur Klimaanlage, die ihre eigene Umgebung aufheizt. Das spricht keineswegs gegen das Erfinden, wohl aber für etwas mehr Geduld, bevor man eine Neuheit millionenfach verbreitet. Hören Sie heute Nacht ruhig einen Augenblick hin, wenn Ihr Kühlschrank wieder anspringt. Dieses unscheinbare Brummen ist das Ergebnis von über zweihundert Jahren Irrtum, Zufall und Hartnäckigkeit. Herzlichen Dank für Ihre Aufmerksamkeit."
+          ],
+          "text": "Vielen Dank, Frau Hensel, und guten Abend. Bevor Sie hergekommen sind, haben Sie vermutlich mindestens einmal Ihren Kühlschrank geöffnet, ohne auch nur einen Gedanken daran zu verschwenden. Genau das kennzeichnet eine wirklich erfolgreiche Technik, nämlich dass man sie erst bemerkt, wenn sie ausfällt. Feuer entfachen kann der Mensch seit Hunderttausenden von Jahren, Kälte dagegen erzeugt er erst seit ungefähr hundertfünfzig. Ich möchte Ihnen zeigen, wem wir diese Fähigkeit verdanken und warum uns ihre Folgen noch lange beschäftigen werden. Am Anfang stand ein Kaufmann, den seine Zeitgenossen für verrückt erklärten. 1806 ließ der Bostoner Frederic Tudor gefrorene Teiche zersägen und verschiffte das Eis auf die Karibikinsel Martinique. Das erste Geschäft endete mit einem schmerzlichen Verlust, weil dort niemand wusste, was man mit Eis überhaupt anfangen sollte. Entscheidend war schließlich die richtige Verpackung. Tudor umgab die Blöcke mit Sägemehl, das in den Sägewerken kostenlos anfiel und hervorragend isolierte. 1833 erreichte eine Ladung nach viermonatiger Seereise sogar das indische Kalkutta, und mehr als die Hälfte war unterwegs nicht geschmolzen. In Europa trieben vor allem die Brauereien den Fortschritt voran. Bestimmte Biersorten benötigen während der Gärung niedrige Temperaturen, und in Bayern war das Brauen in den Sommermonaten jahrhundertelang sogar gesetzlich verboten, unter anderem wegen der Brandgefahr. Die Münchner Betriebe sägten deshalb jeden Winter gewaltige Mengen Natureis aus den Seen und lagerten sie in tiefen Kellern. Blieb der Frost einmal aus, war im folgenden Sommer die gesamte Produktion gefährdet. Dann rechnete ein junger Professor namens Carl Linde nach und stellte fest, dass die vorhandenen Kältemaschinen kaum ein Fünftel der theoretisch möglichen Leistung erbrachten. Mehrere Brauereien finanzierten daraufhin seine kostspieligen Versuche, und 1876 gelang ihm mit Ammoniak als Kältemittel der Durchbruch. Das physikalische Prinzip können Sie jederzeit am eigenen Körper überprüfen. Wenn Sie im Sommer aus einem See steigen, frieren Sie, weil das verdunstende Wasser Ihrer Haut Wärme entzieht. Fachleute sprechen von Verdunstungskälte. Streng genommen erzeugt eine Kältemaschine also gar keine Kälte, sondern transportiert lediglich Wärme von innen nach außen, weshalb sich die Rückseite Ihres Kühlschranks auch warm anfühlt. Die wirtschaftlichen Folgen waren gewaltig, denn auf einmal ließ sich Fleisch über die Weltmeere transportieren, ohne unterwegs zu verderben. Schon Ende der Siebzigerjahre des 19. Jahrhunderts erreichten Schiffe mit gefrorenem Hammelfleisch aus Argentinien die französische Küste. In Südamerika, Australien und Neuseeland entstanden ganze Industriezweige. Die Verbraucher freuten sich über erschwingliches Fleisch, die europäischen Landwirte dagegen mussten plötzlich mit Preisen konkurrieren, bei denen sie nicht mithalten konnten. In die Privathaushalte gelangte die neue Technik nur zögerlich, und das aus gutem Grund. Als Kältemittel dienten nämlich giftige oder brennbare Gase, die aus undichten Geräten entweichen konnten. In den Zwanzigerjahren las Albert Einstein in der Zeitung von einer Berliner Familie, die auf diese Weise im Schlaf ums Leben gekommen war. Erschüttert entwickelte er gemeinsam mit dem Physiker Leó Szilárd einen Kühlschrank ohne bewegliche Teile, an dem kaum noch etwas undicht werden konnte. Die beiden meldeten Dutzende von Patenten an, in den Handel gelangte ihr Modell allerdings nie, unter anderem weil ihnen eine andere Lösung zuvorkam. Diese Lösung stammte aus den Vereinigten Staaten. Dort präsentierte der Chemiker Thomas Midgley 1930 ein Gas, das weder giftig noch brennbar war. Zum Beweis atmete er es vor versammeltem Publikum tief ein und blies damit anschließend eine Kerze aus. Die sogenannten Fluorchlorkohlenwasserstoffe, abgekürzt FCKW, galten fortan als ideal und steckten bald in Kühlschränken, Klimaanlagen und Sprühdosen. Was aus den Gasen wird, nachdem sie entwichen sind, fragte jahrzehntelang niemand. Dabei sollte sich ausgerechnet ihre viel gerühmte Beständigkeit als verhängnisvoll erweisen. 1974 berechneten Mario Molina und Sherwood Rowland, dass FCKW bis in die obere Atmosphäre aufsteigen und dort die Ozonschicht zersetzen, die uns vor gefährlicher ultravioletter Strahlung schützt. Die Hersteller bezeichneten das als Hirngespinst. Erst als britische Forscher 1985 über der Antarktis tatsächlich ein Ozonloch nachwiesen, handelte die Politik, dann allerdings erstaunlich rasch. Bereits zwei Jahre später wurde in Montreal ein Abkommen unterzeichnet, dem inzwischen sämtliche Staaten der Erde angehören. Seither erholt sich die Ozonschicht langsam, und für mich ist das der schönste Beleg dafür, dass internationale Umweltpolitik funktionieren kann. Auch die Industrie musste umdenken, wobei der Anstoß von unerwarteter Seite kam. Im sächsischen Scharfenstein stand 1992 ein ehemaliger DDR-Betrieb kurz vor der Schließung, als eine Umweltorganisation dort mehrere Versuchsgeräte ohne FCKW in Auftrag gab. Gekühlt wurde stattdessen mit einem Gemisch aus Propan und Butan, also gewissermaßen mit Feuerzeuggas. Die westdeutsche Konkurrenz warnte zunächst vor Explosionen, bot wenig später jedoch selbst solche Geräte an. Heute arbeitet weltweit die Mehrzahl aller neuen Kühlschränke nach diesem Verfahren. Dem sächsischen Hersteller hat das leider nicht geholfen, er ging schon wenige Jahre darauf in Konkurs. Sorgen bereitet uns mittlerweile weniger der Kühlschrank als die Klimaanlage. Weltweit sind schätzungsweise zwei Milliarden Geräte in Betrieb, und auf die Kühlung von Gebäuden entfällt bereits ungefähr ein Zehntel des gesamten Stromverbrauchs. Nach Berechnungen der Internationalen Energieagentur könnten es bis 2050 mehr als fünf Milliarden Geräte werden. Hinzu kommt die Abwärme, die sämtliche Geräte auf die Straße blasen. In manchen Großstädten steigt die nächtliche Temperatur allein dadurch um mehr als ein Grad an. So entsteht ein Teufelskreis, denn je heißer es wird, desto mehr wird gekühlt, und je mehr gekühlt wird, desto heißer wird es. Auf Kühlung zu verzichten, ist trotzdem keine Lösung, schließlich hängen Impfstoffe, Lebensmittel und in heißen Regionen auch Menschenleben davon ab. Es gibt allerdings Alternativen, und einige sind sogar uralt. Im Iran leiten Windtürme seit Jahrhunderten kühle Luft in die Wohnhäuser. Paris versorgt zahlreiche Gebäude, darunter den Louvre, über ein unterirdisches Leitungsnetz mit Kälte, für deren Erzeugung auch das Wasser der Seine genutzt wird. Am wirksamsten ist jedoch häufig das Einfachste, nämlich Schatten, sei es durch Bäume oder durch altmodische Fensterläden. Damit komme ich zum Schluss. Beinahe jede Lösung in dieser Geschichte hat ein neues Problem hervorgebracht, vom giftigen Ammoniak über das angebliche Wundergas bis zur Klimaanlage, die ihre eigene Umgebung aufheizt. Das spricht keineswegs gegen das Erfinden, wohl aber für etwas mehr Geduld, bevor man eine Neuheit millionenfach verbreitet. Hören Sie heute Nacht ruhig einen Augenblick hin, wenn Ihr Kühlschrank wieder anspringt. Dieses unscheinbare Brummen ist das Ergebnis von über zweihundert Jahren Irrtum, Zufall und Hartnäckigkeit. Herzlichen Dank für Ihre Aufmerksamkeit."
+        },
+        {
+          "who": "Moderatorin",
+          "paragraphs": [
+            "Herr Orth, herzlichen Dank für diesen aufschlussreichen Vortrag. Liebe Gäste, jetzt haben Sie das Wort."
+          ],
+          "text": "Herr Orth, herzlichen Dank für diesen aufschlussreichen Vortrag. Liebe Gäste, jetzt haben Sie das Wort."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in C, Thema 2: Sollte das Sitzenbleiben abgeschafft werden? (356 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Ich möchte heute über die Frage sprechen, ob das Sitzenbleiben in der Schule abgeschafft werden sollte. Das Thema beschäftigt mich, weil mein jüngerer Bruder in Deutschland zur Schule gegangen ist und die achte Klasse wiederholen musste. Er war in Mathematik und Physik schwach, in allen anderen Fächern dagegen ganz ordentlich. Trotzdem hat er ein ganzes Jahr lang alles noch einmal gemacht, sogar Englisch, und darin war er der Beste der Klasse.",
+        "Mein Vortrag besteht aus drei Teilen: Ich beginne mit den Argumenten für eine Abschaffung, danach stelle ich die Gegenposition vor, und am Ende erkläre ich dir meine eigene Meinung.",
+        "Gegen das Sitzenbleiben spricht vor allem, dass es erstaunlich wenig bringt. Der Bildungsforscher Klaus Klemm hat 2009 in einer Studie dargelegt, dass sich die Leistungen der Betroffenen dadurch auf Dauer kaum verbessern. Gleichzeitig kosteten die zusätzlichen Schuljahre damals fast eine Milliarde Euro pro Jahr. Dazu kommt die seelische Belastung. Mein Bruder hat auf einen Schlag seine Freunde aus der Klasse verloren und sich monatelang geschämt. Dass es auch anders geht, zeigt Hamburg. Dort bekommen schwache Schülerinnen und Schüler in der Regel kostenlosen Förderunterricht, statt die Klasse zu wiederholen. Im Schuljahr 2022/2023 lag die Quote dort bei 1,2 Prozent, in Bayern dagegen bei 3,5 Prozent.",
+        "Andererseits verstehe ich auch die Befürworter. Manche Jugendliche brauchen offenbar einen Warnschuss, um ihre Lage ernst zu nehmen. Andere waren lange krank und sind froh, wenn sie den Stoff in Ruhe nachholen können. Außerdem lässt sich eine Klasse schwer unterrichten, wenn die Unterschiede zu groß werden, und viele Lehrkräfte befürchten, dass ohne diese Drohung niemand mehr lernt. Allerdings frage ich mich, ob Angst wirklich ein guter Grund ist, sich mit Physik zu beschäftigen.",
+        "Damit komme ich zu meinem Fazit. Ich bin dafür, das verpflichtende Sitzenbleiben abzuschaffen, aber nur unter einer Bedingung: Wer Lücken hat, muss rechtzeitig Hilfe bekommen, und zwar genau in den Fächern, in denen es nötig ist. Freiwillig sollte man ein Jahr weiterhin wiederholen dürfen, zum Beispiel nach einer langen Krankheit. Meinem Bruder hätten zwei zusätzliche Stunden Mathematik pro Woche mehr geholfen als ein ganzes Jahr mit demselben Englischbuch. Vielen Dank fürs Zuhören. Jetzt bin ich gespannt auf deine Fragen."
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "A",
+          "text": "In deinem Vortrag ging es darum, ob das Sitzenbleiben abgeschafft werden sollte. Du bist vom Beispiel deines Bruders ausgegangen, der wegen zweier Fächer ein ganzes Schuljahr wiederholen musste. Gegen diese Praxis hast du vor allem zwei Dinge angeführt, nämlich dass sie viel kostet, ohne die Leistungen dauerhaft zu verbessern, und dass sie die Betroffenen seelisch belastet. Auf der anderen Seite hast du erwähnt, dass manche den Druck vielleicht brauchen und dass eine sehr gemischte Klasse schwer zu unterrichten ist. Besonders überrascht hat mich der Unterschied zwischen Hamburg und Bayern. Du selbst möchtest die Pflicht abschaffen, das freiwillige Wiederholen aber weiter erlauben."
+        },
+        {
+          "who": "A",
+          "text": "Mich interessiert, wie es deinem Bruder danach ergangen ist. Hat ihm das zusätzliche Jahr am Ende doch etwas gebracht?"
+        },
+        {
+          "who": "C",
+          "text": "In Mathematik hat er sich tatsächlich verbessert, aber nur vorübergehend. Richtig geholfen hat ihm erst eine Nachbarin, die einmal pro Woche mit ihm geübt hat. Heute macht er übrigens eine Ausbildung zum Elektriker und rechnet den ganzen Tag."
+        },
+        {
+          "who": "A",
+          "text": "Und was entgegnest du jemandem, der sagt, ohne Sitzenbleiben sei das Abitur bald nichts mehr wert?"
+        },
+        {
+          "who": "C",
+          "text": "Dem würde ich sagen, dass die Abschlussprüfungen ja bleiben. Wer sie nicht besteht, bekommt auch weiterhin kein Zeugnis. Es geht nur darum, was wir vorher tun, damit möglichst viele es schaffen."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 2: „Interessiere dich für andere, wenn du willst, dass andere sich für dich interessieren sollen.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Knigge kennt man ja vor allem wegen der Tischmanieren. Hier geht es ihm aber offenbar um etwas anderes, nämlich darum, dass man Aufmerksamkeit zuerst selbst schenken muss, bevor man sie von anderen erwarten darf."
+        },
+        {
+          "who": "C",
+          "text": "So verstehe ich den Satz auch. Trotzdem stört mich daran ein Wort, und zwar das „wenn“. Das klingt, als wäre das Interesse nur ein Mittel zum Zweck, fast wie ein Trick aus einem Verkaufsseminar."
+        },
+        {
+          "who": "A",
+          "text": "Ein interessanter Einwand. Aber spielt das Motiv wirklich eine so große Rolle? Als ich hierhergezogen bin, habe ich mir vorgenommen, jeden Tag einem Menschen eine echte Frage zu stellen. Am Anfang war das reine Taktik, weil ich Anschluss gesucht habe. Nach zwei Wochen wollte ich die Antworten tatsächlich wissen."
+        },
+        {
+          "who": "C",
+          "text": "Das überzeugt mich bis zu einem gewissen Grad. Man merkt allerdings schnell, ob jemand zuhört oder nur darauf wartet, endlich selbst reden zu können. Wer bloß so tut, erreicht meistens das Gegenteil."
+        },
+        {
+          "who": "A",
+          "text": "Da gebe ich dir recht. In den sozialen Medien erlebt man das jeden Tag: Viele senden ununterbrochen und wundern sich, dass niemand antwortet. Kommentiert haben sie selbst aber noch nie etwas."
+        },
+        {
+          "who": "C",
+          "text": "Genau. Andererseits funktioniert die Regel nicht immer. Meine Großmutter hat sich ein Leben lang um andere gekümmert, und im Alter hat kaum jemand nach ihr gefragt. Gerecht ist das nicht."
+        },
+        {
+          "who": "A",
+          "text": "Das stimmt leider. Vielleicht sollte man den Satz also nicht als Garantie verstehen, sondern eher als Empfehlung, wer den ersten Schritt macht."
+        },
+        {
+          "who": "C",
+          "text": "Darauf können wir uns einigen. Jemand muss anfangen, und wer sich ehrlich für andere interessiert, hat selbst dann etwas davon, wenn nicht jeder zurückfragt."
+        }
+      ]
+    }
+  }
+}

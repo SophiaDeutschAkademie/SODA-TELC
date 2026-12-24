@@ -1,0 +1,1295 @@
+{
+  "id": 9,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden. Markieren Sie Ihre Lösungen für die Aufgaben 1–6 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "intro": "In einer Zeitschrift für Wissenschaftsgeschichte lesen Sie den folgenden Artikel:",
+      "title": "Ein Maß für alle Völker",
+      "paragraphs": [
+        "Vor der Revolution herrschte in Frankreich ein beispielloses Durcheinander der Maßeinheiten. Schätzungen zufolge waren rund 250 000 verschiedene in Gebrauch, deren Größe von Stadt zu Stadt und bisweilen sogar von Handwerk zu Handwerk schwankte. {{0}} Im März 1791 beschloss die Nationalversammlung deshalb, eine Längeneinheit zu schaffen, die für alle Zeiten und alle Völker verbindlich sein sollte.",
+        "Abgeleitet werden sollte sie nicht mehr vom Körper eines Herrschers, sondern von der Erde selbst, und zwar als zehnmillionster Teil der Entfernung zwischen Nordpol und Äquator. {{1}} Man beschränkte sich daher auf den Abschnitt zwischen Dünkirchen und Barcelona, aus dessen Länge sich die gesamte Strecke rechnerisch erschließen ließ.",
+        "Im Juni 1792 brachen zwei Astronomen in entgegengesetzte Richtungen auf: Jean-Baptiste Delambre übernahm den nördlichen Abschnitt, Pierre Méchain den kürzeren südlichen, der über die Pyrenäen führte. {{2}} Von Kirchtürmen und Berggipfeln aus peilten sie weit entfernte Punkte an und überzogen das Land so mit einer Kette gedachter Dreiecke, deren Seitenlängen sich aus den gemessenen Winkeln berechnen ließen.",
+        "Die Landbevölkerung begegnete den Fremden mit unverhohlenem Misstrauen, denn die Revolution hatte das Land in Aufruhr versetzt. {{3}} Mehrfach wurde Delambre festgenommen, weil bewaffnete Bürger seine Fernrohre für Spionagegeräte und seine weißen Signalfahnen für das Erkennungszeichen königstreuer Verschwörer hielten.",
+        "Méchain geriet unterdessen in Barcelona in eine noch heiklere Lage, da zwischen Frankreich und Spanien Krieg ausgebrochen war und die Behörden ihm die Heimreise untersagten. Die erzwungene Wartezeit nutzte er für zusätzliche Kontrollmessungen, deren Ergebnisse jedoch zu seinem Entsetzen nicht mit den früheren übereinstimmten. {{4}} Erst nach Méchains Tod stieß Delambre in dessen Aufzeichnungen auf die Unstimmigkeit.",
+        "1799 wurde dem französischen Parlament feierlich ein Platinstab überreicht, der das neue Maß verkörperte. {{5}} Verantwortlich dafür war allerdings weniger ein Messfehler als die Erde selbst, deren Gestalt und Schwerkraft sich als weit unregelmäßiger erwiesen, als die Gelehrten angenommen hatten.",
+        "Durchgesetzt hat sich der Meter schließlich trotzdem, wenngleich gegen beträchtliche Widerstände. {{6}} Erst 1875 verpflichteten sich siebzehn Staaten in der sogenannten Meterkonvention auf eine gemeinsame Grundlage. Den metallenen Stab hat inzwischen die Physik abgelöst: Seit 1983 ist der Meter als jene Strecke definiert, die das Licht im Vakuum innerhalb eines winzigen Sekundenbruchteils zurücklegt."
+      ],
+      "sentences": [
+        {
+          "letter": "a",
+          "text": "Bereits in der Antike hatte der griechische Gelehrte Eratosthenes den Umfang der Erde anhand unterschiedlicher Schattenlängen erstaunlich genau bestimmt."
+        },
+        {
+          "letter": "b",
+          "text": "Wer in solchen Zeiten mit rätselhaften Apparaturen auf Türme stieg, machte sich zwangsläufig verdächtig."
+        },
+        {
+          "letter": "c",
+          "text": "Wie sich später herausstellte, war er um knapp zwei Zehntelmillimeter zu kurz geraten."
+        },
+        {
+          "letter": "d",
+          "text": "Veranschlagt war dafür ein einziges Jahr, doch unterwegs sollten die beiden mehr als sechs Jahre sein."
+        },
+        {
+          "letter": "e",
+          "text": "Pflichtbewusst meldete er die Abweichung umgehend nach Paris, wo man sie allerdings für unerheblich erklärte."
+        },
+        {
+          "letter": "f",
+          "text": "Selbst in seinem Ursprungsland wurde er 1812 zugunsten vertrauterer Einheiten zurückgedrängt und nicht vor 1840 endgültig vorgeschrieben."
+        },
+        {
+          "letter": "g",
+          "text": "Eine vollständige Vermessung dieser Strecke war freilich ausgeschlossen, zumal noch nie jemand den Nordpol erreicht hatte."
+        },
+        {
+          "letter": "h",
+          "text": "Aus Scham verschwieg der gewissenhafte Astronom den Widerspruch und quälte sich fortan mit Selbstvorwürfen."
+        }
+      ],
+      "example": {
+        "letter": "z",
+        "text": "Für Kaufleute bedeutete das endlose Umrechnungen, für Betrüger geradezu ideale Voraussetzungen."
+      },
+      "items": [
+        {
+          "no": "1",
+          "answer": "g"
+        },
+        {
+          "no": "2",
+          "answer": "d"
+        },
+        {
+          "no": "3",
+          "answer": "b"
+        },
+        {
+          "no": "4",
+          "answer": "h"
+        },
+        {
+          "no": "5",
+          "answer": "c"
+        },
+        {
+          "no": "6",
+          "answer": "f"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie den folgenden Text. In welchem Textabsatz a–e finden Sie die Antworten auf die Fragen 7–12? Es gibt jeweils nur eine richtige Lösung. Jeder Absatz kann Antworten auf mehrere Fragen enthalten. Markieren Sie Ihre Lösungen für die Aufgaben 7–12 auf dem Antwortbogen.",
+      "title": "Unbezahlt beschäftigt",
+      "sections": [
+        {
+          "letter": "a",
+          "text": "Vergangenen Samstag stand ich mit meinem Einkaufskorb vor sechs Selbstbedienungskassen. An der einzigen Kasse, die mit einem Menschen besetzt war, reichte die Schlange bis zu den Tiefkühltruhen. Ich entschied mich also für die Technik und bereute diese Entscheidung schon nach wenigen Minuten. Der Automat erkannte weder meinen Rabattgutschein noch die losen Tomaten, forderte mich dafür aber mit wachsender Strenge auf, den unbekannten Gegenstand aus dem Einpackbereich zu entfernen. Gemeint war meine eigene Einkaufstasche. Offenbar hat man diesen Geräten den Umgangston eines Feldwebels beigebracht, nicht aber die Fähigkeit, einen Dieb von einem Stoffbeutel zu unterscheiden. Eine Mitarbeiterin, die alle sechs Kassen und ebenso viele ratlose Menschen gleichzeitig betreute, befreite mich schließlich mit einer Chipkarte und einem müden Lächeln. Auf dem Heimweg wurde mir klar, dass ich soeben zehn Minuten lang eine Arbeit verrichtet hatte, für die andere Menschen eingestellt, angelernt und bezahlt werden. Ich hatte sie nur eben deutlich schlechter erledigt und noch dazu ohne jeden Lohn."
+        },
+        {
+          "letter": "b",
+          "text": "Nun ist es keineswegs neu, dass der Handel seiner Kundschaft Arbeit überträgt. Als 1916 in Memphis das erste Selbstbedienungsgeschäft öffnete, mussten sich die Menschen ihre Waren erstmals selbst aus den Regalen holen, statt sie sich über eine Theke reichen zu lassen. In Osnabrück wagte ein Kaufmann 1938 denselben Versuch, fand damit aber zunächst kaum Nachahmer. Später folgten Tankstellen, Geldautomaten und Möbelhäuser, deren Schränke man selbst zusammenbaut. Fairerweise muss man einräumen, dass diese Entwicklung den Menschen auch Freiheiten verschafft hat, auf die heute kaum noch jemand verzichten möchte. Niemand muss sich rechtfertigen, wenn er eine Ware nach reiflicher Überlegung wieder zurücklegt. Manches ist durch den Wegfall der Bedienung tatsächlich auch erschwinglicher geworden. Meine Großmutter, die den Wandel in ihrer Jugend miterlebte, schwärmte noch Jahrzehnte später von dem Gefühl, endlich ungestört stöbern zu dürfen."
+        },
+        {
+          "letter": "c",
+          "text": "Diesmal liegen die Dinge allerdings anders. Nach Angaben des Handelsforschungsinstituts EHI boten 2025 hierzulande bereits über 10 000 Geschäfte solche Kassen an, mehr als doppelt so viele wie zwei Jahre zuvor. Zur Rechtfertigung verweist der Handel gewöhnlich auf den Personalmangel, und völlig aus der Luft gegriffen ist dieses Argument nicht. Treffender finde ich gleichwohl eine Beschreibung aus der Soziologie, nämlich die des arbeitenden Kunden. Gemeint ist damit, dass Unternehmen ihre Kundschaft wie unbezahlte Aushilfen behandeln, die sie weder einarbeiten noch versichern müssen. Dass die eingesparten Lohnkosten irgendwann in Form niedrigerer Preise bei der Kundschaft ankommen, halte ich für reines Wunschdenken. Auf meinem Kassenzettel habe ich davon jedenfalls noch nichts bemerkt, und eine Vergütung oder wenigstens einen Nachlass für geleistete Mitarbeit hat mir bislang auch niemand angeboten."
+        },
+        {
+          "letter": "d",
+          "text": "Schwerer noch wiegt für mich die Veränderung des Klimas in den Geschäften. Weil an den Automaten nachweislich häufiger gestohlen wird, überwachen mancherorts Kameras jede Handbewegung, Schranken öffnen sich nur gegen Vorlage des Kassenbons, und wer Pech hat, muss seine Tasche vor aller Augen wieder auspacken. So wird aus der treuen Stammkundin eine Verdächtige, die ihre Redlichkeit bei jedem Einkauf aufs Neue beweisen muss. Zugleich verschwindet mit der Kassiererin eine Begegnung, die gerade Alleinlebenden viel bedeutet. Eine niederländische Supermarktkette hat daraus 2019 bemerkenswerte Konsequenzen gezogen und Plauderkassen eingeführt, an denen ausdrücklich niemand zur Eile gedrängt wird. Dort darf man sich nach dem Befinden der Enkel erkundigen, ohne dass hinter einem jemand vernehmlich stöhnt. Einzelne Märkte in Deutschland haben die Idee inzwischen übernommen, und zwar offenbar mit beachtlichem Zuspruch."
+        },
+        {
+          "letter": "e",
+          "text": "Ein Verbot der Automaten fordere ich trotzdem nicht. Wer es eilig hat oder schlicht keine Lust auf Unterhaltung verspürt, soll sie gern benutzen, und auch ich werde das hin und wieder tun. Unverzichtbar erscheint mir jedoch, dass die Selbstbedienung ein Angebot bleibt und sich nicht stillschweigend in eine Verpflichtung verwandelt. Solange in jedem Geschäft wenigstens eine Kasse mit einem Menschen besetzt ist, an der man auch bar bezahlen kann, habe ich gegen die piepsenden Geräte nichts einzuwenden. Fällt diese Wahlmöglichkeit weg, trifft es zuerst diejenigen, die schlecht sehen, zittrige Hände haben oder mit der Bedienung von Bildschirmen überfordert sind. Ihnen bliebe dann nur der Umweg über hilfsbereite Fremde, sofern sich welche finden. Am kommenden Samstag werde ich mich deshalb wieder in die lange Schlange einreihen. Vielleicht komme ich dort sogar mit jemandem ins Gespräch."
+        }
+      ],
+      "exampleLead": "In welchem Abschnitt …",
+      "example": {
+        "stem": "gesteht die Autorin, eine Entscheidung rasch bereut zu haben?",
+        "answer": "a"
+      },
+      "itemsLead": "In welchem Abschnitt …",
+      "items": [
+        {
+          "no": "7",
+          "stem": "knüpft die Autorin ihr Einverständnis an eine Voraussetzung?",
+          "answer": "e"
+        },
+        {
+          "no": "8",
+          "stem": "billigt die Autorin dem Selbermachen unbestreitbare Vorzüge zu?",
+          "answer": "b"
+        },
+        {
+          "no": "9",
+          "stem": "bezweifelt die Autorin, dass sich die Neuerung für die Kundschaft finanziell auszahlt?",
+          "answer": "c"
+        },
+        {
+          "no": "10",
+          "stem": "beklagt die Autorin, dass Ehrliche unter Generalverdacht geraten?",
+          "answer": "d"
+        },
+        {
+          "no": "11",
+          "stem": "mokiert sich die Autorin über den Tonfall einer Maschine?",
+          "answer": "a"
+        },
+        {
+          "no": "12",
+          "stem": "zieht die Autorin eine Deutung aus der Wissenschaft der üblichen Begründung vor?",
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie den folgenden Text und die Aussagen 13–23. Welche der Aussagen sind richtig (r), falsch (f) oder gar nicht im Text enthalten (–)? Es gibt jeweils nur eine richtige Lösung. Markieren Sie Ihre Lösungen für die Aufgaben 13–23 auf dem Antwortbogen.",
+      "title": "",
+      "paragraphs": [
+        "Freitagvormittag im Konferenzsaal der Universität: Ein Hochwasserexperte referiert über Rückhaltebecken, Pegelstände und Katastrophenschutzpläne, und zwar außerordentlich schnell. Hinter den schalldichten Scheiben am Ende des Raumes sitzt die Studentin Tabea Kranz mit geschlossenen Augen vor einem Mikrofon. Etwa drei Sekunden nach Beginn jedes deutschen Satzes hört das Publikum über Kopfhörer die englische Fassung, flüssig, vollständig und in nahezu unverändertem Tempo. Die wöchentliche Übungskonferenz gehört zum Pflichtprogramm eines Masterstudiengangs, der auf eine der anspruchsvollsten sprachlichen Tätigkeiten überhaupt vorbereitet.",
+        "„Viele halten uns für Übersetzer, die eben etwas schneller arbeiten“, sagt Johanna Rietz, die den Studiengang leitet. Tatsächlich haben die beiden Berufe weniger gemeinsam, als die verbreitete Verwechslung vermuten lässt. Wer übersetzt, überträgt geschriebene Texte, kann in Nachschlagewerken blättern und misslungene Formulierungen so lange überarbeiten, bis sie überzeugen. Beim Dolmetschen dagegen geht es um das gesprochene Wort, und für jede Aussage gibt es genau einen Versuch. „Unsere Fehler lassen sich nicht nachträglich beseitigen“, erklärt Rietz, „deshalb müssen wir lernen, uns von missglückten Sätzen augenblicklich zu verabschieden.“",
+        "Als Geburtsstunde des Berufs gelten gemeinhin die Nürnberger Prozesse, in denen sich ab November 1945 führende Nationalsozialisten vor einem internationalen Militärgericht verantworten mussten. Verhandelt wurde in vier Sprachen, und hätte man jede Aussage wie bis dahin üblich erst im Anschluss übertragen, wäre das Verfahren kaum zu bewältigen gewesen. Erfunden wurde das Simultandolmetschen dort allerdings nicht, denn bereits in den Zwanzigerjahren hatte man bei internationalen Arbeitskonferenzen in Genf mit der nötigen Technik experimentiert. Neu waren in Nürnberg die Größenordnung und die farbigen Signallampen, die den Sprechenden anzeigten, wann sie ihr Tempo drosseln oder unverzüglich innehalten mussten.",
+        "Was sich beim Dolmetschen im Kopf abspielt, hat die Wissenschaft erst ansatzweise entschlüsselt. Zuhören, Verstehen, Umformulieren und Sprechen überlagern sich, und zugleich muss die eigene Stimme überwacht werden, während im Kopfhörer bereits der nächste Satz ankommt. Den zeitlichen Abstand zwischen Original und Verdolmetschung bezeichnet die Fachwelt als Décalage. Gewöhnlich beträgt er zwei bis vier Sekunden, und seine Steuerung gilt als hohe Kunst. Folgt man dem Original zu dicht, klebt man am Wortlaut und formt Sätze, die in der Zielsprache niemand sagen würde; lässt man sich zu viel Zeit, überfordert die angestaute Informationsmenge das Arbeitsgedächtnis.",
+        "Für besonderes Kopfzerbrechen sorgt ausgerechnet das Deutsche, weil das entscheidende Verb häufig erst am Satzende fällt. Wer ins Englische dolmetscht, braucht das Verb jedoch unmittelbar nach dem Subjekt. Erfahrene Dolmetscherinnen und Dolmetscher warten deshalb nicht ab, sondern nehmen vorweg, was aller Wahrscheinlichkeit nach kommen wird, gestützt auf den Zusammenhang, auf feste Redewendungen und auf die bekannte Haltung der sprechenden Person. „Mit Hellseherei hat das nichts zu tun, eher mit gründlicher Vorbereitung“, versichert Rietz. Vor jedem Einsatz arbeiten sich ihre Studierenden tagelang in das jeweilige Fachgebiet ein, legen Wortlisten an und studieren frühere Auftritte der Vortragenden.",
+        "Am tückischsten sind indes nicht komplizierte Sätze, sondern Zahlen. Während sich ein überhörtes Wort meist aus dem Zusammenhang erschließen lässt, verrät der Zusammenhang bei Jahreszahlen, Geldbeträgen oder Prozentangaben nicht, was gemeint gewesen sein könnte. In Experimenten mit Studierenden wurde ein beträchtlicher Teil der genannten Zahlen ausgelassen oder verfälscht; auch deshalb sitzt in der Kabine grundsätzlich niemand allein. Die gerade pausierende Person notiert Ziffern und Eigennamen auf einem Zettel, den sie wortlos hinüberschiebt, oder sucht in Windeseile nach einem fehlenden Fachausdruck.",
+        "Nach zwanzig bis dreißig Minuten wird gewechselt, und zwar nicht aus Bequemlichkeit. Eine Genfer Untersuchung, bei der erfahrene Dolmetscherinnen und Dolmetscher so lange ohne Ablösung weiterarbeiten sollten, wie sie es für vertretbar hielten, förderte Beunruhigendes zutage. Bereits nach einer halben Stunde häuften sich sinnentstellende Fehler, den Dolmetscherinnen und Dolmetschern selbst blieb ihr Leistungsabfall jedoch weitgehend verborgen. „Genau darin liegt die Gefahr“, warnt Rietz. „Wir können unserem eigenen Eindruck schlicht nicht trauen.“ Verbindliche Regelungen über Teamgröße und Einsatzdauer gehören deshalb in jeden Vertrag.",
+        "Dass intensive Übung Spuren hinterlässt, belegen Aufnahmen des Gehirns. Forschende der Universität Genf untersuchten angehende Konferenzdolmetscherinnen und Konferenzdolmetscher vor und nach ihrer gut einjährigen Ausbildung. Beteiligt war neben den klassischen Sprachzentren vor allem der Schweifkern, eine tief liegende Region, die auch bei der Auswahl und Unterdrückung von Handlungen mitwirkt. Überraschenderweise arbeitete sie nach der Ausbildung weniger intensiv als zuvor, was als Hinweis auf eine effizientere Verarbeitung gedeutet wird. Vereinfacht gesagt trainieren die Studierenden nicht in erster Linie ihren Wortschatz, sondern die Fähigkeit, zwei Sprachen gleichzeitig unter Kontrolle zu halten.",
+        "Zweisprachig aufgewachsen zu sein, genügt dafür jedenfalls nicht, auch wenn sich dieser Irrglaube hartnäckig hält. Unter denjenigen, die an der Eignungsprüfung scheitern, befinden sich Jahr für Jahr zahlreiche Menschen, die von Kindesbeinen an zwei Sprachen sprechen. Häufig mangelt es ihnen ausgerechnet an Ausdrucksvermögen in derjenigen Sprache, die sie für ihre stärkere halten. „Fremdsprachenkenntnisse setzen wir voraus“, sagt Rietz. „Ausgewählt wird nach Allgemeinbildung, nach Belastbarkeit und nach der Sicherheit in der Muttersprache.“",
+        "Eine Disziplin für sich ist der Humor, denn Wortspiele überleben den Wechsel in eine andere Sprache selten. In der Branche kursiert dazu eine Anekdote über den ehemaligen amerikanischen Präsidenten Jimmy Carter, der 1981 in Japan eine Rede mit einem kleinen Scherz eröffnete und von der Heftigkeit des Gelächters überrascht wurde. Auf Nachfrage gestand der Dolmetscher, er habe dem Publikum lediglich mitgeteilt, der Präsident habe soeben eine lustige Geschichte erzählt, über die man nun bitte lachen möge. Rietz gibt die Begebenheit mit sichtlichem Vergnügen wieder und hält den Kniff für vertretbar. Entscheidend sei schließlich die Wirkung, nicht der Wortlaut.",
+        "Inzwischen drängt allerdings Konkurrenz in die Kabinen, die weder Pausen noch Honorare benötigt. Programme, die gesprochene Sprache nahezu in Echtzeit übertragen, leisten bei klar gegliederten Fachvorträgen Erstaunliches. An Ironie, abgebrochenen Sätzen oder durcheinanderredenden Diskussionsrunden scheitern sie dagegen regelmäßig, ohne dass das Publikum davon etwas bemerkt. Rietz rechnet damit, dass einfachere Aufträge wegfallen, sieht ihren Berufsstand insgesamt aber nicht bedroht. Wo es um Verträge, Diagnosen oder diplomatische Zwischentöne gehe, müsse jemand die Verantwortung für das Gesagte übernehmen. Als stille Helferin, die Zahlen und Fachbegriffe auf einem Bildschirm einblendet, sei die Technik hingegen hochwillkommen.",
+        "Die Berufsaussichten beurteilt sie entsprechend zuversichtlich. Allein in der Europäischen Union sind 24 Amtssprachen gleichberechtigt, und für manche Sprachkombinationen fehlt es den Institutionen seit Jahren an Nachwuchs. Fest angestellt ist freilich nur eine Minderheit; die meisten arbeiten freiberuflich und verbringen einen erheblichen Teil des Jahres auf Reisen. Seit immer mehr Sitzungen per Video stattfinden, klagen zudem viele über Ohrgeräusche und Erschöpfung, weil die Tonqualität der Übertragungen häufig zu wünschen übrig lässt.",
+        "Im Konferenzsaal ist der Experte mittlerweile beim Applaus angekommen. Tabea Kranz nimmt die Kopfhörer ab und wirkt, als hätte sie soeben einen Langstreckenlauf absolviert. Worum es in den vergangenen zwanzig Minuten eigentlich gegangen sei? Sie überlegt eine ganze Weile. Tatsächlich bleibt nach dem Simultandolmetschen erstaunlich wenig vom Inhalt hängen, weniger jedenfalls als nach bloßem Zuhören. „Um Hochwasser“, sagt sie schließlich und lacht. „Aber fragen Sie mich bitte nicht nach den Pegelständen.“"
+      ],
+      "itemsLead": "Aussagen 13–23",
+      "items": [
+        {
+          "no": "13",
+          "text": "Anders als beim Übersetzen bleibt beim Dolmetschen keinerlei Spielraum für Nachbesserungen.",
+          "answer": "r"
+        },
+        {
+          "no": "14",
+          "text": "Das Simultandolmetschen wurde eigens für die Nürnberger Prozesse entwickelt.",
+          "answer": "f"
+        },
+        {
+          "no": "15",
+          "text": "Je enger man dem Original folgt, desto natürlicher klingt die Verdolmetschung.",
+          "answer": "f"
+        },
+        {
+          "no": "16",
+          "text": "Routinierte Dolmetschende greifen dem Gesagten mitunter bewusst vor.",
+          "answer": "r"
+        },
+        {
+          "no": "17",
+          "text": "Mit wachsender Berufserfahrung unterlaufen einem bei Zahlen deutlich weniger Fehler.",
+          "answer": "n"
+        },
+        {
+          "no": "18",
+          "text": "Nach einer halben Stunde nahm die Fehlerzahl zu, was den Teilnehmenden umgehend auffiel.",
+          "answer": "f"
+        },
+        {
+          "no": "19",
+          "text": "Zweisprachig Aufgewachsene fallen bei der Eignungsprüfung häufiger durch als andere.",
+          "answer": "n"
+        },
+        {
+          "no": "20",
+          "text": "Dass Carters Dolmetscher eigenmächtig vom Original abwich, stößt bei Rietz auf Verständnis.",
+          "answer": "r"
+        },
+        {
+          "no": "21",
+          "text": "Rietz möchte technische Hilfsmittel grundsätzlich aus den Kabinen verbannt wissen.",
+          "answer": "f"
+        },
+        {
+          "no": "22",
+          "text": "Eine Festanstellung setzt das Bestehen einer zusätzlichen Prüfung voraus.",
+          "answer": "n"
+        },
+        {
+          "no": "23",
+          "text": "Wer einen Vortrag dolmetscht, behält davon in der Regel weniger als das Publikum.",
+          "answer": "r"
+        }
+      ],
+      "headline": {
+        "instruction": "Welche der Überschriften a, b oder c trifft die Aussage des Textes am besten? Markieren Sie Ihre Lösung für die Aufgabe 24 auf dem Antwortbogen.",
+        "no": "24",
+        "options": {
+          "a": "Gleichzeitig zuhören und sprechen – Arbeit an der Belastungsgrenze",
+          "b": "Die Nürnberger Prozesse – Geburtsstunde eines neuen Berufs",
+          "c": "Künstliche Intelligenz in der Kabine – warum der Beruf vor dem Aus steht"
+        },
+        "answer": "a"
+      }
+    },
+    "sb": {
+      "instruction": "Lesen Sie den folgenden Text. Welche Lösung (a, b, c oder d) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 25–46 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "title": "Ein Buch ersetzt den Fremdenführer",
+      "paragraphs": [
+        "Karl Baedeker kam 1801 in Essen zur Welt, und zwar in einer Familie, {{0}} seit Generationen Bücher druckte und verkaufte. 1827 gründete er in Koblenz eine Verlagsbuchhandlung, und fünf Jahre später übernahm er einen zahlungsunfähigen Konkurrenten, zu {{25}} Programm auch eine Beschreibung des Rheintals gehörte. Das Werk wandte sich zwar ausdrücklich an Schnellreisende, ließ praktische Auskünfte über Gasthöfe und Verkehrsverbindungen jedoch weitgehend {{26}}.",
+        "Baedeker überarbeitete das Handbuch gründlich und ersparte seiner Leserschaft damit Ausgaben für die {{27}} Dienste einheimischer Fremdenführer. {{28}} sich auf fremde Angaben zu verlassen, überprüfte er Unterkünfte, Wegstrecken und Öffnungszeiten möglichst persönlich. Dabei gab er sich niemals zu erkennen, denn andernfalls {{29}} er womöglich bevorzugt behandelt worden.",
+        "Wie {{30}} er vorging, veranschaulicht eine Begebenheit aus dem Jahr 1847. Im Mailänder Dom beobachtete ein westfälischer Freiherr einen Mann, der beim Treppensteigen in regelmäßigen {{31}} stehen blieb und in seine Westentasche griff. Es war Baedeker, der die Stufen zählte, {{32}} er nach jeweils zwanzig eine getrocknete Erbse in die Hosentasche wandern ließ. Beim Hinabsteigen soll er die Stufen {{33}} zur Kontrolle rückwärts gezählt haben.",
+        "Berühmt wurden vor allem die Sternchen, mit denen er besondere Sehenswürdigkeiten seit den 1840er-Jahren {{34}}. Sie erleichterten eiligen Reisenden die Auswahl, trugen allerdings auch {{35}} bei, dass sich die Menschen fortan an denselben Orten drängten. Auf seine Angaben war stets {{36}}, weshalb es in der englischen Fassung einer Operette sinngemäß hieß, Könige und Regierungen könnten sich irren, {{37}} jedoch Herr Baedeker.",
+        "Nach seinem Tod 1859 führten die Söhne das Unternehmen weiter, verlegten den Firmensitz nach Leipzig und brachten zunehmend auch englische und französische Ausgaben {{38}}. Der rote Einband galt bald als Erkennungszeichen des Bildungsbürgertums, und der Familienname wurde in mehreren Sprachen {{39}} Inbegriff des Reiseführers schlechthin. {{40}} er 1942 sogar für deutsche Luftangriffe auf kulturhistorisch bedeutende Städte Großbritanniens {{41}} musste, gehört zu den bitteren Fußnoten der Geschichte.",
+        "Heutzutage liefert das Smartphone sekundenschnell Auskünfte, für die man früher ganze Bände mitschleppen musste. Völlig {{42}} geworden sind gedruckte Reiseführer dennoch nicht, {{43}} längst nicht überall ein Netz verfügbar ist. Baedekers Bewertungsprinzip erweist sich als erstaunlich langlebig: Noch immer verteilen wir Sterne, nur dass sich inzwischen jeder Gast dazu {{44}} fühlt. {{45}} die Urteile dadurch zuverlässiger geworden sind, sei dahingestellt, denn Erbsen zählt {{46}} noch jemand."
+      ],
+      "example": {
+        "options": {
+          "a": "das",
+          "b": "der",
+          "c": "die",
+          "d": "welcher"
+        },
+        "answer": "c"
+      },
+      "items": [
+        {
+          "no": "25",
+          "options": {
+            "a": "dessen",
+            "b": "diesem",
+            "c": "seinem",
+            "d": "welchem"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "verfehlen",
+            "b": "vermissen",
+            "c": "vernachlässigen",
+            "d": "verpassen"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "kostenbewussten",
+            "b": "kostenlosen",
+            "c": "köstlichen",
+            "d": "kostspieligen"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "Anhand",
+            "b": "Ohnehin",
+            "c": "Statt",
+            "d": "Trotz"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "wäre",
+            "b": "werde",
+            "c": "wird",
+            "d": "würde"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "akkribisch",
+            "b": "akkriebisch",
+            "c": "akribisch",
+            "d": "akriebisch"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "31",
+          "options": {
+            "a": "Abständen",
+            "b": "Abstechern",
+            "c": "Abstrichen",
+            "d": "Abstufungen"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "32",
+          "options": {
+            "a": "indem",
+            "b": "obgleich",
+            "c": "sofern",
+            "d": "soweit"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "33",
+          "options": {
+            "a": "obenauf",
+            "b": "obendrein",
+            "c": "oberhalb",
+            "d": "ohnegleichen"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "34",
+          "options": {
+            "a": "absah",
+            "b": "nachsah",
+            "c": "übersah",
+            "d": "versah"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "35",
+          "options": {
+            "a": "dafür",
+            "b": "daran",
+            "c": "davon",
+            "d": "dazu"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "36",
+          "options": {
+            "a": "Anlass",
+            "b": "Erlass",
+            "c": "Verlass",
+            "d": "Verlässlichkeit"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "37",
+          "options": {
+            "a": "ebenfalls",
+            "b": "keinesfalls",
+            "c": "notfalls",
+            "d": "schlimmstenfalls"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "38",
+          "options": {
+            "a": "heran",
+            "b": "heraus",
+            "c": "herüber",
+            "d": "hinaus"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "39",
+          "options": {
+            "a": "als",
+            "b": "beim",
+            "c": "vom",
+            "d": "zum"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "40",
+          "options": {
+            "a": "Da",
+            "b": "Dass",
+            "c": "Obwohl",
+            "d": "Weil"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "41",
+          "options": {
+            "a": "abhalten",
+            "b": "anhalten",
+            "c": "herhalten",
+            "d": "zurückhalten"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "42",
+          "options": {
+            "a": "überflüssich",
+            "b": "überflüßich",
+            "c": "überflüssig",
+            "d": "überflüßig"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "43",
+          "options": {
+            "a": "demnach",
+            "b": "geschweige",
+            "c": "sodass",
+            "d": "zumal"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "44",
+          "options": {
+            "a": "abgerufen",
+            "b": "berufen",
+            "c": "verrufen",
+            "d": "widerrufen"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "45",
+          "options": {
+            "a": "Ob",
+            "b": "Obgleich",
+            "c": "Sofern",
+            "d": "Wenngleich"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "46",
+          "options": {
+            "a": "kaum",
+            "b": "nicht",
+            "c": "nie",
+            "d": "wenig"
+          },
+          "answer": "a"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören die Meinungen von acht Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, welche Aussage (a–j) zu welcher Person (Sprecher/in 1–8) passt. Zwei Aussagen passen nicht. Markieren Sie Ihre Lösungen für die Aufgaben 47–54 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aussagen a–j. Sie haben dazu eine Minute Zeit.",
+      "title": "Als Erste in der Familie an der Hochschule",
+      "statements": [
+        {
+          "letter": "a",
+          "text": "Wie sehr mich meine Herkunft begünstigt, habe ich lange nicht wahrgenommen."
+        },
+        {
+          "letter": "b",
+          "text": "Persönliche Vorbilder bewirken mehr als jedes Informationsblatt."
+        },
+        {
+          "letter": "c",
+          "text": "Zwischen zwei Lebenswelten fühle ich mich nirgends mehr richtig zugehörig."
+        },
+        {
+          "letter": "d",
+          "text": "Der Weg an die Hochschule wird oft schon im Kindesalter versperrt."
+        },
+        {
+          "letter": "e",
+          "text": "Bei der Vergabe von Studienplätzen sollten Arbeiterkinder grundsätzlich Vorrang erhalten."
+        },
+        {
+          "letter": "f",
+          "text": "Nicht an Fähigkeiten, sondern an finanziellem Spielraum hat es mir gemangelt."
+        },
+        {
+          "letter": "g",
+          "text": "Meine Familie hat mein Studium von Anfang an missbilligt."
+        },
+        {
+          "letter": "h",
+          "text": "Die ungeschriebenen Regeln des Hochschulbetriebs musste ich mir allein erschließen."
+        },
+        {
+          "letter": "i",
+          "text": "Wem nichts in den Schoß fällt, der beweist häufig größere Ausdauer."
+        },
+        {
+          "letter": "j",
+          "text": "Gut gemeinte Förderung kann diejenigen ausgrenzen, denen sie helfen soll."
+        }
+      ],
+      "items": [
+        {
+          "no": "47",
+          "label": "Sprecherin 1",
+          "answer": "h"
+        },
+        {
+          "no": "48",
+          "label": "Sprecher 2",
+          "answer": "f"
+        },
+        {
+          "no": "49",
+          "label": "Sprecherin 3",
+          "answer": "i"
+        },
+        {
+          "no": "50",
+          "label": "Sprecher 4",
+          "answer": "a"
+        },
+        {
+          "no": "51",
+          "label": "Sprecherin 5",
+          "answer": "c"
+        },
+        {
+          "no": "52",
+          "label": "Sprecher 6",
+          "answer": "b"
+        },
+        {
+          "no": "53",
+          "label": "Sprecherin 7",
+          "answer": "j"
+        },
+        {
+          "no": "54",
+          "label": "Sprecher 8",
+          "answer": "d"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören eine Radiosendung. Sie hören die Sendung nur einmal. Entscheiden Sie beim Hören, welche Aussage (a, b oder c) am besten passt. Markieren Sie Ihre Lösungen für die Aufgaben 55–64 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 55–64. Sie haben dazu drei Minuten Zeit.",
+      "items": [
+        {
+          "no": "55",
+          "stem": "Im Vergleich zu den Wäldern der Erde",
+          "options": {
+            "a": "wachsen Moore deutlich schneller nach.",
+            "b": "binden Moore erheblich mehr Kohlenstoff.",
+            "c": "verrotten Pflanzen im Moor besonders rasch."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "56",
+          "stem": "Über die Moore in Deutschland sagt Dr. Clausen, dass",
+          "options": {
+            "a": "die meisten inzwischen unter Naturschutz gestellt wurden.",
+            "b": "man sie für die Viehhaltung kaum noch heranzieht.",
+            "c": "ihr ursprünglicher Zustand fast überall zerstört ist."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "57",
+          "stem": "Trockengelegte Moore",
+          "options": {
+            "a": "belasten das Klima, solange ihnen Wasser entzogen wird.",
+            "b": "geben den gespeicherten Kohlenstoff nur einmalig ab.",
+            "c": "gewinnen durch die Entwässerung allmählich an Höhe und Festigkeit."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "58",
+          "stem": "Die Trockenlegung im 18. Jahrhundert erklärt Dr. Clausen mit",
+          "options": {
+            "a": "der Unkenntnis der damaligen Behörden.",
+            "b": "dem Wohlstand der zugezogenen Familien.",
+            "c": "dem Mangel an Nutzland und Brennstoff."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "59",
+          "stem": "Wird ein Moor wiedervernässt,",
+          "options": {
+            "a": "verschlechtert sich die Klimabilanz auf lange Sicht.",
+            "b": "sinken die Emissionen ohne nennenswerte Verzögerung.",
+            "c": "kehrt die ursprüngliche Pflanzenwelt umgehend dorthin zurück."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "60",
+          "stem": "Die Bewirtschaftung nasser Flächen scheitert bisher vor allem",
+          "options": {
+            "a": "am Widerstand der betroffenen Landwirte.",
+            "b": "an der mangelnden Reife der Verfahren.",
+            "c": "an der ungewissen Nachfrage am Markt."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "61",
+          "stem": "Im Umgang mit den Grundeigentümern setzt Dr. Clausen auf",
+          "options": {
+            "a": "Einvernehmen und Entschädigung.",
+            "b": "verbindliche Auflagen und Kontrollen.",
+            "c": "möglichst zügige Entscheidungen."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "62",
+          "stem": "Beim Kauf von Blumenerde warnt Dr. Clausen vor",
+          "options": {
+            "a": "Erzeugnissen, die auch Holzfasern enthalten.",
+            "b": "einer leicht misszuverstehenden Angabe.",
+            "c": "einem übertriebenen Verzicht auf Torf."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "63",
+          "stem": "Für Dr. Clausens Forschung sind Moore vor allem wertvoll, weil",
+          "options": {
+            "a": "sich an ihnen vergangene Landschaften ablesen lassen.",
+            "b": "die Knochen menschlicher Überreste darin nicht zerfallen.",
+            "c": "seltene Blütenpflanzen dort bis heute überdauert haben."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "64",
+          "stem": "Der Moorschutz kommt nach Dr. Clausen nur schleppend voran, weil",
+          "options": {
+            "a": "sich in der Bevölkerung kaum jemand dafür interessiert.",
+            "b": "die bewilligten Fördermittel bereits aufgebraucht sind.",
+            "c": "sich die behördlichen Verfahren zu lange hinziehen."
+          },
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören einen Vortrag. Sie hören den Vortrag nur einmal. Sie haben Handzettel mit den Folien der Präsentation erhalten. Schreiben Sie die fehlenden Informationen stichwortartig in die freien Zeilen 65–74 in der rechten Spalte.",
+      "exampleNote": "Die Lösung 0 ist ein Beispiel.",
+      "readNote": "Lesen Sie jetzt die Stichworte. Sie haben dazu eine Minute Zeit.",
+      "finalNote": "Sie haben jetzt fünf Minuten Zeit, Ihre Antworten zu den Aufgaben 65–74 auf den Antwortbogen zu übertragen.",
+      "exampleAnswer": "Daten und Gesellschaft",
+      "slides": [
+        {
+          "title": "Ringvorlesung",
+          "lines": [
+            {
+              "no": "0",
+              "bullet": false,
+              "dash": false,
+              "text": "„…“"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Thema heute: Wenn Zahlen täuschen – Statistik im Alltag"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Referentin: Dr. Vera Sandmann, Statistikerin"
+            }
+          ]
+        },
+        {
+          "title": "Die Anfänge",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "London 1662: John Graunt wertet Sterbelisten aus"
+            },
+            {
+              "no": "65",
+              "bullet": true,
+              "dash": false,
+              "text": "seine überraschende Erkenntnis über Neugeborene: …"
+            },
+            {
+              "no": "66",
+              "bullet": true,
+              "dash": false,
+              "text": "Haupttodesursache der Soldaten laut Florence Nightingale: …"
+            }
+          ]
+        },
+        {
+          "title": "Die unsichtbaren Daten",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Zweiter Weltkrieg: Welche Stellen am Flugzeug verstärken?"
+            },
+            {
+              "no": "67",
+              "bullet": true,
+              "dash": false,
+              "text": "Empfehlung von Abraham Wald: …"
+            },
+            {
+              "no": "68",
+              "bullet": true,
+              "dash": false,
+              "text": "Fachbegriff für diesen Fehler: …"
+            }
+          ]
+        },
+        {
+          "title": "Zwei verbreitete Fehlschlüsse",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "„Thromboserisiko um 100 Prozent erhöht“ (1995)"
+            },
+            {
+              "no": "69",
+              "bullet": true,
+              "dash": false,
+              "text": "tatsächlicher Anstieg: …"
+            },
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "viele Störche, viele Geburten"
+            },
+            {
+              "no": "70",
+              "bullet": true,
+              "dash": false,
+              "text": "Erklärung des Zusammenhangs: …"
+            }
+          ]
+        },
+        {
+          "title": "Das Simpson-Paradox",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Berkeley 1973: 44 % der Bewerber, 35 % der Bewerberinnen zugelassen"
+            },
+            {
+              "no": "71",
+              "bullet": true,
+              "dash": false,
+              "text": "Ursache des Unterschieds: …"
+            }
+          ]
+        },
+        {
+          "title": "Durchschnitt und Darstellung",
+          "lines": [
+            {
+              "no": "72",
+              "bullet": true,
+              "dash": false,
+              "text": "bei Vermögen und Einkommen besser als der Durchschnitt: …"
+            },
+            {
+              "no": "73",
+              "bullet": true,
+              "dash": false,
+              "text": "beliebter Trick bei Diagrammen: …"
+            }
+          ]
+        },
+        {
+          "title": "Empfehlung",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "weder blindes Vertrauen noch pauschales Misstrauen"
+            },
+            {
+              "no": "74",
+              "bullet": true,
+              "dash": false,
+              "text": "wichtigste Frage bei jeder Zahl: …"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "65",
+          "solution": "es werden mehr Jungen als Mädchen geboren"
+        },
+        {
+          "no": "66",
+          "solution": "vermeidbare Krankheiten/Infektionen in den Lazaretten („Verwundungen“ ist falsch)"
+        },
+        {
+          "no": "67",
+          "solution": "die Stellen, an denen die zurückgekehrten Maschinen keine Treffer hatten (Motoren) („Stellen mit den meisten Treffern“ ist falsch)"
+        },
+        {
+          "no": "68",
+          "solution": "Überlebensirrtum (Survivorship Bias) (Fachbegriff erforderlich)"
+        },
+        {
+          "no": "69",
+          "solution": "von einer auf zwei von 7000 Frauen („verdoppelt“ allein genügt nicht)"
+        },
+        {
+          "no": "70",
+          "solution": "Größe des Landes (große Länder haben mehr von beidem)"
+        },
+        {
+          "no": "71",
+          "solution": "Frauen bewarben sich häufiger in Fächern mit niedriger Zulassungsquote („Benachteiligung“ ist falsch)"
+        },
+        {
+          "no": "72",
+          "solution": "Median (der mittlere Wert)"
+        },
+        {
+          "no": "73",
+          "solution": "senkrechte Achse beginnt nicht bei null"
+        },
+        {
+          "no": "74",
+          "solution": "Verglichen womit?"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "instruction": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.",
+    "minWords": 350,
+    "minutes": 70,
+    "themes": [
+      {
+        "no": "1",
+        "paragraphs": [
+          "In einem Seminar zur Wissenschaftspolitik wird diskutiert, ob Fördergelder für Forschungsprojekte unter gleich guten Anträgen verlost werden sollten.",
+          "Erörtern Sie Vor- und Nachteile eines solchen Losverfahrens, greifen Sie die Zitate auf und beziehen Sie eigene Erfahrungen ein. Ziehen Sie ein begründetes Fazit."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Bei gleicher Qualität ist der Zufall gerechter als das Bauchgefühl.“",
+          "„Spitzenforschung braucht Urteilskraft, keine Lostrommel.“"
+        ],
+        "model": {
+          "title": "Mut zum Zufall?",
+          "paragraphs": [
+            "Forschung kostet Geld, und dieses Geld ist knapp. Wer ein Projekt finanzieren möchte, verfasst in der Regel einen umfangreichen Antrag, über den anschließend Gutachterinnen und Gutachter befinden. Da bei vielen Programmen nur ein Bruchteil der Vorhaben bewilligt werden kann, wird seit einiger Zeit diskutiert, ob unter gleich guten Anträgen nicht einfach das Los entscheiden sollte. Im Folgenden sollen die wichtigsten Argumente für und gegen ein solches Verfahren gegeneinander abgewogen werden.",
+            "Für eine Verlosung spricht zunächst, dass Gutachten weniger objektiv sind, als gemeinhin angenommen wird. An der Spitze liegen die Anträge oft so dicht beieinander, dass Nuancen den Ausschlag geben, etwa der Ruf einer Hochschule oder die Vorlieben einzelner Fachleute. Vor diesem Hintergrund leuchtet das erste Zitat ein: Wo sich Qualität nicht mehr sinnvoll unterscheiden lässt, ist der Zufall immerhin unparteiisch. Hinzu kommt, dass ungewöhnliche Ideen im herkömmlichen Verfahren häufig unterliegen, weil sich Kommissionen eher auf das Bewährte einigen. Das Los kennt solche Vorbehalte nicht und könnte gerade jungen Forschenden ohne großen Namen zugutekommen.",
+            "Dem steht der Einwand gegenüber, den das zweite Zitat zuspitzt. Wissenschaft lebt davon, dass Leistungen fachkundig beurteilt werden, und wer monatelang an einem Antrag gearbeitet hat, erwartet zu Recht eine nachvollziehbare Begründung. Eine Ablehnung, hinter der nichts als Pech steckt, hilft niemandem dabei, sein Vorhaben zu verbessern. Außerdem besteht die Gefahr, dass sich Kommissionen ihrer Verantwortung entziehen und schwierige Entscheidungen vorschnell dem Zufall überlassen. In der Öffentlichkeit könnte schließlich der Eindruck entstehen, Steuergelder würden wie bei einer Lotterie verteilt.",
+            "Wie eng es an der Spitze zugehen kann, habe ich selbst erlebt, als ich in meinem Fachbereich über die Vergabe von zwei Reisestipendien mitentscheiden durfte. Fünf Bewerbungen waren nahezu gleichwertig, und wir diskutierten fast drei Stunden lang. Am Ende gab den Ausschlag, dass ein Mitglied der Kommission einen der Vorträge bereits kannte. Zufrieden war damit niemand, und im Nachhinein wäre mir ein offenes Losverfahren ehrlicher erschienen als unsere scheinbar sachliche Begründung.",
+            "Zusammenfassend lässt sich sagen, dass weder das Gutachten noch das Los für sich genommen überzeugt. Sinnvoll erscheint mir eine Kombination: In einem ersten Schritt prüfen Fachleute, welche Anträge die wissenschaftlichen Anforderungen erfüllen, und begründen jede Ablehnung. Erst wenn danach mehr förderungswürdige Vorhaben übrig bleiben, als Mittel vorhanden sind, wird gelost, und zwar nach vorheriger Ankündigung. Auf diese Weise bliebe die Qualität gesichert, während der Zufall nur dort zum Zug käme, wo das Urteilsvermögen ohnehin an seine Grenzen stößt."
+          ],
+          "hint": "Textsorte Erörterung für ein Seminar. Aufbau: Einleitung mit Problemstellung und Leitfrage – Argumente für das Losverfahren mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – eigene Erfahrung aus einer Kommission – Fazit mit einem zweistufigen Vorschlag. Sprachliche Mittel: überwiegend sachlicher, unpersönlicher Stil (sollen … abgewogen werden; Zusammenfassend lässt sich sagen), Ich-Form nur bei der eigenen Erfahrung und im Fazit, Konjunktiv II (könnte, bliebe, käme, wäre … erschienen), Nominalstil (Vergabe, Verlosung, Ankündigung), Funktionsverbgefüge (den Ausschlag geben, zum Zug kommen), Konnektoren der Abwägung (zunächst, hinzu kommt, dem steht … gegenüber, außerdem, schließlich). Umfang: 391 Wörter."
+        }
+      },
+      {
+        "no": "2",
+        "paragraphs": [
+          "Das Studierendenwerk schlägt einen Kulturbeitrag vor: Alle zahlen fünf Euro pro Semester und dürfen dafür kostenlos ins Theater. Die Hochschulzeitung bittet um Beiträge.",
+          "Nehmen Sie persönlich Stellung: Legen Sie dar, was für und was gegen einen solchen Beitrag spricht, beziehen Sie die Zitate ein und begründen Sie Ihre Meinung."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Kultur für alle gelingt nur, wenn alle beitragen.“",
+          "„Wer nie ins Theater geht, soll dafür nicht zahlen.“"
+        ],
+        "model": {
+          "title": "Fünf Euro für einen offenen Vorhang",
+          "paragraphs": [
+            "Mein erster Theaterbesuch an meinem Studienort war ein Versehen. Eine Mitbewohnerin hatte eine Karte übrig, draußen regnete es, und ich dachte, schlafen könne ich schließlich überall. Geschlafen habe ich dann keine Minute. Seitdem gehe ich regelmäßig hin, zumindest immer dann, wenn mein Kontostand es zulässt. Deshalb hat mich der Vorschlag unseres Studierendenwerks, einen Kulturbeitrag einzuführen, sofort angesprochen.",
+            "Für die Idee spricht aus meiner Sicht vor allem die Rechnung dahinter. Fünf Euro entsprechen ungefähr einem Kaffee und einem belegten Brötchen, eine einzelne Karte kostet dagegen selbst mit Ermäßigung meist mehr als das Doppelte. Wenn sich alle beteiligen, wird aus einem kleinen Betrag ein großes Angebot, und genau das meint wohl auch das erste Zitat. Mindestens ebenso wichtig ist mir ein anderer Gedanke: Viele von uns gehen nicht deshalb nie ins Theater, weil sie es langweilig finden, sondern weil sie es nie ausprobiert haben. Wer die Karte schon bezahlt hat, lässt sich leichter auf etwas Neues ein.",
+            "Trotzdem kann ich den Einwand nachvollziehen, der im zweiten Zitat steckt. Manche Studierende müssen mit jedem Euro rechnen, und einige pendeln täglich so weit, dass sie abends gar nicht mehr in der Stadt sind. Für sie ist der Beitrag tatsächlich nur eine weitere Ausgabe. Außerdem frage ich mich, wo das endet. Wenn heute das Theater dazukommt, melden sich morgen vielleicht das Schwimmbad und übermorgen der botanische Garten, und irgendwann ist der Semesterbeitrag für viele nicht mehr zu bezahlen.",
+            "Ich bin dennoch dafür, allerdings unter zwei Bedingungen. Zum einen sollte es eine Härtefallregelung geben, sodass sich alle, die wenig Geld haben, unkompliziert befreien lassen können. Zum anderen schlage ich vor, den Beitrag zunächst zwei Semester lang zu erproben und danach alle Studierenden darüber abstimmen zu lassen. Das Theater müsste in dieser Zeit natürlich auch etwas bieten, zum Beispiel Einführungen vor schwierigen Stücken oder Vorstellungen mit englischen Übertiteln. So könnte am Ende niemand behaupten, hier sei etwas über unsere Köpfe hinweg beschlossen worden.",
+            "Zu einer Gemeinschaft gehört eben auch, Dinge mitzufinanzieren, die man selbst nicht ständig nutzt. Ich habe zum Beispiel noch nie einen Platz in der Hochschulkita gebraucht und finde es trotzdem richtig, dass es sie gibt. Vielleicht regnet es ja an einem Novemberabend auch bei euch, und jemand sitzt zum ersten Mal in der dritten Reihe und vergisst zu schlafen."
+          ],
+          "hint": "Textsorte persönliche Stellungnahme für eine Hochschulzeitung. Aufbau: persönlicher Einstieg mit einem Erlebnis – Argumente dafür mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – eigene Position mit zwei Bedingungen – Rückgriff auf den Einstieg im Schluss. Sprachliche Mittel: Ich-Perspektive und wertende Ausdrücke (aus meiner Sicht, mindestens ebenso wichtig ist mir, Ich bin dennoch dafür), Inversion für die Pointe (Geschlafen habe ich dann keine Minute), Konjunktiv II für Vorschläge (sollte, müsste, könnte), Konjunktiv I in der Redewiedergabe (könne, sei … beschlossen worden), Korrelate (nicht deshalb …, weil …, sondern weil …), Gliederung mit zum einen … zum anderen. Umfang: 375 Wörter."
+        }
+      }
+    ]
+  },
+  "muendlich": {
+    "teil1": [
+      {
+        "who": "A",
+        "themes": [
+          "Stellen Sie ein Bauwerk aus Ihrem Heimatland vor, das Sie beeindruckt. Welche Bedeutung hat es für die Menschen dort?",
+          "Sollten Kinder bereits im Kindergarten eine Fremdsprache lernen? Begründen Sie Ihre Meinung und gehen Sie auch auf Gegenargumente ein."
+        ]
+      },
+      {
+        "who": "B",
+        "themes": [
+          "Beschreiben Sie, welche Rolle Gastfreundschaft in Ihrem Heimatland spielt. Was sollten Besucherinnen und Besucher wissen?",
+          "Sollten Bewerbungen ohne Foto, Namen und Altersangabe eingereicht werden? Begründen Sie Ihre Meinung."
+        ]
+      },
+      {
+        "who": "C",
+        "themes": [
+          "Stellen Sie ein Umweltproblem in Ihrem Heimatland vor. Was wird dagegen unternommen, und was halten Sie davon?",
+          "Sollte der Staat stark zuckerhaltige Getränke besteuern? Begründen Sie Ihre Meinung."
+        ]
+      }
+    ],
+    "teil2": [
+      {
+        "no": "1",
+        "text": "„Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.“",
+        "author": "Ludwig Wittgenstein, 1889–1951, Philosoph"
+      },
+      {
+        "no": "2",
+        "text": "„Es gehört oft mehr Mut dazu, seine Meinung zu ändern, als ihr treu zu bleiben.“",
+        "author": "Friedrich Hebbel, 1813–1863, Schriftsteller"
+      },
+      {
+        "no": "3",
+        "text": "„Bücher sind nur dickere Briefe an Freunde.“",
+        "author": "Jean Paul, 1763–1825, Schriftsteller"
+      }
+    ]
+  },
+  "notes": "Aus den Inhaltsdateien des Generators gebaut (portal.py, Modelltest IX); hoertexte und muster stammen aus derselben Quelle.",
+  "index": {
+    "short": "Ein Maß für alle Völker · Unbezahlt beschäftigt · Ein Buch ersetzt den Fremdenführer",
+    "lesen": {
+      "t1": "Ein Maß für alle Völker",
+      "t2": "Unbezahlt beschäftigt",
+      "t3": "Gleichzeitig zuhören und sprechen – Arbeit an der Belastungsgrenze",
+      "sb": "Ein Buch ersetzt den Fremdenführer"
+    },
+    "hoeren": {
+      "t1": "Als Erste in der Familie an der Hochschule",
+      "t2": "Moore und Klima",
+      "t3": "Wenn Zahlen täuschen – Statistik im Alltag"
+    },
+    "schreiben": {
+      "t1": "Fördergelder für die Forschung verlosen?",
+      "t2": "Kulturbeitrag für freien Eintritt ins Theater?"
+    },
+    "sprechen": {
+      "t1": [
+        {
+          "who": "A",
+          "topics": [
+            "Beeindruckendes Bauwerk im Heimatland",
+            "Fremdsprache im Kindergarten"
+          ]
+        },
+        {
+          "who": "B",
+          "topics": [
+            "Gastfreundschaft im Heimatland",
+            "Anonyme Bewerbungen"
+          ]
+        },
+        {
+          "who": "C",
+          "topics": [
+            "Umweltproblem im Heimatland",
+            "Steuer auf zuckerhaltige Getränke"
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "no": "1",
+          "author": "Ludwig Wittgenstein"
+        },
+        {
+          "no": "2",
+          "author": "Friedrich Hebbel"
+        },
+        {
+          "no": "3",
+          "author": "Jean Paul"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Als Erste in der Familie an der Hochschule“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Meine Eltern führen eine kleine Bäckerei, und als die Zusage der Universität kam, hat mein Vater vor Rührung geweint. Unterstützt haben sie mich immer, nur konkret helfen konnten sie mir nicht. Im ersten Semester wusste ich nicht einmal, was eine Sprechstunde ist. Ich dachte, dort dürfe man nur hin, wenn man ausdrücklich vorgeladen wird, und habe mich monatelang nicht hingetraut. Die anderen schienen das alles längst zu wissen, vom richtigen Ton in einer E-Mail bis zu der Frage, wie man überhaupt studentische Hilfskraft wird. Erklärt hat mir das niemand, aufgefallen ist es ja keinem. Also habe ich angefangen, meine Kommilitoninnen genau zu beobachten, und mir nach und nach zusammengereimt, wie dieser Betrieb funktioniert. Das hat mich mindestens zwei Semester gekostet."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Fachlich bin ich im Maschinenbau von Anfang an gut mitgekommen. Mein Problem war ein ganz anderes. Meine Mutter verdient als Verkäuferin gerade genug, um selbst über die Runden zu kommen, und die staatliche Förderung deckt in einer teuren Stadt wie München höchstens die Miete. Deshalb habe ich neben dem Studium immer gearbeitet, meistens zwanzig Stunden pro Woche, nachts im Lager und samstags an der Tankstelle. Manchmal bin ich in der Vorlesung vor Müdigkeit eingeschlafen. Während meine Freunde unbezahlte Praktika in interessanten Unternehmen gemacht haben, habe ich Paletten gestapelt. Ein Auslandssemester kam aus demselben Grund nie infrage. Im Lebenslauf sieht das hinterher so aus, als hätte mir der Ehrgeiz gefehlt. Dabei musste ich mir jede freie Stunde buchstäblich leisten können."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "Ich unterrichte seit über zwanzig Jahren Geschichte an der Universität und stamme selbst aus einer Handwerkerfamilie. Mich stört, dass über Studierende mit einem solchen Hintergrund fast ausschließlich im Zusammenhang mit Defiziten gesprochen wird. In meinen Seminaren mache ich ganz andere Erfahrungen. Wer sich den Weg an die Hochschule allein gebahnt hat, gibt nach einer missglückten Klausur nicht so schnell auf, weil er Rückschläge längst kennt. Viele haben vorher eine Ausbildung abgeschlossen und können sich ihre Zeit erstaunlich gut einteilen. Und sie stellen Fragen, auf die andere nie kämen, weil für sie eben nichts selbstverständlich ist. Natürlich brauchen manche am Anfang etwas länger. Aber wenn es gegen Ende des Studiums richtig anstrengend wird, sitzen gerade sie noch da."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Meine Eltern und sogar meine Großeltern haben studiert, und bei uns zu Hause wurde beim Abendessen ständig über Politik oder über Bücher diskutiert. Dass ich Medizin studieren würde, stand praktisch fest, ohne dass je darüber gesprochen wurde. Im dritten Semester bin ich mit einem Kommilitonen zusammengezogen, dessen Vater Busfahrer ist. Eines Abends fragte er mich, wen ich eigentlich anrufe, wenn ich im Studium nicht weiterweiß. Für mich war das völlig klar, meine Mutter natürlich. Er hat mich nur angeschaut und nichts gesagt. Bis dahin hatte ich meine guten Noten immer für mein eigenes Verdienst gehalten. Erst an diesem Abend habe ich begriffen, dass ich mit einem gewaltigen Vorsprung gestartet bin, von dem ich gar nichts geahnt hatte."
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "Wenn ich übers Wochenende nach Hause fahre, lege ich im Zug gewissermaßen eine Sprache ab und eine andere an. In meinem Dorf heißt es schnell, ich würde geschwollen daherreden, seit ich Jura studiere, und von meinen Themen will dort eigentlich niemand etwas hören. An der Universität passiert mir genau das Gegenteil. Wenn die anderen vom Skiurlaub oder vom Klavierunterricht erzählen, sitze ich schweigend daneben und hoffe, dass mich keiner fragt. Nicht, dass jemand unfreundlich wäre, überhaupt nicht. Aber ich habe ständig das Gefühl, eine Rolle zu spielen, hier wie dort. Meine Schwester meinte neulich, das sei doch schön, ich hätte jetzt eben zwei Zuhause. An manchen Tagen kommt es mir eher so vor, als hätte ich gar keines mehr."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "Seit zwei Jahren engagiere ich mich in einer Initiative, die Schülerinnen und Schüler ohne akademischen Hintergrund berät. Ich bin selbst der Sohn eines Dachdeckers. Wenn ich das am Anfang einer Veranstaltung erwähne, merke ich sofort, wie sich die Stimmung im Raum verändert. Dabei habe ich zu diesem Zeitpunkt noch gar nichts Wichtiges gesagt. Plötzlich trauen sich die Jugendlichen, nach Dingen zu fragen, die ihnen sonst peinlich wären, nach Schulden zum Beispiel oder danach, was passiert, wenn man scheitert. Die Hochschulen verteilen wunderschön gestaltete Broschüren, in denen das alles irgendwo drinsteht. Gelesen werden die kaum. Überzeugt ist ein Siebzehnjähriger erst dann, wenn jemand vor ihm steht, der aus den gleichen Verhältnissen kommt und ihm sagt, dass es bei ihm schließlich auch funktioniert hat."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "Kurz nach der Einschreibung bekam ich eine Einladung zu einem Förderprogramm für Studierende aus sogenannten bildungsfernen Haushalten. Das war sicher freundlich gemeint, aber ich war regelrecht gekränkt. Mein Vater ist Elektriker und liest mehr als die meisten Akademiker, die ich kenne. Beim ersten Treffen saßen wir dann mit Namensschildern im Kreis, und eine Mitarbeiterin erklärte uns sehr langsam, wie man die Bibliothek benutzt. Danach kannte mich in meinem Fachbereich jeder als eine von denen, die besondere Unterstützung brauchen. Ich bin nie wieder hingegangen. Beratung finde ich grundsätzlich richtig, nur sollte sie allen offenstehen, ohne dass man vorher seine Herkunft angeben muss. Sonst klebt man den Leuten ein Etikett auf, das sie nur schwer wieder loswerden."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Ich beschäftige mich als Bildungsforscher seit Langem mit der Frage, warum Kinder aus Arbeiterfamilien so viel seltener studieren. Die öffentliche Debatte kreist dabei fast immer um die Universitäten, um Zulassungsverfahren und Stipendien. Manche fordern sogar, Studienplätze nach der sozialen Herkunft zu vergeben, was ich für eine Scheinlösung halte. Denn die meisten, um die es geht, tauchen an der Hochschule ja gar nicht erst auf. In vielen Bundesländern werden die Kinder schon nach der vierten Klasse auf verschiedene Schulformen verteilt. Bei gleicher Leistung bekommt das Arztkind dabei deutlich häufiger eine Empfehlung für das Gymnasium als das Kind einer Reinigungskraft. Wer mit zehn Jahren aussortiert wird, findet später nur selten zurück. Genau da müsste man ansetzen."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Umwelt und Leben“",
+      "cast": "Friederike Zander, Moderatorin · Dr. Hendrik Clausen, Moorökologe",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Guten Tag und herzlich willkommen bei „Umwelt und Leben“. Beim Stichwort Klimaschutz denken die meisten an Wälder, Windräder oder Elektroautos, vermutlich aber nicht an schwarzen, nassen Boden, in dem man mit den Gummistiefeln stecken bleibt. Genau darum geht es heute, nämlich um Moore. Mein Gast ist der Moorökologe Dr. Hendrik Clausen, der an einem norddeutschen Forschungsinstitut arbeitet. Herr Clausen, Moore gelten als unheimlich, unzugänglich und wirtschaftlich nutzlos. Ist dieser schlechte Ruf berechtigt?"
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Unheimlich mögen sie sein, nutzlos sind sie keinesfalls. Obwohl Moore weltweit gerade einmal drei bis vier Prozent der Landfläche bedecken, steckt in ihren Böden ungefähr doppelt so viel Kohlenstoff wie in der Biomasse sämtlicher Wälder zusammen. Das liegt daran, dass abgestorbene Pflanzen unter Wasser wegen des Sauerstoffmangels kaum verrotten, sondern sich Schicht um Schicht als Torf ablagern. Dieser Vorgang verläuft allerdings außerordentlich langsam, denn die Torfschicht wächst jährlich nur um etwa einen Millimeter."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Ein Meter Torf steht demnach für rund tausend Jahre. Und wie ist es um die Moore in Deutschland bestellt? Ich nehme an, dass die meisten inzwischen unter Naturschutz stehen, nachdem ihre Bedeutung für das Klima bekannt geworden ist."
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Geschützt sind einige, unversehrt ist jedoch kaum noch eines. Etwa 95 Prozent unserer Moorflächen wurden im Laufe der Jahrhunderte entwässert, und der überwiegende Teil davon wird bis heute landwirtschaftlich genutzt, vor allem als Weideland. Wenn Sie in Niedersachsen oder Mecklenburg-Vorpommern Kühe auf einer saftigen Wiese sehen, stehen diese häufig auf einem ehemaligen Moor, ohne dass den vorbeifahrenden Reisenden das überhaupt bewusst wäre."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das klingt nach einem bedauerlichen Schaden, der vor langer Zeit entstanden und damit abgeschlossen ist."
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Leider ist das Gegenteil der Fall. Sobald das Wasser abgeleitet wird, gelangt Luft an den Torf, der sich daraufhin Jahr für Jahr weiter zersetzt, solange die Entwässerung andauert. Dabei entweichen gewaltige Mengen Kohlendioxid, und zwar so viel, dass rund sieben Prozent der deutschen Treibhausgasemissionen aus trockengelegten Mooren stammen. Außerdem sackt der Boden jährlich um ein bis zwei Zentimeter ab, weshalb immer tiefere Gräben und leistungsfähigere Pumpen erforderlich werden."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Warum hat man diese Landschaften dann überhaupt trockengelegt? Steckte dahinter schlichte Unwissenheit, oder gab es nachvollziehbare Gründe?"
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Dahinter steckte vor allem blanke Not. Im 18. Jahrhundert benötigte eine wachsende Bevölkerung Ackerflächen und Heizmaterial, weshalb die Obrigkeit verarmte Familien mit dem Versprechen eigenen Landes in die Moore lockte. Diese hoben von Hand Kanäle aus und hausten unter erbärmlichen Bedingungen in feuchten Hütten. Aus dieser Zeit stammt ein plattdeutscher Spruch, der sinngemäß besagt, der ersten Generation bringe das Moor den Tod, der zweiten die Not und erst der dritten das Brot. Die Entwässerung galt damals als Fortschritt, und gemessen an den Lebensverhältnissen war sie das wohl auch."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Bisher haben wir vor allem zurückgeblickt, von den ersten Torfschichten bis zu den Siedlerfamilien in ihren feuchten Hütten. Ich würde nun gern nach vorn schauen. Die naheliegende Lösung besteht vermutlich darin, die Gräben zu verschließen und das Wasser zurückzuholen, was Sie in Ihrem Institut ja auch erproben. Wie schnell erholt sich ein Moor, wenn man es wiedervernässt?"
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Hier muss man zwei Entwicklungen auseinanderhalten. Die Emissionen gehen nahezu sofort zurück, sobald der Wasserstand wieder dicht unter der Oberfläche liegt. Bis sich allerdings die ursprüngliche Pflanzenwelt einstellt und neuer Torf entsteht, vergehen Jahrzehnte. Vorübergehend kann sogar vermehrt Methan aufsteigen, weshalb manche Fachleute der Wiedervernässung anfangs mit Skepsis begegneten. Langfristig betrachtet fällt die Klimabilanz aber eindeutig zu ihren Gunsten aus."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Für die Landwirtschaft klingt das bedrohlich, denn auf einer überschwemmten Wiese lässt sich weder Mais ernten noch eine gewöhnliche Kuh halten. Müssen die betroffenen Betriebe ihre Flächen also zwangsläufig aufgeben?"
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Keineswegs, denn es gibt längst erprobte Verfahren, bei denen man nasse Flächen weiterhin bewirtschaftet. Auf Versuchsfeldern wächst beispielsweise Rohrkolben, aus dem sich hervorragende Dämmplatten herstellen lassen, und auch Wasserbüffel kommen mit dem feuchten Untergrund erstaunlich gut zurecht. Viele Landwirtinnen und Landwirte sind durchaus aufgeschlossen. Was bislang fehlt, sind Unternehmen, die ihnen diese Erzeugnisse verlässlich und in größeren Mengen abnehmen, denn ohne gesicherten Absatz stellt kein vernünftig wirtschaftender Betrieb um."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Könnte der Staat den Eigentümern die Wiedervernässung nicht einfach vorschreiben, wenn sie doch so dringend erforderlich ist?"
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Rechtlich wäre das in Einzelfällen denkbar, klug wäre es nicht. Wasser hält sich nicht an Grundstücksgrenzen, und manchmal gehört ein einziges Moor hundert verschiedenen Personen, deren Interessen weit auseinandergehen. Gelungen sind bislang vor allem Vorhaben, bei denen von Anfang an alle Beteiligten am Tisch saßen und Verluste finanziell ausgeglichen wurden. Ein solches Vorgehen beansprucht zwar wesentlich mehr Zeit, bewährt sich aber auf Dauer."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Auf meinem Balkon steht übrigens ein Sack Blumenerde aus dem Baumarkt. Ich vermute, dass ich damit ebenfalls zu dem Problem beitrage?"
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Das fürchte ich tatsächlich, denn herkömmliche Blumenerde besteht zu einem großen Teil aus Torf, für dessen Gewinnung Moore abgebaut werden, häufig im Baltikum. Achten Sie beim nächsten Einkauf genau auf die Verpackung, weil die Bezeichnung „torfreduziert“ bedeuten kann, dass immer noch mehr als die Hälfte aus Torf besteht. Nur wenn ausdrücklich „torffrei“ angegeben ist, enthält das Erzeugnis tatsächlich keinen. Kompost und Holzfasern erfüllen denselben Zweck."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Dann werde ich heute Nachmittag wohl umtopfen. Auch die Archäologie interessiert sich bekanntlich für Moore, man denke nur an die berühmten Moorleichen. Welche Bedeutung haben Moore eigentlich für Ihre eigene Forschung?"
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Für mich sind sie in erster Linie Klimaarchive. In jeder Torfschicht stecken Blütenpollen, die uns verraten, welche Pflanzen zu welcher Zeit in der Umgebung wuchsen, sodass sich die Geschichte einer Landschaft über Jahrtausende zurückverfolgen lässt. Die Moorleichen sind demgegenüber seltene Einzelfunde, bei denen zwar Haut und Haare ausgezeichnet erhalten sind, die Knochen sich jedoch häufig aufgelöst haben. Verschwindet der Torf, geht beides unwiederbringlich verloren."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Wenn Sie die Entwicklung der vergangenen Jahre betrachten, kommt der Moorschutz dann wenigstens voran?"
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Das öffentliche Interesse ist enorm gewachsen, und Fördermittel stehen ebenfalls bereit. Die Umsetzung hinkt allerdings weit hinterher, weil zwischen dem ersten Antrag und dem ersten verschlossenen Graben mitunter zehn Jahre vergehen. So lange dauert es nämlich, bis sämtliche Genehmigungen eingeholt sind. Derzeit werden jährlich nur wenige Tausend Hektar wiedervernässt, erforderlich wäre ein Vielfaches."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Wie sind Sie persönlich eigentlich zu diesem ungewöhnlichen Forschungsgebiet gekommen?"
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Über meinen Großvater, der noch eigenhändig Torf gestochen hat. Als Kind durfte ich ihn begleiten und fand eines Tages ein Stück Holz, das aussah, als wäre es gerade erst abgebrochen, in Wirklichkeit aber viertausend Jahre alt war. Diesen Augenblick habe ich nie vergessen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Müssen wir eigentlich befürchten, bei einem Spaziergang im Moor zu versinken, wie es in alten Schauergeschichten beschrieben wird?"
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Vollständig untergehen kann man nicht, weil der menschliche Körper leichter ist als der wassergetränkte Torf. Feststecken und auskühlen kann man allerdings sehr wohl, weshalb Sie unbedingt auf den ausgewiesenen Wegen bleiben sollten, auch den empfindlichen Pflanzen zuliebe."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Welche Jahreszeit empfehlen Sie unseren Hörerinnen und Hörern für einen solchen Ausflug?"
+        },
+        {
+          "who": "Dr. Clausen",
+          "text": "Den Spätsommer, und zwar am frühen Morgen, wenn der Nebel über den Wasserflächen liegt und die Heide blüht. Mit etwas Glück beobachten Sie sogar Kraniche. Wer das erlebt hat, versteht auch ohne wissenschaftliche Erklärungen, was wir zu verlieren haben."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Ein schönes Schlusswort. Herr Clausen, vielen Dank für das Gespräch, und Ihnen zu Hause herzlichen Dank fürs Zuhören."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Wenn Zahlen täuschen – Statistik im Alltag“",
+      "cast": "Prof. Dr. Gero Winkelmann, Moderator der Ringvorlesung · Dr. Vera Sandmann, Referentin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Liebe Studierende, meine Damen und Herren, ich begrüße Sie herzlich zur dritten Veranstaltung unserer Ringvorlesung „Daten und Gesellschaft“. Kaum eine Nachrichtensendung kommt ohne Prozentangaben, Durchschnittswerte und Umfrageergebnisse aus. Wie leicht uns solche Zahlen in die Irre führen, erläutert heute Dr. Vera Sandmann, die an unserer Hochschule Statistik lehrt und Redaktionen beim Umgang mit Daten berät. Frau Sandmann, Sie haben das Wort."
+          ],
+          "text": "Liebe Studierende, meine Damen und Herren, ich begrüße Sie herzlich zur dritten Veranstaltung unserer Ringvorlesung „Daten und Gesellschaft“. Kaum eine Nachrichtensendung kommt ohne Prozentangaben, Durchschnittswerte und Umfrageergebnisse aus. Wie leicht uns solche Zahlen in die Irre führen, erläutert heute Dr. Vera Sandmann, die an unserer Hochschule Statistik lehrt und Redaktionen beim Umgang mit Daten berät. Frau Sandmann, Sie haben das Wort."
+        },
+        {
+          "who": "Dr. Sandmann",
+          "paragraphs": [
+            "Vielen Dank, Herr Winkelmann, und guten Abend. „Traue keiner Statistik, die du nicht selbst gefälscht hast“ – diesen Satz kennen Sie vermutlich alle, und gewöhnlich wird er dem britischen Premierminister Winston Churchill zugeschrieben. Belegen lässt sich das allerdings nicht. Ein Mitarbeiter des Statistischen Landesamts Baden-Württemberg hat ausgiebig nach der Quelle gesucht und ist zu dem Ergebnis gekommen, dass Churchill diese Äußerung höchstwahrscheinlich nie getan hat. Ausgerechnet der bekannteste Satz über gefälschte Statistiken beruht also seinerseits auf einer Fälschung, was mir als Einstieg in unser heutiges Thema sehr passend erscheint. Ich möchte Ihnen zeigen, woran man echte Tricks und ehrliche Irrtümer erkennt.",
+            "Begonnen hat die Geschichte meines Fachs durchaus vielversprechend. 1662 veröffentlichte der Londoner Tuchhändler John Graunt eine Untersuchung über die Sterbelisten seiner Stadt, die man ursprünglich eingeführt hatte, um den Ausbruch von Pestepidemien rechtzeitig zu erkennen. Graunt war kein Gelehrter, aber er zählte geduldig und entdeckte dabei Regelmäßigkeiten, die vor ihm niemandem aufgefallen waren. So stellte er zur allgemeinen Verblüffung fest, dass Jahr für Jahr etwas mehr Jungen als Mädchen geboren werden. Vorher hätte vermutlich jeder angenommen, das Verhältnis sei genau ausgeglichen oder von Jahr zu Jahr reiner Zufall.",
+            "Welche politische Wirkung Zahlen entfalten können, bewies knapp zweihundert Jahre später Florence Nightingale. Die britische Krankenpflegerin hatte während des Krimkriegs in einem Militärlazarett gearbeitet und dort über die Todesfälle sorgfältig Buch geführt. Ihre Auswertung ergab, dass die meisten Soldaten keineswegs ihren Verwundungen erlagen, sondern Infektionskrankheiten, die sich durch sauberes Wasser, frische Luft und bessere Hygiene hätten vermeiden lassen. Um auch zahlenscheue Politiker zu überzeugen, stellte sie ihre Ergebnisse in farbigen Diagrammen dar, und tatsächlich leitete die Regierung daraufhin umfassende Reformen ein.",
+            "So viel zu den Verdiensten. Kommen wir nun zu den Fallen, in die man beim Lesen von Statistiken tappen kann. Im Zweiten Weltkrieg untersuchte das amerikanische Militär Flugzeuge, die von ihren Einsätzen zurückgekehrt waren. Da sich die Einschusslöcher an Rumpf und Tragflächen häuften, wollte man genau diese Stellen mit zusätzlichem Stahl verstärken. Der Mathematiker Abraham Wald, der vor den Nationalsozialisten aus Wien geflohen war, riet jedoch zum Gegenteil. Verstärken müsse man diejenigen Bereiche, an denen man keine Treffer gefunden habe, insbesondere die Motoren. Maschinen mit Schäden an diesen Stellen tauchten in der Untersuchung nämlich gar nicht auf, weil sie abgestürzt seien.",
+            "In der Fachsprache heißt dieser Denkfehler Überlebensirrtum, und er begegnet Ihnen überall dort, wo man ausschließlich die Erfolgreichen betrachtet. Wenn ein Ratgeber behauptet, berühmte Unternehmer hätten ihr Studium abgebrochen und seien gerade deshalb reich geworden, dann erkundigen Sie sich bitte nach den Zehntausenden, die ebenfalls abgebrochen haben und von denen niemand je gehört hat. Entscheidend ist eben häufig nicht, was in einer Statistik steht, sondern was in ihr fehlt.",
+            "Die nächste Falle ist besonders folgenreich, wie ein Beispiel aus Großbritannien zeigt. Dort warnte eine Behörde 1995 vor bestimmten neuen Antibabypillen, weil sie das Risiko einer Thrombose, also eines gefährlichen Blutgerinnsels, um hundert Prozent erhöhten. Zahllose Frauen setzten diese Präparate daraufhin schlagartig ab, und im folgenden Jahr nahm die Zahl ungewollter Schwangerschaften deutlich zu. Rechnerisch war die Angabe vollkommen korrekt. Bei den älteren Präparaten war allerdings nur eine von siebentausend Frauen betroffen, bei den neueren waren es zwei. Während der relative Anstieg dramatisch klingt, erscheint der absolute vergleichsweise gering. Lassen Sie sich deshalb immer beide Werte nennen, wenn es um Ihre Gesundheit geht.",
+            "Ebenso verbreitet ist die Verwechslung von Zusammenhang und Ursache. Ein britischer Statistiker hat für siebzehn europäische Länder die Anzahl der Storchenpaare mit der Anzahl der Geburten verglichen und tatsächlich einen deutlichen Zusammenhang festgestellt. Bringt der Storch also doch die Kinder? Natürlich nicht. Dahinter steckt eine dritte Größe, nämlich die Fläche des jeweiligen Landes. In einem großen Land leben eben gewöhnlich sowohl mehr Störche als auch mehr Menschen als in einem kleinen. Bei ernsteren Themen wie Ernährung oder Kriminalität ist eine solche verborgene Größe leider viel schwerer zu entdecken.",
+            "Wirklich verblüffend ist das sogenannte Simpson-Paradox. An der kalifornischen Universität Berkeley wurden 1973 von den männlichen Bewerbern 44 Prozent zugelassen, von den weiblichen dagegen nur 35 Prozent, sodass der Verdacht einer Benachteiligung nahelag. Als man jedoch die einzelnen Fachbereiche untersuchte, stellte sich heraus, dass Frauen dort überwiegend keineswegs schlechter, sondern teilweise sogar etwas besser abschnitten. Allerdings hatten sich die Frauen wesentlich häufiger in Fächern beworben, in denen grundsätzlich die meisten Bewerbungen abgelehnt wurden. Dieselben Daten können somit gegensätzliche Schlussfolgerungen nahelegen, je nachdem, ob man sie zusammenfasst oder aufgliedert.",
+            "Auch die schiere Menge der Daten schützt nicht vor Irrtümern. Vor der amerikanischen Präsidentschaftswahl von 1936 wertete eine Zeitschrift mehr als zwei Millionen Fragebögen aus und sagte einen klaren Sieg des Herausforderers voraus. Gewonnen hat bekanntlich Franklin Roosevelt, und zwar mit überwältigender Mehrheit. Die Zeitschrift hatte ihre Adressen größtenteils Telefonbüchern und Autoregistern entnommen und damit vor allem Wohlhabende erreicht. Eine kleine, aber sorgfältig ausgewählte Stichprobe ist einer riesigen, einseitigen eben fast immer überlegen.",
+            "Vorsicht ist ebenso beim Durchschnitt geboten. Stellen Sie sich eine Kneipe mit neun Gästen vor, die ungefähr gleich viel besitzen. Betritt nun ein Milliardär den Raum, sind im Durchschnitt plötzlich alle Anwesenden Multimillionäre. Bei Einkommen oder Vermögen, die sehr ungleich verteilt sind, ist deshalb der Median aussagekräftiger, also derjenige Wert, der genau in der Mitte liegt, wenn man alle der Größe nach aufreiht. Ihn bringt selbst ein Milliardär nicht aus der Ruhe, denn einer mehr oder weniger am oberen Rand ändert an der Mitte kaum etwas.",
+            "Und schließlich lässt sich mit Bildern hervorragend manipulieren. Eine Partei, deren Zustimmung von dreißig auf zweiunddreißig Prozent gestiegen ist, möchte diesen bescheidenen Zuwachs selbstverständlich eindrucksvoll präsentieren. Dafür genügt es, die senkrechte Achse des Diagramms nicht bei null, sondern bei achtundzwanzig beginnen zu lassen. Schon ragt der zweite Balken doppelt so hoch empor wie der erste, obwohl keine einzige Zahl gefälscht wurde.",
+            "Was folgt daraus für Ihren Alltag? Bestimmt nicht, dass man Statistiken grundsätzlich ignorieren sollte, denn ohne sie wären wir auf Einzelfälle und Vermutungen angewiesen. Gewöhnen Sie sich lieber an, bei jeder beeindruckenden Zahl eine ganz schlichte Frage zu stellen, und zwar: Verglichen womit? Damit entlarven Sie die meisten Tricks, die ich Ihnen heute gezeigt habe, ohne eine einzige mathematische Formel beherrschen zu müssen. Herzlichen Dank für Ihre Aufmerksamkeit."
+          ],
+          "text": "Vielen Dank, Herr Winkelmann, und guten Abend. „Traue keiner Statistik, die du nicht selbst gefälscht hast“ – diesen Satz kennen Sie vermutlich alle, und gewöhnlich wird er dem britischen Premierminister Winston Churchill zugeschrieben. Belegen lässt sich das allerdings nicht. Ein Mitarbeiter des Statistischen Landesamts Baden-Württemberg hat ausgiebig nach der Quelle gesucht und ist zu dem Ergebnis gekommen, dass Churchill diese Äußerung höchstwahrscheinlich nie getan hat. Ausgerechnet der bekannteste Satz über gefälschte Statistiken beruht also seinerseits auf einer Fälschung, was mir als Einstieg in unser heutiges Thema sehr passend erscheint. Ich möchte Ihnen zeigen, woran man echte Tricks und ehrliche Irrtümer erkennt. Begonnen hat die Geschichte meines Fachs durchaus vielversprechend. 1662 veröffentlichte der Londoner Tuchhändler John Graunt eine Untersuchung über die Sterbelisten seiner Stadt, die man ursprünglich eingeführt hatte, um den Ausbruch von Pestepidemien rechtzeitig zu erkennen. Graunt war kein Gelehrter, aber er zählte geduldig und entdeckte dabei Regelmäßigkeiten, die vor ihm niemandem aufgefallen waren. So stellte er zur allgemeinen Verblüffung fest, dass Jahr für Jahr etwas mehr Jungen als Mädchen geboren werden. Vorher hätte vermutlich jeder angenommen, das Verhältnis sei genau ausgeglichen oder von Jahr zu Jahr reiner Zufall. Welche politische Wirkung Zahlen entfalten können, bewies knapp zweihundert Jahre später Florence Nightingale. Die britische Krankenpflegerin hatte während des Krimkriegs in einem Militärlazarett gearbeitet und dort über die Todesfälle sorgfältig Buch geführt. Ihre Auswertung ergab, dass die meisten Soldaten keineswegs ihren Verwundungen erlagen, sondern Infektionskrankheiten, die sich durch sauberes Wasser, frische Luft und bessere Hygiene hätten vermeiden lassen. Um auch zahlenscheue Politiker zu überzeugen, stellte sie ihre Ergebnisse in farbigen Diagrammen dar, und tatsächlich leitete die Regierung daraufhin umfassende Reformen ein. So viel zu den Verdiensten. Kommen wir nun zu den Fallen, in die man beim Lesen von Statistiken tappen kann. Im Zweiten Weltkrieg untersuchte das amerikanische Militär Flugzeuge, die von ihren Einsätzen zurückgekehrt waren. Da sich die Einschusslöcher an Rumpf und Tragflächen häuften, wollte man genau diese Stellen mit zusätzlichem Stahl verstärken. Der Mathematiker Abraham Wald, der vor den Nationalsozialisten aus Wien geflohen war, riet jedoch zum Gegenteil. Verstärken müsse man diejenigen Bereiche, an denen man keine Treffer gefunden habe, insbesondere die Motoren. Maschinen mit Schäden an diesen Stellen tauchten in der Untersuchung nämlich gar nicht auf, weil sie abgestürzt seien. In der Fachsprache heißt dieser Denkfehler Überlebensirrtum, und er begegnet Ihnen überall dort, wo man ausschließlich die Erfolgreichen betrachtet. Wenn ein Ratgeber behauptet, berühmte Unternehmer hätten ihr Studium abgebrochen und seien gerade deshalb reich geworden, dann erkundigen Sie sich bitte nach den Zehntausenden, die ebenfalls abgebrochen haben und von denen niemand je gehört hat. Entscheidend ist eben häufig nicht, was in einer Statistik steht, sondern was in ihr fehlt. Die nächste Falle ist besonders folgenreich, wie ein Beispiel aus Großbritannien zeigt. Dort warnte eine Behörde 1995 vor bestimmten neuen Antibabypillen, weil sie das Risiko einer Thrombose, also eines gefährlichen Blutgerinnsels, um hundert Prozent erhöhten. Zahllose Frauen setzten diese Präparate daraufhin schlagartig ab, und im folgenden Jahr nahm die Zahl ungewollter Schwangerschaften deutlich zu. Rechnerisch war die Angabe vollkommen korrekt. Bei den älteren Präparaten war allerdings nur eine von siebentausend Frauen betroffen, bei den neueren waren es zwei. Während der relative Anstieg dramatisch klingt, erscheint der absolute vergleichsweise gering. Lassen Sie sich deshalb immer beide Werte nennen, wenn es um Ihre Gesundheit geht. Ebenso verbreitet ist die Verwechslung von Zusammenhang und Ursache. Ein britischer Statistiker hat für siebzehn europäische Länder die Anzahl der Storchenpaare mit der Anzahl der Geburten verglichen und tatsächlich einen deutlichen Zusammenhang festgestellt. Bringt der Storch also doch die Kinder? Natürlich nicht. Dahinter steckt eine dritte Größe, nämlich die Fläche des jeweiligen Landes. In einem großen Land leben eben gewöhnlich sowohl mehr Störche als auch mehr Menschen als in einem kleinen. Bei ernsteren Themen wie Ernährung oder Kriminalität ist eine solche verborgene Größe leider viel schwerer zu entdecken. Wirklich verblüffend ist das sogenannte Simpson-Paradox. An der kalifornischen Universität Berkeley wurden 1973 von den männlichen Bewerbern 44 Prozent zugelassen, von den weiblichen dagegen nur 35 Prozent, sodass der Verdacht einer Benachteiligung nahelag. Als man jedoch die einzelnen Fachbereiche untersuchte, stellte sich heraus, dass Frauen dort überwiegend keineswegs schlechter, sondern teilweise sogar etwas besser abschnitten. Allerdings hatten sich die Frauen wesentlich häufiger in Fächern beworben, in denen grundsätzlich die meisten Bewerbungen abgelehnt wurden. Dieselben Daten können somit gegensätzliche Schlussfolgerungen nahelegen, je nachdem, ob man sie zusammenfasst oder aufgliedert. Auch die schiere Menge der Daten schützt nicht vor Irrtümern. Vor der amerikanischen Präsidentschaftswahl von 1936 wertete eine Zeitschrift mehr als zwei Millionen Fragebögen aus und sagte einen klaren Sieg des Herausforderers voraus. Gewonnen hat bekanntlich Franklin Roosevelt, und zwar mit überwältigender Mehrheit. Die Zeitschrift hatte ihre Adressen größtenteils Telefonbüchern und Autoregistern entnommen und damit vor allem Wohlhabende erreicht. Eine kleine, aber sorgfältig ausgewählte Stichprobe ist einer riesigen, einseitigen eben fast immer überlegen. Vorsicht ist ebenso beim Durchschnitt geboten. Stellen Sie sich eine Kneipe mit neun Gästen vor, die ungefähr gleich viel besitzen. Betritt nun ein Milliardär den Raum, sind im Durchschnitt plötzlich alle Anwesenden Multimillionäre. Bei Einkommen oder Vermögen, die sehr ungleich verteilt sind, ist deshalb der Median aussagekräftiger, also derjenige Wert, der genau in der Mitte liegt, wenn man alle der Größe nach aufreiht. Ihn bringt selbst ein Milliardär nicht aus der Ruhe, denn einer mehr oder weniger am oberen Rand ändert an der Mitte kaum etwas. Und schließlich lässt sich mit Bildern hervorragend manipulieren. Eine Partei, deren Zustimmung von dreißig auf zweiunddreißig Prozent gestiegen ist, möchte diesen bescheidenen Zuwachs selbstverständlich eindrucksvoll präsentieren. Dafür genügt es, die senkrechte Achse des Diagramms nicht bei null, sondern bei achtundzwanzig beginnen zu lassen. Schon ragt der zweite Balken doppelt so hoch empor wie der erste, obwohl keine einzige Zahl gefälscht wurde. Was folgt daraus für Ihren Alltag? Bestimmt nicht, dass man Statistiken grundsätzlich ignorieren sollte, denn ohne sie wären wir auf Einzelfälle und Vermutungen angewiesen. Gewöhnen Sie sich lieber an, bei jeder beeindruckenden Zahl eine ganz schlichte Frage zu stellen, und zwar: Verglichen womit? Damit entlarven Sie die meisten Tricks, die ich Ihnen heute gezeigt habe, ohne eine einzige mathematische Formel beherrschen zu müssen. Herzlichen Dank für Ihre Aufmerksamkeit."
+        },
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Vielen Dank, Frau Sandmann, für diesen ebenso lehrreichen wie unterhaltsamen Vortrag. Nun sind Ihre Fragen willkommen."
+          ],
+          "text": "Vielen Dank, Frau Sandmann, für diesen ebenso lehrreichen wie unterhaltsamen Vortrag. Nun sind Ihre Fragen willkommen."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in B, Thema 2: Bewerbungen ohne Foto, Namen und Altersangabe? (340 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Ich möchte heute darüber sprechen, ob Bewerbungen ohne Foto, Namen und Altersangabe eingereicht werden sollten. Auf das Thema gekommen bin ich durch eine Freundin. Sie hat sich nach ihrem Abschluss auf über vierzig Stellen beworben und kaum Antworten bekommen. Nach ihrer Heirat verschickte sie dieselben Unterlagen noch einmal, diesmal mit dem deutschen Nachnamen ihres Mannes, und wurde innerhalb von zwei Wochen dreimal eingeladen.",
+        "Ich gehe folgendermaßen vor: Zuerst erkläre ich, was für anonyme Bewerbungen spricht, danach gehe ich auf die Gegenargumente ein, und zum Schluss sage ich dir, wo ich selbst stehe.",
+        "Dass meine Freundin kein Einzelfall ist, zeigt ein Experiment aus dem Jahr 2010. Zwei Wirtschaftswissenschaftler verschickten damals rund tausend Bewerbungen um Praktikumsplätze, die inhaltlich gleichwertig waren. Bewerber mit türkisch klingendem Namen erhielten insgesamt 14 Prozent weniger positive Antworten als die übrigen, in kleineren Unternehmen sogar 24 Prozent weniger. Kurz darauf erprobten acht Unternehmen und Behörden ein anonymes Verfahren, bei dem mehr als 8500 Bewerbungen ohne persönliche Angaben geprüft wurden. Frauen und Menschen mit Migrationshintergrund wurden dabei genauso häufig eingeladen wie alle anderen. In den USA oder in Großbritannien legt ohnehin kaum jemand seiner Bewerbung ein Foto bei.",
+        "Allerdings gibt es auch gewichtige Einwände. Erstens wird die Benachteiligung womöglich nur verschoben, denn spätestens im Vorstellungsgespräch sieht man ja, wer vor einem sitzt. Zweitens verraten Lebensläufe oft mehr, als man denkt. Wer 1985 sein Abitur gemacht hat, kann sein Alter kaum verbergen. Drittens möchten manche Betriebe gezielt Frauen oder Menschen mit Migrationshintergrund einstellen, und genau das wird erschwert, wenn man sie in den Unterlagen nicht mehr erkennt. Und schließlich kostet das Schwärzen der Angaben Zeit, sofern man nicht von vornherein einheitliche Formulare verwendet.",
+        "Mein Fazit lautet trotzdem: Für die erste Auswahl halte ich anonyme Bewerbungen für sinnvoll, vor allem bei großen Unternehmen und im öffentlichen Dienst, wo Formulare ohnehin üblich sind. Vorurteile verschwinden dadurch nicht. Aber wer zum Gespräch eingeladen wird, bekommt wenigstens die Gelegenheit, sie zu widerlegen. Meine Freundin hätte diese Gelegenheit gern schon unter ihrem eigenen Namen gehabt. Vielen Dank fürs Zuhören, ich freue mich auf deine Fragen."
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Du hast darüber gesprochen, ob Bewerbungen künftig anonym sein sollten. Ausgangspunkt war deine Freundin, die erst unter einem deutschen Nachnamen zu Gesprächen eingeladen wurde. Für das Verfahren spricht deiner Meinung nach vor allem, dass Bewerber mit türkisch klingendem Namen nachweislich seltener eine positive Antwort bekommen und dass sich ein solcher Nachteil in einem Versuch mit anonymen Bewerbungen nicht mehr gezeigt hat. Andererseits hast du eingeräumt, dass die Benachteiligung dadurch vielleicht nur bis zum Vorstellungsgespräch aufgeschoben wird. Besonders bemerkenswert fand ich den Unterschied zwischen großen und kleinen Unternehmen. Dein Fazit war, anonyme Bewerbungen für die erste Auswahl einzuführen."
+        },
+        {
+          "who": "A",
+          "text": "Mich würde interessieren, warum gerade kleine Betriebe schlechter abschneiden. Hast du dafür eine Erklärung?"
+        },
+        {
+          "who": "B",
+          "text": "Genau weiß ich es nicht, aber ich vermute, dass dort oft der Chef allein entscheidet, und zwar nebenbei und nach Gefühl. Große Unternehmen haben dagegen feste Abläufe, und meistens schauen mehrere Leute auf eine Bewerbung."
+        },
+        {
+          "who": "A",
+          "text": "Und würdest du bei deiner nächsten Bewerbung selbst auf das Foto verzichten?"
+        },
+        {
+          "who": "B",
+          "text": "Ja, das habe ich mir fest vorgenommen. Vorgeschrieben ist es in Deutschland ja ohnehin nicht, auch wenn viele das immer noch glauben."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 2: „Es gehört oft mehr Mut dazu, seine Meinung zu ändern, als ihr treu zu bleiben.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Ich verstehe Hebbel so, dass Beständigkeit nicht automatisch eine Tugend ist. Wer an seiner Meinung festhält, gilt zwar als charakterfest, aber manchmal steckt dahinter nur die Angst, das Gesicht zu verlieren."
+        },
+        {
+          "who": "B",
+          "text": "Dem kann ich mich anschließen. Wenn man öffentlich zugibt, dass man sich geirrt hat, macht man sich angreifbar. In der Politik wird einem das ja sofort als Schwäche ausgelegt."
+        },
+        {
+          "who": "A",
+          "text": "Eben, und deshalb braucht es Mut. Ich war zum Beispiel jahrelang überzeugt, dass man nur im Hörsaal richtig lernen kann, und habe mich über Fernstudierende lustig gemacht. Dann musste ich selbst ein Semester lang von zu Hause aus studieren und war viel produktiver. Das vor meinen Freunden zuzugeben, hat mich Überwindung gekostet."
+        },
+        {
+          "who": "B",
+          "text": "Andererseits kann man es mit der Beweglichkeit auch übertreiben. Wer seine Meinung wechselt, sobald der Wind aus einer anderen Richtung weht, ist für mich nicht mutig, sondern ein Opportunist."
+        },
+        {
+          "who": "A",
+          "text": "Das stimmt. Entscheidend ist wohl, warum jemand umdenkt. Wenn mich neue Argumente überzeugen, ist das etwas anderes, als wenn ich mir davon einen Vorteil verspreche."
+        },
+        {
+          "who": "B",
+          "text": "Und manchmal braucht man gerade für die Treue zur eigenen Meinung Mut, zum Beispiel wenn man in einer Gruppe als Einziger widerspricht. Hebbel schreibt ja auch nur „oft“ und nicht „immer“."
+        },
+        {
+          "who": "A",
+          "text": "Ein wichtiger Hinweis, das hatte ich überlesen. Dann geht es ihm vielleicht weniger um das Wechseln an sich als darum, ehrlich zu prüfen, ob man noch überzeugt ist."
+        },
+        {
+          "who": "B",
+          "text": "So würde ich es auch zusammenfassen: Mut zeigt sich nicht daran, ob man bleibt oder wechselt, sondern daran, ob man bereit ist, sich selbst zu hinterfragen."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1290 @@
+{
+  "id": 15,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden. Markieren Sie Ihre Lösungen für die Aufgaben 1–6 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "intro": "In einer Literaturzeitschrift lesen Sie den folgenden Artikel:",
+      "title": "Märchen aus zweiter Hand",
+      "paragraphs": [
+        "Zwei Brüder wandern durch hessische Dörfer und lassen sich am Herdfeuer von alten Bäuerinnen Geschichten erzählen, so ungefähr stellen sich die meisten Menschen die Entstehung der berühmtesten Märchensammlung der Welt vor. {{0}} Jacob und Wilhelm Grimm reisten nämlich kaum, sondern empfingen ihre Erzähler überwiegend in der eigenen Wohnung mitten in Kassel.",
+        "Die meisten dieser Besucher stammten keineswegs aus dem einfachen Volk. {{1}} Besonders ergiebig waren die Abende mit den Schwestern Hassenpflug, in deren Familie man bei Tisch französisch sprach, weil sie hugenottische Vorfahren hatte. Kein Wunder also, dass ausgerechnet Rotkäppchen und Dornröschen in ähnlicher Gestalt bereits mehr als hundert Jahre zuvor in Paris gedruckt worden waren.",
+        "Selbst diejenige Erzählerin, die dem verbreiteten Klischee noch am ehesten entsprach, eignet sich nur bedingt als Zeugin. Dorothea Viehmann, die auf dem Kasseler Markt Gemüse verkaufte, wurde den Lesern im Vorwort voller Stolz als echte hessische Bäuerin vorgestellt. {{2}} Verheiratet war sie nämlich mit einem Schneider, ein Teil ihrer Vorfahren stammte ebenfalls aus Frankreich, und zahlreiche Geschichten hatte sie schon als Kind in der Gastwirtschaft ihres Vaters von durchreisenden Fuhrleuten aufgeschnappt.",
+        "Als 1812 kurz vor Weihnachten der erste Band erschien, hielt sich die Begeisterung in Grenzen. {{3}} Einflussreiche Kritiker bemängelten außerdem, manche Texte seien für Kinder vollkommen ungeeignet, und tatsächlich wurde darin munter verstümmelt, betrogen und gestorben.",
+        "Vor allem Wilhelm Grimm nahm sich diese Vorwürfe zu Herzen. {{4}} Aus grausamen Müttern wurden böse Stiefmütter, und dass Rapunzel nach den heimlichen Besuchen des Königssohns plötzlich die Kleider zu eng wurden, erfuhren spätere Leser nicht mehr.",
+        "Der eigentliche Durchbruch gelang 1825 mit einer preiswerten, eigens für Kinder zusammengestellten Auswahl von fünfzig Märchen, die der jüngere Bruder Ludwig Emil mit sieben Kupferstichen illustriert hatte. {{5}} Wie stark sich die einzelnen Geschichten im Laufe der Jahrzehnte verändert hatten, ließ sich lange nur vermuten, weil die Brüder ihre handschriftlichen Aufzeichnungen vernichtet hatten.",
+        "Umso größer war die Überraschung, als im 20. Jahrhundert in einem elsässischen Kloster doch noch frühe Handschriften auftauchten. {{6}} Ein Vergleich mit den gedruckten Fassungen zeigt, dass aus wenigen holprigen Zeilen mitunter mehrere kunstvoll ausgeschmückte Seiten geworden waren. Aus dem Volk stammen die Märchen der Brüder Grimm demnach allenfalls auf dem Umweg über Paris, Kasseler Wohnzimmer und die Feder eines ausgesprochen begabten Schriftstellers."
+      ],
+      "sentences": [
+        {
+          "letter": "a",
+          "text": "Auf ihren ausgedehnten Fußreisen durch Hessen und das benachbarte Thüringen füllten sie auf diese Weise innerhalb weniger Jahre Dutzende von Notizbüchern."
+        },
+        {
+          "letter": "b",
+          "text": "Von Auflage zu Auflage glättete er den Stil und strich, was Eltern hätte empören können."
+        },
+        {
+          "letter": "c",
+          "text": "Dass diese Bezeichnung gleich in mehrfacher Hinsicht irreführend war, verschwieg man ihnen."
+        },
+        {
+          "letter": "d",
+          "text": "Von einer Überarbeitung wollte er trotzdem bis zuletzt nichts wissen."
+        },
+        {
+          "letter": "e",
+          "text": "Man hatte sie 1810 einem befreundeten Dichter geschickt, der sie niemals zurückgab."
+        },
+        {
+          "letter": "f",
+          "text": "Sie erreichte zu Lebzeiten der Brüder zehn Auflagen und lag bald in zahllosen Kinderzimmern."
+        },
+        {
+          "letter": "g",
+          "text": "Vielmehr handelte es sich um gebildete junge Damen, die gern lasen und ebenso gern erzählten."
+        },
+        {
+          "letter": "h",
+          "text": "Die neunhundert gedruckten Exemplare fanden nur schleppend Käufer."
+        }
+      ],
+      "example": {
+        "letter": "z",
+        "text": "Mit der Wirklichkeit hat dieses gemütliche Bild allerdings wenig zu tun."
+      },
+      "items": [
+        {
+          "no": "1",
+          "answer": "g"
+        },
+        {
+          "no": "2",
+          "answer": "c"
+        },
+        {
+          "no": "3",
+          "answer": "h"
+        },
+        {
+          "no": "4",
+          "answer": "b"
+        },
+        {
+          "no": "5",
+          "answer": "f"
+        },
+        {
+          "no": "6",
+          "answer": "e"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie den folgenden Text. In welchem Textabsatz a–e finden Sie die Antworten auf die Fragen 7–12? Es gibt jeweils nur eine richtige Lösung. Jeder Absatz kann Antworten auf mehrere Fragen enthalten. Markieren Sie Ihre Lösungen für die Aufgaben 7–12 auf dem Antwortbogen.",
+      "title": "Mein Handgelenk ist unzufrieden",
+      "sections": [
+        {
+          "letter": "a",
+          "text": "Während der Trauerfeier für meinen Großonkel Alfred, gerade als der Pfarrer eine längere Pause einlegte, vibrierte plötzlich mein linkes Handgelenk. „Zeit, aufzustehen!“, verkündete meine Uhr, und darunter hüpfte ein unerträglich fröhliches Männchen. Nun stand die gesamte Trauergemeinde ohnehin schon, was dem hochempfindlichen Gerät offenbar entgangen war, und meine Tante blickte derart vorwurfsvoll herüber, dass ich die Hand bis zum Ende der Zeremonie in der Manteltasche behielt. Am Abend teilte mir dieselbe Uhr mit, ich hätte mein persönliches Bewegungsziel leider verfehlt. Bekommen habe ich sie vor zwei Jahren von meinen erwachsenen Kindern, die sich vermutlich ernsthafte Sorgen machten. Seither weiß ich erstaunlich viel über mich, beispielsweise wie häufig ich mich nachts umdrehe und welche Besprechungen meinen Puls in die Höhe treiben. Das Gefühl, dass mein Handgelenk grundsätzlich mit mir unzufrieden ist, werde ich trotzdem nicht los."
+        },
+        {
+          "letter": "b",
+          "text": "Undankbar möchte ich allerdings nicht erscheinen, denn in den ersten Monaten hat mir das kleine Ding ausgesprochen gutgetan. Ich arbeite am Schreibtisch, und bis dahin war mir vollkommen entgangen, dass ich mich an manchen Tagen kaum mehr bewegte als mein Drucker. Plötzlich stieg ich freiwillig eine Haltestelle früher aus, verzichtete grundsätzlich auf den Aufzug und führte sogar den Hund unserer Nachbarin spazieren, der darüber mindestens genauso verwundert war wie ich. Nach einem halben Jahr passte mir wieder eine Hose, von der ich mich innerlich längst verabschiedet hatte, und mein Hausarzt sprach beim Blutdruckmessen erstmals von Fortschritten. Auch bei Herzrhythmusstörungen können solche Geräte rechtzeitig Alarm schlagen, in meinem unmittelbaren Bekanntenkreis ist genau das geschehen. Wer all das für überflüssige Spielerei hält, gehört vermutlich zu den beneidenswerten Menschen, die von Natur aus gern Treppen steigen."
+        },
+        {
+          "letter": "c",
+          "text": "Stutzig wurde ich erst, als ich wissen wollte, weshalb es eigentlich ausgerechnet zehntausend Schritte sein müssen. Irgendein medizinisches Institut, so dachte ich in meiner Gutgläubigkeit, werde das schon sorgfältig berechnet haben. Tatsächlich stammt die Zahl aus Japan, wo ein geschäftstüchtiger Hersteller 1965 einen tragbaren Schrittzähler auf den Markt brachte und ihm einen einprägsamen Namen gab, der übersetzt ungefähr „Zehntausend-Schritte-Messer“ bedeutet. Millionen Menschen jagen demnach bis heute einem gelungenen Reklameeinfall hinterher, obwohl spätere Untersuchungen ergeben haben, dass für ein längeres Leben bereits deutlich weniger genügt. Noch nachdenklicher stimmte mich ein amerikanisches Experiment. Wer beim Spazierengehen seine Schritte zählte, lief zwar weiter als die übrigen Versuchspersonen, hatte daran aber messbar weniger Vergnügen und verlor hinterher schneller die Lust. Offenbar wird selbst die angenehmste Freizeitbeschäftigung zur Arbeit, sobald jemand gewissenhaft Buch darüber führt."
+        },
+        {
+          "letter": "d",
+          "text": "Bedenklicher als mein gekränkter Ehrgeiz ist freilich die gesellschaftliche Entwicklung dahinter. Manche Krankenversicherungen locken bereits mit Prämien, sofern man ihnen seine Bewegungsdaten bereitwillig überlässt. Das klingt großzügig, doch aus jedem Rabatt für die Fleißigen lässt sich mühelos ein Aufschlag für alle Übrigen machen, zu denen dann womöglich ausgerechnet die chronisch Kranken und die Schichtarbeiter zählen. Verändert hat sich außerdem schon heute der Umgangston, und zwar nicht unbedingt zum Besseren. Wer erschöpft ist, hat eben schlecht geschlafen, und wer schlecht geschlafen hat, hätte abends auf das Glas Wein verzichten müssen, so steht es schließlich in der Auswertung. Gesundheit, früher ein unverdientes Geschenk, auf das sich niemand etwas einbildete, verwandelt sich auf diese Weise unmerklich in eine Charakterfrage. Eine Kollegin hat sich neulich in der Kaffeeküche allen Ernstes bei mir für ihren Ruhepuls entschuldigt."
+        },
+        {
+          "letter": "e",
+          "text": "Vergangenen Dienstag bin ich ohne Wecker aufgewacht und fühlte mich großartig. Dann warf ich einen Blick auf die Anzeige. Einundsechzig von hundert möglichen Punkten, hieß es dort, unruhiger Schlaf, heute lieber kürzertreten. Innerhalb weniger Sekunden war ich hundemüde, und als mir das bewusst wurde, habe ich zum ersten Mal seit zwei Jahren herzlich über mich gelacht. Weggeworfen habe ich die Uhr nicht, das brächte ich schon wegen meiner Kinder nicht übers Herz. Sie wohnt jetzt in der Küchenschublade neben dem Korkenzieher und darf sonntags ausnahmsweise eine Runde mitlaufen, sofern sie sich jeden Kommentar verkneift. Ob ich müde bin, frage ich seither wieder mich selbst, und erstaunlicherweise kenne ich die Antwort meistens. Großonkel Alfred ist übrigens dreiundneunzig geworden. Seine Schritte hat er niemals gezählt, und wenn sich jemand nach seinem Geheimnis erkundigte, antwortete er stets, er habe sich einfach nie beeilt."
+        }
+      ],
+      "exampleLead": "In welchem Abschnitt …",
+      "example": {
+        "stem": "führt der Autor eine Untersuchung an, nach der das Messen den Spaß verdirbt?",
+        "answer": "c"
+      },
+      "itemsLead": "In welchem Abschnitt …",
+      "items": [
+        {
+          "no": "7",
+          "stem": "amüsiert sich der Autor über eine Ermahnung im denkbar unpassendsten Augenblick?",
+          "answer": "a"
+        },
+        {
+          "no": "8",
+          "stem": "befürchtet der Autor, dass Belohnungen eines Tages in Benachteiligung umschlagen?",
+          "answer": "d"
+        },
+        {
+          "no": "9",
+          "stem": "räumt der Autor ein, dass ihm das Gerät anfangs durchaus genützt hat?",
+          "answer": "b"
+        },
+        {
+          "no": "10",
+          "stem": "beschließt der Autor, sich wieder stärker auf sein eigenes Empfinden zu verlassen?",
+          "answer": "e"
+        },
+        {
+          "no": "11",
+          "stem": "führt der Autor eine weithin anerkannte Vorgabe auf geschickte Werbung zurück?",
+          "answer": "c"
+        },
+        {
+          "no": "12",
+          "stem": "beklagt der Autor, dass man für sein Befinden neuerdings persönlich verantwortlich gemacht wird?",
+          "answer": "d"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie den folgenden Text und die Aussagen 13–23. Welche der Aussagen sind richtig (r), falsch (f) oder gar nicht im Text enthalten (–)? Es gibt jeweils nur eine richtige Lösung. Markieren Sie Ihre Lösungen für die Aufgaben 13–23 auf dem Antwortbogen.",
+      "title": "",
+      "paragraphs": [
+        "Der Satz, den Timo Brinkmann laut vorlesen soll, steht in Druckbuchstaben auf einer gewöhnlichen Karteikarte. „Ich hoffe, dass mein bester Freund morgen durch die Prüfung fällt.“ Der Informatikstudent betrachtet die Karte, dann das Aufnahmegerät, dann wieder die Karte. „Selbstverständlich passiert überhaupt nichts, wenn ich das ausspreche“, erklärt er der Psychologin Edda Wiegand, die ihm gegenübersitzt und geduldig wartet. Schließlich liest er den Satz in ungewöhnlich hohem Tempo vor, und bevor er die Karte zurückgibt, klopft er dreimal unauffällig von unten gegen die Tischplatte. Von den vierzig Versuchspersonen, die bislang auf diesem Stuhl gesessen hätten, habe keine einzige dabei entspannt ausgesehen, berichtet Wiegand hinterher.",
+        "Aberglaube gilt gemeinhin als Überbleibsel vergangener Jahrhunderte, das mit wachsender Bildung und fortschreitender Wissenschaft von selbst verschwinden müsste. Die verfügbaren Umfragewerte sprechen jedoch eine andere Sprache. 1973 betrachtete rund ein Viertel der Westdeutschen das vierblättrige Kleeblatt als Glücksbringer, 2005 waren es laut einer Umfrage desselben Meinungsforschungsinstituts bereits zweiundvierzig Prozent der Befragten, und mit Sternschnuppen und Schornsteinfegern verhielt es sich ähnlich. Offenbar vertragen sich Smartphone und Hufeisen erheblich besser, als die Philosophen der Aufklärung angenommen hatten.",
+        "Wie leicht solche Überzeugungen entstehen, führte der amerikanische Verhaltensforscher Burrhus Skinner 1948 ausgerechnet an Tauben vor. Er setzte die hungrigen Vögel in Käfige, in denen in regelmäßigen Abständen automatisch Futter erschien, und zwar vollkommen unabhängig davon, womit sie gerade beschäftigt waren. Bereits nach kurzer Zeit entwickelten die meisten Tiere ausgesprochen merkwürdige Angewohnheiten. Eines drehte sich ununterbrochen im Kreis, ein anderes pendelte mit dem Oberkörper, als hinge die nächste Mahlzeit davon ab. Zufällig hatten sie sich genau so bewegt, als das Futter kam, und daraus zogen sie gewissermaßen ihre Schlussfolgerungen.",
+        "Beim Menschen tritt Aberglaube besonders zuverlässig dort auf, wo viel auf dem Spiel steht und wenig zu beeinflussen ist. Das beschrieb schon vor hundert Jahren der Völkerkundler Bronisław Malinowski, der jahrelang bei den Bewohnern der Trobriand-Inseln in der Südsee gelebt hatte. Solange die Männer in der ruhigen Lagune fischten, verließen sie sich ausschließlich auf ihr handwerkliches Können. Fuhren sie dagegen aufs offene Meer hinaus, wo Unwetter und Haifische drohten, so gingen dem Aufbruch umfangreiche Beschwörungen voraus. Ganz ähnlich verhalten sich heutzutage Profisportler, Schauspielerinnen und natürlich auch Prüfungskandidaten.",
+        "Dahinter steckt offenbar ein tief verwurzeltes Bedürfnis nach Ordnung und Vorhersehbarkeit. 2008 versetzten zwei amerikanische Wissenschaftler einen Teil ihrer Versuchspersonen in eine Lage, in der sich durch eigenes Handeln nichts ausrichten ließ. Anschließend legten sie sämtlichen Teilnehmern grobkörnige Aufnahmen vor, von denen etliche nichts als zufällig verteilte Punkte zeigten. Wer sich zuvor hilflos gefühlt hatte, entdeckte darin wesentlich häufiger Gesichter oder Gegenstände als alle anderen. „Unser Gehirn erträgt eher eine falsche Erklärung als überhaupt keine“, fasst Wiegand zusammen.",
+        "Zuweilen scheint Aberglaube tatsächlich leistungssteigernd zu wirken. Für Schlagzeilen sorgte 2010 eine Kölner Untersuchung, bei der Studierende Golfbälle einlochen sollten. Denjenigen Teilnehmern, die den Ball mit der beiläufigen Bemerkung überreicht bekamen, er habe sich bislang als Glücksball erwiesen, gelang das deutlich häufiger als ihren Kommilitonen. Erklärt wurde der verblüffende Vorsprung mit gesteigertem Selbstvertrauen. Als amerikanische Kollegen den Versuch einige Jahre später mit wesentlich mehr Versuchspersonen wiederholten, war davon allerdings nichts mehr zu erkennen. Wiegand erzählt die Geschichte trotzdem in jeder Einführungsvorlesung, jedoch stets bis zum Ende.",
+        "Kaum besser steht es um den berüchtigten Freitag, den 13., denn eine große Versicherungsgesellschaft wertete sämtliche Schadensmeldungen aus sechs Jahren aus und stellte fest, dass an diesem Datum ungefähr zehn Prozent weniger Schäden gemeldet werden als an gewöhnlichen Freitagen. Möglicherweise verhalten sich die Menschen an solchen Tagen einfach vorsichtiger oder bleiben gleich ganz zu Hause. Uralt ist die Furcht davor übrigens keineswegs, denn in deutschsprachigen Zeitungen taucht der angebliche Unglückstag erst seit dem 20. Jahrhundert regelmäßig auf.",
+        "Seine Hartnäckigkeit verdankt der Mythos vor allem unserem Gedächtnis. Wer an einem Dreizehnten die Straßenbahn verpasst, erzählt noch Monate später davon, während er die zahllosen Dreizehnten, an denen alles reibungslos verlief, auf der Stelle vergisst. In der Psychologie heißt diese Neigung, vorzugsweise Passendes wahrzunehmen, Bestätigungsfehler. Sie sorgt dafür, dass Vorurteile jeder Art selbst dann überleben, wenn die Wirklichkeit ihnen fortwährend widerspricht. Betroffen sind davon keineswegs nur Abergläubische, sondern ebenso Wissenschaftlerinnen, Journalisten und Personalverantwortliche.",
+        "Welche Zahlen und Gegenstände angeblich Unheil bringen, ist ohnehin reine Vereinbarung und von Kultur zu Kultur verschieden. In Italien fürchtet man die Siebzehn, in weiten Teilen Ostasiens dagegen die Vier, weil sie beinahe genauso klingt wie das Wort für Tod. Dort fehlt in Krankenhäusern und Hotels deshalb häufig der vierte Stock, zumindest auf der Anzeige im Aufzug. Auch deutsche Unternehmen nehmen auf solche Empfindlichkeiten Rücksicht. In zahlreichen Maschinen der Lufthansa sucht man neben der dreizehnten Sitzreihe auch die siebzehnte vergeblich, was nüchtern betrachtet lediglich bedeutet, dass die Passagiere der vierzehnten Reihe in Wirklichkeit in der dreizehnten sitzen.",
+        "An Hochschulen gedeihen solche Bräuche besonders prächtig. Wiegand hat ihre eigenen Studierenden anonym befragt, und beinahe die Hälfte gab zu, vor wichtigen Prüfungen einem Ritual zu folgen, das mit dem Prüfungsstoff nicht das Geringste zu tun hat. Genannt wurden ungewaschene Wollsocken, ein ganz bestimmter Kugelschreiber und ein Schokoladenriegel, der seit dem Abitur nicht gegessen werden darf. Eine Studentin betritt Prüfungsräume grundsätzlich mit dem linken Fuß zuerst. Mehrere Befragte fügten handschriftlich hinzu, dass sie selbstverständlich nicht daran glaubten.",
+        "Genau dieser Zusatz fasziniert die Psychologin am meisten. Lange nahm die Forschung an, wer einen Irrtum durchschaue, der gebe ihn auch auf. Neuere Untersuchungen zeigen hingegen, dass sich Einsicht und Verhalten erstaunlich mühelos voneinander trennen lassen. Unser Bauchgefühl schlägt Alarm, der Verstand widerspricht zwar, hält es jedoch für überflüssig, sich durchzusetzen, denn dreimal auf Holz zu klopfen kostet praktisch nichts, während der eingebildete Schaden beträchtlich wäre. Vernünftig ist das nicht, aber ausgesprochen menschlich.",
+        "Verurteilen möchte Wiegand deshalb niemanden. Wer mit einem Glücksstein in der Hosentasche gelassener in die Prüfung gehe, solle ihn um Himmels willen mitnehmen. Beunruhigend finde sie es erst, wenn jemand seinen Operationstermin nach dem Mondkalender festlege oder am Spielautomaten sitzen bleibe, weil nach so vielen Verlusten nun unbedingt ein Gewinn folgen müsse. Solange ein Ritual lediglich begleite, was man ohnehin tue, sei dagegen überhaupt nichts einzuwenden, zumal es nachweislich die Nervosität verringere.",
+        "Brinkmann hat inzwischen sein Telefon hervorgeholt und schreibt seinem Freund eine Nachricht, in der auffällig viele gedrückte Daumen vorkommen. Beim Hinausgehen bemerkt er über der Bürotür ein rostiges Hufeisen. Ob sie etwa selbst daran glaube, fragt er verblüfft. Wiegand schüttelt entschieden den Kopf und antwortet mit einem Satz, der gewöhnlich dem dänischen Physiker Niels Bohr zugeschrieben wird. „Selbstverständlich nicht, aber man hat mir versichert, dass es auch dann hilft, wenn man nicht daran glaubt.“"
+      ],
+      "itemsLead": "Aussagen 13–23",
+      "items": [
+        {
+          "no": "13",
+          "text": "Brinkmann ist nicht wohl bei dem Satz, obwohl er keinerlei Folgen erwartet.",
+          "answer": "r"
+        },
+        {
+          "no": "14",
+          "text": "Menschen mit Hochschulabschluss halten seltener an Glücksbringern fest.",
+          "answer": "n"
+        },
+        {
+          "no": "15",
+          "text": "Skinner fütterte die Vögel nur, wenn sie ganz bestimmte Bewegungen ausführten.",
+          "answer": "f"
+        },
+        {
+          "no": "16",
+          "text": "Magische Hilfe suchten die Inselbewohner erst, sobald es gefährlich wurde.",
+          "answer": "r"
+        },
+        {
+          "no": "17",
+          "text": "Wer sich machtlos fühlte, nahm in den Bildern seltener etwas wahr als die Übrigen.",
+          "answer": "f"
+        },
+        {
+          "no": "18",
+          "text": "Einer umfangreicheren Nachprüfung hielt der Kölner Befund nicht stand.",
+          "answer": "r"
+        },
+        {
+          "no": "19",
+          "text": "Am vermeintlichen Unglückstag lassen sich auffallend viele Beschäftigte krankschreiben.",
+          "answer": "n"
+        },
+        {
+          "no": "20",
+          "text": "Bei der Nummerierung der Reihen richtet sich die Lufthansa allein nach deutschen Ängsten.",
+          "answer": "f"
+        },
+        {
+          "no": "21",
+          "text": "Angehende Mediziner sind nach Wiegands Beobachtung besonders abergläubisch.",
+          "answer": "n"
+        },
+        {
+          "no": "22",
+          "text": "Besseres Wissen führt nach heutigem Kenntnisstand meist dazu, dass man solche Gewohnheiten ablegt.",
+          "answer": "f"
+        },
+        {
+          "no": "23",
+          "text": "Die Psychologin toleriert Glücksbringer, sofern sie keinen Einfluss auf wichtige Entscheidungen haben.",
+          "answer": "r"
+        }
+      ],
+      "headline": {
+        "instruction": "Welche der Überschriften a, b oder c trifft die Aussage des Textes am besten? Markieren Sie Ihre Lösung für die Aufgabe 24 auf dem Antwortbogen.",
+        "no": "24",
+        "options": {
+          "a": "Dreimal auf Holz – warum Aberglaube selbst kluge Köpfe nicht loslässt",
+          "b": "Dreimal auf Holz – warum Bildung den Aberglauben allmählich verdrängt",
+          "c": "Dreimal auf Holz – wie Glücksbringer nachweislich zum Erfolg verhelfen"
+        },
+        "answer": "a"
+      }
+    },
+    "sb": {
+      "instruction": "Lesen Sie den folgenden Text. Welche Lösung (a, b, c oder d) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 25–46 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "title": "Die Flasche mit dem gelben Etikett",
+      "paragraphs": [
+        "In zahllosen deutschen Haushalten steht bis heute eine unscheinbare braune Flasche, {{0}} Form und Etikett sich seit 1887 kaum verändert haben. Entworfen hat sie der Schweizer Unternehmer Julius Maggi, der mit dreiundzwanzig Jahren die Mühle seines Vaters in Kemptthal {{25}} und bald darauf in ernsthafte wirtschaftliche Schwierigkeiten geriet, weil billiges Getreide aus Übersee die Preise {{26}} ließ.",
+        "Die unverhoffte Rettung verdankte er ausgerechnet einem Arzt. Fridolin Schuler, der als eidgenössischer Fabrikinspektor regelmäßig Betriebe besichtigte, machte ihn {{27}} aufmerksam, wie erbärmlich sich zahlreiche Arbeiterfamilien ernährten. Viele Fabrikarbeiterinnen standen täglich elf Stunden an den Maschinen und hatten danach {{28}} Zeit noch Kraft, eine warme Mahlzeit zuzubereiten, sodass man {{29}} überwiegend mit Kartoffeln, dünnem Kaffee und Branntwein behalf. Gesucht wurde deshalb ein Nahrungsmittel, das preiswert, gesund und {{30}} innerhalb weniger Minuten verzehrfertig sein sollte.",
+        "Maggi ließ sich für diese anspruchsvolle Aufgabe {{31}} und experimentierte jahrelang mit gemahlenen Erbsen, Bohnen und Linsen. 1884 kamen schließlich die ersten kochfertigen Suppenmehle {{32}} den Markt, die zwar ungewöhnlich nahrhaft waren, {{33}} ausgesprochen fade schmeckten. Um diesem Mangel {{34}}, entwickelte er zwei Jahre später eine dunkle, kräftig gesalzene Flüssigkeit, von der wenige Spritzer genügten, {{35}} selbst die dünnste Wassersuppe nach herzhafter Fleischbrühe schmeckte.",
+        "Auch als Werbefachmann war der Fabrikant seiner Zeit weit {{36}}. Flasche und Schriftzug gestaltete er eigenhändig, und für die Reklameabteilung {{37}} er einen mittellosen Studenten ein, {{38}} dem später ein berühmter Dramatiker wurde, nämlich Frank Wedekind. Monatelang dichtete dieser gereimte Loblieder auf Erbsensuppe und Speisewürze, bevor er die ungeliebte Tätigkeit wieder aufgab.",
+        "Im badischen Singen, wo die Flaschen seit 1887 abgefüllt werden, hütet man die genaue Zusammensetzung bis heute wie einen {{39}}. Viele Kunden {{40}} darin Liebstöckel, ein Küchenkraut, das wegen des ähnlichen Geruchs längst Maggikraut genannt wird, {{41}} es nach Angaben des Herstellers überhaupt nicht verwendet wird.",
+        "Seinen Beschäftigten bot Maggi preisgünstige Werkswohnungen und eine Betriebskantine, was damals als bemerkenswert {{42}} galt. Er starb 1912, seine Erfindung hingegen erfreut sich nach wie vor außerordentlicher {{43}}, insbesondere im Saarland, wo pro Kopf mehr davon verbraucht wird als {{44}} in Deutschland. Feinschmecker rümpfen darüber zuverlässig die {{45}}, doch wer jemals eine misslungene Suppe retten musste, weiß das braune Fläschchen zu schätzen. In diesem Sinne: Guten {{46}}!"
+      ],
+      "example": {
+        "options": {
+          "a": "deren",
+          "b": "dessen",
+          "c": "die",
+          "d": "welche"
+        },
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "25",
+          "options": {
+            "a": "annahm",
+            "b": "einnahm",
+            "c": "übernahm",
+            "d": "unternahm"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "fallen",
+            "b": "fielen",
+            "c": "gefallen",
+            "d": "zu fallen"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "daran",
+            "b": "darauf",
+            "c": "darüber",
+            "d": "dazu"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "entweder",
+            "b": "sowohl",
+            "c": "weder",
+            "d": "zwar"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "einem",
+            "b": "einen",
+            "c": "sich",
+            "d": "sie"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "beiderseits",
+            "b": "obendrein",
+            "c": "seinerseits",
+            "d": "wiederum"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "31",
+          "options": {
+            "a": "beantragen",
+            "b": "bewerben",
+            "c": "erobern",
+            "d": "gewinnen"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "32",
+          "options": {
+            "a": "auf",
+            "b": "gegen",
+            "c": "über",
+            "d": "zu"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "33",
+          "options": {
+            "a": "andernfalls",
+            "b": "demnach",
+            "c": "geschweige denn",
+            "d": "jedoch"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "34",
+          "options": {
+            "a": "abzuhelfen",
+            "b": "auszuhelfen",
+            "c": "mitzuhelfen",
+            "d": "nachzuhelfen"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "35",
+          "options": {
+            "a": "damit",
+            "b": "indem",
+            "c": "um",
+            "d": "wofür"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "36",
+          "options": {
+            "a": "darüber",
+            "b": "hinaus",
+            "c": "vorab",
+            "d": "voraus"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "37",
+          "options": {
+            "a": "beschäftigte",
+            "b": "holte",
+            "c": "richtete",
+            "d": "stellte"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "38",
+          "options": {
+            "a": "an",
+            "b": "aus",
+            "c": "bei",
+            "d": "von"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "39",
+          "options": {
+            "a": "Preis",
+            "b": "Reichtum",
+            "c": "Schatz",
+            "d": "Vorrat"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "40",
+          "options": {
+            "a": "verdächtigen",
+            "b": "vermitteln",
+            "c": "vermuten",
+            "d": "verraten"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "41",
+          "options": {
+            "a": "indem",
+            "b": "obwohl",
+            "c": "sodass",
+            "d": "weshalb"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "42",
+          "options": {
+            "a": "fordschritlich",
+            "b": "fordschrittlich",
+            "c": "fortschritlich",
+            "d": "fortschrittlich"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "43",
+          "options": {
+            "a": "Beliebtheit",
+            "b": "Bereitschaft",
+            "c": "Liebenswürdigkeit",
+            "d": "Vorliebe"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "44",
+          "options": {
+            "a": "irgendwie sonst",
+            "b": "irgendwo sonst",
+            "c": "irgendwohin sonst",
+            "d": "nirgendwo sonst"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "45",
+          "options": {
+            "a": "Brauen",
+            "b": "Nase",
+            "c": "Schultern",
+            "d": "Stirn"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "46",
+          "options": {
+            "a": "Apetit",
+            "b": "Apettit",
+            "c": "Appetit",
+            "d": "Appettit"
+          },
+          "answer": "c"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören die Meinungen von acht Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, welche Aussage (a–j) zu welcher Person (Sprecher/in 1–8) passt. Zwei Aussagen passen nicht. Markieren Sie Ihre Lösungen für die Aufgaben 47–54 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aussagen a–j. Sie haben dazu eine Minute Zeit.",
+      "title": "Ein neuer Name für die Universität?",
+      "statements": [
+        {
+          "letter": "a",
+          "text": "Über eine solche Frage müssten alle Betroffenen mitentscheiden dürfen."
+        },
+        {
+          "letter": "b",
+          "text": "Eine derartige Ehrung hat der Mann schlicht nicht verdient."
+        },
+        {
+          "letter": "c",
+          "text": "Die Gelegenheit sollte man nutzen, um eine verkannte Forscherin zu würdigen."
+        },
+        {
+          "letter": "d",
+          "text": "International wäre uns mit einem schlichten Ortsnamen mehr geholfen."
+        },
+        {
+          "letter": "e",
+          "text": "Ein einzelner Fehltritt macht ein verdienstvolles Lebenswerk noch lange nicht zunichte."
+        },
+        {
+          "letter": "f",
+          "text": "Statt Unbequemes zu tilgen, sollte man es vor Ort erläutern."
+        },
+        {
+          "letter": "g",
+          "text": "Bei Bewerbungen wirkt sich der umstrittene Name nachteilig aus."
+        },
+        {
+          "letter": "h",
+          "text": "An der vertrauten Bezeichnung hängen für mich persönliche Erinnerungen."
+        },
+        {
+          "letter": "i",
+          "text": "Im täglichen Sprachgebrauch spielt der offizielle Titel ohnehin keine Rolle."
+        },
+        {
+          "letter": "j",
+          "text": "Das Vorhaben verschlingt Mittel, die andernorts dringender gebraucht werden."
+        }
+      ],
+      "items": [
+        {
+          "no": "47",
+          "label": "Sprecherin 1",
+          "answer": "b"
+        },
+        {
+          "no": "48",
+          "label": "Sprecher 2",
+          "answer": "j"
+        },
+        {
+          "no": "49",
+          "label": "Sprecherin 3",
+          "answer": "d"
+        },
+        {
+          "no": "50",
+          "label": "Sprecher 4",
+          "answer": "h"
+        },
+        {
+          "no": "51",
+          "label": "Sprecherin 5",
+          "answer": "f"
+        },
+        {
+          "no": "52",
+          "label": "Sprecher 6",
+          "answer": "a"
+        },
+        {
+          "no": "53",
+          "label": "Sprecherin 7",
+          "answer": "i"
+        },
+        {
+          "no": "54",
+          "label": "Sprecher 8",
+          "answer": "c"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören eine Radiosendung. Sie hören die Sendung nur einmal. Entscheiden Sie beim Hören, welche Aussage (a, b oder c) am besten passt. Markieren Sie Ihre Lösungen für die Aufgaben 55–64 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 55–64. Sie haben dazu drei Minuten Zeit.",
+      "items": [
+        {
+          "no": "55",
+          "stem": "Die Gesamtzahl aller Ameisen ergibt sich",
+          "options": {
+            "a": "aus Satellitenaufnahmen.",
+            "b": "aus früheren Untersuchungen.",
+            "c": "aus Zählungen in einer Region."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "56",
+          "stem": "Unter den Arbeiterinnen eines Nestes gibt es viele, die",
+          "options": {
+            "a": "sich niemals eine Pause gönnen.",
+            "b": "häufig überhaupt nichts tun.",
+            "c": "nur die Königin betreuen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "57",
+          "stem": "Innerhalb des Volkes sorgt die Königin",
+          "options": {
+            "a": "für die Verteilung der Arbeit.",
+            "b": "für Schutz vor Angreifern.",
+            "c": "für den gesamten Nachwuchs."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "58",
+          "stem": "Der kürzeste Weg zum Futter setzt sich durch, weil",
+          "options": {
+            "a": "der Geruch dort intensiver ist.",
+            "b": "erfahrene Tiere vorauslaufen.",
+            "c": "sich alle nach der Sonne richten."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "59",
+          "stem": "Verletzte Matabele-Ameisen werden von den anderen",
+          "options": {
+            "a": "am Kampfplatz zurückgelassen.",
+            "b": "vorsichtshalber getötet.",
+            "c": "medizinisch behandelt."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "60",
+          "stem": "Florida-Holzameisen beißen ein Bein ab, wenn die Verletzung",
+          "options": {
+            "a": "am Oberschenkel liegt.",
+            "b": "am Unterschenkel liegt.",
+            "c": "sich entzündet hat."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "61",
+          "stem": "Die riesige Kolonie am Mittelmeer besteht aus Nestern, die",
+          "options": {
+            "a": "sich eine Königin teilen.",
+            "b": "friedlich zusammenleben.",
+            "c": "anderen Arten Schutz bieten."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "62",
+          "stem": "Ameisen tragen dazu bei, dass Veilchen",
+          "options": {
+            "a": "zuverlässig bestäubt werden.",
+            "b": "weniger Schädlinge haben.",
+            "c": "sich weiter ausbreiten."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "63",
+          "stem": "Gegen Ameisen in der Speisekammer empfiehlt Dr. Dierks,",
+          "options": {
+            "a": "ihre Duftspur zu beseitigen.",
+            "b": "Backpulver auszustreuen.",
+            "c": "ihr Nest im Garten zu zerstören."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "64",
+          "stem": "Wer Ameisen erforschen möchte, braucht vor allem",
+          "options": {
+            "a": "erstklassige Geräte.",
+            "b": "außergewöhnliche Geduld.",
+            "c": "Begeisterung für Statistik."
+          },
+          "answer": "b"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören einen Vortrag. Sie hören den Vortrag nur einmal. Sie haben Handzettel mit den Folien der Präsentation erhalten. Schreiben Sie die fehlenden Informationen stichwortartig in die freien Zeilen 65–74 in der rechten Spalte.",
+      "exampleNote": "Die Lösung 0 ist ein Beispiel.",
+      "readNote": "Lesen Sie jetzt die Stichworte. Sie haben dazu eine Minute Zeit.",
+      "finalNote": "Sie haben jetzt fünf Minuten Zeit, Ihre Antworten zu den Aufgaben 65–74 auf den Antwortbogen zu übertragen.",
+      "exampleAnswer": "Wissen in Bildern",
+      "slides": [
+        {
+          "title": "Ringvorlesung",
+          "lines": [
+            {
+              "no": "0",
+              "bullet": false,
+              "dash": false,
+              "text": "„…“"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Thema heute: Warum jede Karte lügt"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Referentin: Dr. Nora Tillmann, Kartografin"
+            }
+          ]
+        },
+        {
+          "title": "Was oben ist",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Mittelalter: Jerusalem in der Mitte"
+            },
+            {
+              "no": "65",
+              "bullet": true,
+              "dash": false,
+              "text": "damals am oberen Kartenrand: …"
+            }
+          ]
+        },
+        {
+          "title": "Kugel und Papier",
+          "lines": [
+            {
+              "no": "66",
+              "bullet": true,
+              "dash": false,
+              "text": "wem Mercators Karte (1569) half: …"
+            },
+            {
+              "no": "67",
+              "bullet": true,
+              "dash": false,
+              "text": "was sie stark verfälscht: …"
+            }
+          ]
+        },
+        {
+          "title": "Streit um Afrika",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "1973: Weltkarte von Arno Peters"
+            },
+            {
+              "no": "68",
+              "bullet": true,
+              "dash": false,
+              "text": "wem sie ihre Bekanntheit verdankt: …"
+            }
+          ]
+        },
+        {
+          "title": "Absichtlich falsch",
+          "lines": [
+            {
+              "no": "69",
+              "bullet": true,
+              "dash": false,
+              "text": "Zweck erfundener Orte wie Agloe: …"
+            },
+            {
+              "no": "70",
+              "bullet": true,
+              "dash": false,
+              "text": "was auf sowjetischen Karten nicht stimmte: …"
+            }
+          ]
+        },
+        {
+          "title": "Sandy Island",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "1876 von einem Walfänger gemeldet"
+            },
+            {
+              "no": "71",
+              "bullet": true,
+              "dash": false,
+              "text": "Ergebnis der Nachprüfung von 2012: …"
+            }
+          ]
+        },
+        {
+          "title": "Weglassen und Mitmachen",
+          "lines": [
+            {
+              "no": "72",
+              "bullet": true,
+              "dash": false,
+              "text": "Harry Beck ließ sich anregen von: …"
+            },
+            {
+              "no": "73",
+              "bullet": true,
+              "dash": false,
+              "text": "Fachbegriff für gezieltes Reduzieren: …"
+            },
+            {
+              "no": "74",
+              "bullet": true,
+              "dash": false,
+              "text": "wer 2010 Port-au-Prince kartierte: …"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "65",
+          "solution": "Osten (auch „Paradies“)"
+        },
+        {
+          "no": "66",
+          "solution": "Seefahrern (auch „Schifffahrt“)"
+        },
+        {
+          "no": "67",
+          "solution": "Flächen (Größe der Länder)"
+        },
+        {
+          "no": "68",
+          "solution": "Kirchen, Hilfsorganisationen (eine Angabe genügt)"
+        },
+        {
+          "no": "69",
+          "solution": "Diebstahl beweisen (Raubkopien)"
+        },
+        {
+          "no": "70",
+          "solution": "Straßen, Flüsse, Stadtviertel (2 von 3 erforderlich)"
+        },
+        {
+          "no": "71",
+          "solution": "(nur) offenes Meer"
+        },
+        {
+          "no": "72",
+          "solution": "(elektrische) Schaltpläne"
+        },
+        {
+          "no": "73",
+          "solution": "Generalisierung (Fachbegriff erforderlich)"
+        },
+        {
+          "no": "74",
+          "solution": "Freiwillige (aus aller Welt)"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "instruction": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.",
+    "minWords": 350,
+    "minutes": 70,
+    "themes": [
+      {
+        "no": "1",
+        "paragraphs": [
+          "In einem Seminar zur Hochschulentwicklung wird diskutiert, ob Studierende ihren Studienplatz verlieren sollten, wenn sie die vorgesehene Studiendauer um mehr als vier Semester überschreiten.",
+          "Erörtern Sie Argumente für und gegen eine solche Grenze, greifen Sie die Zitate auf und beziehen Sie eigene Erfahrungen ein. Ziehen Sie ein begründetes Fazit."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Wer nie fertig werden muss, wird es meistens auch nicht.“",
+          "„Lebensläufe halten sich an keinen Studienplan.“"
+        ],
+        "model": {
+          "title": "Ein Studium mit Verfallsdatum?",
+          "paragraphs": [
+            "An vielen Hochschulen sind Studierende eingeschrieben, die ihr Studium vor acht oder zehn Jahren begonnen haben und noch immer keinen Abschluss besitzen. Angesichts voller Hörsäle und knapper Mittel wird regelmäßig gefordert, ihnen nach einer bestimmten Frist den Studienplatz zu entziehen. Ob eine solche Grenze gerechtfertigt wäre, soll im Folgenden erörtert werden.",
+            "Für eine Frist spricht zunächst, dass Plätze in begehrten Fächern knapp sind. Wer eingeschrieben bleibt, ohne ernsthaft zu studieren, nimmt diese Chance womöglich jemandem, der seit Jahren darauf wartet. Hinzu kommt ein psychologisches Argument, das im ersten Zitat anklingt. Termine sind unangenehm, aber sie helfen vielen Menschen, eine Aufgabe überhaupt zu beenden. Außerdem würde eine klare Grenze auch die Hochschule zwingen, sich rechtzeitig um diejenigen zu kümmern, die in Schwierigkeiten geraten sind, statt sie stillschweigend aus den Augen zu verlieren.",
+            "Dem steht gegenüber, dass hinter einem langen Studium selten bloße Bequemlichkeit steckt. Viele Studierende finanzieren sich selbst, pflegen Angehörige, erziehen Kinder oder werden krank. Das zweite Zitat bringt diesen Umstand treffend auf den Punkt. Träfe eine starre Frist ausgerechnet diejenigen, die es ohnehin am schwersten haben, so wäre sie nicht nur hart, sondern auch ungerecht. Zudem verursacht jemand, der kaum noch Veranstaltungen besucht, verhältnismäßig geringe Kosten, während ein kurz vor dem Ziel abgebrochenes Studium für alle Beteiligten ein Verlust ist.",
+            "In meinem eigenen Umfeld habe ich beides erlebt. Mein Cousin war vierzehn Semester lang in Soziologie eingeschrieben, weil er damit günstig Bus fahren konnte, und ein fester Termin hätte ihm vermutlich gutgetan. Eine Kommilitonin dagegen brauchte für ihren Bachelorabschluss sechs Jahre, da sie nachts in einer Klinik arbeitete und tagsüber ihren Vater versorgte. Sie schrieb schließlich die beste Arbeit ihres Jahrgangs. Eine Regel, die zwischen diesen beiden Fällen nicht unterscheidet, überzeugt mich nicht.",
+            "Abschließend komme ich deshalb zu dem Ergebnis, dass ein automatischer Verlust des Studienplatzes der falsche Weg wäre. Sinnvoll erscheint mir stattdessen ein verpflichtendes Beratungsgespräch, sobald jemand die vorgesehene Dauer um vier Semester überschritten hat, verbunden mit einem schriftlichen Plan für die verbleibenden Prüfungen. Erst wer mehrfach nicht erscheint und auch keine Gründe nennt, sollte seinen Platz räumen müssen. Auf diese Weise bliebe der heilsame Druck erhalten, ohne dass Menschen für ihre Lebensumstände bestraft würden."
+          ],
+          "hint": "Textsorte Erörterung für ein Seminar. Aufbau: Einleitung mit Problemlage und Leitfrage – Argumente für die Grenze mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – zwei gegensätzliche Fälle aus dem eigenen Umfeld – Fazit mit Gegenvorschlag. Sprachliche Mittel: sachlicher Stil, uneingeleiteter Konditionalsatz (Träfe eine starre Frist …, so wäre …), Konjunktiv II (würde zwingen, hätte, bliebe, bestraft würden), Nominalstil (Bequemlichkeit, Verlust, Beratungsgespräch), feste Verbindungen (aus den Augen verlieren, auf den Punkt bringen, zu dem Ergebnis kommen), Konnektoren der Abwägung (zunächst, hinzu kommt, dem steht gegenüber, zudem, dagegen, stattdessen). Umfang: 358 Wörter."
+        }
+      },
+      {
+        "no": "2",
+        "paragraphs": [
+          "Um Kosten zu sparen, sollen die Studierenden Ihrer Hochschule die Seminarräume künftig reihum selbst putzen. Das Campusmagazin bittet um Beiträge.",
+          "Nehmen Sie persönlich Stellung: Legen Sie dar, was für und was gegen den Vorschlag spricht, beziehen Sie die Zitate ein und begründen Sie Ihre Meinung."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Wer selbst wischt, klebt keinen Kaugummi unter den Tisch.“",
+          "„Putzen ist ein Beruf, kein Erziehungsmittel.“"
+        ],
+        "model": {
+          "title": "Wer wischt hier eigentlich?",
+          "paragraphs": [
+            "Vergangenen Donnerstag habe ich im Seminarraum unter meinem Stuhl einen Apfelrest gefunden, der dort offenbar schon länger wohnte. Meine erste Reaktion war Ekel, meine zweite die Frage, wer so etwas eigentlich wegräumt. Künftig wären das wir selbst, denn unsere Hochschule möchte Geld sparen und uns reihum zum Putzen einteilen.",
+            "Ganz abwegig finde ich den Gedanken nicht. In Japan wischen Schulkinder seit Generationen ihre Klassenzimmer, und niemand käme dort auf die Idee, darin eine Strafe zu sehen. Das erste Zitat trifft deshalb durchaus zu. Seit ich in unserer Wohngemeinschaft jeden zweiten Samstag das Bad putze, spüle ich auch unter der Woche meine Zahnpastareste weg. Wer die Folgen seiner Schlamperei selbst beseitigen muss, wird eben vorsichtiger. Und wahrscheinlich lernt man seine Kommilitonen beim gemeinsamen Tischeschrubben besser kennen als in jeder Vorstellungsrunde.",
+            "Trotzdem überzeugt mich der Vorschlag nicht, denn er kommt aus dem falschen Grund. Es geht ja nicht um Erziehung, sondern um Geld, und gespart würde ausgerechnet an denen, die ohnehin am wenigsten verdienen. Frau Yıldız zum Beispiel, die unser Gebäude seit neun Jahren sauber hält, wüsste dann nicht, wovon sie ihre Miete bezahlen soll. Das zweite Zitat erinnert zu Recht daran, dass ihre Arbeit gelernt sein will. Wer einmal gesehen hat, wie mein Mitbewohner einen Holzboden mit Scheuermilch behandelt, ahnt, dass die Rechnung am Ende höher ausfallen könnte als die Ersparnis. Hinzu kommt, dass viele von uns nach dem letzten Seminar direkt zur Arbeit hetzen und abends für einen Eimer Seifenwasser weder Zeit noch Nerven haben.",
+            "Mein Gegenvorschlag lautet deshalb, das eine zu tun, ohne das andere zu lassen. Tafel wischen, Stühle hochstellen, Müll mitnehmen, das kostet nach jeder Sitzung drei Minuten und sollte eigentlich selbstverständlich sein. Den Rest überlassen wir Fachleuten, die dafür anständig bezahlt werden. Außerdem könnten alle Erstsemester in der Einführungswoche eine Stunde lang mit dem Reinigungsteam durchs Haus gehen. Der Aufwand wäre überschaubar, und danach klebt garantiert niemand mehr etwas unter den Tisch.",
+            "Den Apfelrest habe ich übrigens selbst entsorgt, mit spitzen Fingern und abgewandtem Gesicht. Am nächsten Morgen habe ich Frau Yıldız davon erzählt. Sie hat gelacht und gesagt, für den Anfang sei das gar nicht schlecht, nur die Handschuhe hätte ich vergessen."
+          ],
+          "hint": "Textsorte persönliche Stellungnahme für das Campusmagazin. Aufbau: Einstieg mit einer eigenen Beobachtung – Verständnis für den Vorschlag mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – Gegenvorschlag – Pointe, die zum Einstieg zurückkehrt. Sprachliche Mittel: Ich-Perspektive, anschauliche Beispiele, Ironie in Maßen (ein Apfelrest, der dort wohnte), indirekte Rede (für den Anfang sei das gar nicht schlecht), Konjunktiv II (wären, käme, würde, wüsste, könnte), Redewendungen (das eine tun, ohne das andere zu lassen; mit spitzen Fingern), Verknüpfungen (deshalb, trotzdem, ausgerechnet, hinzu kommt, außerdem, übrigens). Umfang: 357 Wörter."
+        }
+      }
+    ]
+  },
+  "muendlich": {
+    "teil1": [
+      {
+        "who": "A",
+        "themes": [
+          "Beschreiben Sie, wie in Ihrem Heimatland Geburtstage gefeiert werden. Welche Lebensjahre gelten als besonders wichtig?",
+          "Sollten Kinder dafür bezahlt werden, dass sie im Haushalt helfen? Begründen Sie Ihre Meinung und gehen Sie auch auf Gegenargumente ein."
+        ]
+      },
+      {
+        "who": "B",
+        "themes": [
+          "Welche Jahreszeit prägt den Alltag in Ihrem Heimatland am stärksten? Beschreiben Sie, was sich dann für die Menschen ändert.",
+          "Sollten öffentliche Plätze mit Videokameras überwacht werden? Begründen Sie Ihre Meinung."
+        ]
+      },
+      {
+        "who": "C",
+        "themes": [
+          "Beschreiben Sie, was man in Ihrem Heimatland zu besonderen Anlässen trägt. Welche Regeln gelten dabei?",
+          "Sollten E-Scooter in Städten verboten werden? Begründen Sie Ihre Meinung."
+        ]
+      }
+    ],
+    "teil2": [
+      {
+        "no": "1",
+        "text": "„Je näher man ein Wort ansieht, desto ferner sieht es zurück.“",
+        "author": "Karl Kraus, 1874–1936, Schriftsteller"
+      },
+      {
+        "no": "2",
+        "text": "„Leben Sie jetzt die Fragen.“",
+        "author": "Rainer Maria Rilke, 1875–1926, Dichter"
+      },
+      {
+        "no": "3",
+        "text": "„Die Stimme des Intellekts ist leise, aber sie ruht nicht, ehe sie sich Gehör geschafft hat.“",
+        "author": "Sigmund Freud, 1856–1939, Begründer der Psychoanalyse"
+      }
+    ]
+  },
+  "notes": "Aus den Inhaltsdateien des Generators gebaut (portal.py, Modelltest XV); hoertexte und muster stammen aus derselben Quelle.",
+  "index": {
+    "short": "Märchen aus zweiter Hand · Mein Handgelenk ist unzufrieden · Die Flasche mit dem gelben Etikett",
+    "lesen": {
+      "t1": "Märchen aus zweiter Hand",
+      "t2": "Mein Handgelenk ist unzufrieden",
+      "t3": "Dreimal auf Holz – warum Aberglaube selbst kluge Köpfe nicht loslässt",
+      "sb": "Die Flasche mit dem gelben Etikett"
+    },
+    "hoeren": {
+      "t1": "Ein neuer Name für die Universität?",
+      "t2": "Ameisen",
+      "t3": "Warum jede Karte lügt"
+    },
+    "schreiben": {
+      "t1": "Grenze für die Studiendauer?",
+      "t2": "Seminarräume selbst putzen?"
+    },
+    "sprechen": {
+      "t1": [
+        {
+          "who": "A",
+          "topics": [
+            "Geburtstage im Heimatland",
+            "Bezahlung für Hilfe im Haushalt"
+          ]
+        },
+        {
+          "who": "B",
+          "topics": [
+            "Prägende Jahreszeit im Heimatland",
+            "Videoüberwachung öffentlicher Plätze"
+          ]
+        },
+        {
+          "who": "C",
+          "topics": [
+            "Kleidung zu besonderen Anlässen",
+            "Verbot von E-Scootern"
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "no": "1",
+          "author": "Karl Kraus"
+        },
+        {
+          "no": "2",
+          "author": "Rainer Maria Rilke"
+        },
+        {
+          "no": "3",
+          "author": "Sigmund Freud"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Ein neuer Name für die Universität?“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Für meine Doktorarbeit habe ich anderthalb Jahre im Archiv gesessen und die Briefe von August Reventhal gelesen, über vierhundert Stück, in einer Handschrift, die einem die Augen ruiniert. Dass er der Universität ein Vermögen hinterlassen hat, steht auf jeder Gedenktafel. Woher es kam, steht da nicht. Er besaß Plantagen in Ostafrika, und in einem Brief beklagt er sich allen Ernstes darüber, dass ihm die Arbeiter wegsterben, weil das die Ernte verzögert. Ein einmaliger Ausrutscher war das keineswegs, so klingt er vierzig Jahre lang. Erforschen sollen wir ihn unbedingt, das tue ich ja selbst. Aber wenn ich morgens unter seinem Namen durchs Tor gehe, dann ist das eben keine Forschung, sondern eine Verbeugung. Und verbeugen möchte ich mich vor diesem Herrn nicht."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Ich arbeite in der Verwaltung, und bei uns hat jemand einfach mal eine Liste gemacht. Schilder an sechsundvierzig Gebäuden, Briefpapier, Stempel, Dienstausweise, sämtliche Internetadressen, sogar die Fußmatten im Rektorat. Da kommt man, vorsichtig gerechnet, auf knapp zwei Millionen Euro. Im selben Monat hat die Bibliothek angekündigt, dass sie sonntags schließen muss, weil das Geld für die Aufsicht fehlt. Für dieselbe Summe könnte man dort zwanzig Jahre lang sonntags öffnen. Das kann man doch keinem vernünftigen Menschen erklären. Ob dieser Reventhal ein Schurke war, kann ich nicht beurteilen, ich bin Buchhalter. Wahrscheinlich war er einer. Aber solange im Chemiegebäude jede Woche die Lüftung ausfällt, sollte man seine Prioritäten vielleicht noch einmal gründlich überdenken. Die Fußmatten sind übrigens erst drei Jahre alt."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "Ich komme aus Brasilien, und als ich meiner Familie am Telefon erzählen wollte, wo ich studieren werde, habe ich drei Anläufe gebraucht. August-Reventhal-Universität. Meine Mutter hat gefragt, ob das ein Krankenhaus ist. Auf der Landkarte findet man diesen Herrn natürlich auch nicht. Heidelberg, Bologna, Oxford, das versteht dagegen jeder, da braucht man nichts weiter zu erklären. Nachteile hatte ich dadurch zwar nie, auch nicht bei meinem Stipendium, nur ständig Rückfragen. Auf einer Konferenz in Lissabon habe ich dann irgendwann einfach die Stadt auf mein Namensschildchen geschrieben, und plötzlich nickten alle freundlich. Eine Professorin aus Neuseeland wusste sogar, dass es bei uns einen berühmten Käsekuchen gibt. So kommt man doch viel schneller miteinander ins Gespräch."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Eingeschrieben habe ich mich 1971, und zwar in einem geliehenen Anzug, das war damals so üblich. An der August-Reventhal habe ich Chemie studiert, meine Frau kennengelernt und im Keller des Studentenwohnheims furchtbar schlecht Gitarre gespielt. Unsere Tochter war später ebenfalls dort, und die beiden Urkunden hängen bei uns nebeneinander im Flur. Selbstverständlich habe ich gelesen, was man inzwischen über den Mann weiß, und schön ist das wirklich nicht. An ihn habe ich bei dem Namen allerdings nie gedacht. Ich denke dabei an den Geruch im Labor, an verkochte Nudeln und an ein Mädchen in einem gelben Regenmantel. Vielleicht haben die jungen Leute ja recht. Aber es fühlt sich an, als würde jemand mein altes Fotoalbum neu beschriften."
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "Ich unterrichte Geschichte, hauptsächlich angehende Lehrerinnen und Lehrer. Jedes Semester gehe ich mit ihnen zum Denkmal vor dem Hauptgebäude und frage, wer das eigentlich ist. Meistens weiß es niemand. Genau dann wird es spannend, weil wir anschließend anderthalb Stunden über Geld, Macht und die Kolonien reden. Nimmt man den Namen weg, dann redet in zehn Jahren kein Mensch mehr darüber, und alle haben ein wunderbar gutes Gewissen. Mir wäre eine große Tafel direkt am Eingang lieber, auf der ohne jede Beschönigung steht, was dieser Mann getan hat, gern auch in drei Sprachen. Hübsch sähe das nicht aus, das gebe ich zu. Aber unsere Vergangenheit ist eben nicht hübsch, und Studierende halten das aus, glauben Sie mir."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "Von der ganzen Angelegenheit habe ich aus der Zeitung erfahren. Dort stand, eine Kommission habe sich bereits auf zwei Vorschläge geeinigt, und das Rektorat werde im März entscheiden. Welche Kommission, habe ich mich gefragt. Elf Mitglieder, neun davon Professoren, und eine einzige Studentin, die man erst zum dritten Treffen eingeladen hat. Wir sind zweiundzwanzigtausend, dazu kommen die Beschäftigten, und gefragt hat uns keiner. Mein Mitbewohner sitzt im Studierendenparlament, und selbst der wusste nichts davon. Womöglich wäre ich am Ende sogar für den neuen Namen, da schwanke ich ehrlich gesagt noch. Aber wenn es um die Farbe der Stühle in der Cafeteria geht, bekommen wir eine Umfrage mit vierzehn Fragen geschickt. Und so etwas liest man dann beim Frühstück zwischen dem Wetterbericht und einer Anzeige für Gartenmöbel."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "Meine Freundinnen und ich haben neulich ein Spiel daraus gemacht. Wir haben in der Mensa zwanzig Leute gefragt, wie unsere Hochschule vollständig heißt. Sechs wussten es, zwei haben Goethe gesagt, und einer wollte wissen, ob er etwas gewinnt, wenn er richtig rät. Man sagt doch einfach Uni. Ich fahre zur Uni, ich sitze in der Uni, die Uni ist überfüllt. Auf dem Semesterticket steht eine Abkürzung, die kein Mensch auflösen kann. Deswegen wundert mich, mit welcher Leidenschaft sich manche darüber streiten, sogar in Fernsehsendungen und mit hochrotem Kopf. Von mir aus können sie das Gebäude nennen, wie sie wollen. Hinfahren werde ich trotzdem weiterhin mit der Linie sieben, und die kommt garantiert zu spät."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Ich leite das kleine Museum zur Geschichte unserer Universität, dorthin verirren sich täglich vielleicht zwölf Besucher. Im hintersten Raum hängt eine Fotografie von 1908. Man sieht darauf vierzig Herren mit Bart und ganz am Rand eine junge Frau, die aussieht, als hätte sie sich verlaufen. Das ist Klara Mendheim, unsere allererste Physikstudentin. Anfangs durfte sie bloß zuhören, später hat sie ein Messgerät entwickelt, das bis heute in zahlreichen Krankenhäusern verwendet wird, und gestorben ist sie trotzdem ohne Professur. Im Lexikon hat man ihr vier Zeilen spendiert, und in einer davon ist ihr Geburtsjahr falsch. Wenn jetzt ohnehin neue Schilder gedruckt werden, dann wüsste ich, was darauf stehen könnte. Den Herren mit Bart haben wir schließlich schon genügend Straßen gewidmet."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Neugier am Abend“",
+      "cast": "Jasmin Kolberg, Moderatorin · Dr. Christoph Dierks, Ameisenforscher",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Guten Abend und herzlich willkommen zu „Neugier am Abend“. Unser heutiger Gast kriecht seit beinahe dreißig Jahren beruflich über Waldböden und lässt sich dabei regelmäßig beißen. Bei mir ist der Ameisenforscher Dr. Christoph Dierks. Herr Dierks, auf der Erde sollen ungefähr zwanzig Billiarden Ameisen leben. Wer hat die denn gezählt, hat man dafür etwa Satellitenbilder ausgewertet?"
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Auf Satellitenbildern erkennt man allenfalls die Straßen, auf denen wir sie überfahren. Nein, eine Arbeitsgruppe hat beinahe fünfhundert ältere Studien zusammengetragen, in denen jemand irgendwo eine überschaubare Fläche abgesucht und sorgfältig gezählt hatte. Von einem einzelnen Ort aus ließe sich das niemals seriös hochrechnen. Auf jeden Menschen kommen demnach zweieinhalb Millionen Ameisen, und zusammen wiegen sie mehr als sämtliche wild lebenden Vögel und Säugetiere."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Zweieinhalb Millionen für jeden von uns, das muss man erst einmal verdauen. Sprichwörtlich geworden sind diese Tiere vor allem durch ihren unermüdlichen Fleiß. Gibt es in einem Ameisennest überhaupt so etwas wie eine Pause?"
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Und ob! Eine amerikanische Kollegin hat einzelne Arbeiterinnen mit winzigen Farbtupfern markiert und wochenlang gefilmt. Ungefähr vierzig Prozent standen auffällig häufig einfach nur herum, und auch um die Königin kümmerten sie sich nicht. Faulheit würde ich das trotzdem nicht nennen, denn als man die fleißigsten Tiere entfernte, sprangen ausgerechnet diese Nichtstuerinnen ein. Ein Volk leistet sich offenbar eine Reserve, wovon manche Unternehmensberatung durchaus etwas lernen könnte."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das werden etliche unserer Hörerinnen und Hörer morgen im Büro bestimmt zitieren. Irgendjemand muss trotzdem die Anweisungen erteilen, und der Titel Königin legt ja nahe, dass bei ihr sämtliche Fäden zusammenlaufen."
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Der Titel ist leider vollkommen irreführend. Befohlen wird in einem Ameisennest überhaupt nichts, weder von der Königin noch von irgendjemandem sonst. Genau genommen ist sie eine Gefangene ihrer Fruchtbarkeit, denn sie legt je nach Art täglich Hunderte oder sogar Tausende von Eiern und verlässt die Kammer nach dem Hochzeitsflug nie wieder. Bedroht jemand das Nest, so stellen sich ihm die älteren Arbeiterinnen entgegen, während sich die angebliche Herrscherin in den hintersten Winkel verzieht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Hunderttausende von Tieren ohne jede Führung, das klingt nach heillosem Durcheinander. Dennoch findet ein Volk zuverlässig die kürzeste Strecke zu meiner offenen Marmelade. Vermutlich läuft eine besonders erfahrene Ameise voraus?"
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Erfahrung spielt dabei keinerlei Rolle. Jede Ameise, die etwas Süßes gefunden hat, hinterlässt auf dem Rückweg einen Duftstoff, der nach einer Weile verfliegt. Auf der kürzeren Strecke sind innerhalb derselben Zeit mehr Tiere unterwegs, folglich riecht es dort bald kräftiger, was wiederum weitere anlockt. An der Sonne orientieren sich zwar manche Wüstenbewohner, in Ihrer Küche wäre das allerdings wenig hilfreich."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Nach demselben Prinzip arbeiten mittlerweile sogar Computerprogramme, die Lieferfahrzeuge durch unsere Innenstädte lenken. Aufsehen erregt haben Ameisen zuletzt jedoch auf einem ganz anderen Gebiet, nämlich in der Medizin. In Afrika lebt die sogenannte Matabele-Ameise, die regelmäßig Termitennester überfällt und dabei erhebliche Verluste erleidet. Was geschieht mit denjenigen, die im Kampf verletzt werden?"
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Früher hätte beinahe jeder Biologe geantwortet, sie blieben liegen und würden gefressen, eine einzelne Arbeiterin sei schließlich ersetzbar. Ein Würzburger Kollege hat jedoch beobachtet, dass sie nach Hause getragen und dort regelrecht gepflegt werden. Entzündet sich eine Wunde, so bemerken das die Nestgenossinnen und versorgen sie mit einem Antibiotikum, das sie in einer Drüse am eigenen Körper herstellen. Umgebracht wird niemand, im Gegenteil, die Sterblichkeit geht dadurch um rund neunzig Prozent zurück."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das hätte ich einem Insekt ehrlich gesagt nicht zugetraut. Eine entfernte Verwandte in Florida soll dabei noch erheblich weiter gehen. Stimmt es, dass sie verletzten Artgenossinnen das Bein abbeißt?"
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Das ist tatsächlich belegt, und dahinter steckt eine erstaunliche medizinische Logik. Sitzt die Wunde am Oberschenkel, so wird das Bein innerhalb von gut vierzig Minuten vollständig abgetrennt, und neun von zehn Patientinnen überleben den Eingriff. Bei Verletzungen am Unterschenkel beschränken sich die Helferinnen dagegen aufs Säubern, wahrscheinlich weil Krankheitserreger dort schneller in den Körper gelangen, als man beißen könnte. Auf eine Entzündung wird also gerade nicht gewartet."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Kommen wir zu einem Superlativ. Am Mittelmeer hat man eine Kolonie entdeckt, die sich über nahezu sechstausend Kilometer erstreckt, von Italien bis an die portugiesische Atlantikküste. Wie konnte etwas derart Gewaltiges überhaupt entstehen?"
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Sie sprechen von der Argentinischen Ameise, die vor gut hundert Jahren mit Pflanzen nach Europa eingeschleppt wurde. In ihrer Heimat bekämpfen sich benachbarte Nester erbittert. Hier dagegen stammen sämtliche Tiere von wenigen Einwanderern ab, riechen deshalb nahezu gleich und halten einander für Verwandtschaft. So schweigen zwischen Millionen von Nestern die Waffen, obwohl jedes seine eigenen Königinnen besitzt. Für die einheimischen Arten ist diese Eintracht freilich verheerend, sie werden vielerorts vollständig verdrängt."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Bei uns stehen etliche Waldameisen mittlerweile unter Naturschutz. Wozu braucht ein gewöhnlicher Spaziergänger sie eigentlich, außer dass sie ihm in die Hosenbeine krabbeln?"
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Beispielsweise, damit er im Frühling Veilchen bewundern kann. An deren Samen hängt ein winziges, fettreiches Anhängsel, das für Ameisen eine Delikatesse ist. Die Tiere schleppen das Ganze nach Hause, verspeisen den Leckerbissen und werfen das Korn unbeschädigt auf den Abfallhaufen, wo es ausgezeichnet keimt. Den Blütenstaub tragen dagegen Bienen und Hummeln weiter, dafür taugen Ameisen kaum. Und die Raupen, die sie vertilgen, sitzen gewöhnlich auf Bäumen, nicht auf Veilchen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Dann komme ich zu einer Frage, auf die sicherlich viele warten. Seit gestern Morgen marschiert eine Karawane quer durch meine Speisekammer. Meine Schwiegermutter schwört auf Backpulver, was sagt der Fachmann dazu?"
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Ihre Schwiegermutter in allen Ehren, aber das ist grausam und obendrein ziemlich nutzlos, weil aus dem Nest ständig Nachschub kommt. Das Nest selbst sollte man im Garten möglichst in Ruhe lassen. Erheblich wirkungsvoller ist es, den Weg gründlich mit Essigwasser abzuwischen, denn dann finden die Tiere ihn schlicht nicht mehr. Anschließend verschließt man den Spalt am Fenster, räumt den Honig weg und entschuldigt sich höflich für das Missverständnis."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das werde ich ihr wortwörtlich ausrichten. Angenommen, jemand möchte in Ihre Fußstapfen treten. Benötigt man dafür in erster Linie ein sündhaft teures Mikroskop?"
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Meine wichtigste Entdeckung habe ich mit einer Lupe aus dem Spielwarenladen gemacht. Rechnen sollte man einigermaßen können, lieben muss man die Statistik deswegen nicht. Unverzichtbar ist hingegen, dass man stundenlang neben einem Loch im Boden liegen kann, ohne dass irgendetwas passiert. Die meisten Studierenden werden nach zwanzig Minuten unruhig und greifen zum Telefon. Wer das nicht tut, den stelle ich sofort ein."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Gibt es denn etwas, was Ihnen die Tiere bis heute hartnäckig verschweigen?"
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Jede Menge. Am meisten beschäftigt mich, woran ein Volk eigentlich merkt, dass es umziehen sollte. Innerhalb weniger Stunden packen Tausende von Tieren die Brut zusammen und ziehen geschlossen in dieselbe Richtung, ohne dass es eine Versammlung gegeben hätte. Unser Institut hat für den Umzug ins Nachbargebäude vier Jahre und elf Sitzungen gebraucht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Hand aufs Herz, haben Sie jemals absichtlich eine Ameise zertreten?"
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Absichtlich nie, aus Versehen vermutlich Tausende. Seit ich weiß, dass zu Hause womöglich jemand mit Verbandszeug wartet, schaue ich allerdings genauer hin, wo ich meine Füße hinsetze."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Und welche Frage hören Sie auf Partys am häufigsten?"
+        },
+        {
+          "who": "Dr. Dierks",
+          "text": "Ob ich mich nicht langweile. Meistens antworte ich, dass bei uns im Wohnzimmer zwanzigtausend Mitbewohnerinnen in einem Glaskasten leben, die ununterbrochen bauen und Kinder großziehen. Einen Fernseher besitzen wir seit Jahren nicht mehr. Meine Frau behauptet, sie vermisse ihn manchmal."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herzlichen Dank für dieses Gespräch, Herr Dierks. Und Ihnen, liebe Hörerinnen und Hörer, wünsche ich einen Abend, an dem Sie ruhig auch einmal zu den untätigen vierzig Prozent gehören dürfen."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Warum jede Karte lügt“",
+      "cast": "Prof. Dr. Ludger Sievers, Moderator der Ringvorlesung · Dr. Nora Tillmann, Referentin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Guten Abend, liebe Studierende, liebe Gäste, herzlich willkommen zur fünften Veranstaltung unserer Ringvorlesung „Wissen in Bildern“. Vergangene Woche haben wir ins Innere des menschlichen Körpers geschaut, heute betrachten wir die Welt aus erheblich größerer Entfernung. Dr. Nora Tillmann ist Kartografin, arbeitet für einen bekannten Atlasverlag und verläuft sich nach eigenem Bekunden trotzdem regelmäßig. Frau Tillmann, wir sind gespannt."
+          ],
+          "text": "Guten Abend, liebe Studierende, liebe Gäste, herzlich willkommen zur fünften Veranstaltung unserer Ringvorlesung „Wissen in Bildern“. Vergangene Woche haben wir ins Innere des menschlichen Körpers geschaut, heute betrachten wir die Welt aus erheblich größerer Entfernung. Dr. Nora Tillmann ist Kartografin, arbeitet für einen bekannten Atlasverlag und verläuft sich nach eigenem Bekunden trotzdem regelmäßig. Frau Tillmann, wir sind gespannt."
+        },
+        {
+          "who": "Dr. Tillmann",
+          "paragraphs": [
+            "Vielen Dank, Herr Sievers, und guten Abend. Dass ich mich verlaufe, ist leider wahr, hat aber den Vorteil, dass ich Karten im Gegensatz zu den meisten Menschen grundsätzlich misstraue. Während wir bei einem Zeitungsartikel selbstverständlich fragen, wer ihn mit welcher Absicht geschrieben hat, halten wir eine Landkarte üblicherweise für ein getreues Abbild der Wirklichkeit. Ich möchte Ihnen heute zeigen, dass jede Karte lügt, manche unvermeidlich, manche mit voller Absicht und die allerbesten sogar aus Freundlichkeit. Schlimm ist das überhaupt nicht, solange man es weiß.",
+            "Beginnen wir mit einer scheinbar harmlosen Frage, nämlich was auf einer Karte eigentlich oben liegt. Der Norden, werden Sie antworten, doch das ist eine verhältnismäßig junge Gewohnheit. Auf den Weltkarten des europäischen Mittelalters befand sich dort der Osten, weil man in dieser Himmelsrichtung das Paradies vermutete, und in der Mitte lag selbstverständlich Jerusalem. Für die Reise taugte eine solche Darstellung kaum, sie sollte schließlich die göttliche Ordnung veranschaulichen. Geblieben ist uns davon immerhin ein Wort, denn wer sich orientiert, sucht im ursprünglichen Sinne den Orient, also diejenige Gegend, in der die Sonne aufgeht.",
+            "Das grundlegende Problem jeder Weltkarte können Sie zu Hause mit einer Apfelsine nachvollziehen. Versuchen Sie einmal, die Schale glatt auf den Tisch zu drücken, sie wird entweder einreißen oder zerquetscht werden. Dass sich daran mit keinem noch so raffinierten Verfahren etwas ändern lässt, hat der Mathematiker Carl Friedrich Gauß vor rund zweihundert Jahren bewiesen. Wer eine Kugel auf Papier überträgt, muss sich folglich entscheiden, ob die Winkel, die Flächen oder die Entfernungen stimmen sollen, und alles Übrige bewusst verfälschen.",
+            "Die berühmteste dieser Entscheidungen traf 1569 Gerhard Mercator in Duisburg. Auf seiner Karte sind sämtliche Winkel korrekt, und damit machte er vor allem die Seefahrer glücklich. Man brauchte bloß eine gerade Linie zwischen zwei Häfen zu ziehen und den Kompass entsprechend einzustellen. Bezahlt wird diese Bequemlichkeit allerdings mit den Flächen, die umso stärker aufgebläht werden, je weiter man sich vom Äquator entfernt. Grönland erscheint beinahe genauso groß wie Afrika, obwohl Afrika in Wirklichkeit vierzehnmal so groß ist. Für ein Schiff spielt das keine Rolle, im Klassenzimmer dagegen sehr wohl, und ausgerechnet dort hing diese Karte jahrzehntelang.",
+            "Einen regelrechten Kulturkampf löste deshalb 1973 der Historiker Arno Peters aus. In Bonn präsentierte er eine Weltkarte, auf der alle Länder im richtigen Größenverhältnis dargestellt waren, und warf den Kartografen vor, seit Jahrhunderten den reichen Norden auf Kosten des armen Südens zu vergrößern. Die Fachwelt schäumte, zumal das Verfahren längst bekannt war. Ein amerikanischer Kollege fühlte sich beim Anblick der lang gezogenen Kontinente an nasse Winterunterwäsche auf der Leine erinnert. In den Atlanten hat sich der Entwurf tatsächlich nicht durchgesetzt, millionenfach verbreitet wurde er hingegen von Kirchen und Hilfsorganisationen, die damit für mehr Gerechtigkeit warben.",
+            "Kommen wir nun zu den absichtlichen Fehlern. Kartenverlage leiden seit jeher darunter, dass ihre mühsam erarbeiteten Werke heimlich abgezeichnet werden. Deshalb bauen sie gelegentlich eine Falle ein, beispielsweise eine Sackgasse, die es überhaupt nicht gibt. Taucht sie bei der Konkurrenz auf, so ist der Diebstahl bewiesen. In den Dreißigerjahren erfanden zwei Amerikaner zu diesem Zweck den Ort Agloe im Bundesstaat New York. Als sie ihn später auf der Karte eines anderen Verlags entdeckten, freuten sie sich bereits auf den Prozess. Inzwischen hatte an der betreffenden Stelle allerdings jemand ein Geschäft eröffnet und es, weil es so auf der Karte stand, Agloe genannt.",
+            "Weniger amüsant ist die politische Variante. In der Sowjetunion galten genaue Karten als Staatsgeheimnis, weshalb man die öffentlich verkauften ein halbes Jahrhundert lang planmäßig fälschte. Straßen und Flüsse wurden verschoben, ganze Stadtviertel falsch eingezeichnet, und Touristen irrten mit dem offiziellen Stadtplan ratlos durch Moskau. Erst 1988 räumte der oberste Kartograf des Landes das öffentlich ein. Genützt hatte die Heimlichtuerei übrigens wenig, denn die Amerikaner besaßen längst Satellitenbilder und gaben selbst einen ausgezeichneten Moskauer Stadtplan heraus.",
+            "Manchmal lügt eine Karte freilich, ohne dass irgendjemand das beabsichtigt hätte. 1876 meldete ein Walfänger im Korallenmeer östlich von Australien eine längliche Insel, die daraufhin unter dem Namen Sandy Island auf zahllosen Karten erschien, zuletzt sogar im Internet. Überprüft hat das niemand, weil ein Verlag vom anderen abschrieb. Als australische Geologen sie 2012 endlich besuchen wollten, fanden sie an der angegebenen Stelle nichts als offenes Meer, und zwar mehr als tausend Meter tief. Wir Kartografen sprechen über diese Geschichte nicht besonders gern.",
+            "Damit komme ich zu den freundlichen Lügen. Auf den Netzplänen der Londoner Untergrundbahn schlängelten sich die Linien früher wie gekochte Spaghetti durch die Straßen. Der technische Zeichner Harry Beck fand, dass Fahrgäste unter der Erde weder Straßen noch genaue Entfernungen benötigen, sondern lediglich wissen möchten, wo sie umsteigen müssen. Nach dem Vorbild elektrischer Schaltpläne ordnete er sämtliche Strecken waagerecht, senkrecht oder schräg an und rückte die Stationen in gleichmäßige Abstände. Heutzutage benutzt nahezu jede Großstadt einen solchen Plan, obwohl oder gerade weil daran beinahe nichts stimmt.",
+            "Das absichtliche Weglassen gehört grundsätzlich zu unserem täglichen Handwerk. Auf einer Straßenkarte ist die Autobahn häufig breiter eingezeichnet als ein ganzes Dorf, sonst würde man sie schlicht nicht erkennen, und aus hundert einzelnen Häusern wird ein graues Rechteck. In der Fachsprache bezeichnen wir dieses bewusste Vereinfachen als Generalisierung. Eine Karte, die wirklich alles zeigt, wäre nämlich genauso groß wie das Land selbst, und zusammenfalten könnte sie dann auch niemand mehr.",
+            "Bleibt die Frage, wer eigentlich entscheidet, was auf einer Karte zu sehen ist. Jahrhundertelang waren das Könige, Generäle und Verlage, neuerdings können wir es alle sein. Als im Januar 2010 ein Erdbeben die haitianische Hauptstadt Port-au-Prince zerstörte, existierte von vielen Vierteln kein brauchbarer Stadtplan. Innerhalb weniger Tage zeichneten Hunderte von Freiwilligen in aller Welt anhand von Satellitenbildern Straßen, Krankenhäuser und eingestürzte Brücken in eine frei zugängliche Karte ein. Rettungskräfte luden sie auf ihre Geräte und erreichten damit Menschen, die sie sonst vermutlich niemals gefunden hätten.",
+            "Falls Ihnen demnächst eine Karte besonders überzeugend vorkommt, stellen Sie ihr bitte drei Fragen. Wer hat dich gezeichnet, für wen, und was verschweigst du mir? Antworten wird sie nicht, aber schon das Fragen hilft erstaunlich oft. Ich selbst habe heute Abend übrigens zwanzig Minuten gebraucht, um diesen Hörsaal zu finden, und zwar mit dem Lageplan Ihrer Universität. Er stammt aus unserem Verlag. Herzlichen Dank für Ihre Aufmerksamkeit."
+          ],
+          "text": "Vielen Dank, Herr Sievers, und guten Abend. Dass ich mich verlaufe, ist leider wahr, hat aber den Vorteil, dass ich Karten im Gegensatz zu den meisten Menschen grundsätzlich misstraue. Während wir bei einem Zeitungsartikel selbstverständlich fragen, wer ihn mit welcher Absicht geschrieben hat, halten wir eine Landkarte üblicherweise für ein getreues Abbild der Wirklichkeit. Ich möchte Ihnen heute zeigen, dass jede Karte lügt, manche unvermeidlich, manche mit voller Absicht und die allerbesten sogar aus Freundlichkeit. Schlimm ist das überhaupt nicht, solange man es weiß. Beginnen wir mit einer scheinbar harmlosen Frage, nämlich was auf einer Karte eigentlich oben liegt. Der Norden, werden Sie antworten, doch das ist eine verhältnismäßig junge Gewohnheit. Auf den Weltkarten des europäischen Mittelalters befand sich dort der Osten, weil man in dieser Himmelsrichtung das Paradies vermutete, und in der Mitte lag selbstverständlich Jerusalem. Für die Reise taugte eine solche Darstellung kaum, sie sollte schließlich die göttliche Ordnung veranschaulichen. Geblieben ist uns davon immerhin ein Wort, denn wer sich orientiert, sucht im ursprünglichen Sinne den Orient, also diejenige Gegend, in der die Sonne aufgeht. Das grundlegende Problem jeder Weltkarte können Sie zu Hause mit einer Apfelsine nachvollziehen. Versuchen Sie einmal, die Schale glatt auf den Tisch zu drücken, sie wird entweder einreißen oder zerquetscht werden. Dass sich daran mit keinem noch so raffinierten Verfahren etwas ändern lässt, hat der Mathematiker Carl Friedrich Gauß vor rund zweihundert Jahren bewiesen. Wer eine Kugel auf Papier überträgt, muss sich folglich entscheiden, ob die Winkel, die Flächen oder die Entfernungen stimmen sollen, und alles Übrige bewusst verfälschen. Die berühmteste dieser Entscheidungen traf 1569 Gerhard Mercator in Duisburg. Auf seiner Karte sind sämtliche Winkel korrekt, und damit machte er vor allem die Seefahrer glücklich. Man brauchte bloß eine gerade Linie zwischen zwei Häfen zu ziehen und den Kompass entsprechend einzustellen. Bezahlt wird diese Bequemlichkeit allerdings mit den Flächen, die umso stärker aufgebläht werden, je weiter man sich vom Äquator entfernt. Grönland erscheint beinahe genauso groß wie Afrika, obwohl Afrika in Wirklichkeit vierzehnmal so groß ist. Für ein Schiff spielt das keine Rolle, im Klassenzimmer dagegen sehr wohl, und ausgerechnet dort hing diese Karte jahrzehntelang. Einen regelrechten Kulturkampf löste deshalb 1973 der Historiker Arno Peters aus. In Bonn präsentierte er eine Weltkarte, auf der alle Länder im richtigen Größenverhältnis dargestellt waren, und warf den Kartografen vor, seit Jahrhunderten den reichen Norden auf Kosten des armen Südens zu vergrößern. Die Fachwelt schäumte, zumal das Verfahren längst bekannt war. Ein amerikanischer Kollege fühlte sich beim Anblick der lang gezogenen Kontinente an nasse Winterunterwäsche auf der Leine erinnert. In den Atlanten hat sich der Entwurf tatsächlich nicht durchgesetzt, millionenfach verbreitet wurde er hingegen von Kirchen und Hilfsorganisationen, die damit für mehr Gerechtigkeit warben. Kommen wir nun zu den absichtlichen Fehlern. Kartenverlage leiden seit jeher darunter, dass ihre mühsam erarbeiteten Werke heimlich abgezeichnet werden. Deshalb bauen sie gelegentlich eine Falle ein, beispielsweise eine Sackgasse, die es überhaupt nicht gibt. Taucht sie bei der Konkurrenz auf, so ist der Diebstahl bewiesen. In den Dreißigerjahren erfanden zwei Amerikaner zu diesem Zweck den Ort Agloe im Bundesstaat New York. Als sie ihn später auf der Karte eines anderen Verlags entdeckten, freuten sie sich bereits auf den Prozess. Inzwischen hatte an der betreffenden Stelle allerdings jemand ein Geschäft eröffnet und es, weil es so auf der Karte stand, Agloe genannt. Weniger amüsant ist die politische Variante. In der Sowjetunion galten genaue Karten als Staatsgeheimnis, weshalb man die öffentlich verkauften ein halbes Jahrhundert lang planmäßig fälschte. Straßen und Flüsse wurden verschoben, ganze Stadtviertel falsch eingezeichnet, und Touristen irrten mit dem offiziellen Stadtplan ratlos durch Moskau. Erst 1988 räumte der oberste Kartograf des Landes das öffentlich ein. Genützt hatte die Heimlichtuerei übrigens wenig, denn die Amerikaner besaßen längst Satellitenbilder und gaben selbst einen ausgezeichneten Moskauer Stadtplan heraus. Manchmal lügt eine Karte freilich, ohne dass irgendjemand das beabsichtigt hätte. 1876 meldete ein Walfänger im Korallenmeer östlich von Australien eine längliche Insel, die daraufhin unter dem Namen Sandy Island auf zahllosen Karten erschien, zuletzt sogar im Internet. Überprüft hat das niemand, weil ein Verlag vom anderen abschrieb. Als australische Geologen sie 2012 endlich besuchen wollten, fanden sie an der angegebenen Stelle nichts als offenes Meer, und zwar mehr als tausend Meter tief. Wir Kartografen sprechen über diese Geschichte nicht besonders gern. Damit komme ich zu den freundlichen Lügen. Auf den Netzplänen der Londoner Untergrundbahn schlängelten sich die Linien früher wie gekochte Spaghetti durch die Straßen. Der technische Zeichner Harry Beck fand, dass Fahrgäste unter der Erde weder Straßen noch genaue Entfernungen benötigen, sondern lediglich wissen möchten, wo sie umsteigen müssen. Nach dem Vorbild elektrischer Schaltpläne ordnete er sämtliche Strecken waagerecht, senkrecht oder schräg an und rückte die Stationen in gleichmäßige Abstände. Heutzutage benutzt nahezu jede Großstadt einen solchen Plan, obwohl oder gerade weil daran beinahe nichts stimmt. Das absichtliche Weglassen gehört grundsätzlich zu unserem täglichen Handwerk. Auf einer Straßenkarte ist die Autobahn häufig breiter eingezeichnet als ein ganzes Dorf, sonst würde man sie schlicht nicht erkennen, und aus hundert einzelnen Häusern wird ein graues Rechteck. In der Fachsprache bezeichnen wir dieses bewusste Vereinfachen als Generalisierung. Eine Karte, die wirklich alles zeigt, wäre nämlich genauso groß wie das Land selbst, und zusammenfalten könnte sie dann auch niemand mehr. Bleibt die Frage, wer eigentlich entscheidet, was auf einer Karte zu sehen ist. Jahrhundertelang waren das Könige, Generäle und Verlage, neuerdings können wir es alle sein. Als im Januar 2010 ein Erdbeben die haitianische Hauptstadt Port-au-Prince zerstörte, existierte von vielen Vierteln kein brauchbarer Stadtplan. Innerhalb weniger Tage zeichneten Hunderte von Freiwilligen in aller Welt anhand von Satellitenbildern Straßen, Krankenhäuser und eingestürzte Brücken in eine frei zugängliche Karte ein. Rettungskräfte luden sie auf ihre Geräte und erreichten damit Menschen, die sie sonst vermutlich niemals gefunden hätten. Falls Ihnen demnächst eine Karte besonders überzeugend vorkommt, stellen Sie ihr bitte drei Fragen. Wer hat dich gezeichnet, für wen, und was verschweigst du mir? Antworten wird sie nicht, aber schon das Fragen hilft erstaunlich oft. Ich selbst habe heute Abend übrigens zwanzig Minuten gebraucht, um diesen Hörsaal zu finden, und zwar mit dem Lageplan Ihrer Universität. Er stammt aus unserem Verlag. Herzlichen Dank für Ihre Aufmerksamkeit."
+        },
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Herzlichen Dank, Frau Tillmann, für diesen ebenso lehrreichen wie unterhaltsamen Vortrag. Den Weg zum Ausgang zeigen wir Ihnen nachher persönlich, doch zunächst ist noch ausreichend Zeit für Fragen aus dem Publikum."
+          ],
+          "text": "Herzlichen Dank, Frau Tillmann, für diesen ebenso lehrreichen wie unterhaltsamen Vortrag. Den Weg zum Ausgang zeigen wir Ihnen nachher persönlich, doch zunächst ist noch ausreichend Zeit für Fragen aus dem Publikum."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in C, Thema 2: Verbot von E-Scootern (339 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Ich möchte über die Frage sprechen, ob E-Scooter in Städten verboten werden sollten. Vor drei Wochen bin ich abends nach Hause gegangen, es war dunkel, und plötzlich lag ich auf dem Boden. Gestolpert war ich über einen Roller, der quer auf dem Gehweg lag. Passiert ist mir nichts, aber meine Einkaufstasche sah danach aus wie ein Rührei.",
+        "Zuerst erkläre ich dir, was gegen die Roller spricht. Danach komme ich zu den Vorteilen, und am Ende sage ich, was ich selbst tun würde.",
+        "Das größte Problem sind für mich nicht die Leute, die damit fahren, sondern die Geräte, die überall herumstehen. An unserer Flusspromenade habe ich an einem einzigen Vormittag elf umgekippte Roller gezählt. Für mich ist das ärgerlich, für einen blinden Menschen oder jemanden im Rollstuhl ist es wirklich gefährlich. Dazu kommt, dass viele zu zweit fahren, ohne Helm und manchmal nach drei Gläsern Wein. Und besonders umweltfreundlich sind die Dinger auch nicht, denn meistens ersetzen sie keine Autofahrt, sondern einen Spaziergang.",
+        "Auf der anderen Seite verstehe ich, warum sie so beliebt sind. Wenn um Mitternacht kein Bus mehr kommt, bist du froh, wenn an der Ecke noch ein Roller steht. Meine Mitbewohnerin arbeitet in einer Bäckerei und muss um vier Uhr morgens dort sein. Zu Fuß müsste sie vierzig Minuten früher los. Außerdem sind die Geräte leise, brauchen wenig Platz und machen, das gebe ich zu, richtig Spaß.",
+        "Paris hat die Leihroller 2023 nach einer Abstimmung abgeschafft. So weit würde ich nicht gehen. Ich wäre dafür, dass man sie nur noch auf festen Parkplätzen abstellen darf, so wie Autos auch. Wer seinen Roller mitten auf den Weg wirft, bezahlt weiter, bis er ihn ordentlich hingestellt hat. Und eine kurze Prüfung am Handy, bevor man zum ersten Mal losfährt, fände ich auch nicht schlecht.",
+        "Mein Fazit lautet also: Nicht der Roller ist das Problem, sondern unsere Bequemlichkeit. Mit klaren Regeln könnten alle gut damit leben, auch die Fußgänger. Ich selbst gehe abends übrigens nur noch mit Taschenlampe einkaufen. Vielen Dank, dass du mir zugehört hast. Hast du Fragen dazu?"
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Du hast darüber gesprochen, ob man E-Scooter in Städten verbieten sollte, und mit deinem Sturz im Dunkeln angefangen. Gegen die Roller spricht für dich, dass sie im Weg liegen, dass viele unvorsichtig fahren und dass sie meistens nur einen Spaziergang ersetzen. Dafür spricht, dass man auch nachts nach Hause kommt und dass Leute wie deine Mitbewohnerin darauf angewiesen sind. Ein Verbot wie in Paris möchtest du nicht, sondern feste Parkplätze und eine kleine Prüfung. Bemerkenswert fand ich die Idee, dass man so lange weiterbezahlt, bis der Roller ordentlich steht."
+        },
+        {
+          "who": "A",
+          "text": "Dazu habe ich auch eine Frage. Was machst du denn mit denen, die trotzdem betrunken fahren?"
+        },
+        {
+          "who": "C",
+          "text": "Da müsste die Polizei genauso kontrollieren wie bei Autofahrern. Im Moment glauben viele, für Roller gelten keine Regeln. Das stimmt gar nicht, nur merkt es kaum jemand."
+        },
+        {
+          "who": "A",
+          "text": "Und würdest du selbst noch einmal auf so einen Roller steigen?"
+        },
+        {
+          "who": "C",
+          "text": "Ehrlich gesagt bin ich vorige Woche damit gefahren, weil ich zu spät dran war. Danach habe ich ihn so ordentlich abgestellt, dass ich sogar ein Foto davon gemacht habe."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 2: „Leben Sie jetzt die Fragen.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Rilke schreibt das, glaube ich, in einem Brief an einen jungen Mann, der alles sofort wissen wollte. Er meint wohl, dass man offene Fragen aushalten soll, statt mit Gewalt nach einer Antwort zu suchen."
+        },
+        {
+          "who": "C",
+          "text": "Ja, und das Wort „leben“ finde ich dabei spannend. Er sagt ja nicht, dass man die Fragen vergessen oder immer nur darüber nachdenken soll."
+        },
+        {
+          "who": "A",
+          "text": "Genau. Bei mir war das nach der Schule so. Ich wusste überhaupt nicht, was ich studieren soll, und alle wollten eine Antwort hören. Dann habe ich ein Jahr in einer Gärtnerei gearbeitet, und irgendwann war die Antwort einfach da."
+        },
+        {
+          "who": "C",
+          "text": "Schön für dich, aber nicht jeder kann sich so viel Zeit leisten. Wenn die Miete fällig ist, hilft mir Rilke nicht weiter."
+        },
+        {
+          "who": "A",
+          "text": "Das stimmt, manche Entscheidungen dulden keinen Aufschub. Vielleicht muss man da unterscheiden. Ob ich eine Stelle annehme, muss ich bis Freitag wissen. Ob sie mich glücklich macht, erfahre ich erst, wenn ich dort bin."
+        },
+        {
+          "who": "C",
+          "text": "Das gefällt mir, denn die zweite Frage lässt sich gar nicht am Schreibtisch lösen. Heute tippt man ja alles sofort ins Handy und bekommt nach einer Sekunde ein Ergebnis."
+        },
+        {
+          "who": "A",
+          "text": "Für die Hauptstadt von Australien funktioniert das wunderbar, für die Frage, ob man Kinder möchte, eher nicht."
+        },
+        {
+          "who": "C",
+          "text": "Mir fällt noch etwas auf. Rilke sagt „jetzt“. Vielleicht meint er, dass man für manche Antworten einfach noch zu jung ist und erst einmal Erfahrungen sammeln muss."
+        },
+        {
+          "who": "A",
+          "text": "Das klingt nach meinem Großvater. Der hat auch ständig gesagt, das verstehst du später. Damals fand ich das furchtbar, heute gebe ich ihm ungefähr in der Hälfte der Fälle recht."
+        },
+        {
+          "who": "C",
+          "text": "Eine gute Quote. Man sollte nur aufpassen, dass das Abwarten nicht zur Ausrede wird. Mein Onkel lebt seit dreißig Jahren die Frage, ob er mit dem Rauchen aufhören soll."
+        },
+        {
+          "who": "A",
+          "text": "Den kann ich mir gut vorstellen. Dann halten wir also fest: Manche Fragen beantwortet man selbst, andere beantwortet das Leben. Losgehen muss man in beiden Fällen."
+        }
+      ]
+    }
+  }
+}
