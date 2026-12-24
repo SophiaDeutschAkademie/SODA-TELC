@@ -38,7 +38,7 @@ python3 -I digital-src/build-sprechen.py
 - 주소: `https://sophiadeutschakademie.github.io/SODA-TELC-AUDIO/telc-a2/telc A2 Modelltest N.k.mp3`(k = Teil 1–3). 시험 페이지와 같은 도메인이라 재생, 다운로드 버튼, 답안 저장에 영향이 없습니다.
 - 길이는 `audio.json`에 적혀 있습니다. 음원을 바꾸면 음원 저장소를 이 저장소 옆에 두거나 환경 변수 `SODA_TELC_AUDIO`에 그 경로를 넣고 `build-digital.py`를 실행합니다. 그러면 길이를 다시 재서 `audio.json`을 고칩니다.
 - Teil 1은 두 번, Teil 2는 한 번, Teil 3은 두 번 들려줍니다. 문제를 읽는 시간과 답을 쓰는 시간이 음원에 들어 있어 학생은 한 번만 재생하면 됩니다.
-- Teil 1 메시지와 전화로 하는 대화(5회 Teil 3에서 Elin의 목소리)는 전화 음질, Teil 2는 라디오 음질입니다. 공식 시험 자료에 배경음이 있다는 설명이 없어 배경음은 넣지 않았습니다.
+- Teil 1 메시지와 전화로 하는 대화(5회 Teil 3에서 Elin의 목소리)는 전화 음질, Teil 2는 라디오 음질입니다. 장면에 맞는 배경음, 신호음, 라디오 음악을 작게 넣었습니다. 회차별 소리는 `audio-src/README.md`에 있습니다.
 
 ## 새 Modelltest 추가
 
