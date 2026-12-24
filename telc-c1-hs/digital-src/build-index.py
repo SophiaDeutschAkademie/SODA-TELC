@@ -239,7 +239,7 @@ def main():
     rx = "(" + "|".join(str(n) for n in nums) + ")"   # 열 수 있는 회차의 주소(#1, #d1 …). 작업 중인 회차의 주소는 표지로 갑니다
     pre = ('<!DOCTYPE html>\n<html lang="ko">\n<head>\n<meta charset="UTF-8">\n'
            '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-           '<meta name="color-scheme" content="light">\n<meta name="robots" content="noindex,nofollow">\n'
+           '<meta name="color-scheme" content="light">\n'
            "<script>(function(){var h=location.hash.replace('#','');var p='cover';if(h==='mode'||h==='list'||h==='digital')p=h;"
            f"else if(/^{rx}$/.test(h))p='m'+h;else if(/^d{rx}$/.test(h))p=h;"
            "document.documentElement.setAttribute('data-page',p);})();</script>\n"
