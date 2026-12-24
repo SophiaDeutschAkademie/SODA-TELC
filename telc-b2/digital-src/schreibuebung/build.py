@@ -20,6 +20,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -448,3 +449,5 @@ if "_" in os.path.basename(OUT):
     sys.exit("파일 이름에 밑줄(_)을 쓰지 않습니다")
 open(OUT, "w", encoding="utf-8").write(out)
 print(OUT, os.path.getsize(OUT), "bytes,", len(cps), "glyphs")
+if WEB:     # 저장소용: 검색용 태그와 sitemap.xml (tools/seo.py)
+    subprocess.run([sys.executable, os.path.join(APP, "..", "tools", "seo.py"), OUT], check=True)

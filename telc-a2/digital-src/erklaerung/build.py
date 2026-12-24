@@ -12,6 +12,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -366,3 +367,5 @@ _dup = sorted({x for x in _ids if _ids.count(x) > 1}); _weg = sorted(set(re.find
 if _dup or _weg: sys.exit(f"이동 주소 오류: 겹친 id {_dup}, 없는 자리 {_weg}")
 open(OUT, "w", encoding="utf-8").write(page)
 print(OUT, os.path.getsize(OUT), "bytes,", len(cps), "glyphs")
+if WEB:     # 저장소용: 검색용 태그와 sitemap.xml (tools/seo.py)
+    subprocess.run([sys.executable, os.path.join(APP, "..", "tools", "seo.py"), OUT], check=True)

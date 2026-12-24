@@ -70,7 +70,6 @@ def page(skill, d, nav, secs, css_extra=""):
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="robots" content="noindex,nofollow">
 <title>telc B1 {skill} · {e(d["title"])} | SODA Modelltest</title>
 <link rel="icon" href="../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/pretendard.css">
