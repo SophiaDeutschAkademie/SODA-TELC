@@ -1,0 +1,1285 @@
+{
+  "id": 19,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden. Markieren Sie Ihre Lösungen für die Aufgaben 1–6 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "intro": "In einer Kunstzeitschrift lesen Sie den folgenden Artikel:",
+      "title": "Die berühmteste leere Wand der Welt",
+      "paragraphs": [
+        "Der Louvre blieb wie an jedem Montag für Besucher geschlossen, als am 21. August 1911 ein unauffälliger Handwerker im weißen Arbeitskittel das Porträt einer lächelnden Dame von der Wand nahm. In einem abgelegenen Treppenhaus befreite er die Holztafel aus ihrem schweren Rahmen und spazierte anschließend seelenruhig auf die Straße hinaus. {{0}} Erst am darauffolgenden Dienstag wunderte sich ein ungeduldiger Maler über vier verwaiste Eisenhaken.",
+        "Besonders beunruhigt zeigten sich die zuständigen Aufseher trotzdem nicht. {{1}} Als sich diese Annahme als Irrtum erwies, wurden sämtliche Ausgänge verriegelt, sechzig Kriminalbeamte durchsuchten jeden erdenklichen Winkel, und an den Landesgrenzen kontrollierte man vorsorglich das Reisegepäck.",
+        "Verdächtigt wurden nacheinander das eigene Personal, ausländische Millionäre und eine ganze Reihe aufrührerischer Künstler. {{2}} Nachweisen konnte man ihm allerdings nichts, sodass er das Gefängnis nach wenigen Tagen wieder verlassen durfte, und auch sein damals noch verhältnismäßig unbekannter Freund Pablo Picasso überstand das Verhör beim Untersuchungsrichter.",
+        "Merkwürdiges ereignete sich unterdessen im wiedereröffneten Museum. {{3}} Unter den Schaulustigen befanden sich im September auch zwei junge Urlauber aus Prag, die Schriftsteller Max Brod und Franz Kafka. An den Straßenecken verkaufte man eigens gedruckte Ansichtskarten, und in den Varietés sang man Spottlieder auf die verschlafenen Wächter.",
+        "Der gesuchte Täter wohnte währenddessen nur wenige Kilometer entfernt in einem bescheidenen Mietzimmer. {{4}} Vincenzo Peruggia hatte nämlich im Auftrag einer Glaserei ausgerechnet an jener Scheibe mitgearbeitet, die das Gemälde vor Beschädigungen schützen sollte. Die Polizei vernahm ihn sogar persönlich, den verdächtigen Koffer mit dem doppelten Boden beachtete sie jedoch nicht.",
+        "Mehr als zwei Jahre lang geschah überhaupt nichts. Ende November 1913 erhielt schließlich ein Florentiner Kunsthändler den Brief eines Unbekannten, der das Meisterwerk gegen eine angemessene Entschädigung in seine italienische Heimat zurückbringen wollte. {{5}} Vor Gericht berief Peruggia sich auf seine Vaterlandsliebe, schließlich habe Napoleon das Bild geraubt. In Wirklichkeit hatte es Leonardo da Vinci eigenhändig nach Frankreich mitgenommen.",
+        "Mit der feierlichen Rückkehr der Mona Lisa im Januar 1914 begann ihr eigentlicher Aufstieg. {{6}} Allein an den ersten beiden Ausstellungstagen drängten sich nun mehr als hunderttausend Neugierige in den überfüllten Saal. Mittlerweile hängt sie hinter undurchdringlichem Panzerglas, und durchschnittlich verweilen die zahllosen Touristen kaum länger als eine halbe Minute davor. Der leeren Wand hatte man seinerzeit vermutlich erheblich mehr Aufmerksamkeit gewidmet."
+      ],
+      "sentences": [
+        {
+          "letter": "a",
+          "text": "Noch am selben Abend schlug der gewissenhafte Nachtwächter Alarm, weshalb sämtliche Pariser Zeitungen bereits am nächsten Morgen ausführlich über den dreisten Diebstahl berichten konnten."
+        },
+        {
+          "letter": "b",
+          "text": "Mit den Räumlichkeiten des Museums war er durch seine frühere Tätigkeit bestens vertraut."
+        },
+        {
+          "letter": "c",
+          "text": "Um jeden Verdacht zu vermeiden, hatte er die französische Hauptstadt längst in Richtung Süden verlassen."
+        },
+        {
+          "letter": "d",
+          "text": "Selbst der angesehene Dichter Guillaume Apollinaire wurde vorübergehend verhaftet."
+        },
+        {
+          "letter": "e",
+          "text": "Wenige Stunden nach der vereinbarten Übergabe in einem Hotelzimmer wurde er festgenommen."
+        },
+        {
+          "letter": "f",
+          "text": "Sie vermuteten das wertvolle Gemälde schlicht beim hauseigenen Fotografen."
+        },
+        {
+          "letter": "g",
+          "text": "Vor dem Diebstahl war sie hauptsächlich Kennern ein Begriff gewesen."
+        },
+        {
+          "letter": "h",
+          "text": "Tausende standen geduldig Schlange, um eine kahle Stelle zwischen zwei Gemälden zu besichtigen."
+        }
+      ],
+      "example": {
+        "letter": "z",
+        "text": "Aufgefallen ist ihr Verschwinden zunächst niemandem."
+      },
+      "items": [
+        {
+          "no": "1",
+          "answer": "f"
+        },
+        {
+          "no": "2",
+          "answer": "d"
+        },
+        {
+          "no": "3",
+          "answer": "h"
+        },
+        {
+          "no": "4",
+          "answer": "b"
+        },
+        {
+          "no": "5",
+          "answer": "e"
+        },
+        {
+          "no": "6",
+          "answer": "g"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie den folgenden Text. In welchem Textabsatz a–e finden Sie die Antworten auf die Fragen 7–12? Es gibt jeweils nur eine richtige Lösung. Jeder Absatz kann Antworten auf mehrere Fragen enthalten. Markieren Sie Ihre Lösungen für die Aufgaben 7–12 auf dem Antwortbogen.",
+      "title": "Es soll ja wieder wärmer werden",
+      "sections": [
+        {
+          "letter": "a",
+          "text": "Der Satz fiel neben dem Kartoffelsalat. „Es soll ja wieder wärmer werden“, sagte ein freundlicher Herr mit Fliege, und ich starrte ihn an, als hätte er mich auf Altgriechisch angesprochen. Meine Schwägerin feierte ihren fünfzigsten Geburtstag, sechzig gut gelaunte Gäste balancierten ihre Teller durch das Wohnzimmer, und ich kannte genau vier davon. „Mhm“, antwortete ich nach reiflicher Überlegung. Damit war unsere vielversprechende Unterhaltung beendet. Den Rest des Abends verbrachte ich mit meiner bewährten Überlebensstrategie, das heißt, ich studierte aufmerksam die Bücherregale, half ungefragt beim Geschirrspülen und unterhielt mich lange und angeregt mit dem Familienhund. Belangloses Geplauder erschien mir seit jeher als unverantwortliche Verschwendung kostbarer Lebenszeit. Wer etwas zu sagen hat, so lautete meine Überzeugung, der möge es bitte sagen, und alle Übrigen dürften gern gemeinsam schweigen und den ausgezeichneten Kartoffelsalat genießen."
+        },
+        {
+          "letter": "b",
+          "text": "Meine Tochter, die Sprachwissenschaft studiert, hat mich daraufhin gründlich aufgeklärt. Solche Sätze, behauptet sie, seien überhaupt nicht als Mitteilung gedacht, sondern vergleichbar mit einem höflichen Klopfen an der Tür. Niemand interessiere sich ernsthaft für die Temperaturen von übermorgen. Gemeint sei vielmehr: Ich habe dich bemerkt, ich bin vollkommen ungefährlich, und wir könnten uns gern unterhalten, falls dir gerade danach ist. Außerdem legte sie mir kommentarlos einen Zeitschriftenartikel über ein Experiment aus Chicago auf den Schreibtisch. Dort hatte man Pendler gebeten, im Zug entweder schweigend aus dem Fenster zu schauen oder den Sitznachbarn anzusprechen. Nahezu alle rechneten fest damit, dass die Fahrt in der zweiten Gruppe unangenehmer verlaufen werde. Hinterher bewerteten ausgerechnet diejenigen sie am besten, die sich mit einem vollkommen Fremden unterhalten hatten, und zwar unabhängig davon, ob sie eher schüchtern oder gesellig waren."
+        },
+        {
+          "letter": "c",
+          "text": "Allerdings versteht nicht jeder unter Plauderei dasselbe. Mein brasilianischer Kollege Rafael, ein Meister dieses Fachs, verzweifelte anfangs regelrecht an unserer Schweigsamkeit. In São Paulo kenne man nach drei Minuten an der Bushaltestelle die gesamte Familiengeschichte seines Nachbarn, bei uns kenne man nach drei Jahren gerade einmal dessen Parkplatznummer. Inzwischen hat er herausgefunden, wie es funktioniert. Deutsche, so lautet seine Theorie, plaudern durchaus gern, sie benötigen dafür jedoch einen gemeinsamen Gegner. Verspätet sich der Zug, streikt der Kaffeeautomat oder wird schon wieder dieselbe Hauptstraße aufgerissen, dann blühen selbst die verschlossensten Mitbürger auf und finden mühelos zueinander. Gemeinsames Schimpfen ersetze hierzulande die Frage nach dem persönlichen Befinden. Seither eröffnet Rafael grundsätzlich jede Unterhaltung mit einem tiefen Seufzer über unsere altersschwache Heizungsanlage, und die gesamte Buchhaltung liegt ihm zu Füßen."
+        },
+        {
+          "letter": "d",
+          "text": "Verdächtig wird mir das Ganze trotzdem, sobald jemand Geld damit verdient. In einem Seminar für Führungskräfte, zu dem mich mein Arbeitgeber geschickt hatte, verteilte man allen Ernstes eine Liste mit fünfzig erprobten Einstiegsfragen, nach Anlässen sortiert und mit Hinweisen zum richtigen Lächeln versehen. Drei Minuten pro Person, hieß es, danach unbedingt weiterziehen und die Visitenkarte nicht vergessen. Beim anschließenden Empfang erkundigte sich eine elegante Dame mustergültig nach meinen Hobbys. Während ich ausführlich von meinen Tomaten berichtete, wanderte ihr Blick über meine Schulter hinweg suchend durch den überfüllten Raum, und mitten in meinem Satz über die empfindlichen Kirschtomaten war sie plötzlich verschwunden. Am Eingang hatte offenbar jemand Wichtigeres den Saal betreten. Selten bin ich mir so überflüssig vorgekommen, und gegen dieses Gefühl hilft auch keine Einstiegsfrage Nummer einundfünfzig. Die Tomaten haben es gelassener aufgenommen."
+        },
+        {
+          "letter": "e",
+          "text": "Geübt habe ich seither trotzdem, allerdings ohne jede Liste. An meiner Haltestelle steht jeden Morgen um sieben Uhr zwölf eine ältere Dame mit einem karierten Einkaufswagen. Wir begannen vorsichtig mit dem Regen, arbeiteten uns über die unzuverlässige Müllabfuhr zu ihren preisgekrönten Rosenstöcken vor, und irgendwann freute ich mich bereits beim Zähneputzen auf die neuesten Entwicklungen in der Blattlausbekämpfung. Ihren Nachnamen kannte ich nicht. Als sie im November drei Tage hintereinander fehlte, wurde ich zunehmend unruhig, suchte in der benachbarten Siedlung nach dem Grundstück mit den Rosen und klingelte. Sie war auf der Kellertreppe gestürzt, humpelte mit verbundenem Knöchel durch das Haus und hatte seit Dienstag keine frischen Lebensmittel mehr. Seitdem kaufe ich donnerstags grundsätzlich für zwei Haushalte ein. Der Herr mit der Fliege hat übrigens recht behalten, inzwischen ist es tatsächlich wieder wärmer geworden."
+        }
+      ],
+      "exampleLead": "In welchem Abschnitt …",
+      "example": {
+        "stem": "beklagt der Autor, dass Plaudern zu einer bloßen Geschäftstechnik verkommt?",
+        "answer": "d"
+      },
+      "itemsLead": "In welchem Abschnitt …",
+      "items": [
+        {
+          "no": "7",
+          "stem": "erläutert der Autor, weshalb es auf den Inhalt solcher Bemerkungen kaum ankommt?",
+          "answer": "b"
+        },
+        {
+          "no": "8",
+          "stem": "bemängelt der Autor, dass ihn jemand wie Luft behandelt hat?",
+          "answer": "d"
+        },
+        {
+          "no": "9",
+          "stem": "verrät der Autor, wie er sich belanglosen Gesprächen gewöhnlich entzieht?",
+          "answer": "a"
+        },
+        {
+          "no": "10",
+          "stem": "beschreibt der Autor eine typisch deutsche Spielart des Plauderns?",
+          "answer": "c"
+        },
+        {
+          "no": "11",
+          "stem": "schildert der Autor, wie aus Belanglosem echte Anteilnahme entstand?",
+          "answer": "e"
+        },
+        {
+          "no": "12",
+          "stem": "stützt sich der Autor auf eine Untersuchung, die verbreitete Erwartungen widerlegt?",
+          "answer": "b"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie den folgenden Text und die Aussagen 13–23. Welche der Aussagen sind richtig (r), falsch (f) oder gar nicht im Text enthalten (–)? Es gibt jeweils nur eine richtige Lösung. Markieren Sie Ihre Lösungen für die Aufgaben 13–23 auf dem Antwortbogen.",
+      "title": "",
+      "paragraphs": [
+        "Vier braune Fläschchen stehen auf dem Fensterbrett von Ewald Grothe, beschriftet mit Rose, Zitrone, Eukalyptus und Gewürznelke. Jeden Morgen und jeden Abend schraubt der pensionierte Küchenchef eines nach dem anderen auf, hält es sich zwanzig Sekunden lang unter die Nase und versucht, sich mit geschlossenen Augen an den entsprechenden Duft zu erinnern. Monatelang geschah dabei überhaupt nichts, ebenso gut hätte er an Leitungswasser schnuppern können. Vergangene Woche meinte er jedoch erstmals etwas wahrzunehmen, flüchtig und weit entfernt, wie Musik aus einem Nachbarhaus. Seither übt er noch gewissenhafter als zuvor, schließlich hat er vierzig Berufsjahre lang allein am Geruch erkannt, wann seine Zwiebeln genug hatten.",
+        "Verloren hat Grothe diesen Sinn nach einer gewöhnlichen Erkältung, und damit befindet er sich in großer Gesellschaft. Bekannt wurden solche Störungen der Öffentlichkeit zwar vor allem durch die Corona-Pandemie, doch bereits vorher war Untersuchungen zufolge ungefähr jeder fünfte Erwachsene davon betroffen, wenn auch meist in abgeschwächter Form. Was auf den ersten Blick wie eine Kleinigkeit klingt, verändert das gesamte Leben. Kaffee schmeckt plötzlich nur noch heiß und bitter, verdorbene Lebensmittel bleiben unbemerkt, und Grothe traute sich zeitweise überhaupt nicht mehr an den eigenen Gasherd.",
+        "„Kaum jemand weiß, was er seiner Nase verdankt, bevor sie streikt“, sagt die Riechforscherin Miriam Trautmann, die ihn seit einem halben Jahr behandelt. Ihre Disziplin leide bis heute unter einem ausgesprochen schlechten Ruf. Immanuel Kant bezeichnete den Geruch als den undankbarsten und entbehrlichsten aller Sinne. Achtzig Jahre später teilte der französische Hirnforscher Paul Broca sämtliche Säugetiere in gute und schlechte Riecher ein und ordnete den Menschen kurzerhand der zweiten Gruppe zu. Gemessen hatte er dafür allerdings nichts, ihm genügte vielmehr die Beobachtung, dass die verantwortliche Hirnregion bei uns verhältnismäßig klein ausfällt, während der für das vernünftige Denken zuständige Bereich außergewöhnlich groß geraten ist.",
+        "Wie wenig von dieser Geringschätzung übrig bleibt, sobald man genauer hinschaut, zeigte sich 2006 auf einer kalifornischen Universitätswiese. Dort zogen Wissenschaftler eine zehn Meter lange Spur aus Schokoladenöl durch das Gras und baten zweiunddreißig Studierende, ihr auf allen vieren zu folgen, mit verbundenen Augen, verstopften Ohren und dicken Handschuhen. Zwei Drittel der Teilnehmer gelangten schnuppernd ans Ziel, und zwar in ganz ähnlichen Zickzacklinien, wie man sie von Spürhunden kennt. Nach wenigen Übungstagen bewältigten einige Freiwillige dieselbe Strecke sogar mehr als doppelt so schnell.",
+        "Einem Hund ist der Mensch dennoch in den meisten Fällen unterlegen, allerdings keineswegs in allen. Für etliche Substanzen, darunter bestimmte Fruchtaromen und einen Bestandteil von Blut, genügen uns erstaunlich geringe Mengen, und bei einigen davon schneiden wir im Labor besser ab als Mäuse oder sogar Hunde. Entscheidend sei offensichtlich nicht die schiere Anzahl der Riechzellen, erläutert Trautmann, sondern was das Gehirn aus deren Signalen mache. Und unser Gehirn sei nun einmal ungewöhnlich gut darin, aus winzigen Hinweisen ein vollständiges Bild zusammenzusetzen.",
+        "Woran es uns hauptsächlich mangelt, sind Wörter. Wir behelfen uns gewöhnlich mit Vergleichen und behaupten, etwas dufte nach Vanille oder stinke nach faulen Eiern. Dass es auch anders geht, beweisen die Jahai, ein kleines Volk von Jägern und Sammlern auf der Malaiischen Halbinsel. Ihre Sprache kennt ungefähr ein Dutzend eigenständiger Bezeichnungen für Gerüche, so wie unsere eigene Sprache Rot und Blau unterscheidet. In einem Vergleichstest benannten sie Düfte ebenso rasch und übereinstimmend wie Farben, während die amerikanischen Teilnehmer mühsam nach Umschreibungen suchten und einander fortwährend widersprachen. Mangelnde Begabung scheidet als Erklärung für unsere Sprachlosigkeit demnach aus.",
+        "Eine Sonderstellung nimmt der Geruchssinn auch in unserem Gedächtnis ein. Seine Signale erreichen auf ungewöhnlich kurzem Weg diejenigen Hirnregionen, in denen Gefühle und Erinnerungen verarbeitet werden. Schwedische Psychologen legten älteren Menschen Wörter, Bilder und Düfte vor und fragten, welche persönlichen Erlebnisse ihnen dazu einfielen. Bei Wörtern und Bildern stammten sie überwiegend aus der Jugend, bei Düften dagegen auffallend häufig aus dem ersten Lebensjahrzehnt. Grothe wundert das nicht, denn am schmerzlichsten vermisst er ausgerechnet den Geruch frisch gebügelter Bettwäsche, nach der es früher in der Küche seiner Großmutter duftete.",
+        "So zuverlässig die Nase auch arbeitet, so bereitwillig lässt sich das Gehirn von den Augen überstimmen. Berühmt geworden ist ein Versuch aus Bordeaux, bei dem ein Forscher angehenden Weinfachleuten zwei Gläser vorsetzte, ein weißes und ein rotes. Den vermeintlichen Rotwein beschrieben die Studierenden mit Kirschen, Leder und Tabak. In Wirklichkeit befand sich in beiden Gläsern derselbe Weißwein, eines davon hatte man lediglich mit geschmacklosem Farbstoff versetzt. Kein einziger der Teilnehmer schöpfte Verdacht, was in der Region verständlicherweise für erhebliche Verstimmung sorgte. Selbst umfangreiches Fachwissen schützt offenbar nur begrenzt vor dem eigenen Auge.",
+        "Unbewusst begleiten uns Gerüche sogar im gesellschaftlichen Umgang. Israelische Neurobiologen filmten heimlich knapp dreihundert Personen, die in einem Warteraum begrüßt wurden, manche mit Händedruck, andere ohne jede Berührung. Nach dem Händeschütteln führten viele die betreffende Hand deutlich häufiger und länger an die Nase als vorher, ohne es selbst zu bemerken. Offenbar überprüfen wir unser Gegenüber auf dieselbe Weise wie andere Säugetiere, nur erheblich diskreter. Dass man jemanden nicht riechen kann, wäre demnach weit mehr als eine bloße Redewendung.",
+        "Immerhin gibt es für Betroffene inzwischen berechtigte Hoffnung. Anders als die meisten Nervenzellen werden diejenigen in der Nasenschleimhaut nämlich bis ins hohe Alter regelmäßig ersetzt, durchschnittlich alle paar Monate. Dresdner Mediziner konnten nachweisen, dass tägliches Üben mit vier kräftigen Düften die Erholung erkennbar begünstigt. Eine Garantie bedeutet das freilich nicht, bei etlichen Patienten bleibt der erhoffte Erfolg vollständig aus, und andere nehmen vorübergehend alles verzerrt wahr, sodass ausgerechnet das Lieblingsgericht nach verbranntem Gummi riecht. Trautmann verspricht deshalb grundsätzlich nichts, sie rät lediglich zu Geduld.",
+        "Umgekehrt interessieren sich Mediziner zunehmend dafür, was sie selbst mithilfe der Nase herausfinden könnten. Auslöser war eine schottische Krankenschwester, die an ihrem Ehemann Jahre vor dessen Diagnose einen eigentümlich moschusartigen Geruch bemerkt hatte. Erst in einer Selbsthilfegruppe für Parkinsonkranke begriff sie, dass sämtliche Erkrankten genauso rochen. In einem anschließenden Test ordnete sie zwölf getragene Hemden beinahe fehlerlos den Kranken und den Gesunden zu, und der einzige vermeintliche Irrtum erhielt wenige Monate später ebenfalls die Diagnose. Seitdem fahnden Chemiker nach den verantwortlichen Substanzen, denn eine zuverlässige Früherkennung wäre für Millionen von Betroffenen ein unschätzbarer Gewinn.",
+        "Am Ende der heutigen Sprechstunde notiert Trautmann zufrieden, dass ihr Patient die Gewürznelke in drei von fünf Versuchen erkannt hat. Grothe ist bereits aufgestanden und greift nach seinem Mantel, als er unvermittelt stehen bleibt und den Kopf zur Seite dreht. Ob sie heute zufällig Mandarinen gegessen habe, erkundigt er sich zögernd. Wortlos zieht die Forscherin die unterste Schublade ihres Schreibtischs auf, in der, ordentlich in ein Taschentuch gewickelt, die Schalen vom Vormittag liegen."
+      ],
+      "itemsLead": "Aussagen 13–23",
+      "items": [
+        {
+          "no": "13",
+          "text": "Grothe setzte seine Übungen fort, obwohl sie lange Zeit wirkungslos blieben.",
+          "answer": "r"
+        },
+        {
+          "no": "14",
+          "text": "Vor der Pandemie waren Riechstörungen eine ausgesprochen seltene Erscheinung.",
+          "answer": "f"
+        },
+        {
+          "no": "15",
+          "text": "Raucher verlieren im Laufe der Jahre einen Großteil ihres Riechvermögens.",
+          "answer": "n"
+        },
+        {
+          "no": "16",
+          "text": "Die wenigsten Studierenden konnten der Schokoladenspur bis zum Ende folgen.",
+          "answer": "f"
+        },
+        {
+          "no": "17",
+          "text": "Auf manche Stoffe reagiert der Mensch empfindlicher als einige Tiere.",
+          "answer": "r"
+        },
+        {
+          "no": "18",
+          "text": "Wer die Sprache der Jahai lernt, schärft dadurch auch seinen Geruchssinn.",
+          "answer": "n"
+        },
+        {
+          "no": "19",
+          "text": "Erinnerungen, die ein Duft hervorruft, reichen häufig besonders weit zurück.",
+          "answer": "r"
+        },
+        {
+          "no": "20",
+          "text": "Die künftigen Weinfachleute durchschauten rasch, dass man sie täuschen wollte.",
+          "answer": "f"
+        },
+        {
+          "no": "21",
+          "text": "Nach einer Begrüßung mit Händedruck fassen sich Menschen seltener ins Gesicht.",
+          "answer": "f"
+        },
+        {
+          "no": "22",
+          "text": "Die Riechzellen des Menschen erneuern sich auch im fortgeschrittenen Alter.",
+          "answer": "r"
+        },
+        {
+          "no": "23",
+          "text": "Große Arzneimittelhersteller beteiligen sich inzwischen an der Suche nach den Substanzen.",
+          "answer": "n"
+        }
+      ],
+      "headline": {
+        "instruction": "Welche der Überschriften a, b oder c trifft die Aussage des Textes am besten? Markieren Sie Ihre Lösung für die Aufgabe 24 auf dem Antwortbogen.",
+        "no": "24",
+        "options": {
+          "a": "Immer der Nase nach – warum der menschliche Geruchssinn hoffnungslos unterlegen ist",
+          "b": "Immer der Nase nach – weshalb wir unserem Geruchssinn mehr zutrauen dürfen",
+          "c": "Immer der Nase nach – wie sich jedes verlorene Riechvermögen heilen lässt"
+        },
+        "answer": "b"
+      }
+    },
+    "sb": {
+      "instruction": "Lesen Sie den folgenden Text. Welche Lösung (a, b, c oder d) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 25–46 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "title": "Eine Scheibe aus Hannover",
+      "paragraphs": [
+        "{{0}} der neunzehnjährige Emil Berliner 1870 von Hannover nach Amerika auswanderte, sprach er {{25}} kein Englisch. Tagsüber verkaufte er in Washington Kleiderstoffe, abends saß er in öffentlichen Bibliotheken und brachte sich die Grundlagen der Akustik {{26}}. Bereits 1877 {{27}} es ihm, die miserable Sprachqualität des gerade erfundenen Telefons entscheidend zu verbessern, {{28}} ihm die Firma Bell sein Mikrofon für eine beträchtliche Summe abkaufte.",
+        "Seine Leidenschaft galt jedoch der Musik. Thomas Edison hatte Töne auf Walzen aufgezeichnet, die sich allerdings kaum {{29}} ließen, sodass ein Sänger dasselbe Lied mitunter Dutzende Male wiederholen musste. Berliner kam auf den {{30}}, stattdessen eine flache Scheibe zu verwenden, in {{31}} Rille eine Nadel seitlich ausschlägt. Von einer einzigen Metallform konnten damit {{32}} viele Kopien gepresst werden.",
+        "Die ersten Schallplatten bestanden aus Zink, die nächsten aus Hartgummi und die folgenden Generationen {{33}} aus Schellack. {{34}} amerikanische Geldgeber dankend abgelehnt hatten, stellte zunächst eine Thüringer Puppenfabrik das sogenannte Grammophon her, und zwar als Kinderspielzeug mit Handkurbel. Auch {{35}} Musiker hielten das krächzende Gerät anfangs für einen Scherz. Für Aufnahmen stellten sich die Mitwirkenden dicht gedrängt vor einen riesigen Trichter, denn elektrische Verstärker gab es im Studio damals noch nicht.",
+        "1898 gründete Berliner gemeinsam mit seinem Bruder Joseph in Hannover eine eigene Gesellschaft, die {{36}} weniger Jahre Millionen von Platten herstellte. Seit der Tenor Enrico Caruso 1902 in einem Mailänder Hotelzimmer zehn Arien aufgenommen hatte, {{37}} der Siegeszug der Platte nicht mehr aufzuhalten, und plötzlich tanzte man in Berlin und Buenos Aires zum selben {{38}}. Ein aufmerksam lauschender Terrier namens Nipper wurde zum weltweit bekannten Markenzeichen.",
+        "Im Alter {{39}} sich der wohlhabende Erfinder ganz anderen Fragen. Nach einer schweren Erkrankung seiner Tochter kämpfte er unermüdlich {{40}}, dass Milch vor dem Verkauf erhitzt wird, und tatsächlich {{41}} sich dieses Verfahren allmählich im ganzen Land durch.",
+        "Edisons Walze ist längst verschwunden, Berliners Scheibe {{42}} hat sich in immer neuer Gestalt behauptet, beispielsweise als silbern glänzende CD, deren erste Exemplare 1982 ausgerechnet in der Nähe von Hannover produziert wurden. {{43}} junge Leute, die mit digitalen Diensten aufgewachsen sind, kaufen neuerdings wieder Schallplatten. Das leise Knistern, das beim Aufsetzen der Nadel {{44}}, hätte Berliner vermutlich als technischen {{45}} betrachtet. Für seine Urenkel gehört genau das {{46}}."
+      ],
+      "example": {
+        "options": {
+          "a": "Als",
+          "b": "Wann",
+          "c": "Weil",
+          "d": "Wenn"
+        },
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "25",
+          "options": {
+            "a": "so gut wie",
+            "b": "so lange wie",
+            "c": "so viel wie",
+            "d": "so weit wie"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "an",
+            "b": "bei",
+            "c": "ein",
+            "d": "um"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "erreichte",
+            "b": "gelang",
+            "c": "schaffte",
+            "d": "vermochte"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "wofür",
+            "b": "wohingegen",
+            "c": "woraufhin",
+            "d": "worüber"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "verdoppeln",
+            "b": "vermehren",
+            "c": "vervielfältigen",
+            "d": "vervollständigen"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "Eindruck",
+            "b": "Gedanken",
+            "c": "Sinn",
+            "d": "Standpunkt"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "31",
+          "options": {
+            "a": "der",
+            "b": "deren",
+            "c": "dessen",
+            "d": "welcher"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "32",
+          "options": {
+            "a": "beliebig",
+            "b": "beliebt",
+            "c": "freiwillig",
+            "d": "willkürlich"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "33",
+          "options": {
+            "a": "abschließend",
+            "b": "einschließlich",
+            "c": "schließlich",
+            "d": "unausweichlich"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "34",
+          "options": {
+            "a": "Falls",
+            "b": "Nachdem",
+            "c": "Sofern",
+            "d": "Solange"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "35",
+          "options": {
+            "a": "profesionelle",
+            "b": "professionelle",
+            "c": "proffesionelle",
+            "d": "proffessionelle"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "36",
+          "options": {
+            "a": "binnen",
+            "b": "infolge",
+            "c": "seit",
+            "d": "zwecks"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "37",
+          "options": {
+            "a": "hat",
+            "b": "hatte",
+            "c": "sei",
+            "d": "war"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "38",
+          "options": {
+            "a": "Rhythmus",
+            "b": "Rhytmus",
+            "c": "Rythmus",
+            "d": "Rytmus"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "39",
+          "options": {
+            "a": "befasste",
+            "b": "beschäftigte",
+            "c": "kümmerte",
+            "d": "widmete"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "40",
+          "options": {
+            "a": "dafür",
+            "b": "damit",
+            "c": "daran",
+            "d": "darüber"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "41",
+          "options": {
+            "a": "rang",
+            "b": "schlug",
+            "c": "setzte",
+            "d": "stellte"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "42",
+          "options": {
+            "a": "abermals",
+            "b": "erneut",
+            "c": "nochmals",
+            "d": "wiederum"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "43",
+          "options": {
+            "a": "Nach wie vor",
+            "b": "Seit jeher",
+            "c": "Überhaupt",
+            "d": "Vor allem"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "44",
+          "options": {
+            "a": "ansteht",
+            "b": "besteht",
+            "c": "entsteht",
+            "d": "versteht"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "45",
+          "options": {
+            "a": "Abfall",
+            "b": "Einfall",
+            "c": "Mangel",
+            "d": "Verzicht"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "46",
+          "options": {
+            "a": "daneben",
+            "b": "daran",
+            "c": "darin",
+            "d": "dazu"
+          },
+          "answer": "d"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören die Meinungen von acht Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, welche Aussage (a–j) zu welcher Person (Sprecher/in 1–8) passt. Zwei Aussagen passen nicht. Markieren Sie Ihre Lösungen für die Aufgaben 47–54 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aussagen a–j. Sie haben dazu eine Minute Zeit.",
+      "title": "Fernbeziehung während des Studiums",
+      "statements": [
+        {
+          "letter": "a",
+          "text": "Weil wir uns selten sehen, streiten wir nicht über Kleinigkeiten."
+        },
+        {
+          "letter": "b",
+          "text": "Eifersucht belastet uns weitaus stärker als die Entfernung selbst."
+        },
+        {
+          "letter": "c",
+          "text": "Die ständigen Reisen kosten mehr, als wir uns leisten können."
+        },
+        {
+          "letter": "d",
+          "text": "An dieser Lebensweise ist unsere Beziehung letztlich gescheitert."
+        },
+        {
+          "letter": "e",
+          "text": "Unter der Woche kann ich mich ungestört meinem Fach widmen."
+        },
+        {
+          "letter": "f",
+          "text": "Den eigenen Bekanntenkreis vernachlässigt man dabei allzu leicht."
+        },
+        {
+          "letter": "g",
+          "text": "Körperliche Nähe lässt sich durch keine Technik ersetzen."
+        },
+        {
+          "letter": "h",
+          "text": "Ohne einen festen Zeitpunkt für das Ende hält ein solches Leben auf Dauer niemand durch."
+        },
+        {
+          "letter": "i",
+          "text": "Erst die Entfernung hat uns gelehrt, richtig miteinander zu reden."
+        },
+        {
+          "letter": "j",
+          "text": "Hochschulen sollten auf Paare deutlich mehr Rücksicht nehmen."
+        }
+      ],
+      "items": [
+        {
+          "no": "47",
+          "label": "Sprecherin 1",
+          "answer": "c"
+        },
+        {
+          "no": "48",
+          "label": "Sprecher 2",
+          "answer": "f"
+        },
+        {
+          "no": "49",
+          "label": "Sprecherin 3",
+          "answer": "j"
+        },
+        {
+          "no": "50",
+          "label": "Sprecher 4",
+          "answer": "e"
+        },
+        {
+          "no": "51",
+          "label": "Sprecherin 5",
+          "answer": "a"
+        },
+        {
+          "no": "52",
+          "label": "Sprecher 6",
+          "answer": "i"
+        },
+        {
+          "no": "53",
+          "label": "Sprecherin 7",
+          "answer": "d"
+        },
+        {
+          "no": "54",
+          "label": "Sprecher 8",
+          "answer": "g"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören eine Radiosendung. Sie hören die Sendung nur einmal. Entscheiden Sie beim Hören, welche Aussage (a, b oder c) am besten passt. Markieren Sie Ihre Lösungen für die Aufgaben 55–64 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 55–64. Sie haben dazu drei Minuten Zeit.",
+      "items": [
+        {
+          "no": "55",
+          "stem": "Den Anstoß, Spiele zu entwickeln, gab Herrn Vogt",
+          "options": {
+            "a": "ein Preis in einem Wettbewerb.",
+            "b": "das Vorbild des Großvaters.",
+            "c": "eine Notlage in der Familie."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "56",
+          "stem": "Am Anfang eines neuen Spiels steht bei ihm gewöhnlich",
+          "options": {
+            "a": "ein bestimmtes Gefühl.",
+            "b": "eine ausgefallene Regel.",
+            "c": "eine alte Geschichte."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "57",
+          "stem": "Bei den Probespielen",
+          "options": {
+            "a": "verteidigt er seine Einfälle.",
+            "b": "schaut er schweigend zu.",
+            "c": "spielt er gewöhnlich mit."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "58",
+          "stem": "Besonders viel lernt er von Testern, die",
+          "options": {
+            "a": "gelangweilt wirken.",
+            "b": "ihn anschließend loben.",
+            "c": "etwas vorschlagen."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "59",
+          "stem": "Die Spielregeln schreibt er",
+          "options": {
+            "a": "noch vor den Probespielen.",
+            "b": "gemeinsam mit Juristen.",
+            "c": "in zahlreichen Fassungen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "60",
+          "stem": "Vom Spieleerfinden leben können",
+          "options": {
+            "a": "die meisten seiner Kollegen.",
+            "b": "Gewinner bedeutender Preise.",
+            "c": "nur sehr wenige Autoren."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "61",
+          "stem": "Ein weltweit bekanntes Brettspiel geht ursprünglich zurück auf",
+          "options": {
+            "a": "einen arbeitslosen Verkäufer.",
+            "b": "eine kritisch denkende Frau.",
+            "c": "einen Immobilienhändler."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "62",
+          "stem": "Kooperative Spiele sind beliebt, weil dabei",
+          "options": {
+            "a": "niemand allein verliert.",
+            "b": "die Partien kürzer dauern.",
+            "c": "auch Anfänger leicht gewinnen."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "63",
+          "stem": "Computerspiele hält Herr Vogt",
+          "options": {
+            "a": "für eine ernste Bedrohung.",
+            "b": "für einen willkommenen Helfer.",
+            "c": "für etwas gänzlich anderes."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "64",
+          "stem": "Wer Spiele entwickeln möchte, sollte",
+          "options": {
+            "a": "hervorragend rechnen können.",
+            "b": "Enttäuschungen aushalten.",
+            "c": "möglichst jung beginnen."
+          },
+          "answer": "b"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören einen Vortrag. Sie hören den Vortrag nur einmal. Sie haben Handzettel mit den Folien der Präsentation erhalten. Schreiben Sie die fehlenden Informationen stichwortartig in die freien Zeilen 65–74 in der rechten Spalte.",
+      "exampleNote": "Die Lösung 0 ist ein Beispiel.",
+      "readNote": "Lesen Sie jetzt die Stichworte. Sie haben dazu eine Minute Zeit.",
+      "finalNote": "Sie haben jetzt fünf Minuten Zeit, Ihre Antworten zu den Aufgaben 65–74 auf den Antwortbogen zu übertragen.",
+      "exampleAnswer": "Dinge, die die Welt veränderten",
+      "slides": [
+        {
+          "title": "Ringvorlesung",
+          "lines": [
+            {
+              "no": "0",
+              "bullet": false,
+              "dash": false,
+              "text": "„…“"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Thema heute: Die Kiste, die den Welthandel veränderte"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Referent: Dr. Jan-Hendrik Lüders, Schifffahrtshistoriker"
+            }
+          ]
+        },
+        {
+          "title": "Im Hafen um 1950",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Säcke, Fässer, Klaviere: alles von Hand"
+            },
+            {
+              "no": "65",
+              "bullet": true,
+              "dash": false,
+              "text": "Fachbegriff für solche Ladung: …"
+            }
+          ]
+        },
+        {
+          "title": "Malcom McLean",
+          "lines": [
+            {
+              "no": "66",
+              "bullet": true,
+              "dash": false,
+              "text": "sein ursprünglicher Beruf: …"
+            },
+            {
+              "no": "67",
+              "bullet": true,
+              "dash": false,
+              "text": "neuer Preis pro Tonne: …"
+            }
+          ]
+        },
+        {
+          "title": "Widerstand",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Uneinigkeit über die Abmessungen"
+            },
+            {
+              "no": "68",
+              "bullet": true,
+              "dash": false,
+              "text": "wer sich am heftigsten wehrte: …"
+            }
+          ]
+        },
+        {
+          "title": "Bremen, 5. Mai 1966",
+          "lines": [
+            {
+              "no": "69",
+              "bullet": true,
+              "dash": false,
+              "text": "Urteil der deutschen Fachleute: …"
+            },
+            {
+              "no": "70",
+              "bullet": true,
+              "dash": false,
+              "text": "was sich heute in alten Speichern befindet: …"
+            }
+          ]
+        },
+        {
+          "title": "Neue Weltkarte",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Entfernung spielt kaum noch eine Rolle"
+            },
+            {
+              "no": "71",
+              "bullet": true,
+              "dash": false,
+              "text": "wohin die Fabriken umzogen: …"
+            }
+          ]
+        },
+        {
+          "title": "Verluste und Probleme",
+          "lines": [
+            {
+              "no": "72",
+              "bullet": true,
+              "dash": false,
+              "text": "was 1992 über Bord ging: …"
+            },
+            {
+              "no": "73",
+              "bullet": true,
+              "dash": false,
+              "text": "was man dadurch berechnen konnte: …"
+            },
+            {
+              "no": "74",
+              "bullet": true,
+              "dash": false,
+              "text": "Problem auf dem Weg nach Asien: …"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "65",
+          "solution": "Stückgut (Fachbegriff erforderlich)"
+        },
+        {
+          "no": "66",
+          "solution": "Spediteur (auch „Lastwagenunternehmer“)"
+        },
+        {
+          "no": "67",
+          "solution": "(knapp) sechzehn Cent"
+        },
+        {
+          "no": "68",
+          "solution": "Hafenarbeiter"
+        },
+        {
+          "no": "69",
+          "solution": "amerikanische Verrücktheit (auch „vorübergehende Mode“)"
+        },
+        {
+          "no": "70",
+          "solution": "Wohnungen, Büros, Museen (2 von 3 erforderlich)"
+        },
+        {
+          "no": "71",
+          "solution": "Länder mit niedrigen Löhnen (auch „(Ost-)Asien“)"
+        },
+        {
+          "no": "72",
+          "solution": "Badetiere (aus Plastik) (auch „Enten“)"
+        },
+        {
+          "no": "73",
+          "solution": "(Tempo der) Meeresströmungen"
+        },
+        {
+          "no": "74",
+          "solution": "viele Container leer"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "instruction": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.",
+    "minWords": 350,
+    "minutes": 70,
+    "themes": [
+      {
+        "no": "1",
+        "paragraphs": [
+          "In einem Seminar zur Wissenschaftspolitik wird diskutiert, ob Bürgerinnen und Bürger künftig mitentscheiden sollten, welche Forschungsthemen öffentlich gefördert werden.",
+          "Erörtern Sie Argumente für und gegen eine solche Mitbestimmung, greifen Sie die Zitate auf und beziehen Sie eigene Erfahrungen ein. Ziehen Sie ein begründetes Fazit."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Wer Forschung bezahlt, darf auch sagen, was erforscht wird.“",
+          "„Über Naturgesetze kann man nicht abstimmen.“"
+        ],
+        "model": {
+          "title": "Forschen nach Mehrheitsbeschluss?",
+          "paragraphs": [
+            "Jedes Jahr fließen in Deutschland viele Milliarden Euro aus Steuermitteln in die Forschung. Worüber geforscht wird, entscheiden jedoch überwiegend Fachgremien, deren Beratungen die Öffentlichkeit kaum wahrnimmt. Daher stellt sich die Frage, ob die Bevölkerung ein Mitspracherecht erhalten sollte. Die wichtigsten Gesichtspunkte möchte ich im Folgenden gegeneinander abwägen.",
+            "Zugunsten einer Beteiligung lässt sich zunächst das erste Zitat anführen. Wer etwas finanziert, hat ein berechtigtes Interesse daran, was mit seinem Geld geschieht. Hinzu kommt, dass Betroffene häufig Fragen stellen, auf die Fachleute nicht kommen. So haben Patientenverbände in der Medizin mehrfach darauf hingewiesen, dass ihnen eine erträgliche Behandlung wichtiger ist als ein weiterer Messwert. Schließlich könnte eine frühzeitige Beteiligung das Vertrauen in die Wissenschaft stärken, denn was man selbst mit angestoßen hat, lehnt man nicht so leicht ab.",
+            "Andererseits ist nicht jedes bedeutende Vorhaben populär. Das zweite Zitat erinnert daran, dass Erkenntnisse nicht dadurch richtig werden, dass viele sie begrüßen. Bei einer Abstimmung hätten anschauliche Themen vermutlich leichtes Spiel, während Grundlagenforschung, deren Nutzen sich erst nach Jahrzehnten zeigt, leer ausginge. Mit der Untersuchung von Bakterien in heißen Quellen hätte sich kaum eine Mehrheit gewinnen lassen, und doch beruhen darauf bis heute zahllose Laborverfahren. Außerdem bestünde die Gefahr, dass gut organisierte Gruppen ihre Anliegen auf Kosten anderer durchsetzen. Nicht zuletzt fehlt vielen Menschen schlicht die Zeit, sich in umfangreiche Anträge einzulesen.",
+            "Wie beides zusammengehen kann, habe ich in meiner Heimatstadt Aarhus erlebt. Dort durften zufällig ausgeloste Einwohner ein Wochenende lang mit Umweltforschern über die Verschmutzung der Bucht sprechen. Meine Tante war dabei und kam mit einem ganzen Notizbuch zurück. Entschieden hat die Gruppe am Ende nichts, zwei ihrer Fragen wurden jedoch in das Forschungsprogramm aufgenommen. Umgekehrt berichteten die Forscher, sie hätten selten so kluge Nachfragen gehört. Seitdem liest meine Tante die Berichte des Instituts gründlicher als mancher Studierende.",
+            "Insgesamt komme ich zu dem Schluss, dass Bürgerinnen und Bürger mitreden, aber nicht allein entscheiden sollten. Sinnvoll wären ausgeloste Gesprächsrunden, die Vorschläge machen, und ein fester kleiner Anteil der Mittel, der für solche Themen reserviert ist. Über die Qualität der einzelnen Vorhaben müssten weiterhin Fachleute urteilen, ihre Entscheidungen allerdings verständlich begründen. Auf diese Weise bliebe die Wissenschaft unabhängig, ohne sich hinter verschlossenen Türen zu verstecken."
+          ],
+          "hint": "Textsorte Erörterung für ein Seminar. Aufbau: Einleitung mit Ausgangslage und Leitfrage – Argumente für die Mitbestimmung mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – Beispiel aus der Heimatstadt – Fazit mit abgestuftem Vorschlag. Sprachliche Mittel: sachlicher Stil, Relativsätze (deren Nutzen sich erst nach Jahrzehnten zeigt), Konjunktiv II (hätten leichtes Spiel, leer ausginge, bestünde die Gefahr), Nominalstil (Mitspracherecht, Beteiligung, Gesichtspunkte), feste Verbindungen (zu dem Schluss kommen, auf Kosten anderer, ins Forschungsprogramm aufnehmen), Konnektoren der Abwägung (zunächst, hinzu kommt, schließlich, andererseits, außerdem, insgesamt). Umfang: 360 Wörter."
+        }
+      },
+      {
+        "no": "2",
+        "paragraphs": [
+          "Ihre Hochschule möchte alle Studierenden ab dem dritten Semester verpflichten, eine Patenschaft für internationale Erstsemester zu übernehmen. Das Campusmagazin bittet um Beiträge.",
+          "Nehmen Sie persönlich Stellung: Legen Sie dar, was für und was gegen den Plan spricht, beziehen Sie die Zitate ein und begründen Sie Ihre Meinung."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Gastfreundschaft lässt sich nicht verordnen.“",
+          "„Von allein geht leider kaum jemand auf Neue zu.“"
+        ],
+        "model": {
+          "title": "Khaled und der gelbe Zettel",
+          "paragraphs": [
+            "In meiner ersten Woche hier hat mir jemand einen gelben Zettel in die Hand gedrückt, auf dem nur stand: „Waschkeller, Dienstag, 19 Uhr, bring Münzen mit.“ Geschrieben hatte ihn Khaled, drittes Semester Maschinenbau, und ohne ihn wäre ich vermutlich im November wieder nach Hause gefahren. Jetzt möchte unsere Hochschule, dass alle so werden wie er, und zwar per Vorschrift.",
+            "Mein erster Gedanke war, dass so etwas niemals funktionieren kann. Das erste Zitat drückt genau dieses Unbehagen aus. Man stelle sich vor, was passiert, wenn jemand widerwillig neben einem Neuankömmling herläuft, bloß weil ihm sonst eine Unterschrift fehlt. Der eine schaut auf die Uhr, der andere merkt es, und beide sind froh, wenn es vorbei ist. Freundlichkeit mit Anwesenheitsliste ist eben keine. Wer nebenher arbeitet, Prüfungen nachholen muss oder schlicht schüchtern ist, wäre mit einer solchen Aufgabe außerdem schnell überfordert. Und ich selbst hätte ungern das Gefühl gehabt, Khaleds Pflichtübung zu sein.",
+            "Je länger ich darüber nachdenke, desto weniger gefällt mir allerdings die Alternative. Im Augenblick bleibt nämlich alles dem Zufall überlassen, und mit dem zweiten Zitat stimme ich leider vollkommen überein. In meinem Jahrgang waren wir vierzehn Internationale, und soweit ich weiß, hatten genau zwei von uns nach einem Monat deutsche Bekannte. Böse Absicht steckt nicht dahinter. Die meisten sagen später, sie hätten ja geholfen, wenn jemand gefragt hätte. Nur fragt eben niemand, der gerade zum ersten Mal vor einem deutschen Fahrkartenautomaten steht, und die Willkommensbroschüre antwortet leider nicht.",
+            "Deshalb plädiere ich für einen sanften Stoß statt für Zwang. Jedes Institut könnte im zweiten Semester eine Liste aushängen, auf der man sich nicht ein-, sondern austragen muss. Wer keine Zeit hat, streicht seinen Namen ohne Begründung, alle anderen bekommen eine Telefonnummer und die Bitte, sich dreimal zu melden, mehr nicht. Dafür gäbe es Kaffeegutscheine, einen Vermerk im Zeugnis oder meinetwegen einen gelben Zettelblock. Ich wette, dass mindestens die Hälfte der Namen stehen bliebe, und zwar aus Bequemlichkeit, was in diesem Fall vollkommen in Ordnung wäre.",
+            "Khaled habe ich übrigens gefragt, warum er sich damals um mich gekümmert hat. Er hat kurz überlegt und dann gesagt, ich hätte so ausgesehen, als hätte ich keine sauberen Socken mehr."
+          ],
+          "hint": "Textsorte persönliche Stellungnahme für das Campusmagazin. Aufbau: Einstieg mit einem eigenen Erlebnis – Bedenken gegen den Zwang mit Bezug auf Zitat 1 – Verständnis für das Anliegen mit Bezug auf Zitat 2 – Gegenvorschlag – humorvolle Pointe. Sprachliche Mittel: Ich-Perspektive, anschauliche Einzelheiten (gelber Zettel, Münzen), indirekte Rede (sie hätten ja geholfen, ich hätte so ausgesehen), Konjunktiv II (wäre gefahren, könnte aushängen, gäbe es), Ergänzungsstrich (nicht ein-, sondern austragen), Verknüpfungen (bloß weil, außerdem, je – desto, allerdings, nämlich, deshalb). Umfang: 356 Wörter."
+        }
+      }
+    ]
+  },
+  "muendlich": {
+    "teil1": [
+      {
+        "who": "A",
+        "themes": [
+          "Beschreiben Sie, welche Rolle Nachbarn in Ihrem Heimatland spielen. Was tut man füreinander, und was erwartet man voneinander?",
+          "Sollten Nichtraucher zusätzliche Urlaubstage bekommen? Begründen Sie Ihre Meinung und gehen Sie auch auf Gegenargumente ein."
+        ]
+      },
+      {
+        "who": "B",
+        "themes": [
+          "Erzählen Sie von einer Lehrkraft, die Ihnen in guter Erinnerung geblieben ist. Was zeichnet guten Unterricht aus?",
+          "Sollte Fleisch durch eine Steuer deutlich teurer werden? Begründen Sie Ihre Meinung."
+        ]
+      },
+      {
+        "who": "C",
+        "themes": [
+          "Beschreiben Sie, wie in Ihrem Heimatland mit Müll umgegangen wird. Was funktioniert gut, was weniger gut?",
+          "Sollten Eltern bei der Berufswahl ihrer Kinder mitreden? Begründen Sie Ihre Meinung."
+        ]
+      }
+    ],
+    "teil2": [
+      {
+        "no": "1",
+        "text": "„Genug ist nicht genug!“",
+        "author": "Conrad Ferdinand Meyer, 1825–1898, Schriftsteller"
+      },
+      {
+        "no": "2",
+        "text": "„Überzeugen ist unfruchtbar.“",
+        "author": "Walter Benjamin, 1892–1940, Philosoph"
+      },
+      {
+        "no": "3",
+        "text": "„Sich fügen heißt lügen.“",
+        "author": "Erich Mühsam, 1878–1934, Schriftsteller"
+      }
+    ]
+  },
+  "notes": "Aus den Inhaltsdateien des Generators gebaut (portal.py, Modelltest XIX); hoertexte und muster stammen aus derselben Quelle.",
+  "index": {
+    "short": "Die berühmteste leere Wand der Welt · Es soll ja wieder wärmer werden · Eine Scheibe aus Hannover",
+    "lesen": {
+      "t1": "Die berühmteste leere Wand der Welt",
+      "t2": "Es soll ja wieder wärmer werden",
+      "t3": "Immer der Nase nach – weshalb wir unserem Geruchssinn mehr zutrauen dürfen",
+      "sb": "Eine Scheibe aus Hannover"
+    },
+    "hoeren": {
+      "t1": "Fernbeziehung während des Studiums",
+      "t2": "Brettspiele erfinden",
+      "t3": "Der Container – eine Kiste verändert die Welt"
+    },
+    "schreiben": {
+      "t1": "Bürgerbeteiligung bei Forschungsthemen?",
+      "t2": "Pflicht zur Patenschaft für internationale Erstsemester?"
+    },
+    "sprechen": {
+      "t1": [
+        {
+          "who": "A",
+          "topics": [
+            "Nachbarn im Heimatland",
+            "Zusätzliche Urlaubstage für Nichtraucher"
+          ]
+        },
+        {
+          "who": "B",
+          "topics": [
+            "Lehrkraft in guter Erinnerung",
+            "Steuer auf Fleisch"
+          ]
+        },
+        {
+          "who": "C",
+          "topics": [
+            "Umgang mit Müll im Heimatland",
+            "Eltern und Berufswahl"
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "no": "1",
+          "author": "Conrad Ferdinand Meyer"
+        },
+        {
+          "no": "2",
+          "author": "Walter Benjamin"
+        },
+        {
+          "no": "3",
+          "author": "Erich Mühsam"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Fernbeziehung während des Studiums“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Mein Freund studiert in Greifswald, ich in Freiburg, und wer das für einen schlechten Witz hält, darf gern einmal auf die Landkarte schauen. Neunhundertfünfzig Kilometer, viermal umsteigen, und wenn der Zug in Hannover Verspätung hat, schlafe ich im Bahnhofscafé. Im vergangenen Jahr habe ich alles aufgeschrieben, Fahrkarten, Platzkarten, sogar die teuren belegten Brötchen. Herausgekommen sind zweitausendachthundert Euro. Davon hätten wir drei Wochen lang irgendwo am Meer sitzen können, und zwar beide gleichzeitig. Ich arbeite inzwischen zwei Abende pro Woche in einer Bäckerei, nur um samstags bei ihm auf dem Sofa einzuschlafen, weil ich so müde bin. Geliebt fühle ich mich durchaus. Mein Kontostand fühlt sich allerdings eher verlassen, und das jeden Monat ein bisschen früher."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Jeden zweiten Freitag um halb drei bin ich verschwunden, das wissen inzwischen alle. Anfangs haben sie mich noch gefragt, ob ich zum Grillen komme, ob ich beim Umzug helfe, ob wir am Sonntag Fußball spielen. Ich habe immer dasselbe geantwortet, bin gerade nicht da, nächstes Mal gern. Irgendwann fragt dann keiner mehr, und zwar vollkommen zu Recht. Neulich habe ich im Internet Bilder von einer Hochzeit gesehen und erst nach dem dritten Foto begriffen, dass das mein eigener Mitbewohner war. Meine Freundin in Dresden hat übrigens genau dasselbe Problem, bloß umgekehrt. Wir haben uns gegenseitig, das ist wunderschön. Aber wenn ich montags allein in der Bibliothek sitze, fällt mir manchmal auf, dass mich in dieser Stadt niemand vermissen würde."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "Mein Mann und ich haben zwei Orte, zwei Stundenpläne und dieselben Semesterferien, wenigstens theoretisch. Praktisch lagen meine Prüfungen in der ersten Ferienwoche und seine in der letzten. Ich habe höflich um eine Verlegung gebeten und bekam die Antwort, private Gründe könne man leider nicht berücksichtigen. Eine Kollegin durfte wegen eines Handballturniers verschieben, das hat man ihr sofort genehmigt. An der Universität in Utrecht, wo ich ein halbes Jahr war, gibt es ein eigenes Büro, das für Paare nach Plätzen am selben Ort sucht und mit den Fachbereichen telefoniert. Das kostet eine halbe Stelle, mehr nicht. Hier bekommt man dafür eine Broschüre über gesunde Ernährung. Man tut immer so, als wären Studierende alle neunzehn und ungebunden, aber das stimmt doch längst nicht mehr."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Montag bis Donnerstag gehöre ich der Physik, und zwar vollständig. Ich stehe auf, wann ich will, ich rechne bis nachts um zwei, auf dem Küchentisch liegen seit September dieselben Differenzialgleichungen, und niemand fragt, ob ich eigentlich schon etwas gegessen habe. Früher haben meine Freundin und ich zusammengewohnt, das war sehr schön, aber ich habe jeden Abend um sieben den Stift weggelegt, mitten im Gedanken. Seit sie in Kiel ist, bin ich zwei Semester schneller geworden, das kann man nachrechnen. Am Freitag räume ich dann auf, kaufe Blumen und denke achtundvierzig Stunden lang an keine einzige Formel. Bekannte bedauern mich manchmal und reden mit so einer weichen Stimme. Ich sage dann freundlich Danke und verrate ihnen lieber nicht, wie gut es mir geht."
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "Früher wohnten wir zusammen auf zweiunddreißig Quadratmetern, und ich könnte Ihnen heute noch aufzählen, worüber wir uns angebrüllt haben. Der Deckel der Zahnpasta. Die Reihenfolge beim Geschirrspülen. Die Art, wie er seinen Joghurt löffelt. Seit zwei Jahren lebt er in Marseille, wir besuchen uns alle fünf Wochen, und wenn man genau drei Tage miteinander hat, ist einem die Zahnpasta vollkommen gleichgültig. Letztes Mal hat er mir beim Kochen eine nagelneue Pfanne ruiniert, und ich habe bloß gelacht, früher hätte es dafür mindestens ein Wochenende eisiges Schweigen gegeben. Meine Mutter behauptet, irgendwann ziehen wir wieder zusammen, und dann geht alles von vorn los. Damit könnte sie recht haben. Vielleicht leisten wir uns dann einfach zwei Badezimmer, das wäre es mir wirklich wert."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "Wir waren vier Jahre lang ein Paar, das abends nebeneinander auf dem Sofa saß und Fernsehserien schaute. Wie war dein Tag, gut, und deiner, auch gut. Dann bekam sie den Studienplatz in Wien, und plötzlich blieb uns nur noch das Telefon. Während der ersten Woche war das furchtbar, da entstanden Pausen, in denen man den Kühlschrank brummen hörte. Irgendwann hat sie angefangen, mir ausführlich von ihrem Vater zu erzählen, zwei Stunden lang, und ich habe gemerkt, dass ich davon überhaupt nichts wusste. Seitdem telefonieren wir jeden Abend um zehn, und zwar richtig, mit aufmerksamen Nachfragen. Inzwischen weiß ich, wovor sie sich fürchtet und was sie mit siebzig machen möchte. Dafür musste sie offenbar erst sechshundert Kilometer weit wegziehen, was über uns beide natürlich ebenfalls etwas aussagt."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "Drei Jahre haben wir durchgehalten, Leipzig und Aachen, und die ersten beiden waren ausgesprochen schön. Danach wurden aus zwei Wochen drei und aus drei Wochen fünf. Immer kam irgendetwas dazwischen, eine Prüfung, ein Geburtstag, eine Erkältung. Richtig gestritten haben wir niemals, dafür hätten wir uns ja wenigstens sehen müssen. Im März stand ich am Bahnsteig, um ihn abzuholen, und als er ausstieg, dachte ich einen Augenblick lang, wer ist denn dieser sympathische Mann. Hinterher hat er mir gestanden, dass es ihm genauso ging. Wir haben noch gemeinsam Kaffee getrunken, sehr freundlich, und anschließend ist er mit dem nächsten Zug zurückgefahren. Jemand anderes war übrigens nicht im Spiel, auf beiden Seiten nicht. Es gab einfach keinen gemeinsamen Alltag mehr, in dem wir hätten vorkommen können."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Technisch sind wir hervorragend ausgestattet. Meine Verlobte lebt in Porto, und wir haben alles, zwei Kameras, eine Lampe, die bei mir leuchtet, wenn sie ihre einschaltet, sogar so ein Armband, das vibriert, wenn der andere darauf drückt. Sonntags kochen wir vor dem Bildschirm dasselbe Gericht. Das ist lustig, und meine Neffen sind begeistert. Aber im Februar ist mein Großvater gestorben, und an diesem Abend saß sie zwei Stunden lang bei mir, in sehr guter Auflösung, und hat geweint, weil ich geweint habe. Anfassen konnte sie mich nicht. Irgendwann hat mir dann mein Nachbar, den ich kaum kenne, im Treppenhaus einfach die Hand auf die Schulter gelegt. Ich hätte in diesem Augenblick sämtliche Lampen und Armbänder gegen diese eine Hand eingetauscht."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Feierabendgespräch“",
+      "cast": "Silke Marquardt, Moderatorin · Henning Vogt, Spieleautor",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Guten Abend und herzlich willkommen zum „Feierabendgespräch“. Mein heutiger Gast wird dafür bezahlt, dass sich erwachsene Menschen freiwillig um Holzklötzchen streiten. Siebenundzwanzig Brettspiele stammen von ihm, mindestens eines davon liegt vermutlich auch in Ihrem Schrank. Ich begrüße den Spieleautor Henning Vogt. Herr Vogt, bestimmt haben Sie das von Ihrem Großvater geerbt, der sonntags die Karten auf den Tisch legte?"
+        },
+        {
+          "who": "Herr Vogt",
+          "text": "Mein Großvater war Bestatter und hielt Spielkarten für unpassend, meinen Beruf verdanke ich vielmehr dem örtlichen Elektrizitätswerk. Im Februar 1996 brach nach einem Schneesturm das gesamte Netz zusammen, zwei Tage lang, und meine drei Kinder drohten ernsthaft durchzudrehen. Aus Bierdeckeln, Knöpfen und einer Tüte getrockneter Linsen habe ich deshalb bei Kerzenlicht etwas zusammengebastelt, und als die Lampen wieder angingen, protestierten alle drei. An einem Autorenwettbewerb habe ich mich erst wesentlich später beteiligt, und zwar erfolglos."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Linsen als Währung, das nenne ich angewandte Volkswirtschaft. Inzwischen erscheinen jedes Jahr weit mehr als tausend Neuheiten, womit beginnt die Arbeit an einem neuen Spiel denn gewöhnlich?"
+        },
+        {
+          "who": "Herr Vogt",
+          "text": "Viele Kollegen beginnen mit einem Mechanismus, also mit einer Regel, die sie besonders interessant finden, bei mir ist es dagegen praktisch immer eine Empfindung. Ich überlege beispielsweise, wie sich die Erleichterung einfangen ließe, wenn man im letzten Augenblick noch seinen Zug erwischt. Anschließend suche ich nach einer möglichst unkomplizierten Regel, die genau das auslöst. Ob das Ganze hinterher im alten Rom spielt oder auf einem Bauernhof, entscheidet häufig sogar der Verlag, solche Hintergrundgeschichten betrachte ich bloß als Verpackung."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Und irgendwann müssen dann ahnungslose Menschen den ersten Entwurf ausprobieren. Ich stelle mir vor, dass Sie währenddessen ununterbrochen erklären, wie großartig alles gedacht ist."
+        },
+        {
+          "who": "Herr Vogt",
+          "text": "Das wäre das Dümmste, was ich tun könnte, im Spielwarengeschäft stehe ich schließlich auch nicht neben der Schachtel. Ich setze mich in eine Ecke, mache mir ausführliche Notizen und sage kein einziges Wort, was meiner Frau zufolge sonst nirgends vorkommt. Mitspielen darf ich ebenfalls nicht, weil ich sonst unwillkürlich nachhelfen würde. Man sieht, wie jemand die Anleitung vollkommen missversteht, und muss sich beinahe die Zunge abbeißen, um nicht einzugreifen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Hinterher bekommen Sie dafür vermutlich jede Menge brauchbarer Vorschläge zu hören."
+        },
+        {
+          "who": "Herr Vogt",
+          "text": "Vorschläge bekomme ich haufenweise, brauchbar sind davon die allerwenigsten, denn fast jeder erfindet dabei ein vollkommen anderes Spiel. Noch weniger helfen mir Komplimente, die verteilen Freunde schon aus Höflichkeit. Aufschlussreich wird es hingegen, sobald jemand unter dem Tisch nach seinem Telefon tastet oder plötzlich das Etikett der Limonadenflasche studiert. Dann notiere ich die genaue Uhrzeit, und an der entsprechenden Stelle wird am nächsten Vormittag rücksichtslos gestrichen. Gähnen ist ehrlicher als jeder Fragebogen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das merke ich mir für unsere Redaktionssitzungen. Bleiben wir noch einen Augenblick bei den Dingen, die man gewöhnlich überblättert. Kaum hat man die Schachtel geöffnet, fällt einem ein Heft entgegen, und spätestens auf Seite drei möchte mindestens ein Familienmitglied lieber fernsehen. Dabei hat irgendjemand monatelang an diesen Sätzen gefeilt. Wie entsteht denn nun eigentlich eine gute Anleitung, und wann schreiben Sie sie?"
+        },
+        {
+          "who": "Herr Vogt",
+          "text": "Ganz am Schluss, denn vorher weiß ich selbst noch nicht genau, wie das Spiel funktioniert. Das Verfassen dauert danach länger als alles andere, von meinem letzten Titel existieren einunddreißig Versionen zu je zwölf Seiten. Man glaubt gar nicht, was sich in den harmlosen Satz hineinlesen lässt, der nächste Spieler sei an der Reihe. Juristisch geprüft wird davon übrigens nichts, obwohl manche Zuschriften durchaus nach Rechtsanwalt klingen. Ein Ehepaar aus Kassel hätte sich wegen eines fehlenden Kommas beinahe getrennt."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Bei tausend Neuerscheinungen jährlich und all der Mühe müsste sich das Ganze zumindest finanziell lohnen. Auf der Schachtel steht immerhin Ihr Name."
+        },
+        {
+          "who": "Herr Vogt",
+          "text": "Darüber freut sich hauptsächlich meine Mutter, denn pro verkauftem Exemplar bekommt ein Autor ungefähr einen Euro, und die meisten Neuheiten verschwinden bereits nach einem Jahr wieder aus den Regalen. In Deutschland dürften es höchstens ein paar Dutzend sein, die damit ihre Miete bezahlen, alle übrigen arbeiten nebenbei als Lehrer, Grafikerin oder Programmierer. Auch eine begehrte Auszeichnung garantiert keineswegs ein Auskommen, ein sehr geschätzter Kollege hat zwei bedeutende Preise im Wohnzimmer stehen und repariert weiterhin Waschmaschinen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Von einem der erfolgreichsten Spiele aller Zeiten heißt es, ein arbeitsloser Heizungsverkäufer habe es in der Weltwirtschaftskrise an seinem Küchentisch erfunden und sei damit Millionär geworden. Stimmt diese schöne Geschichte?"
+        },
+        {
+          "who": "Herr Vogt",
+          "text": "Millionär wurde er tatsächlich, erfunden hat er das Spiel jedoch nicht. Bereits 1904 ließ sich die Amerikanerin Lizzie Magie einen Vorläufer patentieren, mit dem sie anschaulich machen wollte, wie ungerecht es ist, wenn einigen wenigen der gesamte Grund und Boden gehört. Gedacht war das Ganze als Warnung, an der Immobilienhändler vermutlich wenig Vergnügen hatten. Der arbeitslose Herr Darrow lernte eine spätere Fassung bei Bekannten kennen und verkaufte sie als seine eigene. Für ihr Patent erhielt die eigentliche Erfinderin fünfhundert Dollar."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Fünfhundert Dollar, das ist ausgesprochen bitter. Auffällig viele neuere Titel verzichten mittlerweile vollständig auf Gegner, stattdessen kämpft die gesamte Runde gegen das Spiel. Ist das eine Reaktion auf zu viele umgeworfene Spielbretter?"
+        },
+        {
+          "who": "Herr Vogt",
+          "text": "Durchaus, zumindest in meiner Verwandtschaft. Kürzer sind solche Partien keineswegs, und einfacher zu gewinnen sind sie ebenso wenig, bei den anspruchsvollen geht man anfangs regelmäßig unter, allerdings eben gemeinsam, und das verändert die Stimmung grundlegend. Statt sich heimlich zu freuen, wenn die eigene Schwester pleitegeht, überlegt man zusammen, wie sie zu retten wäre. Einen unangenehmen Haken gibt es freilich, denn meistens übernimmt nach zehn Minuten derjenige das Kommando, der auch sonst alles besser weiß."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Den kenne ich, der sitzt an Feiertagen regelmäßig neben mir. Nun verbringen Millionen von Menschen ihren Feierabend lieber vor einem Bildschirm. Fürchten Sie manchmal um die Zukunft Ihrer Zunft?"
+        },
+        {
+          "who": "Herr Vogt",
+          "text": "Seit dreißig Jahren prophezeit man uns den Untergang, und seitdem wächst die Branche nahezu ununterbrochen. Ich spiele selbst leidenschaftlich gern am Computer, überwiegend nachts und erschreckend schlecht. Vergleichen lässt sich das trotzdem nicht, ebenso wenig wie ein Kinobesuch mit einem Theaterabend. Bei der Entwicklung nützen mir Programme übrigens kaum etwas, eine Maschine lässt sich nämlich nicht ärgern. Am Brett sitzt mir dagegen jemand gegenüber, dem ich ansehe, dass er blufft, und dafür haben die Menschen zu allen Zeiten Bedarf gehabt."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Angenommen, eine Hörerin hat seit Langem eine Idee in der Schublade. Was sollte sie unbedingt mitbringen, eine Eins in Mathematik?"
+        },
+        {
+          "who": "Herr Vogt",
+          "text": "Schaden kann die selbstverständlich nicht, notfalls findet sich dafür allerdings jemand im Bekanntenkreis. Auch besonders jung muss man nicht sein, mein erstes Spiel erschien, als ich einundvierzig war. Unentbehrlich ist etwas ganz anderes, denn von zwanzig Entwürfen landen neunzehn im Papierkorb, und zwar häufig erst nach einem ganzen Arbeitsjahr, und der zwanzigste wird anschließend von elf Verlagen abgelehnt. Wer danach noch lächelnd die nächsten Bierdeckel zerschneidet, den würde ich als geeignet bezeichnen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Verlieren Sie selbst eigentlich gern?"
+        },
+        {
+          "who": "Herr Vogt",
+          "text": "Theoretisch hervorragend, praktisch hat mich meine jüngste Tochter allerdings an Silvester gebeten, vor dem nächsten Spielzug vorsichtshalber einmal ums Haus zu gehen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Und woran arbeiten Sie gerade, falls Sie das verraten dürfen?"
+        },
+        {
+          "who": "Herr Vogt",
+          "text": "An einem Spiel über das Warten in Behörden. Bislang ist es leider vollkommen realistisch, denn selbst nach drei Stunden hat noch niemand gewonnen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herzlichen Dank, Herr Vogt. Und Ihnen, liebe Hörerinnen und Hörer, wünsche ich einen Feierabend, an dem jemand anderes den Tisch abräumt."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Der Container – eine Kiste verändert die Welt“",
+      "cast": "Prof. Dr. Katharina Bruns, Moderatorin der Ringvorlesung · Dr. Jan-Hendrik Lüders, Referent",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "paragraphs": [
+            "Guten Abend, liebe Gäste, herzlich willkommen zur vierten Veranstaltung unserer Ringvorlesung „Dinge, die die Welt veränderten“. Nach der Brille und dem Reißverschluss beschäftigen wir uns heute mit einem Gegenstand, an dem wirklich gar nichts schön ist und ohne den trotzdem kein Supermarkt überleben könnte. Dr. Jan-Hendrik Lüders ist Schifffahrtshistoriker und stammt aus einer Familie, in der drei Generationen am Kai gearbeitet haben. Herr Lüders, bitte."
+          ],
+          "text": "Guten Abend, liebe Gäste, herzlich willkommen zur vierten Veranstaltung unserer Ringvorlesung „Dinge, die die Welt veränderten“. Nach der Brille und dem Reißverschluss beschäftigen wir uns heute mit einem Gegenstand, an dem wirklich gar nichts schön ist und ohne den trotzdem kein Supermarkt überleben könnte. Dr. Jan-Hendrik Lüders ist Schifffahrtshistoriker und stammt aus einer Familie, in der drei Generationen am Kai gearbeitet haben. Herr Lüders, bitte."
+        },
+        {
+          "who": "Dr. Lüders",
+          "paragraphs": [
+            "Vielen Dank, Frau Bruns, und guten Abend. Ich habe Ihnen ein Foto mitgebracht, auf dem Sie vermutlich nichts Besonderes erkennen werden, nämlich eine rostige Blechkiste, sechs Meter lang und ungefähr so elegant wie eine Garage. Ohne sie säßen wir heute Abend allerdings ziemlich unbekleidet hier, denn Ihre Hemden, Ihre Schuhe und höchstwahrscheinlich auch Ihre Telefone sind in genau solch einer Kiste über den Ozean gereist. Ich möchte erzählen, wie ein derart langweiliger Gegenstand ganze Städte umgekrempelt, Millionen von Arbeitsplätzen verschoben und unseren Alltag gründlicher verändert hat als die meisten berühmten Erfindungen.",
+            "Versetzen wir uns zunächst in einen gewöhnlichen Hafen der Nachkriegszeit. Was dort ankommt, heißt in der Fachsprache Stückgut, und der Name ist vollkommen wörtlich gemeint. Kaffeesäcke, Weinfässer, Klaviere und Bananenstauden werden einzeln aus dem Laderaum gehoben, einzeln geschleppt und einzeln in Schuppen gestapelt. Für einen mittelgroßen Frachter benötigen hundert Männer ungefähr eine Woche, sodass er mitunter genauso viel Zeit am Kai verbringt wie auf See. Unterwegs verschwindet außerdem erstaunlich viel. In New York kursierte damals der Scherz, ein Hafenarbeiter verdiene zwanzig Dollar am Tag und so viel Whisky, wie er nach Hause tragen könne.",
+            "Geärgert hat das ausgerechnet einen Mann, der von Schiffen nicht das Geringste verstand. Malcom McLean betrieb in North Carolina eine Spedition mit mehreren Hundert Lastwagen. Als junger Fahrer, so erzählte er später gern, habe er einmal einen ganzen Tag lang am Kai gewartet, bis seine Baumwollballen endlich an der Reihe gewesen seien, und sich gefragt, weshalb man eigentlich nicht den kompletten Anhänger an Bord hebe. Beinahe zwanzig Jahre danach kaufte er sich kurzerhand eine kleine Reederei. Im April 1956 verließ die Ideal X, ein umgebauter Öltanker, den Hafen von Newark, und an Deck standen achtundfünfzig Aluminiumkisten ohne Räder.",
+            "Die eigentliche Sensation entdeckten anschließend die Buchhalter. Eine Tonne auf herkömmliche Weise zu verladen kostete damals beinahe sechs Dollar, für dieselbe Tonne berechneten McLeans Leute nun knapp sechzehn Cent. Verschlossene Kisten ließen sich obendrein kaum bestehlen, benötigten keinerlei Schuppen und durften notfalls wochenlang im Regen stehen. Aus einer mühseligen Angelegenheit für hundert Männer wurde binnen weniger Jahre eine Aufgabe für einen Kran und eine Handvoll Spezialisten. Man sollte also annehmen, die gesamte Branche habe sich begeistert auf das neue Verfahren gestürzt.",
+            "Davon konnte jedoch überhaupt keine Rede sein. Zum einen bevorzugte anfangs jede Reederei ihre eigenen Abmessungen, und es dauerte mehr als ein Jahrzehnt, bis man sich weltweit auf dieselben Längen und Eckverschlüsse geeinigt hatte. Zum anderen begriffen die Hafenarbeiter sofort, was ihnen bevorstand, und verdenken kann man ihnen das schwerlich. Von New York bis London legten sie die Arbeit nieder, mitunter monatelang, und an manchen Orten rührten sie die verhassten Kisten erst nach zähen Verhandlungen an. Aufhalten konnten sie die Entwicklung dadurch nicht, wohl aber beträchtliche Abfindungen durchsetzen.",
+            "Deutschland erreichte die Neuerung am 5. Mai 1966, als in Bremen ein amerikanisches Schiff namens Fairland festmachte. Ein geeigneter Kran war weit und breit nicht vorhanden, sodass die Besatzung alles mit bordeigenen Kränen auf Lastwagen heben musste. Die einheimischen Fachleute verfolgten das Schauspiel mit freundlichem Spott. Sie hielten das Ganze für eine typisch amerikanische Verrücktheit, die sich nach kurzer Zeit von selbst erledigen werde. Wenige Jahre später bestellten dieselben Reedereien ihre ersten eigenen Containerschiffe, und über den Spott wollte niemand mehr sprechen.",
+            "Verändert haben sich daraufhin vor allem die Hafenstädte. Die alten Becken mitten im Zentrum waren zu flach und zu eng, und Stellplätze für Tausende von Kisten gab es dort ebenfalls nicht. Also zog der gesamte Betrieb hinaus an die Flussmündungen, während im Stadtkern verlassene Kaimauern und leere Lagerhäuser zurückblieben. Jahrzehntelang wusste niemand etwas damit anzufangen. Mittlerweile findet man in den ehemaligen Speichern kostspielige Wohnungen, Büros und Museen, und wo früher Säcke geschleppt wurden, bestellt man heutzutage Milchkaffee.",
+            "Noch tiefgreifender war eine Folge, die zunächst kaum jemandem auffiel. Solange der Transport teuer war, stellte man Waren möglichst dort her, wo man sie auch verkaufte. Nun kostete es plötzlich nur noch wenige Cent, ein Hemd um den halben Globus zu befördern, weniger als die Busfahrt vom Kaufhaus zu Ihnen nach Hause. Folglich wanderten die Fabriken in Länder mit niedrigen Löhnen, zunächst nach Japan und Korea, später nach China und Bangladesch. Bekommen haben wir dafür preiswerte Turnschuhe, verschwunden sind in zahlreichen europäischen Textilstädten Zehntausende von Arbeitsplätzen.",
+            "Gelegentlich geht eine solche Kiste unterwegs verloren, und damit komme ich zu meiner Lieblingsgeschichte. Im Januar 1992 spülte ein Sturm im Nordpazifik mehrere Container über Bord, von denen einer beinahe neunundzwanzigtausend Badetiere enthielt, gelbe Enten, blaue Schildkröten, grüne Frösche und rote Biber. Während der Eigentümer vermutlich fluchte, rieben sich die Ozeanografen die Hände. Strandspaziergänger meldeten nämlich fleißig die Fundorte, zunächst aus Alaska, Jahre später sogar aus Hawaii, und daraus ließ sich ermitteln, wie schnell die Strömungen im Pazifik tatsächlich sind. Keine Forschungsreise der Welt hätte freiwillig neunundzwanzigtausend Plastiktiere ausgesetzt.",
+            "So genial das Prinzip auch ist, einen hartnäckigen Schönheitsfehler besitzt es bis heute. Aus Fernost kommen die Kisten bis unter das Dach gefüllt bei uns an, für die Rückreise finden sich dagegen viel zu wenige Güter. Mindestens jeder fünfte Container, der gerade irgendwo auf den Weltmeeren unterwegs ist, enthält deshalb nichts als Luft. Manche Reedereien nehmen ersatzweise Altpapier mit, andere verkaufen ausgediente Exemplare gleich vor Ort, wo erfinderische Architekten daraus Cafés und Studentenwohnheime zusammensetzen.",
+            "Wie sehr wir uns an den reibungslosen Ablauf gewöhnt haben, zeigte sich im März 2021. Ein einziges Schiff, vierhundert Meter lang und beladen mit rund achtzehntausend Containern, stellte sich im Suezkanal quer. Sechs Tage lang ging dort überhaupt nichts mehr, Hunderte von Frachtern stauten sich vor der Einfahrt, und in britischen Gartencentern wurden anschließend tatsächlich die Gartenzwerge knapp. Besonders ärgerlich war das für diejenigen Unternehmen, die aus Kostengründen auf eigene Lager verzichtet und sich vollständig auf pünktliche Anlieferung verlassen hatten.",
+            "McLean selbst machte zeitlebens wenig Aufhebens um seinen Einfall. Reich geworden war er damit durchaus, gescheitert ebenfalls, denn mit einer zweiten Reederei ging er 1986 bankrott. Als er 2001 beerdigt wurde, ließen Containerschiffe auf der ganzen Welt ihre Hörner ertönen. Achten Sie auf der Heimfahrt einmal auf die Lastwagen neben Ihnen, in einem davon reist möglicherweise gerade Ihr nächstes Paar Schuhe. Vielen Dank."
+          ],
+          "text": "Vielen Dank, Frau Bruns, und guten Abend. Ich habe Ihnen ein Foto mitgebracht, auf dem Sie vermutlich nichts Besonderes erkennen werden, nämlich eine rostige Blechkiste, sechs Meter lang und ungefähr so elegant wie eine Garage. Ohne sie säßen wir heute Abend allerdings ziemlich unbekleidet hier, denn Ihre Hemden, Ihre Schuhe und höchstwahrscheinlich auch Ihre Telefone sind in genau solch einer Kiste über den Ozean gereist. Ich möchte erzählen, wie ein derart langweiliger Gegenstand ganze Städte umgekrempelt, Millionen von Arbeitsplätzen verschoben und unseren Alltag gründlicher verändert hat als die meisten berühmten Erfindungen. Versetzen wir uns zunächst in einen gewöhnlichen Hafen der Nachkriegszeit. Was dort ankommt, heißt in der Fachsprache Stückgut, und der Name ist vollkommen wörtlich gemeint. Kaffeesäcke, Weinfässer, Klaviere und Bananenstauden werden einzeln aus dem Laderaum gehoben, einzeln geschleppt und einzeln in Schuppen gestapelt. Für einen mittelgroßen Frachter benötigen hundert Männer ungefähr eine Woche, sodass er mitunter genauso viel Zeit am Kai verbringt wie auf See. Unterwegs verschwindet außerdem erstaunlich viel. In New York kursierte damals der Scherz, ein Hafenarbeiter verdiene zwanzig Dollar am Tag und so viel Whisky, wie er nach Hause tragen könne. Geärgert hat das ausgerechnet einen Mann, der von Schiffen nicht das Geringste verstand. Malcom McLean betrieb in North Carolina eine Spedition mit mehreren Hundert Lastwagen. Als junger Fahrer, so erzählte er später gern, habe er einmal einen ganzen Tag lang am Kai gewartet, bis seine Baumwollballen endlich an der Reihe gewesen seien, und sich gefragt, weshalb man eigentlich nicht den kompletten Anhänger an Bord hebe. Beinahe zwanzig Jahre danach kaufte er sich kurzerhand eine kleine Reederei. Im April 1956 verließ die Ideal X, ein umgebauter Öltanker, den Hafen von Newark, und an Deck standen achtundfünfzig Aluminiumkisten ohne Räder. Die eigentliche Sensation entdeckten anschließend die Buchhalter. Eine Tonne auf herkömmliche Weise zu verladen kostete damals beinahe sechs Dollar, für dieselbe Tonne berechneten McLeans Leute nun knapp sechzehn Cent. Verschlossene Kisten ließen sich obendrein kaum bestehlen, benötigten keinerlei Schuppen und durften notfalls wochenlang im Regen stehen. Aus einer mühseligen Angelegenheit für hundert Männer wurde binnen weniger Jahre eine Aufgabe für einen Kran und eine Handvoll Spezialisten. Man sollte also annehmen, die gesamte Branche habe sich begeistert auf das neue Verfahren gestürzt. Davon konnte jedoch überhaupt keine Rede sein. Zum einen bevorzugte anfangs jede Reederei ihre eigenen Abmessungen, und es dauerte mehr als ein Jahrzehnt, bis man sich weltweit auf dieselben Längen und Eckverschlüsse geeinigt hatte. Zum anderen begriffen die Hafenarbeiter sofort, was ihnen bevorstand, und verdenken kann man ihnen das schwerlich. Von New York bis London legten sie die Arbeit nieder, mitunter monatelang, und an manchen Orten rührten sie die verhassten Kisten erst nach zähen Verhandlungen an. Aufhalten konnten sie die Entwicklung dadurch nicht, wohl aber beträchtliche Abfindungen durchsetzen. Deutschland erreichte die Neuerung am 5. Mai 1966, als in Bremen ein amerikanisches Schiff namens Fairland festmachte. Ein geeigneter Kran war weit und breit nicht vorhanden, sodass die Besatzung alles mit bordeigenen Kränen auf Lastwagen heben musste. Die einheimischen Fachleute verfolgten das Schauspiel mit freundlichem Spott. Sie hielten das Ganze für eine typisch amerikanische Verrücktheit, die sich nach kurzer Zeit von selbst erledigen werde. Wenige Jahre später bestellten dieselben Reedereien ihre ersten eigenen Containerschiffe, und über den Spott wollte niemand mehr sprechen. Verändert haben sich daraufhin vor allem die Hafenstädte. Die alten Becken mitten im Zentrum waren zu flach und zu eng, und Stellplätze für Tausende von Kisten gab es dort ebenfalls nicht. Also zog der gesamte Betrieb hinaus an die Flussmündungen, während im Stadtkern verlassene Kaimauern und leere Lagerhäuser zurückblieben. Jahrzehntelang wusste niemand etwas damit anzufangen. Mittlerweile findet man in den ehemaligen Speichern kostspielige Wohnungen, Büros und Museen, und wo früher Säcke geschleppt wurden, bestellt man heutzutage Milchkaffee. Noch tiefgreifender war eine Folge, die zunächst kaum jemandem auffiel. Solange der Transport teuer war, stellte man Waren möglichst dort her, wo man sie auch verkaufte. Nun kostete es plötzlich nur noch wenige Cent, ein Hemd um den halben Globus zu befördern, weniger als die Busfahrt vom Kaufhaus zu Ihnen nach Hause. Folglich wanderten die Fabriken in Länder mit niedrigen Löhnen, zunächst nach Japan und Korea, später nach China und Bangladesch. Bekommen haben wir dafür preiswerte Turnschuhe, verschwunden sind in zahlreichen europäischen Textilstädten Zehntausende von Arbeitsplätzen. Gelegentlich geht eine solche Kiste unterwegs verloren, und damit komme ich zu meiner Lieblingsgeschichte. Im Januar 1992 spülte ein Sturm im Nordpazifik mehrere Container über Bord, von denen einer beinahe neunundzwanzigtausend Badetiere enthielt, gelbe Enten, blaue Schildkröten, grüne Frösche und rote Biber. Während der Eigentümer vermutlich fluchte, rieben sich die Ozeanografen die Hände. Strandspaziergänger meldeten nämlich fleißig die Fundorte, zunächst aus Alaska, Jahre später sogar aus Hawaii, und daraus ließ sich ermitteln, wie schnell die Strömungen im Pazifik tatsächlich sind. Keine Forschungsreise der Welt hätte freiwillig neunundzwanzigtausend Plastiktiere ausgesetzt. So genial das Prinzip auch ist, einen hartnäckigen Schönheitsfehler besitzt es bis heute. Aus Fernost kommen die Kisten bis unter das Dach gefüllt bei uns an, für die Rückreise finden sich dagegen viel zu wenige Güter. Mindestens jeder fünfte Container, der gerade irgendwo auf den Weltmeeren unterwegs ist, enthält deshalb nichts als Luft. Manche Reedereien nehmen ersatzweise Altpapier mit, andere verkaufen ausgediente Exemplare gleich vor Ort, wo erfinderische Architekten daraus Cafés und Studentenwohnheime zusammensetzen. Wie sehr wir uns an den reibungslosen Ablauf gewöhnt haben, zeigte sich im März 2021. Ein einziges Schiff, vierhundert Meter lang und beladen mit rund achtzehntausend Containern, stellte sich im Suezkanal quer. Sechs Tage lang ging dort überhaupt nichts mehr, Hunderte von Frachtern stauten sich vor der Einfahrt, und in britischen Gartencentern wurden anschließend tatsächlich die Gartenzwerge knapp. Besonders ärgerlich war das für diejenigen Unternehmen, die aus Kostengründen auf eigene Lager verzichtet und sich vollständig auf pünktliche Anlieferung verlassen hatten. McLean selbst machte zeitlebens wenig Aufhebens um seinen Einfall. Reich geworden war er damit durchaus, gescheitert ebenfalls, denn mit einer zweiten Reederei ging er 1986 bankrott. Als er 2001 beerdigt wurde, ließen Containerschiffe auf der ganzen Welt ihre Hörner ertönen. Achten Sie auf der Heimfahrt einmal auf die Lastwagen neben Ihnen, in einem davon reist möglicherweise gerade Ihr nächstes Paar Schuhe. Vielen Dank."
+        },
+        {
+          "who": "Moderatorin",
+          "paragraphs": [
+            "Herzlichen Dank, Herr Lüders, für diese randvolle Ladung Geschichte. Nächste Woche geht es um einen deutlich kleineren Gegenstand, nämlich die Briefmarke, und jetzt freuen wir uns auf Ihre Fragen."
+          ],
+          "text": "Herzlichen Dank, Herr Lüders, für diese randvolle Ladung Geschichte. Nächste Woche geht es um einen deutlich kleineren Gegenstand, nämlich die Briefmarke, und jetzt freuen wir uns auf Ihre Fragen."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in B, Thema 1: Eine Lehrkraft in guter Erinnerung (338 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Stell dir einen Physiksaal vor, in dem dreißig Vierzehnjährige sitzen, die alle lieber woanders wären. Vorne steht ein kleiner Mann mit Hosenträgern, sagt kein Wort und lässt ein rohes Ei auf den Boden fallen. Dann fragt er: „Warum?“ Das war Herr Moraes, mein Physiklehrer, und um ihn geht es heute.",
+        "Zuerst beschreibe ich dir, wie sein Unterricht aussah. Danach erkläre ich, was ich von ihm gelernt habe, und am Schluss überlege ich, was guten Unterricht überhaupt ausmacht.",
+        "Herr Moraes hat uns fast nie etwas erklärt, jedenfalls nicht sofort. Er hat Fragen gestellt und dann gewartet, manchmal zwei Minuten lang. Das ist eine Ewigkeit, wenn man vierzehn ist. Am Anfang haben wir gekichert, später haben wir angefangen zu denken, weil es sonst nichts zu tun gab. Wer etwas Falsches gesagt hat, wurde nicht korrigiert, sondern bekam das nächste Ei und durfte es ausprobieren. Meine Mutter hat sich damals gewundert, warum bei uns ständig die Eier fehlten.",
+        "Gelernt habe ich bei ihm natürlich auch Physik, aber etwas anderes war wichtiger. Ich hatte vorher große Angst, mich zu melden, weil ich nichts Dummes sagen wollte. Bei ihm gab es keine dummen Antworten, nur kaputte Eier. Einmal hat er sogar selbst einen Fehler an der Tafel gemacht, und als eine Schülerin das bemerkt hat, hat er sich verbeugt und ihr die Kreide geschenkt. Die hat sie heute noch. Und ich melde mich seitdem in jedem Seminar mindestens einmal, auch wenn ich mir nicht ganz sicher bin.",
+        "Was macht also guten Unterricht aus? Für mich sind das drei Dinge. Eine gute Lehrerin oder ein guter Lehrer ist neugierig, hat Geduld und nimmt die Leute ernst, auch wenn sie erst vierzehn sind. Tolle Technik im Klassenzimmer ist schön, aber wenn diese drei Dinge fehlen, hilft auch der größte Bildschirm nichts.",
+        "Letztes Jahr habe ich ihn auf dem Markt getroffen, er war schon in Rente. Er hat mich sofort erkannt, auf die Eier in seinem Einkaufskorb gezeigt und gesagt, die seien heute ausnahmsweise zum Essen da. Danke, dass du mir zugehört hast. Hast du Fragen?"
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Du hast von deinem Physiklehrer erzählt, Herrn Moraes, der seinen Unterricht mit einem rohen Ei angefangen hat. Er hat wenig erklärt, sondern Fragen gestellt und lange auf Antworten gewartet, und Fehler waren bei ihm erlaubt. Dadurch hast du die Angst verloren, dich zu melden. Guter Unterricht braucht für dich Neugier, Geduld und Respekt, und die sind wichtiger als moderne Technik. Besonders bemerkenswert fand ich, dass er der Schülerin die Kreide geschenkt hat, als sie seinen Fehler bemerkt hat."
+        },
+        {
+          "who": "A",
+          "text": "Mich würde interessieren, ob das bei allen funktioniert hat. In meiner Klasse hätten einige zwei Minuten lang einfach aus dem Fenster geschaut."
+        },
+        {
+          "who": "B",
+          "text": "Die gab es bei uns auch. Aber er hat nicht mit ihnen geschimpft, sondern gefragt, was sie draußen sehen, und dann ging es eben darum. Einmal haben wir eine ganze Stunde über einen Kran gesprochen."
+        },
+        {
+          "who": "A",
+          "text": "Und könntest du dir vorstellen, selbst Lehrer oder Lehrerin zu werden?"
+        },
+        {
+          "who": "B",
+          "text": "Früher hätte ich Nein gesagt. Jetzt gebe ich samstags Nachhilfe und merke, wie schwer es ist, zwei Minuten lang den Mund zu halten. Ich übe noch."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 2: „Überzeugen ist unfruchtbar.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Das ist ja ein kurzer Satz, aber ein ziemlich harter. Heißt das, wir können gleich wieder nach Hause gehen?"
+        },
+        {
+          "who": "B",
+          "text": "Hoffentlich nicht. Ich glaube, er meint, dass es nichts bringt, jemandem die eigene Meinung aufzudrängen. Der andere sagt vielleicht irgendwann Ja, aber innen hat sich nichts verändert."
+        },
+        {
+          "who": "A",
+          "text": "Das kenne ich von meinem Bruder. Der wollte mich jahrelang davon überzeugen, vegetarisch zu leben. Je mehr er geredet hat, desto mehr Würstchen habe ich gegessen."
+        },
+        {
+          "who": "B",
+          "text": "Und isst du immer noch welche?"
+        },
+        {
+          "who": "A",
+          "text": "Inzwischen kaum noch. Aber nicht wegen seiner Vorträge, sondern weil seine Freundin so gut kocht."
+        },
+        {
+          "who": "B",
+          "text": "Dann hat Benjamin ja recht. Ein Beispiel wirkt stärker als zehn Argumente."
+        },
+        {
+          "who": "A",
+          "text": "In diesem Fall schon. Trotzdem finde ich den Satz übertrieben. In der Wissenschaft muss man andere doch überzeugen, mit Daten und mit guten Gründen. Und vor Gericht möchte ich auch keinen Anwalt, der sagt, das sei unfruchtbar."
+        },
+        {
+          "who": "B",
+          "text": "Stimmt. Vielleicht gibt es zwei Arten. Entweder ich lege dir meine Gründe hin, und du machst damit, was du willst. Oder ich höre nicht auf, bis du aufgibst. Das zweite ist kein Gespräch, sondern ein Ringkampf."
+        },
+        {
+          "who": "A",
+          "text": "Das ist eine schöne Unterscheidung. Dann würde ich sagen, man sollte weniger überzeugen wollen und mehr zeigen und fragen."
+        },
+        {
+          "who": "B",
+          "text": "So wie mein Physiklehrer mit seinem Ei. Der hat uns nie von der Schwerkraft überzeugt, er hat das Ei einfach losgelassen."
+        },
+        {
+          "who": "A",
+          "text": "Jetzt hast du mich überzeugt."
+        },
+        {
+          "who": "B",
+          "text": "Ach nein, bitte nicht. Dann war ja alles umsonst."
+        }
+      ]
+    }
+  }
+}

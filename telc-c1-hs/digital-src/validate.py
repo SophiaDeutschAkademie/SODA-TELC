@@ -4,6 +4,8 @@
 python3 digital-src/validate.py 1 2 3 4 5     # Nummern
 python3 digital-src/validate.py 1 --no-pdf    # ohne PDF-Vergleich
 
+Liegt mtN.json nicht in data/, sondern in in-arbeit/ (Modelltest wartet auf die Audiodateien), werden JSON und PDF dort gelesen.
+
 1. Struktur (SCHEMA.md): Anzahl der Aufgaben, Buchstaben, Lueckenmarken {{n}}, Antwortmengen.
 2. Loesungsschluessel: liest Seite 20 der PDF (pdftotext -raw) und vergleicht alle 64 Antworten (Lesen 1-46, Hoeren 47-64).
 3. Textabdeckung: jede Zeichenkette der JSON-Datei (ohne Leerzeichen und Bindestriche verglichen) muss in den
@@ -22,6 +24,16 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 errors, warnings = [], []
+
+
+def paths(n):
+    """(JSON, PDF) von Modelltest n: data/ + App-Ordner, sonst in-arbeit/."""
+    name = f"telc C1 HS Modelltest {n}.pdf"
+    d = os.path.join(HERE, "data", f"mt{n}.json")
+    if os.path.exists(d):
+        return d, os.path.join(REPO, name)
+    w = os.path.join(HERE, "in-arbeit")
+    return os.path.join(w, f"mt{n}.json"), os.path.join(w, name)
 
 
 def err(m):
@@ -290,11 +302,11 @@ def main():
         n = int(a)
         errors.clear()
         warnings.clear()
-        d = json.load(open(os.path.join(HERE, "data", f"mt{n}.json"), encoding="utf-8"))
+        json_path, pdf = paths(n)
+        d = json.load(open(json_path, encoding="utf-8"))
         check_structure(d, n)
         msg = ""
         if not no_pdf:
-            pdf = os.path.join(REPO, f"telc C1 HS Modelltest {n}.pdf")
             if os.path.exists(pdf):
                 check_key(d, pdf)
                 miss = check_coverage(d, pdf)

@@ -28,7 +28,7 @@ def page(pdf, p):
 
 def header(lines):
     for ln in lines[:6]:
-        m = re.search(r"Modelltest [IVX]+ (.+?)\s*$", ln)
+        m = re.search(r"Modelltest (?:[IVX]+|\d+) (.+?)\s*$", ln)
         if m:
             return m.group(1).strip()
     return ""
@@ -40,7 +40,7 @@ def clean(lines):
     for ln in lines:
         for s in SIDE:
             ln = ln.replace(s, "")
-        if re.search(r"Modelltest [IVX]+ (Hörtexte|Musterlösungen)\s*$", ln) or re.fullmatch(r"\s*\d{1,2}\s*", ln):
+        if re.search(r"Modelltest (?:[IVX]+|\d+) (Hörtexte|Musterlösungen)\s*$", ln) or re.fullmatch(r"\s*\d{1,2}\s*", ln):
             continue
         if ln.strip() in ("HÖRTEXTE", "Hörtexte", "Musterlösungen", "Lösungen", "Kommentar"):
             continue

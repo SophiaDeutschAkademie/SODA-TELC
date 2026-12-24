@@ -1,0 +1,1289 @@
+{
+  "id": 11,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden. Markieren Sie Ihre Lösungen für die Aufgaben 1–6 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "intro": "In einem Geschichtsmagazin lesen Sie den folgenden Artikel:",
+      "title": "Der Himmel aus Bronze",
+      "paragraphs": [
+        "Im Juli 1999 durchstreiften zwei Männer mit einem Metalldetektor ein Waldstück in der Nähe der Kleinstadt Nebra in Sachsen-Anhalt. Als das Gerät plötzlich ausschlug, gruben sie hastig nach und stießen auf eine schlammverkrustete Bronzescheibe, die sie zunächst für einen wertlosen Eimerdeckel hielten. {{0}} Bereits am folgenden Tag verkauften die Raubgräber den gesamten Fund für 31 000 Mark an einen zwielichtigen Händler aus Köln.",
+        "Wenige Wochen später wurde die Scheibe verschiedenen namhaften Museen angeboten, und zwar für die stattliche Summe von einer Million Mark. {{1}} Archäologische Funde von herausragender Bedeutung sind in Sachsen-Anhalt nämlich vom Augenblick ihrer Entdeckung an Landeseigentum, sodass sich jeder Käufer strafbar gemacht hätte.",
+        "Für längere Zeit blieb das kostbare Objekt daraufhin verschwunden, bis sich der Landesarchäologe Harald Meller im Februar 2002 mit den damaligen Besitzern in einem Hotel in Basel verabredete und sich als zahlungskräftiger Interessent ausgab. {{2}} Während er die Echtheit scheinbar gewissenhaft überprüfte, verteilten sich in der Eingangshalle bereits Polizisten in Zivil, die das überraschte Verkäuferpaar kurz darauf festnahmen. Mithilfe der beiden Raubgräber, die man im folgenden Jahr ausfindig machte, ließ sich schließlich sogar der genaue Fundort ermitteln.",
+        "Was die Fachwelt anschließend zu sehen bekam, übertraf sämtliche Erwartungen. Auf der annähernd 3600 Jahre alten Scheibe sind neben der Mondsichel und einem kreisrunden Himmelskörper, vermutlich dem Vollmond, zweiunddreißig goldene Sterne angebracht. {{3}} Eine ältere Abbildung konkreter Himmelserscheinungen ist bislang nicht bekannt, weder aus Ägypten noch aus Mesopotamien.",
+        "Offenbar erfüllte das Kunstwerk zusätzlich einen praktischen Zweck, denn nachträglich fügte man an den seitlichen Rändern zwei goldene Bögen hinzu. {{4}} Wer die Scheibe auf dem Berggipfel waagerecht ausrichtete, konnte daran vermutlich ablesen, wie weit das Jahr fortgeschritten war und wann die Aussaat unmittelbar bevorstand.",
+        "Kaum war der Sensationsfund im Landesmuseum in Halle ausgestellt, meldeten sich auch schon die ersten Zweifler zu Wort. {{5}} Umfangreiche Materialuntersuchungen entkräfteten den Fälschungsverdacht schließlich, da anhaftende Erdreste mit dem Boden des Fundorts übereinstimmten und sich das verwendete Kupfer bis in die Ostalpen zurückverfolgen ließ.",
+        "Restlos verstummt ist die Debatte trotzdem nicht, denn 2020 datierten zwei deutsche Archäologen die Scheibe um ungefähr tausend Jahre jünger. {{6}} Nach wie vor zählt sie zum Weltdokumentenerbe der UNESCO, und alljährlich bestaunen Zehntausende von Besuchern ein Stück Metall, das um ein Haar auf einer Mülldeponie gelandet wäre."
+      ],
+      "sentences": [
+        {
+          "letter": "a",
+          "text": "Sieben davon stehen so dicht beieinander, dass man in ihnen die Plejaden vermutet."
+        },
+        {
+          "letter": "b",
+          "text": "Einer von ihnen behauptete vor Gericht sogar, die grünliche Patina sei künstlich erzeugt worden."
+        },
+        {
+          "letter": "c",
+          "text": "Schon die Babylonier hielten ihre astronomischen Beobachtungen jahrhundertelang auf Tontafeln fest und leiteten daraus Vorhersagen ab."
+        },
+        {
+          "letter": "d",
+          "text": "Begehrlichkeiten weckte das Stück durchaus, zugreifen durfte jedoch keines der Häuser."
+        },
+        {
+          "letter": "e",
+          "text": "Sie entsprechen ziemlich genau jenen Abschnitten des Horizonts, in denen die Sonne übers Jahr auf- und untergeht."
+        },
+        {
+          "letter": "f",
+          "text": "Nach zähen Verhandlungen wechselte die Scheibe dort gegen Barzahlung endgültig den Besitzer."
+        },
+        {
+          "letter": "g",
+          "text": "Dass er mit den Ermittlungsbehörden zusammenarbeitete, ahnten seine Gesprächspartner nicht."
+        },
+        {
+          "letter": "h",
+          "text": "An ihrer Berühmtheit hat dieser Einwand allerdings wenig geändert."
+        }
+      ],
+      "example": {
+        "letter": "z",
+        "text": "Stutzig machten sie erst die kunstvoll verzierten Schwerter, die unmittelbar daneben lagen."
+      },
+      "items": [
+        {
+          "no": "1",
+          "answer": "d"
+        },
+        {
+          "no": "2",
+          "answer": "g"
+        },
+        {
+          "no": "3",
+          "answer": "a"
+        },
+        {
+          "no": "4",
+          "answer": "e"
+        },
+        {
+          "no": "5",
+          "answer": "b"
+        },
+        {
+          "no": "6",
+          "answer": "h"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie den folgenden Text. In welchem Textabsatz a–e finden Sie die Antworten auf die Fragen 7–12? Es gibt jeweils nur eine richtige Lösung. Jeder Absatz kann Antworten auf mehrere Fragen enthalten. Markieren Sie Ihre Lösungen für die Aufgaben 7–12 auf dem Antwortbogen.",
+      "title": "Monatlich kündbar",
+      "sections": [
+        {
+          "letter": "a",
+          "text": "Am vergangenen Sonntag habe ich endlich erledigt, was ich seit Jahren vor mir herschiebe, und meine Kontoauszüge sortiert. Drei Stunden später lagen vierzehn Zettel auf dem Küchentisch, von denen jeder für ein laufendes Abonnement stand. Zusammen kosteten sie mich 187 Euro im Monat, also ungefähr so viel, wie ich früher an Raten für meinen ersten Gebrauchtwagen bezahlt habe. Einen der Filmdienste benutzt vermutlich nur noch mein ehemaliger Mitbewohner, und die wöchentliche Kochbox glaubte ich längst abbestellt zu haben. Den Höhepunkt bildete eine Meditations-App, die mir seit drei Jahren für 9,99 Euro im Monat innere Ruhe verspricht. Geöffnet habe ich sie ein einziges Mal, und danach war ich offenbar so entspannt, dass ich ihre Existenz vollständig vergaß. Beim Anblick der sechsunddreißig Abbuchungen war es mit der inneren Ruhe jedenfalls augenblicklich vorbei. Ich kochte mir einen starken Kaffee und begann nachzurechnen."
+        },
+        {
+          "letter": "b",
+          "text": "Nun ist das Abonnement keineswegs eine Erfindung des Internets. Schon im 17. Jahrhundert ließen sich wohlhabende Bürger gedruckte Nachrichten gegen eine regelmäßige Gebühr ins Haus liefern, und für meine Großeltern gehörten die Tageszeitung und die Mitgliedschaft in der Buchgemeinschaft ein Leben lang zum Haushalt wie der Kühlschrank. Gegen das Prinzip als solches habe ich auch überhaupt nichts einzuwenden. Wer über ein bescheidenes Einkommen verfügt, kann weder teure Software noch eine umfangreiche Musiksammlung auf einen Schlag bezahlen, während sich überschaubare monatliche Beträge häufig doch aufbringen lassen. Meine Nichte spielt auf diese Weise ein gemietetes Cello, dessen Kaufpreis ihre Eltern niemals hätten bezahlen können. Und manche Zeitungsredaktion, deren Arbeit ich schätze, überlebt nur deshalb, weil ihr ein paar Tausend Menschen Monat für Monat die Treue halten."
+        },
+        {
+          "letter": "c",
+          "text": "Misstrauisch werde ich erst, wenn ich für Dinge bezahlen soll, die mir eigentlich längst gehören. Ein bayerischer Autohersteller verlangte 2022 in mehreren Ländern jeden Monat Geld für die Sitzheizung, obwohl die nötige Technik in den verkauften Wagen bereits eingebaut war. Nach heftigen Protesten verschwand das Angebot wieder, der Gedanke dahinter blieb jedoch in der Welt. So gibt es heute Drucker, die trotz voller Patronen keine einzige Seite mehr ausgeben, sobald der Vertrag endet, und elektronische Bücher, die sich nachträglich vom Lesegerät entfernen lassen. Einem amerikanischen Versandhändler ist das 2009 ausgerechnet mit George Orwells Roman über den totalen Überwachungsstaat passiert. Eine bessere Pointe hätte sich niemand ausdenken können. Was früher Eigentum hieß, ist auf diese Weise zu einer Erlaubnis geworden, die man uns jederzeit wieder nehmen kann, und genau darin besteht für mich das eigentliche Ärgernis."
+        },
+        {
+          "letter": "d",
+          "text": "Dass ich mit meinen vierzehn Zetteln nicht allein dastehe, belegt eine Untersuchung aus den Vereinigten Staaten. Drei Ökonomen werteten 2023 die Daten eines großen Kreditkartennetzes aus und stießen auf ein verräterisches Muster. Abonnements endeten auffällig oft genau dann, wenn eine Karte ersetzt wurde und die Kunden ihre Zahlungsdaten neu eingeben mussten. Offenbar fragten sich viele erst in diesem Augenblick, ob sie das betreffende Angebot überhaupt noch brauchten. Dass wir so vergesslich sind, ist für die Branche demnach kein bedauerlicher Nebeneffekt, sondern ein fest eingeplanter Teil der Rechnung. Immerhin müssen Anbieter hierzulande seit 2022 eine gut sichtbare Schaltfläche zum Kündigen auf ihre Internetseite stellen. Das war längst überfällig, denn bis dahin ließ sich manche Ehe leichter auflösen als ein Vertrag mit einem Fitnessstudio. Ob anschließend auch tatsächlich jemand darauf drückt, steht freilich auf einem ganz anderen Blatt."
+        },
+        {
+          "letter": "e",
+          "text": "Von meinen vierzehn Abonnements sind inzwischen vier übrig geblieben, und ernsthaft vermisst habe ich bislang keines der anderen. Ganz darauf verzichten möchte ich trotzdem nicht, dafür sind mir meine Tageszeitung und die Monatskarte für die Straßenbahn zu wichtig. Bewährt hat sich eine schlichte Regel, die ich jedem ans Herz legen kann. Zu Jahresbeginn kündige ich sämtliche laufenden Verträge und schließe nur diejenigen erneut ab, die mir nach vier Wochen spürbar fehlen. Das klingt umständlich, dauert aber kaum länger als ein mittelmäßiger Spielfilm, und wer es einmal ausprobiert, wundert sich, wie überschaubar die Liste plötzlich wird. Außerdem habe ich mir zum ersten Mal seit einer Ewigkeit wieder eine Schallplatte gekauft, obwohl ich dieselbe Aufnahme jederzeit im Internet hören könnte. Sie knistert ein wenig und braucht Platz im Regal, aber niemand auf der Welt kann sie mir über Nacht wieder entziehen."
+        }
+      ],
+      "exampleLead": "In welchem Abschnitt …",
+      "example": {
+        "stem": "schildert die Autorin, wie ihr das Ausmaß ihrer Ausgaben bewusst wurde?",
+        "answer": "a"
+      },
+      "itemsLead": "In welchem Abschnitt …",
+      "items": [
+        {
+          "no": "7",
+          "stem": "prangert die Autorin an, dass man für bereits Erworbenes ein zweites Mal zahlen soll?",
+          "answer": "c"
+        },
+        {
+          "no": "8",
+          "stem": "legt die Autorin anderen eine selbst erprobte Vorgehensweise nahe?",
+          "answer": "e"
+        },
+        {
+          "no": "9",
+          "stem": "nimmt die Autorin ihre eigene Nachlässigkeit aufs Korn?",
+          "answer": "a"
+        },
+        {
+          "no": "10",
+          "stem": "unterstellt die Autorin einem ganzen Geschäftszweig, Unachtsamkeit gezielt auszunutzen?",
+          "answer": "d"
+        },
+        {
+          "no": "11",
+          "stem": "gesteht die Autorin dem Modell eine soziale Komponente zu?",
+          "answer": "b"
+        },
+        {
+          "no": "12",
+          "stem": "heißt die Autorin eine gesetzliche Vorschrift gut?",
+          "answer": "d"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie den folgenden Text und die Aussagen 13–23. Welche der Aussagen sind richtig (r), falsch (f) oder gar nicht im Text enthalten (–)? Es gibt jeweils nur eine richtige Lösung. Markieren Sie Ihre Lösungen für die Aufgaben 13–23 auf dem Antwortbogen.",
+      "title": "",
+      "paragraphs": [
+        "Kurz nach vier Uhr morgens brennt im Untergeschoss des Instituts nur noch eine einzige Schreibtischlampe. Im Nebenraum schläft der Physikstudent Mattis Jessen, am Kopf mit zwei Dutzend Elektroden verkabelt, während die Traumforscherin Isa Overbeck auf ihrem Bildschirm seine Hirnströme verfolgt. Plötzlich wandern die Augen unter den geschlossenen Lidern zweimal deutlich von links nach rechts, und genau diese Bewegung hatten die beiden am Vorabend als Erkennungszeichen vereinbart. „Er schläft“, flüstert Overbeck, „und weiß trotzdem ganz genau, dass er gerade träumt.“",
+        "Wer sich beruflich mit Träumen beschäftigt, wird häufig missverstanden. Nahezu wöchentlich erhält Overbeck Zuschriften von Unbekannten, die wissen möchten, was ein ausgefallener Zahn oder ein verpasster Zug zu bedeuten habe. Weiterhelfen kann sie ihnen nicht, denn ein Wörterbuch, in dem sich Traumbilder wie Vokabeln nachschlagen ließen, hält sie für ausgeschlossen. Nachweisbar ist lediglich ein allgemeiner Zusammenhang: Was Menschen tagsüber beschäftigt, taucht nachts in veränderter Gestalt wieder auf, weshalb derselbe Zug für einen Lokführer etwas vollkommen anderes bedeutet als für eine Prüfungskandidatin.",
+        "Dass sich das Träumen überhaupt wissenschaftlich untersuchen lässt, verdankt die Forschung einem Doktoranden aus Chicago. Eugene Aserinsky schloss Anfang der Fünfzigerjahre seinen achtjährigen Sohn an ein ausgemustertes Messgerät an und bemerkte, dass dessen Augen im Schlaf phasenweise heftig zuckten. Versuchspersonen, die man in solchen Phasen weckte, berichteten überwiegend von lebhaften Träumen. Lange wurde der nach den schnellen Augenbewegungen benannte REM-Schlaf deshalb mit dem Träumen gleichgesetzt, bis sich herausstellte, dass Menschen auch in den übrigen Schlafphasen träumen, wenngleich meistens kürzer und weniger fantastisch.",
+        "„Ich träume nie“ – diesen Satz hört Overbeck auf beinahe jeder Geburtstagsfeier, und zutreffend ist er fast niemals. In Wirklichkeit träumen auch diese Menschen, sie vergessen es lediglich unmittelbar nach dem Aufwachen, vermutlich weil dem Gehirn vorübergehend jene Botenstoffe fehlen, ohne die sich kaum etwas dauerhaft abspeichern lässt. Abhilfe schafft ein einfaches Verfahren, bei dem man nach dem Erwachen regungslos liegen bleibt, sich das letzte Bild ins Gedächtnis ruft und anschließend alles aufschreibt. Bereits nach zwei Wochen erinnern sich die meisten an deutlich mehr Träume, Frauen übrigens etwas häufiger als Männer.",
+        "Aufschlussreich ist auch die Frage nach den Farben. Ältere Menschen, die ihre Kindheit vor einem Schwarz-Weiß-Fernseher verbracht haben, berichten wesentlich häufiger von farblosen Träumen als jüngere. Einer schottischen Untersuchung zufolge betrifft das bei ihnen ungefähr jeden vierten Traum, bei Personen unter fünfundzwanzig dagegen nicht einmal jeden zwanzigsten. Ob die nächtlichen Bilder tatsächlich grau waren oder erst in der Erinnerung verblasst sind, vermag niemand mit Sicherheit zu sagen. „Unsere Umgebung träumt gewissermaßen mit“, folgert Overbeck.",
+        "Weshalb der Mensch überhaupt träumt, ist nach wie vor umstritten. Ein finnischer Psychologe vertritt die Auffassung, im Traum werde der Umgang mit Bedrohungen gefahrlos eingeübt, was immerhin erklären würde, warum wir nachts so häufig verfolgt werden. Andere vermuten, das Gehirn verarbeite auf diese Weise belastende Gefühle, und wieder andere halten das nächtliche Geschehen für ein bloßes Nebenprodukt. Overbeck möchte sich auf keine dieser Erklärungen festlegen, denn nach dem einen Zweck des Denkens frage schließlich auch niemand.",
+        "Eindeutiger ist die Befundlage beim Übergang vom Wachen zum Schlafen. Der Erfinder Thomas Edison soll sich zum Nachdenken regelmäßig mit einer Metallkugel in der Hand in den Sessel gesetzt haben. Sobald er einnickte, fiel die Kugel scheppernd zu Boden, und er notierte augenblicklich, was ihm durch den Kopf gegangen war. Eine Pariser Arbeitsgruppe überprüfte diese Methode 2021 mit Versuchspersonen, die Rechenaufgaben mit einem versteckten Lösungsweg bearbeiteten. Von denjenigen, die mindestens fünfzehn Sekunden lang eingedöst waren, entdeckten ihn 83 Prozent, von den Wachgebliebenen lediglich 30 Prozent. Wer allerdings in tieferen Schlaf geriet, büßte diesen Vorteil vollständig ein.",
+        "Mattis Jessen beherrscht etwas, was erheblich seltener gelingt. Ungefähr die Hälfte aller Menschen hat zwar mindestens einmal im Leben bemerkt, dass sie gerade träumt, doch willentlich herbeiführen können diesen Zustand nur wenige. Lange galten solche Klarträume in der Fachwelt als Einbildung, bis der britische Psychologe Keith Hearne 1975 mit einem geübten Klarträumer ein Zeichen verabredete und auf diese Weise den ersten Beweis erbrachte. Während nämlich fast die gesamte Muskulatur im REM-Schlaf gelähmt ist, bleiben die Augen beweglich, und tatsächlich meldete sich der Schlafende damit aus seinem Traum.",
+        "2021 ging die Forschung noch einen entscheidenden Schritt weiter. Labore in vier Ländern stellten 36 Versuchspersonen mitten im Klartraum einfache Fragen und erhielten tatsächlich Antworten, verschlüsselt in Augen- oder Gesichtsbewegungen. „Was ergibt acht minus sechs?“, hieß es beispielsweise aus dem Lautsprecher, und die Augen wanderten zweimal hin und her. Richtig beantwortet wurde zwar nicht einmal jede fünfte Frage, und in der Mehrzahl der Fälle blieb jede Reaktion aus, dennoch war erstmals eine Art Gespräch zwischen Wachenden und Träumenden zustande gekommen. Manche hörten die Frage übrigens aus einem Autoradio, andere hielten sie für die Stimme eines Erzählers.",
+        "Praktischen Nutzen haben solche Erkenntnisse vor allem für Menschen mit Albträumen, unter denen ungefähr jeder zwanzigste Erwachsene regelmäßig leidet. Bewährt hat sich eine Behandlung ohne Medikamente, bei der die Betroffenen ihren Albtraum tagsüber aufschreiben, sich einen erträglichen Schluss dafür ausdenken und sich diese neue Fassung täglich einige Minuten lang vorstellen. Häufig lassen die nächtlichen Schrecken bereits nach wenigen Wochen spürbar nach. Bekannt ist diese Möglichkeit leider kaum, was Overbeck auch damit erklärt, dass die wenigsten ihre Albträume beim Arzt überhaupt erwähnen.",
+        "Mit Unbehagen beobachtet sie dagegen, was geschäftstüchtige Unternehmen aus ihrem Fachgebiet machen. Stirnbänder, die Klarträume auf Knopfdruck versprechen, seien selten gründlich überprüft worden, sagt sie, und wer sich dafür nachts mehrfach wecken lasse, bezahle mit Übermüdung. Geradezu unheimlich findet sie den Versuch eines amerikanischen Bierkonzerns, seine Getränke mithilfe von Bildern und Geräuschen in die Träume der Kundschaft einzuschleusen. Rund vierzig Fachleute warnten daraufhin 2021 in einem offenen Brief vor Werbung im Schlaf und forderten verbindliche Regeln.",
+        "An ihre eigenen Träume erinnert sich die Wissenschaftlerin ausgerechnet so gut wie nie. Nachts sitzt sie meistens vor dem Bildschirm, und wenn sie vormittags erschöpft ins Bett fällt, schläft sie traumlos, jedenfalls kommt es ihr so vor. Dass dieser Eindruck täuscht, weiß natürlich niemand besser als sie, weshalb neben ihrem Bett seit Jahren ein leeres Notizbuch bereitliegt.",
+        "Gegen halb sechs betritt Overbeck leise den Nebenraum und weckt ihren Probanden, der verschlafen in das gedämpfte Licht blinzelt. Er habe im Hörsaal gesessen, erzählt er, und die Rechenaufgabe sei aus der Lüftungsanlage gekommen. Neun minus fünf, das Ergebnis habe er sofort gewusst und mit den Augen durchgegeben. Auf der Aufzeichnung sind fünf makellose Ausschläge zu erkennen. „Vier wäre richtig gewesen“, sagt die Forscherin schmunzelnd. „Im Traum“, erwidert der Physikstudent ungerührt, „kam mir die Rechnung vollkommen einleuchtend vor.“"
+      ],
+      "itemsLead": "Aussagen 13–23",
+      "items": [
+        {
+          "no": "13",
+          "text": "Der Schlafende gibt auf verabredete Weise zu erkennen, dass ihm das Träumen bewusst ist.",
+          "answer": "r"
+        },
+        {
+          "no": "14",
+          "text": "Einzelnen Traumbildern spricht Overbeck eine für jedermann gültige Bedeutung zu.",
+          "answer": "f"
+        },
+        {
+          "no": "15",
+          "text": "Nach heutigem Kenntnisstand beschränkt sich das Träumen auf den REM-Schlaf.",
+          "answer": "f"
+        },
+        {
+          "no": "16",
+          "text": "Kindern bleiben ihre Träume länger im Gedächtnis als Erwachsenen.",
+          "answer": "n"
+        },
+        {
+          "no": "17",
+          "text": "Womit jemand als Kind ferngesehen hat, schlägt sich in seinen Traumberichten nieder.",
+          "answer": "r"
+        },
+        {
+          "no": "18",
+          "text": "Kurzes Eindösen erleichterte das Finden des Lösungswegs, tiefer Schlaf noch mehr.",
+          "answer": "f"
+        },
+        {
+          "no": "19",
+          "text": "Unter Leistungssportlern sind Klarträume besonders weit verbreitet.",
+          "answer": "n"
+        },
+        {
+          "no": "20",
+          "text": "Hearne machte sich zunutze, dass die Augen von der nächtlichen Lähmung ausgenommen sind.",
+          "answer": "r"
+        },
+        {
+          "no": "21",
+          "text": "Die Mehrzahl der gestellten Fragen wurde im Klartraum zutreffend beantwortet.",
+          "answer": "f"
+        },
+        {
+          "no": "22",
+          "text": "Gegen Albträume hilft es, sich bei Tag ein glimpflicheres Ende auszumalen.",
+          "answer": "r"
+        },
+        {
+          "no": "23",
+          "text": "Overbeck gehört selbst zu den Unterzeichnern des offenen Briefes.",
+          "answer": "n"
+        }
+      ],
+      "headline": {
+        "instruction": "Welche der Überschriften a, b oder c trifft die Aussage des Textes am besten? Markieren Sie Ihre Lösung für die Aufgabe 24 auf dem Antwortbogen.",
+        "no": "24",
+        "options": {
+          "a": "Botschaften der Nacht – wie sich Träume zuverlässig entschlüsseln lassen",
+          "b": "Nie wieder Albträume – eine einfache Übung verschafft Erleichterung",
+          "c": "Im Schlaf erreichbar – was die Forschung über das Träumen weiß"
+        },
+        "answer": "c"
+      }
+    },
+    "sb": {
+      "instruction": "Lesen Sie den folgenden Text. Welche Lösung (a, b, c oder d) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 25–46 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "title": "Ein Name, auf den man zählen kann",
+      "paragraphs": [
+        "„Das macht nach Adam Riese zehn Euro fünfzig.“ {{0}} eine Rechnung für unanfechtbar hält, bekräftigt das hierzulande gern mit diesem Spruch. Über den Namensgeber selbst wissen die {{25}} Genaueres, obwohl seine Lehrbücher jahrhundertelang zu den meistverkauften ihres Faches gehörten. Adam Ries, so hieß er in Wirklichkeit, wurde 1492 oder 1493 im fränkischen Staffelstein geboren, und das angehängte „e“ geht auf die damals übliche Deklination der Familiennamen {{26}}.",
+        "Ab 1518 leitete Ries in Erfurt eine Rechenschule. Schriftliches Rechnen beherrschte seinerzeit kaum jemand, Kaufleute schoben stattdessen Münzen auf einem mit Linien {{27}} Brett hin und her, und Betrüger hatten bei ihrer ahnungslosen Kundschaft {{28}} Spiel. Gelehrte verfassten ihre Abhandlungen außerdem auf Latein, {{29}} Ries sich bewusst an einfache Handwerker und Händler wandte. Er schrieb auf Deutsch, erläuterte sämtliche Regeln {{30}} alltäglicher Beispiele und {{31}} wesentlich dazu bei, dass die indisch-arabischen Ziffern die umständlichen römischen Zahlzeichen {{32}} verdrängten.",
+        "Sein zweites Rechenbuch, das er 1522 veröffentlichte, wurde ein Verkaufserfolg {{33}} und erlebte bis zur Mitte des folgenden Jahrhunderts mindestens 119 Auflagen. Dieser außergewöhnlichen {{34}} ist es zuzuschreiben, dass sein Name sprichwörtlich geworden ist.",
+        "Bald darauf siedelte Ries nach Annaberg über, in eine Stadt im Erzgebirge, die durch Silberfunde zu beträchtlichem Reichtum {{35}} war. Dort überwachte er im Auftrag des Landesherrn die Abrechnungen der Bergwerke, {{36}} sich aber auch um den Brotkauf verdient. Der Preis eines Brotes war nämlich unveränderlich festgelegt, während sein Gewicht {{37}} dem Getreidepreis schwankte, was unehrliche Bäcker weidlich {{38}} wussten. Für den Stadtrat berechnete Ries deshalb umfangreiche Tabellen, {{39}} sich das vorgeschriebene Mindestgewicht jederzeit entnehmen ließ.",
+        "Weniger Glück war ihm mit seinem anspruchsvollsten Werk {{40}}, einem Lehrbuch der Algebra. {{41}} zahlungskräftiger Geldgeber blieb die Handschrift zu seinen Lebzeiten unveröffentlicht und erschien erst 1992 im Druck, mehr als vierhundert Jahre nach dem {{42}} ihres Verfassers.",
+        "Dass wir uns bis heute auf Ries berufen, {{43}} vermutlich auch damit zusammen, dass er die Mathematik niemals als Geheimwissenschaft betrachtete. {{44}} einfacher eine Erklärung ausfällt, desto mehr Menschen können sie nachvollziehen, und auf dieser Einsicht beruhen seine sämtlichen Bücher. {{45}} das Smartphone inzwischen jede Aufgabe in Sekundenschnelle lösen, sein Name hat nichts von seiner Überzeugungskraft {{46}}. Wer sichergehen will, rechnet trotzdem lieber noch einmal nach."
+      ],
+      "example": {
+        "options": {
+          "a": "Wem",
+          "b": "Wen",
+          "c": "Wer",
+          "d": "Wessen"
+        },
+        "answer": "c"
+      },
+      "items": [
+        {
+          "no": "25",
+          "options": {
+            "a": "geringsten",
+            "b": "kleinsten",
+            "c": "seltensten",
+            "d": "wenigsten"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "hervor",
+            "b": "zurück",
+            "c": "zusammen",
+            "d": "zuvor"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "versehenden",
+            "b": "versehenen",
+            "c": "versehentlichen",
+            "d": "vorgesehenen"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "einfaches",
+            "b": "leichtes",
+            "c": "schlichtes",
+            "d": "simples"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "demgegenüber",
+            "b": "hingegen",
+            "c": "indem",
+            "d": "wohingegen"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "anhand",
+            "b": "anstelle",
+            "c": "aufgrund",
+            "d": "infolge"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "31",
+          "options": {
+            "a": "brachte",
+            "b": "hielt",
+            "c": "stand",
+            "d": "trug"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "32",
+          "options": {
+            "a": "allmählich",
+            "b": "allmälich",
+            "c": "almählich",
+            "d": "almälich"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "33",
+          "options": {
+            "a": "desgleichen",
+            "b": "seinesgleichen",
+            "c": "sondergleichen",
+            "d": "vergleichsweise"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "34",
+          "options": {
+            "a": "Popolarität",
+            "b": "Popolärität",
+            "c": "Popularität",
+            "d": "Populärität"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "35",
+          "options": {
+            "a": "gediehen",
+            "b": "gelangt",
+            "c": "gelungen",
+            "d": "geraten"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "36",
+          "options": {
+            "a": "erwarb",
+            "b": "gab",
+            "c": "leistete",
+            "d": "machte"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "37",
+          "options": {
+            "a": "anlässlich",
+            "b": "einschließlich",
+            "c": "entsprechend",
+            "d": "ungeachtet"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "38",
+          "options": {
+            "a": "ausgenutzt",
+            "b": "ausnutzen",
+            "c": "auszunutzen",
+            "d": "auszunutzend"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "39",
+          "options": {
+            "a": "denen",
+            "b": "deren",
+            "c": "die",
+            "d": "welche"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "40",
+          "options": {
+            "a": "bescheinigt",
+            "b": "beschieden",
+            "c": "beschlossen",
+            "d": "beschrieben"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "41",
+          "options": {
+            "a": "Angesichts",
+            "b": "Mangels",
+            "c": "Mittels",
+            "d": "Zwecks"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "42",
+          "options": {
+            "a": "Abfall",
+            "b": "Ablauf",
+            "c": "Ableben",
+            "d": "Absterben"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "43",
+          "options": {
+            "a": "hängt",
+            "b": "kommt",
+            "c": "liegt",
+            "d": "stimmt"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "44",
+          "options": {
+            "a": "Je",
+            "b": "So",
+            "c": "Umso",
+            "d": "Wie"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "45",
+          "options": {
+            "a": "Darf",
+            "b": "Kann",
+            "c": "Mag",
+            "d": "Soll"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "46",
+          "options": {
+            "a": "abgenommen",
+            "b": "ausgelassen",
+            "c": "eingebracht",
+            "d": "eingebüßt"
+          },
+          "answer": "d"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören die Meinungen von acht Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, welche Aussage (a–j) zu welcher Person (Sprecher/in 1–8) passt. Zwei Aussagen passen nicht. Markieren Sie Ihre Lösungen für die Aufgaben 47–54 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aussagen a–j. Sie haben dazu eine Minute Zeit.",
+      "title": "Latein als Studienvoraussetzung – sinnvoll oder überholt?",
+      "statements": [
+        {
+          "letter": "a",
+          "text": "Weniger der Lernstoff zählt als die Beharrlichkeit, die man dabei beweist."
+        },
+        {
+          "letter": "b",
+          "text": "Wer auf Übertragungen angewiesen ist, übernimmt unbemerkt fremde Deutungen."
+        },
+        {
+          "letter": "c",
+          "text": "Vergnügen bereitete mir diese Sprache erst, als jeder Zwang entfallen war."
+        },
+        {
+          "letter": "d",
+          "text": "Übersetzungsprogramme machen mühsam erworbene Sprachkenntnisse nach und nach entbehrlich."
+        },
+        {
+          "letter": "e",
+          "text": "Der verlangte Nachweis hat mich im Studium erheblich zurückgeworfen."
+        },
+        {
+          "letter": "f",
+          "text": "Sämtliche Schulen sollten wieder verpflichtet werden, Lateinunterricht anzubieten."
+        },
+        {
+          "letter": "g",
+          "text": "Geeignete Interessenten schrecken vor der Hürde zurück, ehe sie überhaupt anfangen."
+        },
+        {
+          "letter": "h",
+          "text": "Ausgerechnet eine fremde Sprache hat mir die eigene durchschaubar gemacht."
+        },
+        {
+          "letter": "i",
+          "text": "Statt umfassender Kenntnisse genügt, was im jeweiligen Fach tatsächlich gebraucht wird."
+        },
+        {
+          "letter": "j",
+          "text": "Auch die Vertrautheit mit anderen alten Sprachen verdient Anerkennung."
+        }
+      ],
+      "items": [
+        {
+          "no": "47",
+          "label": "Sprecherin 1",
+          "answer": "e"
+        },
+        {
+          "no": "48",
+          "label": "Sprecher 2",
+          "answer": "h"
+        },
+        {
+          "no": "49",
+          "label": "Sprecherin 3",
+          "answer": "b"
+        },
+        {
+          "no": "50",
+          "label": "Sprecher 4",
+          "answer": "j"
+        },
+        {
+          "no": "51",
+          "label": "Sprecherin 5",
+          "answer": "g"
+        },
+        {
+          "no": "52",
+          "label": "Sprecher 6",
+          "answer": "c"
+        },
+        {
+          "no": "53",
+          "label": "Sprecherin 7",
+          "answer": "i"
+        },
+        {
+          "no": "54",
+          "label": "Sprecher 8",
+          "answer": "a"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören eine Radiosendung. Sie hören die Sendung nur einmal. Entscheiden Sie beim Hören, welche Aussage (a, b oder c) am besten passt. Markieren Sie Ihre Lösungen für die Aufgaben 55–64 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 55–64. Sie haben dazu drei Minuten Zeit.",
+      "items": [
+        {
+          "no": "55",
+          "stem": "Das eingelagerte Saatgut dient vor allem dazu,",
+          "options": {
+            "a": "ausgestorbene Pflanzen wieder auszuwildern.",
+            "b": "heutigen Züchtungen neue Stärken zu verleihen.",
+            "c": "der Öffentlichkeit seltene Gewächse vorzuführen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "56",
+          "stem": "Der Wert alter Sorten besteht für Dr. Haverkamp in",
+          "options": {
+            "a": "ihrem unverfälschten Geschmack.",
+            "b": "ihrer zuverlässigen Ernte.",
+            "c": "ihrer Verschiedenartigkeit."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "57",
+          "stem": "Damit die Sammlung erhalten bleibt, müssen die Samen",
+          "options": {
+            "a": "bei immer tieferen Temperaturen gelagert werden.",
+            "b": "von Zeit zu Zeit aufs Feld zurückkehren.",
+            "c": "möglichst ungestört im Kühlhaus ruhen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "58",
+          "stem": "Auf den Versuchsfeldern fürchtet man am meisten",
+          "options": {
+            "a": "ungewollte Kreuzungen.",
+            "b": "gefräßige Schädlinge.",
+            "c": "anhaltende Trockenheit."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "59",
+          "stem": "Während der Belagerung Leningrads",
+          "options": {
+            "a": "wurden sämtliche Vorräte noch rechtzeitig fortgeschafft.",
+            "b": "verteilte das Institut seine Körner an die Hungernden.",
+            "c": "bezahlten Mitarbeiter ihre Pflichttreue mit dem Leben."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "60",
+          "stem": "Das Lager auf Spitzbergen",
+          "options": {
+            "a": "steht Fachleuten aus aller Welt offen.",
+            "b": "verwahrt Duplikate anderer Bestände.",
+            "c": "erprobt besonders kältefeste Pflanzen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "61",
+          "stem": "Zum ersten Mal zurückgefordert wurde Saatgut",
+          "options": {
+            "a": "wegen eines bewaffneten Konflikts.",
+            "b": "wegen eingedrungenen Schmelzwassers.",
+            "c": "wegen einer verheerenden Missernte."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "62",
+          "stem": "Angesichts des Klimawandels setzt Dr. Haverkamp auf",
+          "options": {
+            "a": "besonders ertragreiche Kultursorten.",
+            "b": "beschleunigte Verfahren im Labor.",
+            "c": "wild wachsende Artverwandte."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "63",
+          "stem": "Privatleute, die Samen bestellen,",
+          "options": {
+            "a": "müssen einem Verein angehören.",
+            "b": "erhalten nur geringe Mengen.",
+            "c": "haben ihren Bedarf zu begründen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "64",
+          "stem": "Als größtes Versäumnis betrachtet Dr. Haverkamp, dass",
+          "options": {
+            "a": "die Eigenschaften der Proben kaum erfasst sind.",
+            "b": "die Herkunft der meisten Samen ungeklärt bleibt.",
+            "c": "es an geeigneten Kühlräumen mangelt."
+          },
+          "answer": "a"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören einen Vortrag. Sie hören den Vortrag nur einmal. Sie haben Handzettel mit den Folien der Präsentation erhalten. Schreiben Sie die fehlenden Informationen stichwortartig in die freien Zeilen 65–74 in der rechten Spalte.",
+      "exampleNote": "Die Lösung 0 ist ein Beispiel.",
+      "readNote": "Lesen Sie jetzt die Stichworte. Sie haben dazu eine Minute Zeit.",
+      "finalNote": "Sie haben jetzt fünf Minuten Zeit, Ihre Antworten zu den Aufgaben 65–74 auf den Antwortbogen zu übertragen.",
+      "exampleAnswer": "Stoffe machen Geschichte",
+      "slides": [
+        {
+          "title": "Ringvorlesung",
+          "lines": [
+            {
+              "no": "0",
+              "bullet": false,
+              "dash": false,
+              "text": "„…“"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Thema heute: Blau – eine Farbe macht Karriere"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Referentin: Dr. Judith Seeberg, Kulturhistorikerin"
+            }
+          ]
+        },
+        {
+          "title": "Eine Farbe ohne Namen",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Homer: Das Meer ist „weinfarben“."
+            },
+            {
+              "no": "65",
+              "bullet": true,
+              "dash": false,
+              "text": "wofür Blau in Rom stand: …"
+            }
+          ]
+        },
+        {
+          "title": "Blau aus Stein",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Lapislazuli aus Afghanistan"
+            },
+            {
+              "no": "66",
+              "bullet": true,
+              "dash": false,
+              "text": "„Ultramarin“ heißt wörtlich: …"
+            },
+            {
+              "no": "67",
+              "bullet": true,
+              "dash": false,
+              "text": "wofür Maler das Pigment meist aufsparten: …"
+            }
+          ]
+        },
+        {
+          "title": "Blau aus Pflanzen",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Färberwaid aus Thüringen"
+            },
+            {
+              "no": "68",
+              "bullet": true,
+              "dash": false,
+              "text": "wahrer Grund für das Indigoverbot von 1577: …"
+            }
+          ]
+        },
+        {
+          "title": "Blau durch Zufall",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Berliner Blau, um 1706"
+            },
+            {
+              "no": "69",
+              "bullet": true,
+              "dash": false,
+              "text": "was Diesbach eigentlich herstellen wollte: …"
+            },
+            {
+              "no": "70",
+              "bullet": true,
+              "dash": false,
+              "text": "heutige Verwendung in der Medizin: …"
+            }
+          ]
+        },
+        {
+          "title": "Der künstliche Indigo",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Baeyer, BASF, Verkauf ab 1897"
+            },
+            {
+              "no": "71",
+              "bullet": true,
+              "dash": false,
+              "text": "was den Durchbruch auslöste: …"
+            },
+            {
+              "no": "72",
+              "bullet": true,
+              "dash": false,
+              "text": "Folge in Indien: …"
+            }
+          ]
+        },
+        {
+          "title": "Blau in Natur und Kunst",
+          "lines": [
+            {
+              "no": "73",
+              "bullet": true,
+              "dash": false,
+              "text": "Fachbegriff für Farben ohne Farbstoff: …"
+            },
+            {
+              "no": "74",
+              "bullet": true,
+              "dash": false,
+              "text": "was kräftiges Blau auf alten Bildern verrät: …"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "65",
+          "solution": "Barbaren / keltische Krieger (Feinde)"
+        },
+        {
+          "no": "66",
+          "solution": "(von) jenseits des Meeres"
+        },
+        {
+          "no": "67",
+          "solution": "Mantel der Maria (Mutter Gottes)"
+        },
+        {
+          "no": "68",
+          "solution": "Schutz der einheimischen Waidbauern („zerfrisst die Stoffe“ ist falsch)"
+        },
+        {
+          "no": "69",
+          "solution": "rotes Pigment / rote Farbe"
+        },
+        {
+          "no": "70",
+          "solution": "Gegenmittel bei Vergiftungen (Cäsium, Thallium)"
+        },
+        {
+          "no": "71",
+          "solution": "zerbrochenes Thermometer / Quecksilber"
+        },
+        {
+          "no": "72",
+          "solution": "Zusammenbruch des Indigoanbaus (auch „Bauern verloren ihre Lebensgrundlage“)"
+        },
+        {
+          "no": "73",
+          "solution": "Strukturfarben (Fachbegriff erforderlich)"
+        },
+        {
+          "no": "74",
+          "solution": "was dem Auftraggeber am wichtigsten war (auch „die wichtigste Stelle im Bild“)"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "instruction": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.",
+    "minWords": 350,
+    "minutes": 70,
+    "themes": [
+      {
+        "no": "1",
+        "paragraphs": [
+          "In einem Seminar zur Wissenschaftsethik wird diskutiert, ob Plagiate in Doktorarbeiten nach zehn Jahren verjähren sollten, sodass der Titel erhalten bleibt.",
+          "Erörtern Sie Vor- und Nachteile einer solchen Frist, greifen Sie die Zitate auf und beziehen Sie eigene Erfahrungen ein. Ziehen Sie ein begründetes Fazit."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Auch in der Wissenschaft muss irgendwann Ruhe einkehren.“",
+          "„Ein fremder Gedanke wird mit den Jahren nicht zum eigenen.“"
+        ],
+        "model": {
+          "title": "Verjährt ein gestohlener Gedanke?",
+          "paragraphs": [
+            "Ein Doktortitel öffnet Türen, in der Wissenschaft ebenso wie in Unternehmen und in der Politik. Umso größer ist das Aufsehen, wenn sich Jahre später herausstellt, dass Teile einer Arbeit abgeschrieben wurden. Bislang kann ein erschlichener Titel grundsätzlich auch nach Jahrzehnten noch aberkannt werden. Ob eine Verjährungsfrist von zehn Jahren gerechter wäre, soll im Folgenden untersucht werden.",
+            "Für eine solche Frist spricht zunächst der Vergleich mit anderen Rechtsgebieten. Selbst ein einfacher Diebstahl verjährt in Deutschland nach fünf Jahren, weil Beweise mit der Zeit an Wert verlieren und weil auch Schuldige irgendwann Klarheit über ihre Zukunft haben sollen. In diesem Sinne lässt sich das erste Zitat verstehen. Hinzu kommt, dass sich die Maßstäbe gewandelt haben. Was heute als schwerer Verstoß gilt, wurde vor vierzig Jahren mitunter als Nachlässigkeit behandelt, und Programme, die jede übernommene Zeile aufspüren, gab es damals noch nicht. Eine rückwirkende Bewertung nach heutigen Regeln könnte deshalb unfair sein.",
+            "Dem ist entgegenzuhalten, dass es hier nicht um eine Strafe geht. Mit der Aberkennung wird lediglich festgestellt, dass eine Voraussetzung für den Titel niemals erfüllt war, und daran ändert sich, wie das zweite Zitat betont, auch nach Jahren nichts. Eine Frist würde zudem gerade diejenigen belohnen, die ihre Täuschung lange genug verbergen. Benachteiligt wären alle, die ehrlich gearbeitet und dafür womöglich eine schlechtere Note in Kauf genommen haben. Nicht zuletzt lebt die Wissenschaft davon, dass man sich auf veröffentlichte Arbeiten verlassen kann, gleichgültig, wie alt sie sind.",
+            "Wie sehr ein solcher Fall das Vertrauen erschüttert, habe ich als studentische Hilfskraft erlebt. Beim Überprüfen einer Literaturliste stieß ich auf einen Aufsatz, der seitenweise mit einer älteren polnischen Veröffentlichung übereinstimmte. Der Verfasser war längst im Ruhestand, und niemand wollte ihm schaden. Trotzdem war die Erleichterung groß, als die Zeitschrift den Beitrag mit einem Hinweis versah, denn seither ist geklärt, von wem der Gedanke tatsächlich stammt.",
+            "Insgesamt überzeugt mich eine starre Frist nicht, eine Unterscheidung nach der Schwere des Verstoßes dagegen durchaus. Bei vereinzelten unsauberen Zitaten sollte nach zehn Jahren kein Verfahren mehr eröffnet werden. Wer hingegen ganze Kapitel übernommen hat, dürfte sich auf den Ablauf der Zeit nicht berufen können. In beiden Fällen müsste öffentlich vermerkt werden, welche Stellen von anderen stammen. So würde tatsächlich Ruhe einkehren, allerdings nicht auf Kosten der Wahrheit."
+          ],
+          "hint": "Textsorte Erörterung für ein Seminar. Aufbau: Einleitung mit Bedeutung des Titels und Leitfrage – Argumente für die Frist mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – eigene Erfahrung als studentische Hilfskraft – Fazit mit einer Abstufung nach der Schwere des Verstoßes. Sprachliche Mittel: sachlicher Stil mit Passiv und passivähnlichen Formen (soll … untersucht werden, lässt sich … verstehen, ist entgegenzuhalten), Konjunktiv II (wäre, würde, könnte, dürfte, müsste), Nominalstil (Aberkennung, Bewertung, Unterscheidung), feste Verbindungen (in Kauf nehmen, sich berufen auf, auf Kosten), Konnektoren der Abwägung (zunächst, hinzu kommt, zudem, nicht zuletzt, hingegen, insgesamt). Umfang: 370 Wörter."
+        }
+      },
+      {
+        "no": "2",
+        "paragraphs": [
+          "An Ihrer Hochschule sollen Studierende künftig statt einer schriftlichen Abschlussarbeit auch einen Podcast, einen Film oder eine Ausstellung einreichen dürfen. Das Campusmagazin bittet um Beiträge.",
+          "Nehmen Sie persönlich Stellung: Legen Sie dar, was für und was gegen diese Möglichkeit spricht, beziehen Sie die Zitate ein und begründen Sie Ihre Meinung."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Wer etwas begriffen hat, braucht dafür keine Fußnoten.“",
+          "„Ohne Text keine Wissenschaft.“"
+        ],
+        "model": {
+          "title": "Abgabe in Stereo",
+          "paragraphs": [
+            "Meine Großmutter hat alles gelesen, was ich je geschrieben habe, vom Schulaufsatz bis zum Praktikumsbericht. Bei meiner Hausarbeit über Lärm in Städten ist sie auf Seite drei eingeschlafen. Als ich ihr denselben Stoff als Tonaufnahme vorspielte, mit quietschenden Straßenbahnen und zwei Nachbarinnen, die über einen Presslufthammer hinweg streiten, wollte sie danach alles noch einmal hören. Deshalb hat mich die Idee unserer Hochschule sofort neugierig gemacht.",
+            "Dafür spricht aus meiner Sicht eine ganze Menge. Die wenigsten von uns werden später Aufsätze für Fachzeitschriften schreiben. Viele müssen dagegen Menschen etwas erklären, die weder Zeit noch Vorkenntnisse haben, und genau das übt man mit einem Film oder einer Ausstellung. Wer ein schwieriges Thema in zwanzig Minuten verständlich machen will, merkt außerdem ziemlich schnell, was er selbst noch nicht verstanden hat. So lese ich auch das erste Zitat: Fußnoten beweisen noch lange nicht, dass jemand nachgedacht hat.",
+            "Andererseits wäre es zu einfach, das zweite Zitat als altmodisch abzutun. Einen Text kann man Satz für Satz überprüfen, einen Podcast nicht. Wenn eine angenehme Stimme behauptet, eine Studie habe etwas bewiesen, nicken alle, und niemand fragt nach der Seitenzahl. Dazu kommt die Frage der Gerechtigkeit. Wer ein teures Mikrofon und eine Freundin beim Radio hat, liefert vermutlich ein glänzenderes Ergebnis ab als jemand, der nachts in der WG-Küche aufnimmt. Und wie vergleicht man am Ende einen Film mit achtzig Seiten über mittelalterliches Erbrecht?",
+            "Ich bin trotzdem dafür, allerdings nicht um jeden Preis. Wer eine solche Form wählt, sollte zusätzlich etwa fünfzehn Seiten schreiben, auf denen Fragestellung, Methode und sämtliche Quellen nachzulesen sind. Bewertet werden müsste vor allem der Inhalt und nicht, wie professionell das Ganze klingt. Außerdem sollte die Hochschule Geräte verleihen und eine Einführung anbieten. Dann hätten alle dieselben Voraussetzungen, und niemand könnte behaupten, hier suche sich jemand den bequemsten Weg zum Abschluss.",
+            "Bequem wäre er ohnehin nicht. Für meine acht Minuten über Straßenlärm habe ich länger gebraucht als für die gesamte Hausarbeit, und die Straßenbahn musste ich viermal aufnehmen, weil ständig jemand ins Mikrofon hustete. Gelernt habe ich dabei mehr als in manchem Seminar, vor allem, wie viel man weglassen muss, damit etwas hängen bleibt. Meine Großmutter fragt übrigens schon, wann die Fortsetzung kommt."
+          ],
+          "hint": "Textsorte persönliche Stellungnahme für ein Campusmagazin. Aufbau: persönlicher Einstieg mit der Großmutter – Argumente dafür mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – eigene Position mit Bedingungen – Rückgriff auf den Einstieg im Schluss. Sprachliche Mittel: Ich-Perspektive und wertende Ausdrücke (aus meiner Sicht, wäre es zu einfach, nicht um jeden Preis), anschauliche Beispiele, rhetorische Frage (Und wie vergleicht man …?), Konjunktiv II (sollte, müsste, hätten, könnte), Konjunktiv I in der Redewiedergabe (habe … bewiesen, suche sich), Satzklammer mit vorangestelltem Partizip (Bewertet werden müsste, Gelernt habe ich). Umfang: 360 Wörter."
+        }
+      }
+    ]
+  },
+  "muendlich": {
+    "teil1": [
+      {
+        "who": "A",
+        "themes": [
+          "Stellen Sie ein historisches Ereignis vor, das Ihr Heimatland bis heute prägt. Warum ist es für die Menschen dort so wichtig?",
+          "Sollten Restaurants eine Gebühr verlangen dürfen, wenn Gäste trotz Reservierung nicht erscheinen? Begründen Sie Ihre Meinung und gehen Sie auch auf Gegenargumente ein."
+        ]
+      },
+      {
+        "who": "B",
+        "themes": [
+          "Erklären Sie, worauf man in Ihrem Heimatland beim Schenken achten sollte. Was ist üblich, und was vermeidet man besser?",
+          "Sollte es ein gesetzliches Mindestalter für die Nutzung sozialer Netzwerke geben? Begründen Sie Ihre Meinung."
+        ]
+      },
+      {
+        "who": "C",
+        "themes": [
+          "Stellen Sie ein Hausmittel vor, das in Ihrem Heimatland bei Krankheiten verwendet wird. Was halten Sie davon?",
+          "Sollten alte Gebäude auch dann erhalten werden, wenn ein Neubau billiger wäre? Begründen Sie Ihre Meinung."
+        ]
+      }
+    ],
+    "teil2": [
+      {
+        "no": "1",
+        "text": "„Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar.“",
+        "author": "Paul Klee, 1879–1940, Maler"
+      },
+      {
+        "no": "2",
+        "text": "„Überhaupt hat der Fortschritt das an sich, dass er viel größer ausschaut, als er wirklich ist.“",
+        "author": "Johann Nestroy, 1801–1862, Dramatiker und Schauspieler"
+      },
+      {
+        "no": "3",
+        "text": "„Es ist des Lernens kein Ende.“",
+        "author": "Robert Schumann, 1810–1856, Komponist"
+      }
+    ]
+  },
+  "notes": "Aus den Inhaltsdateien des Generators gebaut (portal.py, Modelltest XI); hoertexte und muster stammen aus derselben Quelle.",
+  "index": {
+    "short": "Der Himmel aus Bronze · Monatlich kündbar · Ein Name, auf den man zählen kann",
+    "lesen": {
+      "t1": "Der Himmel aus Bronze",
+      "t2": "Monatlich kündbar",
+      "t3": "Im Schlaf erreichbar – was die Forschung über das Träumen weiß",
+      "sb": "Ein Name, auf den man zählen kann"
+    },
+    "hoeren": {
+      "t1": "Latein als Studienvoraussetzung – sinnvoll oder überholt?",
+      "t2": "Alte Sorten in der Genbank",
+      "t3": "Blau – eine Farbe macht Karriere"
+    },
+    "schreiben": {
+      "t1": "Verjährung von Plagiaten in Doktorarbeiten?",
+      "t2": "Podcast oder Film statt schriftlicher Abschlussarbeit?"
+    },
+    "sprechen": {
+      "t1": [
+        {
+          "who": "A",
+          "topics": [
+            "Prägendes historisches Ereignis",
+            "Gebühr bei Nichterscheinen im Restaurant"
+          ]
+        },
+        {
+          "who": "B",
+          "topics": [
+            "Schenken im Heimatland",
+            "Mindestalter für soziale Netzwerke"
+          ]
+        },
+        {
+          "who": "C",
+          "topics": [
+            "Hausmittel aus dem Heimatland",
+            "Erhalt alter Gebäude"
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "no": "1",
+          "author": "Paul Klee"
+        },
+        {
+          "no": "2",
+          "author": "Johann Nestroy"
+        },
+        {
+          "no": "3",
+          "author": "Robert Schumann"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Latein als Studienvoraussetzung – sinnvoll oder überholt?“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Ich studiere Geschichte auf Lehramt und hatte in der Schule nie Latein. Bei der Einschreibung hieß es, das könne man ganz bequem nebenher nachholen. Von bequem konnte überhaupt keine Rede sein. Drei Semester lang saß ich viermal pro Woche abends im Sprachkurs und habe Deklinationen gepaukt, während meine eigentlichen Seminare auf der Strecke blieben. Beim ersten Versuch bin ich auch noch durchgefallen. Inzwischen habe ich das Zeugnis in der Tasche, nur sitze ich jetzt im Oberseminar mit Leuten, die lange nach mir angefangen haben, und meine staatliche Förderung läuft im Sommer aus. Uninteressant fand ich den Stoff übrigens gar nicht. Aber hätte mir vorher jemand ehrlich gesagt, was da auf mich zukommt, dann hätte ich ganz anders geplant."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Dass ich mich freiwillig in einen Lateinkurs gesetzt habe, konnte in meinem Freundeskreis niemand verstehen. Eigentlich wollte ich nur ein halbes Jahr Wartezeit überbrücken. Und dann ist mir etwas Merkwürdiges passiert. Ich bin in Hannover aufgewachsen und habe immer nach Gefühl geschrieben, meistens sogar richtig. Aber warum es in einem Satz den oder dem heißen muss, hätte ich keinem Menschen erklären können. Erst als ich einen lateinischen Satz Wort für Wort auseinandernehmen musste, habe ich begriffen, was ein Dativ überhaupt leistet. Seitdem lese ich auch deutsche Texte viel genauer als früher. Zur Pflicht machen würde ich das trotzdem für niemanden. Mir hat es die Augen für etwas geöffnet, was ich mein Leben lang benutzt habe, ohne jemals hinzusehen."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "Ich unterrichte die Geschichte des Mittelalters, und jedes Jahr fragt mich jemand, warum man die Urkunden nicht einfach auf Deutsch lesen dürfe. Übersetzen könne das neuerdings doch sogar der Computer. Neulich habe ich dem Kurs deshalb drei Fassungen desselben Satzes gezeigt. In der ersten war von einem Diener die Rede, in der zweiten von einem Sklaven und in der dritten von einem Beamten. Im Original steht dort ein einziges Wort, und was es im zwölften Jahrhundert bedeutete, darüber streitet man seit Generationen. Kennt man nur eine der drei Fassungen, merkt man davon nichts. Man hält für eine Tatsache, was in Wahrheit ein anderer entschieden hat. Genau deshalb bestehe ich darauf, dass alle bei mir die Sprache lernen, auch wenn ich mich damit nicht gerade beliebt mache."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Ich komme aus Taiwan und studiere hier im Master Philosophie. Klassisches Chinesisch habe ich fast zehn Jahre lang gelernt, das spielt bei uns ungefähr die Rolle, die in Europa das Lateinische spielt. Ich kann damit Texte lesen, die deutlich älter sind als Cäsar. Als ich das im Prüfungsamt erwähnte, hat die Sachbearbeiterin freundlich genickt und mir anschließend das Formular für den Lateinkurs in die Hand gedrückt. Eine Ausnahme sei leider nicht vorgesehen. Also lerne ich jetzt auf Deutsch, meiner dritten Fremdsprache, auch noch eine vierte. Dass man für die europäische Philosophie alte Texte im Original lesen muss, leuchtet mir vollkommen ein. Nur schreibe ich meine Abschlussarbeit über einen chinesischen Denker. Warum zählt dann nicht, was ich längst beherrsche?"
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "In meiner Beratung sitzen jedes Frühjahr junge Leute, die sich für Archäologie, Theologie oder Romanistik begeistern. Das Gespräch läuft wunderbar, bis wir bei den alten Sprachen ankommen. Dann wird es still. Kürzlich war jemand da, der seit seinem zwölften Lebensjahr bei Ausgrabungen mithilft und mehr über römische Keramik weiß als mancher im Master. An seiner Schule hatte es Latein gar nicht gegeben. Heute macht er eine Ausbildung zum Bankkaufmann. Abgelehnt hat ihn niemand, er hat sich schlicht nicht beworben. Solche Fälle tauchen in keiner Statistik auf, und deshalb hält man das Problem in den Instituten vermutlich für eine Erfindung. Ich erlebe es mindestens dreimal im Monat, und jedes Mal ärgere ich mich, dass ich diesen Menschen nichts anderes anbieten kann als einen Abendkurs."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "In der Schule habe ich Latein gehasst, das muss ich zugeben. Ständig Vokabeltests, strenge Noten und ein Lehrer kurz vor der Pensionierung. Nach dem Abitur habe ich mein Wörterbuch feierlich im Garten vergraben. Zwanzig Jahre später hat mich ein Kollege in einen Kreis mitgenommen, der sich donnerstags in einer Kneipe trifft und dort ausschließlich Latein spricht, über Fußball, Kindererziehung und das Wetter. Ich habe den ganzen Abend Tränen gelacht. Inzwischen gehe ich seit vier Jahren hin und lese nebenbei sogar Gedichte von Ovid, wenn auch ziemlich langsam. Ich bin Bauingenieur, beruflich bringt mir das überhaupt nichts. Und wahrscheinlich ist genau das der Grund, warum ich so viel Freude daran habe. Niemand fragt mich ab, und niemand verteilt irgendwelche Punkte."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "Ich leite ein Institut für Romanistik, und wir haben vor drei Jahren etwas beschlossen, was uns manche Kollegen bis heute übel nehmen. Bis dahin mussten bei uns alle die große staatliche Prüfung ablegen, mit Cicero, Stilmitteln und allem, was dazugehört. Nur braucht bei uns eigentlich niemand Cicero. Unsere Leute sollen verstehen, wie aus dem gesprochenen Latein das Französische geworden ist, und sie sollen einfache alte Texte mit dem Wörterbuch lesen können. Dafür haben wir einen eigenen Kurs entwickelt, der zwei Semester dauert und eng mit den Seminaren verzahnt ist. Ganz abschaffen wollten wir die Sprache nämlich nie. Seither brechen deutlich weniger ab, und in den Hausarbeiten wird sogar häufiger aus alten Quellen zitiert als früher."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Als Personalleiter einer mittelgroßen Firma bekomme ich jedes Jahr ein paar Hundert Bewerbungen auf den Tisch. Wenn da irgendwo das Latinum erwähnt wird, schaue ich tatsächlich genauer hin, obwohl bei uns natürlich kein Mensch Latein spricht. Mein früherer Chef hielt das für reine Eitelkeit. Mir geht es aber um etwas ganz anderes. Wer sich jahrelang durch eine Grammatik arbeitet, die einem im Alltag nirgends begegnet, der bleibt wahrscheinlich auch dann am Schreibtisch sitzen, wenn ein Projekt zäh wird. Dasselbe gilt übrigens für jemanden, der einen Marathon gelaufen ist oder ein schwieriges Instrument gelernt hat. Was davon inhaltlich hängen bleibt, ist mir ziemlich egal. Fragen Sie mich bloß nicht nach den Vokabeln, ich selbst habe sie alle wieder vergessen."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Fragen an die Wissenschaft“",
+      "cast": "Dorothea Imhoff, Moderatorin · Dr. Konrad Haverkamp, Agrarbiologe",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Guten Abend und herzlich willkommen bei „Fragen an die Wissenschaft“. In einem unscheinbaren Gebäude lagern bei minus achtzehn Grad weit über hunderttausend Proben von Getreide, Gemüse und Heilpflanzen, sorgfältig beschriftet und luftdicht verschlossen. Verantwortlich für diesen Schatz ist Dr. Konrad Haverkamp, der eine der größten Genbanken Europas leitet und uns heute Abend Einblick in seine Arbeit gewährt. Herr Haverkamp, sind Sie eine Art Museumsdirektor für vergessenes Gemüse?"
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Der Vergleich schmeichelt mir, trifft die Sache jedoch nur zur Hälfte, denn ein Museum bewahrt seine Schätze für die Betrachter auf, während wir sie verschicken. Tausende von Samentütchen verlassen jedes Jahr unser Haus, hauptsächlich in Richtung Pflanzenzüchtung, wo man nach Eigenschaften sucht, die den modernen Hochleistungssorten fehlen, beispielsweise nach Widerstandskraft gegen einen bestimmten Pilz. Ausgestorbene Pflanzen in die freie Natur zurückzubringen, gehört übrigens nicht zu unseren Aufgaben."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Zahlreiche Menschen schwärmen von alten Sorten, weil früher angeblich alles besser geschmeckt hat. Haben wir mit den modernen Züchtungen demnach einen schlechten Tausch gemacht?"
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Da muss ich die Nostalgiker enttäuschen. Etliche alte Sorten schmecken fade, sind anfällig für Krankheiten oder brachten so geringe Erträge, dass früher ganze Landstriche hungerten. Unverzichtbar sind sie aus einem anderen Grund, nämlich weil keine der anderen gleicht. Heutzutage wächst auf Tausenden von Hektar praktisch dieselbe Pflanze, und wenn eine Krankheit die eine erwischt, erwischt sie zwangsläufig alle."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Minus achtzehn Grad herrschen in meiner Tiefkühltruhe zu Hause ebenfalls. Bleiben die Samen unter solchen Bedingungen für alle Ewigkeit frisch, oder haben auch sie ein Verfallsdatum?"
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Unsterblich sind sie leider nicht. Ein Samenkorn lebt, auch wenn man es ihm nicht ansieht, und selbst in der Kälte altert es allmählich, woran auch noch tiefere Temperaturen grundsätzlich nichts ändern würden. Weizen hält bei uns mehrere Jahrzehnte durch, während Salat oder Zwiebeln deutlich früher aufgeben. Deshalb überprüfen wir regelmäßig, wie viele Körner noch keimen, und sobald ihr Anteil unter einen bestimmten Wert sinkt, säen wir die betreffende Sorte aus und ernten frisches Saatgut."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das klingt beinahe nach gewöhnlicher Gartenarbeit, wie sie jeder Kleingärtner von seinem eigenen Gemüsebeet kennt. Worin besteht dabei die eigentliche Schwierigkeit?"
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Uns darf nicht der kleinste Fehler unterlaufen. Stellen Sie sich vor, auf benachbarten Beeten blühen zwanzig verschiedene Kohlsorten, und eine Hummel fliegt vergnügt von einer zur anderen, dann hätten wir im Herbst zwanzig Mischlinge und keine einzige reine Sorte mehr. Deshalb wachsen solche Pflanzen bei uns in abgeschlossenen kleinen Gewächshäusern, in denen eigens eingesetzte Insekten die Bestäubung übernehmen. Schnecken und trockene Sommer ärgern uns natürlich auch, dagegen weiß man sich immerhin zu helfen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Entstanden sind solche Sammlungen lange vor unserer Zeit, und die wohl bewegendste Geschichte ereignete sich im belagerten Leningrad. Was hat sich dort während des Zweiten Weltkriegs abgespielt?"
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Der Botaniker Nikolai Wawilow hatte in der Stadt seit den Zwanzigerjahren die bedeutendste Samensammlung der damaligen Welt zusammengetragen. Als die Wehrmacht Leningrad 1941 einschloss, war es für einen vollständigen Abtransport zu spät. Ringsum verhungerten Hunderttausende, während in den Regalen des Instituts tonnenweise Reis, Erbsen und Kartoffeln lagen. Die Angestellten haben davon weder gegessen noch irgendetwas herausgegeben, obwohl mehrere von ihnen schließlich selbst an Entkräftung starben."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Das macht einen sprachlos, und vermutlich erklärt es auch, weshalb in Ihrer Branche so großer Wert auf Sicherheit gelegt wird. Damit sind wir bei jenem Ort, den inzwischen fast jeder aus den Nachrichten kennt, nämlich beim berühmten Saatgutlager auf Spitzbergen, tief in einem arktischen Berg. Ich stelle mir vor, dass sich Forschende aus aller Welt dort bedienen dürfen, sobald sie etwas Bestimmtes benötigen."
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Genau das dürfen sie nicht. Dort wird weder geforscht noch gezüchtet, und die Kisten werden nicht einmal geöffnet. Herausgegeben werden sie ausschließlich an diejenige Einrichtung, von der sie eingeliefert worden sind. Auch wir haben einen beträchtlichen Teil unserer Samen ein zweites Mal abgefüllt und in die Arktis geschickt, für den Fall, dass bei uns einmal die Kühlung versagt oder ein Feuer ausbricht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Ist ein solcher Ernstfall denn jemals eingetreten?"
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Bedauerlicherweise ja, und zwar früher, als alle gehofft hatten. Für Schlagzeilen sorgte vor allem das Schmelzwasser, das 2016 in den Zugangstunnel eindrang, doch die Samen blieben damals vollkommen unversehrt. Der wirkliche Ernstfall lag da bereits ein Jahr zurück. In der Nähe von Aleppo hatte ein internationales Institut eine einzigartige Sammlung für Trockengebiete aufgebaut, zu der es im syrischen Bürgerkrieg den Zugang verlor. Mit einer Missernte hatte das also nichts zu tun. Inzwischen ist das zurückgeschickte Saatgut im Libanon und in Marokko erfolgreich vermehrt worden."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Vielerorts wird es heißer und trockener, und mancherorts fallen die Ernten bereits deutlich geringer aus. Können alte Sorten der Landwirtschaft dabei tatsächlich helfen, oder ist das eher eine schöne Hoffnung?"
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Durchaus, denn gerade unsere ertragreichsten Züchtungen vertragen Trockenheit häufig besonders schlecht. Am meisten verspreche ich mir allerdings von den wilden Verwandten unserer Kulturpflanzen, unscheinbaren Gräsern, die seit Jahrtausenden auf steinigen Hängen überleben, ohne dass sich jemals ein Mensch um sie gekümmert hätte. Von ihnen lässt sich der Umgang mit Hitze und Wassermangel gewissermaßen abschauen. Bis daraus eine brauchbare Sorte entsteht, vergehen freilich zehn bis fünfzehn Jahre, und auch neue Laborverfahren ersetzen diese Geduld nicht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Angenommen, ich möchte als begeisterte Hobbygärtnerin selbst etwas zum Erhalt beitragen. Darf ich mir bei Ihnen eigentlich ein paar Tomatensamen bestellen, oder ist das ausschließlich Fachleuten vorbehalten?"
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Das dürfen Sie, und Sie müssen dafür weder einem Verein beitreten noch erklären, was Sie damit vorhaben. Mehr als zwanzig oder dreißig Körner bekommt bei uns allerdings niemand, weil wir sonst ununterbrochen nachziehen müssten, zumal halb Deutschland pünktlich zum Frühlingsanfang seine Liebe zur Tomate entdeckt. Eine Garantie, dass Ihnen die Tomaten hinterher auch schmecken, gebe ich Ihnen ausdrücklich nicht."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Eine derart riesige Sammlung vollständig im Blick zu behalten, dürfte selbst für Sie kaum möglich sein."
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Damit treffen Sie einen wunden Punkt. Gewöhnlich kennen wir den Namen, den Herkunftsort und das Jahr, in dem eine Probe gesammelt wurde, und viel mehr leider nicht. Für neue Kühlräume findet sich erstaunlich leicht ein Geldgeber, denn die kann man feierlich einweihen und fotografieren. Personal, das jahrelang Pflanzen beobachtet und beschreibt, möchte dagegen kaum jemand bezahlen. Dabei gleicht eine unbeschriebene Sammlung einer Bibliothek, in der sämtliche Buchrücken leer sind."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Erlauben Sie mir noch eine persönliche Frage. Wie sind Sie selbst zu diesem ungewöhnlichen Beruf gekommen?"
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Durch einen Apfelbaum, um ehrlich zu sein. Er stand im Garten meiner Großeltern, und niemand konnte seine Sorte bestimmen. Als ihn ein Sturm entwurzelte, war sie unwiederbringlich verloren, und ich war elf Jahre alt und untröstlich."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Und was wächst heutzutage in Ihrem eigenen Garten?"
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Hauptsächlich Unkraut, denn im Sommer bin ich praktisch ununterbrochen auf den Versuchsfeldern unterwegs. Eine einzige Erbsensorte pflege ich dort mit Hingabe, obwohl sie mehlig schmeckt, schlecht trägt und außer von mir von niemandem geschätzt wird."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Was können unsere Hörerinnen und Hörer selbst tun, damit die Vielfalt auf unseren Tellern erhalten bleibt?"
+        },
+        {
+          "who": "Dr. Haverkamp",
+          "text": "Neugierig einkaufen, denn was niemand isst, wird irgendwann auch nicht mehr angebaut, und dann bleibt es tatsächlich nur noch bei uns im Kühlhaus."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Vielen Dank, Herr Haverkamp, und Ihnen zu Hause vielen Dank fürs Zuhören. Ich werde morgen auf dem Wochenmarkt nach etwas suchen, dessen Namen ich noch nie gehört habe."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Blau – eine Farbe macht Karriere“",
+      "cast": "Prof. Dr. Volker Merker, Moderator der Ringvorlesung · Dr. Judith Seeberg, Referentin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Liebe Studierende, sehr geehrte Gäste, ich begrüße Sie zur vierten Sitzung unserer Ringvorlesung „Stoffe machen Geschichte“. Nach Zucker, Gummi und Salz steht heute etwas auf dem Programm, was man weder essen noch anziehen, wohl aber sehen kann, nämlich eine Farbe. Unsere Referentin, die Kulturhistorikerin Dr. Judith Seeberg, hat ihr mehrere Bücher gewidmet. Frau Seeberg, bitte schön, Sie haben das Wort."
+          ],
+          "text": "Liebe Studierende, sehr geehrte Gäste, ich begrüße Sie zur vierten Sitzung unserer Ringvorlesung „Stoffe machen Geschichte“. Nach Zucker, Gummi und Salz steht heute etwas auf dem Programm, was man weder essen noch anziehen, wohl aber sehen kann, nämlich eine Farbe. Unsere Referentin, die Kulturhistorikerin Dr. Judith Seeberg, hat ihr mehrere Bücher gewidmet. Frau Seeberg, bitte schön, Sie haben das Wort."
+        },
+        {
+          "who": "Dr. Seeberg",
+          "paragraphs": [
+            "Vielen Dank, Herr Merker, und guten Abend. Wenn man Menschen in Europa nach ihrer Lieblingsfarbe fragt, liegt eine Antwort seit Jahrzehnten unangefochten an der Spitze, nämlich Blau. Der Himmel ist blau, das Meer ist blau, und niemand scheint daran etwas Besonderes zu finden. Bemerkenswert ist jedoch, dass ausgerechnet diese Farbe für Maler und Färber über Jahrtausende hinweg nahezu unerreichbar blieb, weil kaum ein anderer Farbton so kostbar, so umkämpft und so schwierig herzustellen war. Von dieser langen und mitunter abenteuerlichen Jagd möchte ich Ihnen heute berichten.",
+            "Beginnen wir in der Antike, die mit Blau auffallend wenig anzufangen wusste. In den Epen Homers erscheint das Meer weinfarben, blau dagegen nennt er es niemals, weshalb Gelehrte im 19. Jahrhundert ernsthaft darüber stritten, ob die Griechen farbenblind gewesen seien. Das waren sie selbstverständlich nicht, es fehlte ihnen lediglich eine eindeutige Bezeichnung. Bei den Römern hatte Blau sogar einen ausgesprochen schlechten Ruf. Mit blauer Farbe bemalten sich nämlich die keltischen Krieger, gegen die man in Britannien kämpfte, und so dachte man in Rom bei Blau unwillkürlich an Barbaren. Zu spüren bekamen das sogar Menschen mit blauen Augen, die in der Hauptstadt gern verspottet wurden.",
+            "Das schönste Blau des Mittelalters stammte aus dem Hochgebirge, denn im heutigen Afghanistan wird seit Jahrtausenden der Halbedelstein Lapislazuli abgebaut, den Karawanen und Handelsschiffe bis nach Venedig brachten. Zerrieben und in einem langwierigen Verfahren gereinigt, ergab er ein leuchtendes Pigment mit dem klangvollen Namen Ultramarin. Übersetzt bedeutet das nichts anderes als „jenseits des Meeres“, weil genau dort aus europäischer Sicht seine Heimat lag. Zeitweise kostete es mehr als Gold, worüber sich selbst der keineswegs mittellose Albrecht Dürer in seinen Briefen beklagte.",
+            "In Verträgen zwischen Malern und Auftraggebern wurde deshalb sorgfältig festgelegt, wie viel davon verwendet werden durfte. Vorbehalten blieb das teuerste Pigment meistens einer einzigen Figur. Dass wir uns die Mutter Gottes bis heute in einem blauen Mantel vorstellen, ist also nicht allein eine Frage des Glaubens, sondern auch eine Frage des Geldes. Wer sparen musste, griff zum billigeren Azurit, der sich im Lauf der Jahrhunderte jedoch häufig grünlich verfärbte, weshalb der Himmel auf manchen Gemälden mittlerweile aussieht, als ziehe gerade ein Unwetter auf.",
+            "Wer Stoffe färben wollte, musste sich mit etwas Bescheidenerem zufriedengeben. In Thüringen baute man auf riesigen Flächen Färberwaid an, eine unscheinbare, gelb blühende Pflanze, deren Blätter vergoren wurden und dabei bestialisch stanken. Reich wurden die Händler damit trotzdem, vor allem in Erfurt, dessen Universität zu einem erheblichen Teil mit den Gewinnen aus diesem Geschäft errichtet worden sein soll. Dass auch die Redewendung „blau machen“ auf die Arbeitspausen der Färber zurückgehe, wird bei Stadtführungen gern erzählt, ist wissenschaftlich jedoch umstritten. Im 16. Jahrhundert brachten dann portugiesische und später auch niederländische Schiffe den indischen Indigo nach Europa, der um ein Vielfaches kräftiger färbte. 1577 wurde diese sogenannte Teufelsfarbe im Heiligen Römischen Reich verboten, angeblich, weil sie die Stoffe zerfresse. In Wahrheit wollte man die einheimischen Waidbauern vor der übermächtigen Konkurrenz schützen, was auf Dauer gründlich misslang.",
+            "Den nächsten Fortschritt verdanken wir einem Missgeschick. Um 1706 wollte der Farbenhersteller Johann Jacob Diesbach in Berlin ein rotes Pigment anrühren. Weil ihm eine Zutat ausgegangen war, lieh er sie sich bei einem Alchemisten, ohne zu ahnen, dass dieser sie bereits verunreinigt hatte, und statt des erwarteten Rots setzte sich auf dem Boden des Gefäßes ein tiefes Blau ab. Preiswert und lichtbeständig, verbreitete sich das Berliner Blau innerhalb weniger Jahrzehnte über die ganze Welt, bis nach Japan, wo es den berühmten Holzschnitten von Hokusai ihre Farbe verlieh. Erstaunlicherweise begegnet es Ihnen heutzutage sogar im Krankenhaus. In Kapseln verabreicht, bindet es radioaktives Cäsium und das hochgiftige Thallium im Darm und dient deshalb als Gegenmittel bei Vergiftungen.",
+            "Übrig blieb der Indigo, an dem ein riesiges Geschäft hing, insbesondere für Uniformen und Arbeitskleidung. Der Chemiker Adolf von Baeyer, der später den Nobelpreis erhielt, stellte ihn im Labor her und entschlüsselte schließlich auch seinen Aufbau, doch sein Verfahren war für die Industrie viel zu teuer. Die Badische Anilin- und Sodafabrik investierte daraufhin siebzehn Jahre und achtzehn Millionen Goldmark in das Vorhaben, mehr als ihr gesamtes damaliges Grundkapital. Entscheidend war am Ende allerdings kein genialer Einfall, sondern ein zerbrochenes Thermometer. Das ausgelaufene Quecksilber beschleunigte ausgerechnet jene Reaktion, an der man jahrelang verzweifelt war.",
+            "1897 kam der künstliche Indigo in den Handel, und für die deutsche Industrie war er ein Triumph, auf der anderen Seite der Erde hingegen hatte er verheerende Auswirkungen. In Indien, das den Weltmarkt bis dahin beherrscht hatte, brach der Anbau innerhalb von anderthalb Jahrzehnten fast vollständig zusammen, und unzählige Bauern verloren ihre Lebensgrundlage. Diese Not war es übrigens auch, die 1917 einen in Indien noch wenig bekannten Rechtsanwalt namens Gandhi zu seinem ersten großen gewaltlosen Protest auf heimischem Boden bewegte.",
+            "Und wie hält es die Natur mit dieser Farbe? Blaue Tiere und Pflanzen sind verblüffend selten, und wo wir ihnen zu begegnen glauben, werden wir häufig getäuscht. Zerreibt man den Flügel eines blau schillernden Schmetterlings, bleibt lediglich bräunliches Pulver übrig, denn einen blauen Farbstoff enthält er überhaupt nicht. Winzige Unebenheiten auf der Oberfläche werfen das Licht so zurück, dass hauptsächlich der blaue Anteil unser Auge erreicht. Vergeblich sucht man einen blauen Farbstoff übrigens auch im Gefieder des Eisvogels und sogar in blauen Augen. In der Fachsprache heißen solche Farbtöne Strukturfarben, und inzwischen versucht die Industrie, dieses Prinzip für Lacke nachzuahmen, die niemals ausbleichen.",
+            "Abgeschlossen ist die Suche bis heute nicht. 2009 erhitzte eine Arbeitsgruppe in den Vereinigten Staaten verschiedene Metalloxide, weil sie neue Werkstoffe für die Elektronik entwickeln wollte, und holte völlig unerwartet ein strahlendes Blau aus dem Ofen. Es hält größter Hitze stand und bleicht nicht aus, kostet allerdings ein kleines Vermögen. Wieder einmal war also der Zufall der eigentliche Entdecker.",
+            "Damit komme ich zum Schluss. Was uns heutzutage als die selbstverständlichste aller Farben erscheint, ist das Ergebnis von Fernhandel, Verboten, Fehlversuchen und einer gehörigen Portion Glück. Wenn Sie das nächste Mal in einem Museum vor einem alten Gemälde stehen, habe ich deshalb einen Vorschlag für Sie. Beachten Sie die Gesichter zunächst überhaupt nicht, sondern suchen Sie diejenige Stelle, an der das Blau am kräftigsten leuchtet, denn genau dort befindet sich, was dem Auftraggeber am wichtigsten war. Herzlichen Dank für Ihre Aufmerksamkeit."
+          ],
+          "text": "Vielen Dank, Herr Merker, und guten Abend. Wenn man Menschen in Europa nach ihrer Lieblingsfarbe fragt, liegt eine Antwort seit Jahrzehnten unangefochten an der Spitze, nämlich Blau. Der Himmel ist blau, das Meer ist blau, und niemand scheint daran etwas Besonderes zu finden. Bemerkenswert ist jedoch, dass ausgerechnet diese Farbe für Maler und Färber über Jahrtausende hinweg nahezu unerreichbar blieb, weil kaum ein anderer Farbton so kostbar, so umkämpft und so schwierig herzustellen war. Von dieser langen und mitunter abenteuerlichen Jagd möchte ich Ihnen heute berichten. Beginnen wir in der Antike, die mit Blau auffallend wenig anzufangen wusste. In den Epen Homers erscheint das Meer weinfarben, blau dagegen nennt er es niemals, weshalb Gelehrte im 19. Jahrhundert ernsthaft darüber stritten, ob die Griechen farbenblind gewesen seien. Das waren sie selbstverständlich nicht, es fehlte ihnen lediglich eine eindeutige Bezeichnung. Bei den Römern hatte Blau sogar einen ausgesprochen schlechten Ruf. Mit blauer Farbe bemalten sich nämlich die keltischen Krieger, gegen die man in Britannien kämpfte, und so dachte man in Rom bei Blau unwillkürlich an Barbaren. Zu spüren bekamen das sogar Menschen mit blauen Augen, die in der Hauptstadt gern verspottet wurden. Das schönste Blau des Mittelalters stammte aus dem Hochgebirge, denn im heutigen Afghanistan wird seit Jahrtausenden der Halbedelstein Lapislazuli abgebaut, den Karawanen und Handelsschiffe bis nach Venedig brachten. Zerrieben und in einem langwierigen Verfahren gereinigt, ergab er ein leuchtendes Pigment mit dem klangvollen Namen Ultramarin. Übersetzt bedeutet das nichts anderes als „jenseits des Meeres“, weil genau dort aus europäischer Sicht seine Heimat lag. Zeitweise kostete es mehr als Gold, worüber sich selbst der keineswegs mittellose Albrecht Dürer in seinen Briefen beklagte. In Verträgen zwischen Malern und Auftraggebern wurde deshalb sorgfältig festgelegt, wie viel davon verwendet werden durfte. Vorbehalten blieb das teuerste Pigment meistens einer einzigen Figur. Dass wir uns die Mutter Gottes bis heute in einem blauen Mantel vorstellen, ist also nicht allein eine Frage des Glaubens, sondern auch eine Frage des Geldes. Wer sparen musste, griff zum billigeren Azurit, der sich im Lauf der Jahrhunderte jedoch häufig grünlich verfärbte, weshalb der Himmel auf manchen Gemälden mittlerweile aussieht, als ziehe gerade ein Unwetter auf. Wer Stoffe färben wollte, musste sich mit etwas Bescheidenerem zufriedengeben. In Thüringen baute man auf riesigen Flächen Färberwaid an, eine unscheinbare, gelb blühende Pflanze, deren Blätter vergoren wurden und dabei bestialisch stanken. Reich wurden die Händler damit trotzdem, vor allem in Erfurt, dessen Universität zu einem erheblichen Teil mit den Gewinnen aus diesem Geschäft errichtet worden sein soll. Dass auch die Redewendung „blau machen“ auf die Arbeitspausen der Färber zurückgehe, wird bei Stadtführungen gern erzählt, ist wissenschaftlich jedoch umstritten. Im 16. Jahrhundert brachten dann portugiesische und später auch niederländische Schiffe den indischen Indigo nach Europa, der um ein Vielfaches kräftiger färbte. 1577 wurde diese sogenannte Teufelsfarbe im Heiligen Römischen Reich verboten, angeblich, weil sie die Stoffe zerfresse. In Wahrheit wollte man die einheimischen Waidbauern vor der übermächtigen Konkurrenz schützen, was auf Dauer gründlich misslang. Den nächsten Fortschritt verdanken wir einem Missgeschick. Um 1706 wollte der Farbenhersteller Johann Jacob Diesbach in Berlin ein rotes Pigment anrühren. Weil ihm eine Zutat ausgegangen war, lieh er sie sich bei einem Alchemisten, ohne zu ahnen, dass dieser sie bereits verunreinigt hatte, und statt des erwarteten Rots setzte sich auf dem Boden des Gefäßes ein tiefes Blau ab. Preiswert und lichtbeständig, verbreitete sich das Berliner Blau innerhalb weniger Jahrzehnte über die ganze Welt, bis nach Japan, wo es den berühmten Holzschnitten von Hokusai ihre Farbe verlieh. Erstaunlicherweise begegnet es Ihnen heutzutage sogar im Krankenhaus. In Kapseln verabreicht, bindet es radioaktives Cäsium und das hochgiftige Thallium im Darm und dient deshalb als Gegenmittel bei Vergiftungen. Übrig blieb der Indigo, an dem ein riesiges Geschäft hing, insbesondere für Uniformen und Arbeitskleidung. Der Chemiker Adolf von Baeyer, der später den Nobelpreis erhielt, stellte ihn im Labor her und entschlüsselte schließlich auch seinen Aufbau, doch sein Verfahren war für die Industrie viel zu teuer. Die Badische Anilin- und Sodafabrik investierte daraufhin siebzehn Jahre und achtzehn Millionen Goldmark in das Vorhaben, mehr als ihr gesamtes damaliges Grundkapital. Entscheidend war am Ende allerdings kein genialer Einfall, sondern ein zerbrochenes Thermometer. Das ausgelaufene Quecksilber beschleunigte ausgerechnet jene Reaktion, an der man jahrelang verzweifelt war. 1897 kam der künstliche Indigo in den Handel, und für die deutsche Industrie war er ein Triumph, auf der anderen Seite der Erde hingegen hatte er verheerende Auswirkungen. In Indien, das den Weltmarkt bis dahin beherrscht hatte, brach der Anbau innerhalb von anderthalb Jahrzehnten fast vollständig zusammen, und unzählige Bauern verloren ihre Lebensgrundlage. Diese Not war es übrigens auch, die 1917 einen in Indien noch wenig bekannten Rechtsanwalt namens Gandhi zu seinem ersten großen gewaltlosen Protest auf heimischem Boden bewegte. Und wie hält es die Natur mit dieser Farbe? Blaue Tiere und Pflanzen sind verblüffend selten, und wo wir ihnen zu begegnen glauben, werden wir häufig getäuscht. Zerreibt man den Flügel eines blau schillernden Schmetterlings, bleibt lediglich bräunliches Pulver übrig, denn einen blauen Farbstoff enthält er überhaupt nicht. Winzige Unebenheiten auf der Oberfläche werfen das Licht so zurück, dass hauptsächlich der blaue Anteil unser Auge erreicht. Vergeblich sucht man einen blauen Farbstoff übrigens auch im Gefieder des Eisvogels und sogar in blauen Augen. In der Fachsprache heißen solche Farbtöne Strukturfarben, und inzwischen versucht die Industrie, dieses Prinzip für Lacke nachzuahmen, die niemals ausbleichen. Abgeschlossen ist die Suche bis heute nicht. 2009 erhitzte eine Arbeitsgruppe in den Vereinigten Staaten verschiedene Metalloxide, weil sie neue Werkstoffe für die Elektronik entwickeln wollte, und holte völlig unerwartet ein strahlendes Blau aus dem Ofen. Es hält größter Hitze stand und bleicht nicht aus, kostet allerdings ein kleines Vermögen. Wieder einmal war also der Zufall der eigentliche Entdecker. Damit komme ich zum Schluss. Was uns heutzutage als die selbstverständlichste aller Farben erscheint, ist das Ergebnis von Fernhandel, Verboten, Fehlversuchen und einer gehörigen Portion Glück. Wenn Sie das nächste Mal in einem Museum vor einem alten Gemälde stehen, habe ich deshalb einen Vorschlag für Sie. Beachten Sie die Gesichter zunächst überhaupt nicht, sondern suchen Sie diejenige Stelle, an der das Blau am kräftigsten leuchtet, denn genau dort befindet sich, was dem Auftraggeber am wichtigsten war. Herzlichen Dank für Ihre Aufmerksamkeit."
+        },
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Frau Seeberg, haben Sie vielen Dank für diesen farbenfrohen Vortrag. Liebe Gäste, wir kommen nun zu Ihren Fragen."
+          ],
+          "text": "Frau Seeberg, haben Sie vielen Dank für diesen farbenfrohen Vortrag. Liebe Gäste, wir kommen nun zu Ihren Fragen."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in B, Thema 1: Schenken in meinem Heimatland (338 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Ich möchte dir heute erklären, worauf man in meinem Heimatland beim Schenken achten sollte. Ich komme aus Südkorea, und auf das Thema hat mich ein Missgeschick gebracht. Kurz nach meiner Ankunft in Deutschland hat mich eine Kollegin in ihre neue Wohnung eingeladen. Ich habe ihr eine große Packung Toilettenpapier mitgebracht, hübsch verpackt natürlich. Sie hat sehr höflich gelächelt, aber ihr Gesicht werde ich nie vergessen.",
+        "Mein Vortrag hat drei Teile: Zuerst geht es um Geschenke mit einer besonderen Bedeutung, danach um Geld und zum Schluss um das, was man lieber lassen sollte.",
+        "Zum Einzug ist Toilettenpapier in Korea nämlich ein Klassiker. Die Rolle lässt sich leicht abwickeln, und genauso leicht soll im neuen Zuhause alles gelingen. Auch Waschmittel ist beliebt, weil sich der Wohlstand vermehren soll wie der Schaum. Vor der großen Aufnahmeprüfung für die Universität bekommen Jugendliche dagegen klebrige Reiskuchen oder Malzbonbons. Im Koreanischen bedeutet das Wort für „kleben“ nämlich zugleich „eine Prüfung bestehen“.",
+        "Bei Hochzeiten schenkt man meistens keine Gegenstände, sondern Geld, und zwar in einem weißen Umschlag, auf dem der eigene Name steht. Wie viel angemessen ist, hängt davon ab, wie nahe man sich steht. Viele Familien schreiben genau auf, wer wie viel gegeben hat, damit sie sich später in ähnlicher Höhe revanchieren können. Das klingt vielleicht unromantisch, ist im Grunde aber eine Form der gegenseitigen Hilfe, denn so eine Feier ist teuer.",
+        "Vorsichtig sein sollte man mit Schuhen. Wer seiner Partnerin Schuhe schenkt, muss nach einem alten Aberglauben damit rechnen, dass sie ihm davonläuft. Wichtig ist außerdem die Geste: Ein Geschenk überreicht man mit beiden Händen, und so nimmt man es auch entgegen. Ausgepackt wird es traditionell erst später, damit niemand seine Enttäuschung verbergen muss. Bei jüngeren Leuten ändert sich das allerdings gerade.",
+        "Mein Fazit lautet deshalb: Ein gutes Geschenk sagt in Korea oft weniger „Ich weiß, was dir gefällt“ als „Ich wünsche dir etwas“. Meiner Kollegin habe ich das inzwischen erklärt, und seitdem erzählt sie die Geschichte auf jeder Feier. Vielen Dank, dass du zugehört hast. Jetzt freue ich mich auf deine Fragen."
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Du hast uns gezeigt, dass Geschenke in Korea häufig einen Wunsch ausdrücken. Ausgegangen bist du von einem Missverständnis mit einer deutschen Kollegin, der du zum Einzug Toilettenpapier mitgebracht hast. Danach hast du erklärt, warum man vor Prüfungen klebrige Süßigkeiten verschenkt und wie das mit dem Geld bei Hochzeiten funktioniert. Außerdem hast du davor gewarnt, der Partnerin Schuhe zu kaufen, und beschrieben, wie man ein Geschenk überreicht. Besonders überrascht hat mich, dass Familien die Beträge aufschreiben. Zusammenfassend hast du gesagt, dass der gute Wunsch oft wichtiger ist als der persönliche Geschmack."
+        },
+        {
+          "who": "A",
+          "text": "Dazu habe ich gleich eine Frage. Setzt es die Leute nicht unter Druck, wenn jeder Betrag notiert wird?"
+        },
+        {
+          "who": "B",
+          "text": "Doch, manchmal schon. Wenn im Frühling fünf Freunde heiraten, wird es ziemlich teuer. Darüber beklagen sich viele, vor allem Berufsanfänger. Andererseits weiß man, dass man das Geld irgendwann in anderer Form zurückbekommt."
+        },
+        {
+          "who": "A",
+          "text": "Und was würdest du einer Deutschen heute zum Einzug mitbringen?"
+        },
+        {
+          "who": "B",
+          "text": "Brot und Salz, das habe ich inzwischen gelernt. Das ist ja im Grunde derselbe Gedanke, denn es soll im neuen Haus nie an etwas fehlen. Das Toilettenpapier lege ich aber trotzdem dazu."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 2: „Überhaupt hat der Fortschritt das an sich, dass er viel größer ausschaut, als er wirklich ist.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Nestroy sagt also nicht, dass es keinen Fortschritt gibt, sondern nur, dass er größer aussieht, als er ist. Ich denke da sofort an mein neues Smartphone. In der Werbung klang es nach einer Revolution, und jetzt schreibe ich damit genau dieselben Nachrichten wie vorher."
+        },
+        {
+          "who": "B",
+          "text": "Das Beispiel gefällt mir. Trotzdem finde ich den Satz ziemlich ungerecht. Meine Urgroßmutter hat zwei Geschwister durch eine Krankheit verloren, gegen die man heute einfach geimpft wird. Dieser Fortschritt sieht für mich nicht größer aus, als er ist, sondern eher kleiner, weil wir uns daran gewöhnt haben."
+        },
+        {
+          "who": "A",
+          "text": "Da ist etwas dran. Vielleicht muss man unterscheiden, wer über den Fortschritt spricht. Wer etwas verkaufen will, macht ihn größer, und wer davon profitiert, bemerkt ihn irgendwann nicht mehr."
+        },
+        {
+          "who": "B",
+          "text": "Genau. Dazu kommen die Fälle, in denen ein Problem gelöst wird und dabei ein neues entsteht. Das Auto hat uns beweglich gemacht, und jetzt stehen wir jeden Morgen im Stau."
+        },
+        {
+          "who": "A",
+          "text": "Dann wäre Nestroys Satz eher eine Warnung als ein Urteil. Wir sollen genauer hinschauen, bevor wir jubeln."
+        },
+        {
+          "who": "B",
+          "text": "So könnte man es sagen. Ich würde nur ergänzen, dass zu viel Skepsis auch gefährlich ist. Wenn niemand mehr an Verbesserungen glaubt, strengt sich auch keiner mehr dafür an."
+        },
+        {
+          "who": "A",
+          "text": "Das stimmt. Gerade beim Klimaschutz höre ich oft, es bringe ja sowieso nichts. Dabei ergeben viele kleine Schritte zusammen vielleicht doch einen großen."
+        },
+        {
+          "who": "B",
+          "text": "Dann sind wir uns einig: Fortschritt gibt es, man sollte ihn aber messen, statt ihn nur zu bestaunen."
+        }
+      ]
+    }
+  }
+}

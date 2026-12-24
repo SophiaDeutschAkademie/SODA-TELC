@@ -1,0 +1,1280 @@
+{
+  "id": 13,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden. Markieren Sie Ihre Lösungen für die Aufgaben 1–6 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "intro": "In einer wissenschaftshistorischen Zeitschrift lesen Sie den folgenden Artikel:",
+      "title": "Eine Eisenstange vor Gericht",
+      "paragraphs": [
+        "Jahrhundertelang galt der Blitz als Strafe des Himmels, gegen die kein Mensch etwas auszurichten vermochte. Gewitter gehörten damals zu den gefürchtetsten Naturerscheinungen überhaupt, zumal die meisten Häuser aus Holz errichtet und mit Stroh gedeckt waren. Sobald sich der Himmel bedrohlich verfinsterte, eilte der Küster daher in den Kirchturm und läutete ununterbrochen die geweihten Glocken. {{0}} Geholfen hat dieser gefährliche Brauch allerdings nie, vielmehr traf der Blitz mitunter ausgerechnet denjenigen, der pflichtbewusst an den nassen Seilen zog.",
+        "Um die Mitte des 18. Jahrhunderts wies der amerikanische Drucker und Naturforscher Benjamin Franklin nach, dass der vermeintliche Zorn Gottes in Wirklichkeit auf gewöhnlicher Elektrizität beruht. {{1}} Eine zugespitzte Eisenstange auf dem Dach, durch einen Draht mit dem feuchten Erdreich verbunden, sollte die gefährliche Ladung abfangen und unschädlich machen.",
+        "Unter Gelehrten fand dieser Gedanke überraschend schnell Anhänger, in weiten Teilen der Bevölkerung überwog hingegen das Misstrauen. {{2}} Andere befürchteten, die Metallspitzen zögen das Unheil überhaupt erst herbei, und machten sie obendrein für ausbleibenden Regen und schlechte Ernten verantwortlich.",
+        "In Deutschland erhielt 1769 die Hamburger Hauptkirche St. Jacobi als erstes Gebäude eine derartige Schutzvorrichtung. {{3}} Er hatte die Erfindung in England kennengelernt und nach seiner Rückkehr unermüdlich für sie geworben. Bald darauf überzeugten die Erfolge selbst hartnäckige Zweifler, denn der Glockenturm von San Marco in Venedig, den Blitze jahrhundertelang immer wieder schwer beschädigt hatten, blieb nach dem Einbau einer solchen Anlage 1776 dauerhaft verschont.",
+        "Wie erbittert andernorts noch Jahre später gestritten wurde, veranschaulicht ein Fall aus dem nordfranzösischen Saint-Omer. Dort ließ ein wohlhabender Rechtsanwalt, der sich leidenschaftlich für Naturwissenschaften begeisterte, 1780 eine Stange mit vergoldeter Spitze auf seinem Hausdach anbringen, über die bald die halbe Stadt sprach. {{4}} Dieser gab ihnen recht und ordnete an, das bedrohliche Gerät unverzüglich zu entfernen.",
+        "Der Hausbesitzer legte dagegen Berufung ein, und nach langwierigen Auseinandersetzungen übernahm 1783 ein fünfundzwanzigjähriger Kollege aus Arras seine Verteidigung. {{5}} Gedruckt fand es sogar im Ausland begeisterte Leser, und schließlich durfte die umstrittene Stange an ihren ursprünglichen Platz zurückkehren.",
+        "Der redegewandte Verteidiger, der damit seinen ersten bedeutenden Erfolg feierte, hieß übrigens Maximilien de Robespierre. {{6}} Weitgehend in Vergessenheit geraten ist darüber, dass dieselbe Laufbahn mit einem entschiedenen Einsatz für den Schutz von Menschenleben begonnen hatte."
+      ],
+      "sentences": [
+        {
+          "letter": "a",
+          "text": "Nachbarn, die um ihre Häuser bangten, wandten sich daraufhin an den Magistrat."
+        },
+        {
+          "letter": "b",
+          "text": "Aus dieser Erkenntnis leitete er einen ebenso schlichten wie kühnen Vorschlag ab."
+        },
+        {
+          "letter": "c",
+          "text": "Erst nach dessen Tod wagte es die Stadtverwaltung, dagegen einzuschreiten."
+        },
+        {
+          "letter": "d",
+          "text": "Ein Jahrzehnt später sollte er als treibende Kraft der Schreckensherrschaft Tausende auf die Guillotine schicken."
+        },
+        {
+          "letter": "e",
+          "text": "Durchgesetzt hatte sie gegen mancherlei Bedenken der Arzt Johann Albert Heinrich Reimarus."
+        },
+        {
+          "letter": "f",
+          "text": "In England setzte sich unterdessen die stumpfe Ausführung durch, weil König Georg III. sie für wesentlich ungefährlicher hielt als die ursprüngliche."
+        },
+        {
+          "letter": "g",
+          "text": "Manche Geistliche hielten es für Hochmut, dem Allmächtigen derart ins Handwerk zu pfuschen."
+        },
+        {
+          "letter": "h",
+          "text": "Vor Gericht hielt dieser ein flammendes Plädoyer für den Fortschritt, das seinen Namen schlagartig bekannt machte."
+        }
+      ],
+      "example": {
+        "letter": "z",
+        "text": "Ihr Klang sollte die bösen Mächte vertreiben, die man in den dunklen Wolken vermutete."
+      },
+      "items": [
+        {
+          "no": "1",
+          "answer": "b"
+        },
+        {
+          "no": "2",
+          "answer": "g"
+        },
+        {
+          "no": "3",
+          "answer": "e"
+        },
+        {
+          "no": "4",
+          "answer": "a"
+        },
+        {
+          "no": "5",
+          "answer": "h"
+        },
+        {
+          "no": "6",
+          "answer": "d"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie den folgenden Text. In welchem Textabsatz a–e finden Sie die Antworten auf die Fragen 7–12? Es gibt jeweils nur eine richtige Lösung. Jeder Absatz kann Antworten auf mehrere Fragen enthalten. Markieren Sie Ihre Lösungen für die Aufgaben 7–12 auf dem Antwortbogen.",
+      "title": "Wie zufrieden waren Sie?",
+      "sections": [
+        {
+          "letter": "a",
+          "text": "Vor zwei Wochen habe ich in einem Baumarkt einen Dichtungsring gekauft, und zwar für neunundachtzig Cent. Noch auf dem Parkplatz summte mein Telefon, denn das Unternehmen wollte unbedingt erfahren, wie ich mein „Einkaufserlebnis“ auf einer Skala von eins bis zehn einstufen würde. Nun gibt es zweifellos Erlebnisse, von denen ich meinen Enkeln einmal erzählen werde, doch dieser Dichtungsring gehört vermutlich nicht dazu. Seither führe ich eine Strichliste. Innerhalb von vierzehn Tagen erkundigten sich meine Zahnärztin, zwei Paketdienste, die Stadtbibliothek und ein Getränkeautomat nach meiner Zufriedenheit, und neben dem Waschbecken einer Autobahnraststätte warteten sogar fünf unterschiedlich gelaunte Gesichter darauf, von mir berührt zu werden. Ich habe mich für das mittlere entschieden, vorsichtshalber mit dem Ellenbogen. Lediglich das Finanzamt hält sich bislang vornehm zurück. Offenbar darf heutzutage nichts mehr geschehen, ohne dass anschließend jemand wissen möchte, wie es sich angefühlt hat."
+        },
+        {
+          "letter": "b",
+          "text": "Dabei möchte ich keineswegs behaupten, früher sei alles besser gewesen. Meine Großeltern verbrachten ihren ersten gemeinsamen Italienurlaub in einem Hotel, das ihnen das Reisebüro wegen des „unverbauten Meerblicks“ ans Herz gelegt hatte. Tatsächlich blickten sie vierzehn Tage lang auf einen Baukran, hinter dem sich gelegentlich etwas Blaues abzeichnete. Beschwert haben sie sich nie, bei wem denn auch, und im folgenden Sommer standen die nächsten Ahnungslosen auf demselben Balkon. Heutzutage hätte ein solcher Betrieb bereits nach drei Tagen ein verheerendes Zeugnis, womöglich mitsamt Beweisfoto, und kaum jemand fiele mehr darauf herein. Auch unseren Elektriker habe ich schließlich auf diesem Weg gefunden, und er hat sich als ausgesprochener Glücksfall erwiesen. Dass Kunden einander warnen können, statt sich allein auf Hochglanzprospekte verlassen zu müssen, gehört für mich durchaus zu den Errungenschaften des Internets."
+        },
+        {
+          "letter": "c",
+          "text": "Das funktioniert allerdings nur, solange die Urteile etwas taugen, und daran kommen mir zunehmend Zweifel. Auf den gängigen Portalen liegt mittlerweile beinahe alles zwischen 4,3 und 4,8 Sternen, der Toaster ebenso wie die Herzklinik. Fünf Sterne bedeuten längst nicht mehr, dass etwas hervorragend gewesen wäre, sondern lediglich, dass nichts explodiert ist. Hinzu kommt der florierende Handel mit erfundenem Lob, das sich inzwischen dutzendweise bestellen lässt. Wie mühelos damit Karriere zu machen ist, bewies 2017 ein junger Londoner, der seinen Gartenschuppen als exklusives Restaurant ausgab. Bekannte schwärmten im Internet von Gerichten, die es niemals gegeben hatte, und auf den appetitlichen Fotos war in Wirklichkeit vor allem Rasierschaum zu sehen. Nach einem halben Jahr führte der Schuppen auf einem großen Reiseportal die Rangliste sämtlicher Londoner Restaurants an, ohne jemals einen einzigen Gast bewirtet zu haben."
+        },
+        {
+          "letter": "d",
+          "text": "Schwerer wiegt für mich allerdings, welchen Schaden unsere unbekümmerten Daumen auf der anderen Seite anrichten. Neulich stand an einem stürmischen Sonntagabend ein durchnässter Kurierfahrer vor meiner Wohnungstür, überreichte mir ein lauwarmes Curry und bat mich beinahe flehentlich um die höchstmögliche Punktzahl. Unterschreite sein Durchschnitt einen bestimmten Wert, so teile ihm das Programm automatisch weniger Fahrten zu, und in diesem Monat habe bereits jemand seine Unpünktlichkeit gerügt, obwohl eine Brücke gesperrt gewesen sei. Erklären durfte er das niemandem, denn eine Spalte für gesperrte Brücken ist in dem System nicht vorgesehen. Früher musste ein Vorgesetzter, der jemanden entließ, ihm dabei wenigstens in die Augen sehen. Heutzutage erledigen wir das nebenbei auf dem Sofa, zwischen zwei Folgen einer Fernsehserie, und ahnen nicht einmal, dass wir soeben über die Miete eines Unbekannten abgestimmt haben."
+        },
+        {
+          "letter": "e",
+          "text": "Leider weiß ich aus eigener Erfahrung, wovon ich spreche. Im vergangenen Herbst habe ich einem Gasthof im Harz einen einzigen Stern verpasst, weil es drei Tage lang ununterbrochen geregnet hatte und ich entsprechend schlecht gelaunt war. Die Wirtin antwortete ausführlich und mit entwaffnender Höflichkeit, sie bedaure das Wetter außerordentlich, habe darauf aber trotz langjähriger Bemühungen keinen nennenswerten Einfluss. Noch am selben Abend löschte ich meinen Eintrag und schrieb ihr eine Postkarte. Seitdem befolge ich eine einfache Grundregel, die ich hiermit ausdrücklich zur Nachahmung empfehle. Hat es mir irgendwo geschmeckt, gehe ich in die Küche und bedanke mich, und hat mich etwas geärgert, erfährt es derjenige, der es ändern kann, und zwar von Angesicht zu Angesicht. Das kostet anfangs Überwindung, erspart aber sämtlichen Beteiligten die Sterne. Falls Ihnen diese Kolumne missfallen hat, klingeln Sie also bitte einfach an meiner Tür."
+        }
+      ],
+      "exampleLead": "In welchem Abschnitt …",
+      "example": {
+        "stem": "ermuntert der Autor dazu, Lob und Tadel unmittelbar auszusprechen?",
+        "answer": "e"
+      },
+      "itemsLead": "In welchem Abschnitt …",
+      "items": [
+        {
+          "no": "7",
+          "stem": "räumt der Autor ein, dass öffentliche Urteile vor Enttäuschungen schützen können?",
+          "answer": "b"
+        },
+        {
+          "no": "8",
+          "stem": "bekennt der Autor, jemandem selbst unrecht getan zu haben?",
+          "answer": "e"
+        },
+        {
+          "no": "9",
+          "stem": "bezweifelt der Autor, dass die vergebenen Noten noch aussagekräftig sind?",
+          "answer": "c"
+        },
+        {
+          "no": "10",
+          "stem": "mokiert sich der Autor darüber, dass selbst Belangloses beurteilt werden soll?",
+          "answer": "a"
+        },
+        {
+          "no": "11",
+          "stem": "kritisiert der Autor, dass Kunden gedankenlos über fremde Existenzen mitbestimmen?",
+          "answer": "d"
+        },
+        {
+          "no": "12",
+          "stem": "führt der Autor vor Augen, wie leicht sich ein guter Ruf erschwindeln lässt?",
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie den folgenden Text und die Aussagen 13–23. Welche der Aussagen sind richtig (r), falsch (f) oder gar nicht im Text enthalten (–)? Es gibt jeweils nur eine richtige Lösung. Markieren Sie Ihre Lösungen für die Aufgaben 13–23 auf dem Antwortbogen.",
+      "title": "",
+      "paragraphs": [
+        "Über der Wiese hängt noch der Morgennebel, als Jonas Rehbein die Augenbinde anlegt. Seine Aufgabe klingt ausgesprochen einfach, denn der Geschichtsstudent soll lediglich zehn Minuten lang geradeaus gehen, auf den Waldrand zu, den er eben noch deutlich vor sich gesehen hat. Mit entschlossenen Schritten marschiert er los, und zwischendurch nickt er mehrmals zufrieden. Als ihm die Kognitionsforscherin Wiebke Aldenhoff schließlich das Tuch abnimmt, befindet sich der Wald hinter seinem Rücken, und bis zum Ausgangspunkt sind es keine zwanzig Meter. „Ich hätte geschworen, dass ich schnurgerade gelaufen bin“, sagt er und betrachtet ungläubig seine Spur im nassen Gras. In Gedanken hatte er den Waldrand längst erreicht.",
+        "So ergeht es beinahe sämtlichen Versuchspersonen. Für eine 2009 veröffentlichte Untersuchung schickten Tübinger Forscher Freiwillige mit Ortungsgeräten durch ein ausgedehntes Waldgebiet in der Pfalz und durch die tunesische Wüste. Solange die Sonne schien, hielten sie ihren Kurs erstaunlich genau, sobald jedoch Wolken aufzogen, liefen sie im Kreis und kreuzten teilweise sogar ihre eigene Fährte, ohne das Geringste zu bemerken. Jahrzehntelang hatte man dafür ungleich lange Beine verantwortlich gemacht. In diesem Fall müssten die Betroffenen allerdings grundsätzlich zur selben Seite abweichen, und genau das ließ sich nicht beobachten. Vielmehr häufen sich winzige Wahrnehmungsfehler, bis das Gehirn irgendwann nicht mehr weiß, wo vorne ist.",
+        "Zuständig für die Orientierung ist vor allem der Hippocampus, eine kleine, an ein Seepferdchen erinnernde Struktur im Inneren des Schläfenlappens. Bereits 1971 beschrieb John O’Keefe in London sogenannte Ortszellen, die bei Ratten ausschließlich dann feuern, wenn sich das Tier an einer ganz bestimmten Stelle befindet. Mehr als drei Jahrzehnte später entdeckte das norwegische Forscherpaar May-Britt und Edvard Moser in unmittelbarer Nachbarschaft weitere Zellen, die den Raum gewissermaßen mit einem regelmäßigen Gitter überziehen. Gemeinsam bilden sie eine Art innere Landkarte, und auch beim Menschen wurde Vergleichbares inzwischen nachgewiesen. 2014 erhielten alle drei dafür den Nobelpreis.",
+        "Wie formbar diese Region ist, belegen ausgerechnet die Londoner Taxifahrer. Für ihre Zulassung müssen sie rund 25 000 Straßen auswendig lernen, was durchschnittlich drei bis vier Jahre beansprucht. Bei Untersuchungen im Kernspintomografen erwies sich der hintere Abschnitt ihres Hippocampus als deutlich vergrößert, und zwar umso stärker, je länger sie den Beruf bereits ausübten. Bei Busfahrern, die im selben dichten Verkehr unterwegs sind, jedoch immer dieselben Strecken zurücklegen, ließ sich nichts dergleichen feststellen. Entscheidend ist demnach nicht das Fahren an sich, sondern der fortwährende Zwang, eigene Wege zu ersinnen.",
+        "Den Grundstein legt anscheinend bereits die Kindheit. Um das zu untersuchen, veröffentlichte ein internationales Forschungsteam ein Handyspiel, bei dem man ein kleines Boot durch verzweigte Gewässer steuern muss. Ausgewertet wurden die Ergebnisse von beinahe 400 000 Menschen aus 38 Ländern. Wer auf dem Land aufgewachsen war, fand sich noch als Erwachsener besser zurecht als jemand aus der Großstadt. Besonders bescheiden schnitten diejenigen ab, deren Heimatstadt wie Chicago größtenteils aus rechtwinklig angeordneten Straßen besteht. Verwinkelte Gassen verlangen Kindern zwar einiges ab, schulen dafür aber nachhaltig ihren Orientierungssinn.",
+        "Ein beliebtes Vorurteil ließ sich mithilfe desselben Spiels zumindest teilweise entkräften. Männer navigierten im Durchschnitt zwar tatsächlich etwas erfolgreicher, doch wie groß ihr Vorsprung ausfiel, hing erstaunlich stark vom Herkunftsland ab. In Norwegen oder Finnland, wo die Gleichberechtigung weit fortgeschritten ist, war er kaum noch messbar. Hinzu kommt, dass Jungen andernorts bis heute wesentlich häufiger unbeaufsichtigt umherstreifen dürfen als ihre Schwestern. „Mit angeborener Begabung hat das offenbar wenig zu tun“, folgert Aldenhoff, „viel dagegen mit der Frage, wem man als Kind zugetraut hat, allein loszuziehen.“",
+        "Umgekehrt verkümmert offenbar, was niemand mehr beansprucht. Wer sich ausschließlich von einer Computerstimme leiten lässt, kann anschließend kaum beschreiben, woran er vorbeigefahren ist. Das Gehirn überlässt die Arbeit dann nahezu vollständig dem Gerät und verzichtet darauf, unterwegs Einzelheiten abzuspeichern. In Montreal befragten Forscherinnen fünfzig Autofahrer nach ihren Gewohnheiten und überprüften deren räumliches Gedächtnis. Je häufiger jemand ein Navigationsgerät benutzte, desto schwächer fiel das Ergebnis aus, und bei denjenigen, die drei Jahre später noch einmal erschienen, hatte es sich entsprechend stärker verschlechtert. Bequemlichkeit habe eben ihren Preis, kommentiert Aldenhoff.",
+        "Dass es auch anders geht, beweisen die Guugu Yimithirr im Nordosten Australiens. In ihrer Sprache sind Ausdrücke wie „links“ oder „rechts“ nicht gebräuchlich, stattdessen verwenden sie grundsätzlich Himmelsrichtungen. Eine Fliege sitzt dort folglich auf jemandes nördlicher Schulter, und die Teekanne steht südlich der Tassen. Links und rechts vertauschen sich schließlich mit jeder Drehung, Norden dagegen bleibt immer Norden. Dafür müssen die Sprecher ununterbrochen wissen, wie sie gerade ausgerichtet sind, selbst während der Nacht oder in fensterlosen Räumen. Als Sprachwissenschaftler sie auf die Probe stellten, zeigten sie mit verblüffender Genauigkeit auf Siedlungen, die mehr als hundert Kilometer entfernt lagen.",
+        "Am entgegengesetzten Ende der Skala stehen Menschen, die sich sogar auf dem täglichen Weg zur Arbeit verirren. Der Neurowissenschaftler Giuseppe Iaria beschrieb 2009 erstmals eine Frau, deren Gehirn vollkommen unversehrt war und die trotzdem keine innere Landkarte entwickeln konnte. Seitdem haben sich Tausende bei ihm gemeldet, darunter Lehrerinnen, Ingenieure und Ärzte, und manche von ihnen verlaufen sich gelegentlich selbst in der eigenen Wohnung. Ihr übriges Gedächtnis funktioniert einwandfrei, viele hatten ihre Schwierigkeiten allerdings jahrzehntelang verheimlicht, weil sie sich für hoffnungslos ungeschickt hielten.",
+        "Für die Medizin ist das alles von erheblicher Bedeutung, denn Orientierungsschwierigkeiten gehören zu den frühesten Anzeichen der Alzheimer-Krankheit. Angehörige bemerken häufig zuerst, dass jemand auf einer seit Jahrzehnten vertrauten Strecke plötzlich falsch abbiegt. Auch hierüber gab das Handyspiel Aufschluss. Teilnehmer mit einer erblichen Veranlagung steuerten ihr Boot auf auffälligen Umwegen ans Ziel, obwohl sie in herkömmlichen Gedächtnistests noch vollkommen unverdächtig abschnitten. Eines Tages könnte ein solches Verfahren womöglich dabei helfen, Gefährdete rechtzeitig zu erkennen, für eine Diagnose im Einzelfall reicht es gegenwärtig allerdings nicht aus.",
+        "Trainieren lässt sich der Orientierungssinn in jedem Alter. Aldenhoff empfiehlt, sich unterwegs regelmäßig umzudrehen, weil derselbe Weg in entgegengesetzter Richtung vollkommen anders aussieht. Wer anschließend aus dem Gedächtnis eine Skizze anfertigt, bemerkt schnell, worauf er nicht geachtet hat. Das Navigationsgerät brauche deshalb niemand wegzuwerfen, man solle es jedoch erst dann befragen, wenn man sich tatsächlich verlaufen habe. Vor allem aber rät sie Eltern, ihre Kinder häufiger allein losziehen zu lassen, denn deren Streifzüge seien innerhalb weniger Generationen auf einen Bruchteil zusammengeschrumpft.",
+        "Inzwischen hat sich der Nebel aufgelöst, und Rehbein darf noch einmal antreten. Ohne Augenbinde und mit der Sonne im Gesicht erreicht er den Waldrand mühelos, diesmal auf einer nahezu perfekten Geraden. Anschließend schlägt Aldenhoff zuversichtlich eine Abkürzung zum Parkplatz vor. Eine Viertelstunde später stehen die beiden verdutzt wieder auf derselben Wiese. Auf der Rückfahrt schaltet die Wissenschaftlerin das Navigationsgerät ein, ausschließlich wegen der Verkehrsmeldungen, wie sie nachdrücklich versichert."
+      ],
+      "itemsLead": "Aussagen 13–23",
+      "items": [
+        {
+          "no": "13",
+          "text": "Rehbein ahnte unterwegs, dass er von der Richtung abgekommen war.",
+          "answer": "f"
+        },
+        {
+          "no": "14",
+          "text": "Unterschiede in der Beinlänge scheiden als Ursache des Kreislaufens aus.",
+          "answer": "r"
+        },
+        {
+          "no": "15",
+          "text": "Ratten besitzen mehr Ortszellen als Menschen.",
+          "answer": "n"
+        },
+        {
+          "no": "16",
+          "text": "Das bloße Abfahren vorgegebener Routen bewirkt im Gehirn offenbar wenig.",
+          "answer": "r"
+        },
+        {
+          "no": "17",
+          "text": "Wer in einer übersichtlich angelegten Stadt groß wird, profitiert davon später.",
+          "answer": "f"
+        },
+        {
+          "no": "18",
+          "text": "Frauen erkundigen sich unterwegs eher nach dem Weg als Männer.",
+          "answer": "n"
+        },
+        {
+          "no": "19",
+          "text": "Wer sich häufig navigieren ließ, baute im Laufe der Jahre stärker ab.",
+          "answer": "r"
+        },
+        {
+          "no": "20",
+          "text": "Drinnen büßen die Guugu Yimithirr ihr Gespür für die Himmelsrichtungen ein.",
+          "answer": "f"
+        },
+        {
+          "no": "21",
+          "text": "Selbst bei gesundem Gehirn kann die Fähigkeit zur Orientierung fehlen.",
+          "answer": "r"
+        },
+        {
+          "no": "22",
+          "text": "Erblich Vorbelastete fallen im Spiel ebenso auf wie in üblichen Gedächtnistests.",
+          "answer": "f"
+        },
+        {
+          "no": "23",
+          "text": "Aldenhoff durfte als Kind die Umgebung auf eigene Faust erkunden.",
+          "answer": "n"
+        }
+      ],
+      "headline": {
+        "instruction": "Welche der Überschriften a, b oder c trifft die Aussage des Textes am besten? Markieren Sie Ihre Lösung für die Aufgabe 24 auf dem Antwortbogen.",
+        "no": "24",
+        "options": {
+          "a": "Kompass im Kopf – weshalb sich Männer von Natur aus besser zurechtfinden",
+          "b": "Kompass im Kopf – was unseren Orientierungssinn stärkt und schwächt",
+          "c": "Kompass im Kopf – wie Navigationsgeräte uns die Orientierung zurückgeben"
+        },
+        "answer": "b"
+      }
+    },
+    "sb": {
+      "instruction": "Lesen Sie den folgenden Text. Welche Lösung (a, b, c oder d) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 25–46 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "title": "Die Frau, die den Raupen zusah",
+      "paragraphs": [
+        "Dass aus einer unscheinbaren Raupe eines Tages ein Schmetterling schlüpft, weiß heutzutage {{0}} Kind. Mitte des 17. Jahrhunderts {{25}} es dagegen selbst zahlreiche Gelehrte für erwiesen, dass Insekten aus faulendem Schlamm hervorgehen. Zu denen, die es besser wussten, gehörte Maria Sibylla Merian, 1647 in Frankfurt am Main geboren und in der Werkstatt ihres Stiefvaters zur Malerin ausgebildet. {{26}} mit dreizehn Jahren züchtete sie Seidenraupen, um deren Verwandlung Tag für Tag in Zeichnungen {{27}}.",
+        "Ihr berühmtes Raupenbuch, {{28}} erster Teil 1679 in Nürnberg herauskam, zeigte erstmals sämtliche Entwicklungsstufen vom Ei über Raupe und Puppe bis zum Falter gemeinsam auf derjenigen Pflanze, von der sich das jeweilige Tier {{29}}. {{30}} in prächtigen Blumenbüchern bis dahin hauptsächlich der Schönheit {{31}} abgebildet worden war, wurde bei ihr zur Quelle biologischen Wissens.",
+        "1699 wagte sie ein Unternehmen, {{32}} dem ihr zahlreiche Bekannte dringend abrieten. Zweiundfünfzigjährig und ohne männliche Begleitung schiffte sie sich gemeinsam mit ihrer jüngeren Tochter nach Surinam ein, einer niederländischen Kolonie im Nordosten Südamerikas. Die Kosten der Überfahrt {{33}} sie aus dem Verkauf eigener Bilder. In den feuchtheißen Regenwäldern sammelte und zeichnete sie zwei Jahre lang, was {{34}} nur vor die Augen kam, {{35}} sie sich auf die Kenntnisse einheimischer und versklavter Frauen stützte. Eine schwere Erkrankung, vermutlich Malaria, {{36}} sie 1701 zur vorzeitigen Rückkehr.",
+        "Vier Jahre später {{37}} in Amsterdam ihr Hauptwerk, ein großformatiger Prachtband voller Ananasfrüchte, Kakerlaken und handtellergroßer Spinnen. Dass eine davon genüsslich einen Kolibri verspeist, {{38}} ihr noch lange den Spott der Fachwelt ein, {{39}} im 19. Jahrhundert ein englischer Naturforscher am Amazonas etwas Vergleichbares beobachtete.",
+        "Merian starb 1717 nach einem Schlaganfall, {{40}} sie nicht mehr miterlebte, wie Carl von Linné zahlreiche Arten anhand ihrer Abbildungen beschrieb. Später verblasste ihr Ruhm {{41}}, weil man einer Malerin ohne Universitätsabschluss keine ernsthafte Wissenschaft zutraute. Inzwischen gilt sie als {{42}} der modernen Insektenkunde, und wer alte Geldscheine aufgehoben hat, wird ihr womöglich bereits begegnet {{43}}, {{44}} bis zur Einführung des Euro zierte ihr Porträt den Fünfhundertmarkschein. Sogar ein deutsches Forschungsschiff ist {{45}} ihr benannt. Wer ihre Bilder aufmerksam betrachtet, staunt vor allem über ihre {{46}}, denn manche Raupe musste sie wochenlang füttern, bevor sich in ihren selbst gebauten Schachteln endlich etwas regte."
+      ],
+      "example": {
+        "options": {
+          "a": "alle",
+          "b": "jede",
+          "c": "jedes",
+          "d": "solches"
+        },
+        "answer": "c"
+      },
+      "items": [
+        {
+          "no": "25",
+          "options": {
+            "a": "betrachteten",
+            "b": "glaubten",
+            "c": "hielten",
+            "d": "sahen"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "Bereits",
+            "b": "Längst",
+            "c": "Nahezu",
+            "d": "Unlängst"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "aufzuhalten",
+            "b": "einzuhalten",
+            "c": "festzuhalten",
+            "d": "vorzuenthalten"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "das",
+            "b": "deren",
+            "c": "dessen",
+            "d": "welches"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "ernährt",
+            "b": "füttert",
+            "c": "verpflegt",
+            "d": "verzehrt"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "Das",
+            "b": "Dass",
+            "c": "Was",
+            "d": "Wer"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "31",
+          "options": {
+            "a": "aufgrund",
+            "b": "infolge",
+            "c": "trotz",
+            "d": "wegen"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "32",
+          "options": {
+            "a": "bei",
+            "b": "gegen",
+            "c": "von",
+            "d": "vor"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "33",
+          "options": {
+            "a": "beschritt",
+            "b": "bestand",
+            "c": "bestellte",
+            "d": "bestritt"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "34",
+          "options": {
+            "a": "ihnen",
+            "b": "ihr",
+            "c": "sich",
+            "d": "sie"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "35",
+          "options": {
+            "a": "wobei",
+            "b": "wodurch",
+            "c": "womit",
+            "d": "woran"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "36",
+          "options": {
+            "a": "erforderte",
+            "b": "erzwang",
+            "c": "verlangte",
+            "d": "zwang"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "37",
+          "options": {
+            "a": "druckte",
+            "b": "erschien",
+            "c": "verlegte",
+            "d": "veröffentlichte"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "38",
+          "options": {
+            "a": "fing",
+            "b": "fügte",
+            "c": "gab",
+            "d": "trug"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "39",
+          "options": {
+            "a": "als",
+            "b": "bis",
+            "c": "seitdem",
+            "d": "sobald"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "40",
+          "options": {
+            "a": "damit",
+            "b": "obgleich",
+            "c": "sodass",
+            "d": "sofern"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "41",
+          "options": {
+            "a": "allmählich",
+            "b": "allmählig",
+            "c": "allmälich",
+            "d": "almählich"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "42",
+          "options": {
+            "a": "Wegbegleiterin",
+            "b": "Wegbereiterin",
+            "c": "Wegelagerin",
+            "d": "Zuarbeiterin"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "43",
+          "options": {
+            "a": "haben",
+            "b": "sein",
+            "c": "werden",
+            "d": "worden"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "44",
+          "options": {
+            "a": "da",
+            "b": "daher",
+            "c": "darum",
+            "d": "denn"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "45",
+          "options": {
+            "a": "nach",
+            "b": "neben",
+            "c": "über",
+            "d": "unter"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "46",
+          "options": {
+            "a": "Disziplien",
+            "b": "Disziplin",
+            "c": "Diziplien",
+            "d": "Diziplin"
+          },
+          "answer": "b"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören die Meinungen von acht Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, welche Aussage (a–j) zu welcher Person (Sprecher/in 1–8) passt. Zwei Aussagen passen nicht. Markieren Sie Ihre Lösungen für die Aufgaben 47–54 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aussagen a–j. Sie haben dazu eine Minute Zeit.",
+      "title": "Studieren mit Kind – geht das gut?",
+      "statements": [
+        {
+          "letter": "a",
+          "text": "An Väter und Mütter legt man höchst unterschiedliche Maßstäbe an."
+        },
+        {
+          "letter": "b",
+          "text": "Kleine Kinder haben in Lehrveranstaltungen nichts verloren."
+        },
+        {
+          "letter": "c",
+          "text": "Betreuungszeiten und Lehrbetrieb sind schlecht aufeinander abgestimmt."
+        },
+        {
+          "letter": "d",
+          "text": "Zeitmangel hat mich gelehrt, Wesentliches von Unwichtigem zu trennen."
+        },
+        {
+          "letter": "e",
+          "text": "Ohne die tatkräftige Mithilfe der Großeltern wäre mein Studium gescheitert."
+        },
+        {
+          "letter": "f",
+          "text": "Rücksichtnahme darf nicht einfach den Mitstudierenden aufgebürdet werden."
+        },
+        {
+          "letter": "g",
+          "text": "Ein ungewöhnlicher Lebenslauf verdient keine misstrauischen Nachfragen."
+        },
+        {
+          "letter": "h",
+          "text": "Erleichterungen bleiben ungenutzt, weil kaum jemand sie einfordert."
+        },
+        {
+          "letter": "i",
+          "text": "Im späteren Berufsleben lässt sich beides keineswegs leichter vereinbaren."
+        },
+        {
+          "letter": "j",
+          "text": "Den Ausschlag gibt am Ende die finanzielle Lage."
+        }
+      ],
+      "items": [
+        {
+          "no": "47",
+          "label": "Sprecherin 1",
+          "answer": "d"
+        },
+        {
+          "no": "48",
+          "label": "Sprecher 2",
+          "answer": "a"
+        },
+        {
+          "no": "49",
+          "label": "Sprecherin 3",
+          "answer": "h"
+        },
+        {
+          "no": "50",
+          "label": "Sprecher 4",
+          "answer": "f"
+        },
+        {
+          "no": "51",
+          "label": "Sprecherin 5",
+          "answer": "c"
+        },
+        {
+          "no": "52",
+          "label": "Sprecher 6",
+          "answer": "i"
+        },
+        {
+          "no": "53",
+          "label": "Sprecherin 7",
+          "answer": "g"
+        },
+        {
+          "no": "54",
+          "label": "Sprecher 8",
+          "answer": "j"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören eine Radiosendung. Sie hören die Sendung nur einmal. Entscheiden Sie beim Hören, welche Aussage (a, b oder c) am besten passt. Markieren Sie Ihre Lösungen für die Aufgaben 55–64 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 55–64. Sie haben dazu drei Minuten Zeit.",
+      "items": [
+        {
+          "no": "55",
+          "stem": "Familiennamen entstanden im Mittelalter, weil",
+          "options": {
+            "a": "Vornamen zur Unterscheidung nicht mehr genügten.",
+            "b": "Herrscher sie ihren Untertanen vorschrieben.",
+            "c": "die Geistlichen sie für ihre Taufbücher verlangten."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "56",
+          "stem": "Der Name Kaiser deutet darauf hin, dass ein Vorfahre",
+          "options": {
+            "a": "einer adligen Familie angehört hatte.",
+            "b": "einem Herrscher diente oder ihn spielte.",
+            "c": "es zu beträchtlichem Wohlstand gebracht hatte."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "57",
+          "stem": "Namen wie Bayer oder Böhm entstanden",
+          "options": {
+            "a": "noch in der alten Heimat.",
+            "b": "auf Wunsch der Zugezogenen.",
+            "c": "erst am neuen Wohnort."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "58",
+          "stem": "Das Telefonverzeichnis von 2005 veranschaulicht,",
+          "options": {
+            "a": "wie viele Namen seither verschwunden sind.",
+            "b": "wie häufig Namen geändert wurden.",
+            "c": "wie sesshaft viele Familien blieben."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "59",
+          "stem": "Die Bedeutung eines Namens klärt man am zuverlässigsten",
+          "options": {
+            "a": "anhand alter Urkunden.",
+            "b": "anhand der Schreibweise.",
+            "c": "mithilfe eines Wörterbuchs."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "60",
+          "stem": "Spöttische Namen blieben bestehen, weil",
+          "options": {
+            "a": "sie den Betroffenen durchaus gefielen.",
+            "b": "Beschwerden die Obrigkeit kaltließen.",
+            "c": "kaum jemand ihre Bedeutung verstand."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "61",
+          "stem": "In Ostfriesland wurden feste Familiennamen",
+          "options": {
+            "a": "erst per Verordnung eingeführt.",
+            "b": "wesentlich eher als im Süden üblich.",
+            "c": "von der Bevölkerung begrüßt."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "62",
+          "stem": "Seit der Reform von 2025 dürfen Ehepaare",
+          "options": {
+            "a": "aus beiden Namen einen neuen bilden.",
+            "b": "ihre Namen beliebig wechseln.",
+            "c": "beide einen Doppelnamen führen."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "63",
+          "stem": "Das Aussterben seltener Namen betrachtet Dr. Rademacher als",
+          "options": {
+            "a": "eine gefährliche Entwicklung.",
+            "b": "einen vollkommen üblichen Vorgang.",
+            "c": "ein weitverbreitetes Missverständnis."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "64",
+          "stem": "Wer seinen Namen erforschen will, sollte zunächst",
+          "options": {
+            "a": "mehrere Internetseiten vergleichen.",
+            "b": "nach dem Familienwappen suchen.",
+            "c": "ältere Angehörige befragen."
+          },
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören einen Vortrag. Sie hören den Vortrag nur einmal. Sie haben Handzettel mit den Folien der Präsentation erhalten. Schreiben Sie die fehlenden Informationen stichwortartig in die freien Zeilen 65–74 in der rechten Spalte.",
+      "exampleNote": "Die Lösung 0 ist ein Beispiel.",
+      "readNote": "Lesen Sie jetzt die Stichworte. Sie haben dazu eine Minute Zeit.",
+      "finalNote": "Sie haben jetzt fünf Minuten Zeit, Ihre Antworten zu den Aufgaben 65–74 auf den Antwortbogen zu übertragen.",
+      "exampleAnswer": "Geschichte auf dem Teller",
+      "slides": [
+        {
+          "title": "Ringvorlesung",
+          "lines": [
+            {
+              "no": "0",
+              "bullet": false,
+              "dash": false,
+              "text": "„…“"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Thema heute: Zucker – vom Heilmittel zum Problemfall"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Referentin: Dr. Melanie Kortmann, Ernährungshistorikerin"
+            }
+          ]
+        },
+        {
+          "title": "Ein kostbares Pulver",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Ursprung: vermutlich Neuguinea"
+            },
+            {
+              "no": "65",
+              "bullet": true,
+              "dash": false,
+              "text": "wo man es im Mittelalter kaufte: …"
+            },
+            {
+              "no": "66",
+              "bullet": true,
+              "dash": false,
+              "text": "womit man an den Höfen Eindruck machte: …"
+            }
+          ]
+        },
+        {
+          "title": "Plantagen",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Karibik: Millionen Verschleppte aus Afrika"
+            },
+            {
+              "no": "67",
+              "bullet": true,
+              "dash": false,
+              "text": "Form des Protests in Großbritannien (1791): …"
+            }
+          ]
+        },
+        {
+          "title": "Die Rübe",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "1801: erste Fabrik in Schlesien"
+            },
+            {
+              "no": "68",
+              "bullet": true,
+              "dash": false,
+              "text": "was ihr zum Durchbruch verhalf: …"
+            }
+          ]
+        },
+        {
+          "title": "Zucker und Zähne",
+          "lines": [
+            {
+              "no": "69",
+              "bullet": true,
+              "dash": false,
+              "text": "Versuchspersonen in Schweden ab 1945: …"
+            },
+            {
+              "no": "70",
+              "bullet": true,
+              "dash": false,
+              "text": "entscheidend für den Schaden: …"
+            }
+          ]
+        },
+        {
+          "title": "Irrtümer",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Experiment von 1994: nur Süßstoff im Getränk"
+            },
+            {
+              "no": "71",
+              "bullet": true,
+              "dash": false,
+              "text": "warum die Kinder dennoch als unruhig galten: …"
+            }
+          ]
+        },
+        {
+          "title": "Zucker heute",
+          "lines": [
+            {
+              "no": "72",
+              "bullet": true,
+              "dash": false,
+              "text": "Vorteil der bis 1953 in Großbritannien Geborenen: …"
+            },
+            {
+              "no": "73",
+              "bullet": true,
+              "dash": false,
+              "text": "Fachbegriff für alles, was zugesetzt wird (auch Honig, Saft): …"
+            },
+            {
+              "no": "74",
+              "bullet": true,
+              "dash": false,
+              "text": "Reaktion der Hersteller auf die Abgabe von 2018: …"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "65",
+          "solution": "(in der) Apotheke"
+        },
+        {
+          "no": "66",
+          "solution": "Figuren (Burgen, Schiffe) aus Zucker"
+        },
+        {
+          "no": "67",
+          "solution": "Verzicht auf Zucker (Boykott)"
+        },
+        {
+          "no": "68",
+          "solution": "Napoleons Handelsverbot mit England (auch „kein Rohrzucker mehr aus den Kolonien“)"
+        },
+        {
+          "no": "69",
+          "solution": "Patienten einer psychiatrischen Anstalt"
+        },
+        {
+          "no": "70",
+          "solution": "die Häufigkeit (wie oft, nicht wie viel) („Menge“ ist falsch)"
+        },
+        {
+          "no": "71",
+          "solution": "Erwartung der Mütter (Eltern)"
+        },
+        {
+          "no": "72",
+          "solution": "seltener Diabetes (ein Drittel weniger)"
+        },
+        {
+          "no": "73",
+          "solution": "freier Zucker (Fachbegriff erforderlich)"
+        },
+        {
+          "no": "74",
+          "solution": "neue Rezepte (weniger Zucker)"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "instruction": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.",
+    "minWords": 350,
+    "minutes": 70,
+    "themes": [
+      {
+        "no": "1",
+        "paragraphs": [
+          "In einem Seminar zur Hochschulpolitik wird diskutiert, ob Professorinnen und Professoren weiterhin auf Lebenszeit berufen werden sollten oder nur noch mit befristeten Verträgen.",
+          "Erörtern Sie Argumente für und gegen Professuren auf Lebenszeit, greifen Sie die Zitate auf und beziehen Sie eigene Erfahrungen ein. Ziehen Sie ein begründetes Fazit."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Wer nichts zu befürchten hat, forscht mutiger.“",
+          "„Sicherheit macht bequem.“"
+        ],
+        "model": {
+          "title": "Sicher oder bequem?",
+          "paragraphs": [
+            "Wer in Deutschland auf eine Professur berufen wird, behält sie in der Regel bis zur Pensionierung. Für die Betroffenen ist das der Lohn für viele unsichere Jahre, in denen sie sich von einem Zeitvertrag zum nächsten gearbeitet haben. Kritiker halten diese Regelung für überholt und fordern, auch Professuren nur noch befristet zu vergeben. Im Folgenden werden beide Positionen gegeneinander abgewogen.",
+            "Für eine Berufung auf Lebenszeit spricht vor allem die Freiheit der Forschung. Große wissenschaftliche Fragen lassen sich selten innerhalb von fünf Jahren beantworten. Müsste jemand ständig um die Verlängerung seines Vertrags bangen, würde er vermutlich Themen wählen, die schnelle und sichere Ergebnisse versprechen. In diesem Sinne ist das erste Zitat zu verstehen. Hinzu kommt, dass unabhängige Professorinnen und Professoren auch unbequeme Befunde veröffentlichen können, ohne Nachteile durch Geldgeber oder Politik befürchten zu müssen. Nicht zuletzt profitieren die Studierenden davon, dass ihre Ansprechpartner nicht alle paar Jahre wechseln.",
+            "Auf der anderen Seite lässt sich nicht leugnen, dass ein sicherer Arbeitsplatz den Ehrgeiz mancher Menschen dämpft. Das zweite Zitat bringt diese Sorge auf den Punkt. Selbst wer dreißig Jahre lang dieselbe Vorlesung hält und kaum noch veröffentlicht, muss in der Regel keine Folgen fürchten. Zudem blockieren unbefristete Stellen den Nachwuchs. Geht in einem kleinen Fach nur alle zwanzig Jahre jemand in den Ruhestand, so haben ganze Jahrgänge begabter Forscherinnen und Forscher kaum Aussicht auf eine Professur.",
+            "Während meines Bachelorstudiums habe ich beides erlebt. Unser Professor für Neuere Geschichte stand kurz vor der Pensionierung und arbeitete trotzdem mit Begeisterung an einem Buch, für das er zwölf Jahre lang Archive besucht hatte. Ein Kollege von ihm las dagegen aus vergilbten Blättern vor und beantwortete E-Mails grundsätzlich nicht. Beide waren auf Lebenszeit berufen, an der Sicherheit allein kann der Unterschied also nicht gelegen haben.",
+            "Aus meiner Sicht wäre es daher falsch, diese Sicherheit abzuschaffen, nur weil einige sie ausnutzen. Sinnvoller erscheint mir ein Mittelweg. Auf eine Probezeit von fünf oder sechs Jahren könnte eine unbefristete Stelle folgen, sofern Forschung und Lehre positiv beurteilt wurden. Danach sollte es regelmäßige Gespräche geben, in denen auch die Rückmeldungen der Studierenden zur Sprache kommen. So bliebe der Mut zu langfristigen Projekten erhalten, ohne dass Sicherheit mit Stillstand verwechselt wird."
+          ],
+          "hint": "Textsorte Erörterung für ein Seminar. Aufbau: Einleitung mit Problemlage und Ankündigung – Argumente für die Lebenszeitprofessur mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – zwei gegensätzliche Beispiele aus dem eigenen Studium – Fazit mit Mittelweg. Sprachliche Mittel: sachlicher Stil, uneingeleitete Konditionalsätze (Müsste jemand …; Geht in einem kleinen Fach …, so …), Konjunktiv II (würde, wäre, könnte, sollte, bliebe), Nominalstil (Berufung, Verlängerung, Pensionierung, Rückmeldungen), feste Verbindungen (auf den Punkt bringen, zur Sprache kommen, Aussicht haben auf, gegeneinander abwägen), Konnektoren der Abwägung (hinzu kommt, nicht zuletzt, auf der anderen Seite, zudem, dagegen, daher). Umfang: 360 Wörter."
+        }
+      },
+      {
+        "no": "2",
+        "paragraphs": [
+          "Ihre Hochschule überlegt, in einem leer stehenden Gebäude Ruheräume einzurichten, in denen Studierende tagsüber schlafen können. Das Studierendenportal bittet um Meinungen.",
+          "Nehmen Sie persönlich Stellung: Legen Sie dar, was für und was gegen solche Räume spricht, beziehen Sie die Zitate ein und begründen Sie Ihre Meinung."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Wer schläft, lernt nicht.“",
+          "„Müde Köpfe schreiben schlechte Klausuren.“"
+        ],
+        "model": {
+          "title": "Das Kopfkissen aus der Chemie",
+          "paragraphs": [
+            "Im letzten Wintersemester bin ich in der Bibliothek eingeschlafen, mit dem Gesicht auf einem Lehrbuch für organische Chemie. Geweckt hat mich eine freundliche Mitarbeiterin, die mir erklärte, dass Schlafen im Lesesaal nicht gestattet sei. Auf meiner Wange war noch eine Stunde lang der Abdruck einer Büroklammer zu erkennen. Als ich von den geplanten Ruheräumen las, musste ich sofort an diesen Nachmittag denken, und ich gebe zu, dass ich nicht ganz unparteiisch bin.",
+            "Trotzdem verstehe ich die Bedenken. Ein Haus voller Liegen klingt für Außenstehende nach Luxus, während gleichzeitig Seminarräume fehlen und in manchen Laboren das Dach undicht ist. Außerdem muss jemand die Räume reinigen, abends abschließen und dafür sorgen, dass dort niemand übernachtet. Einige meiner Bekannten fühlen sich auch nicht wohl bei dem Gedanken, neben Fremden die Augen zuzumachen. Das nehme ich ernst.",
+            "Weniger überzeugt mich der erste Satz, der in dieser Debatte gern fällt. Wer schläft, lernt nicht? Das Gegenteil ist der Fall. Im Schlaf ordnet das Gehirn, was wir vorher hineingestopft haben, und schon zwanzig Minuten genügen, damit man danach wieder einen ganzen Absatz versteht. Viele von uns arbeiten abends in der Kneipe oder pendeln anderthalb Stunden mit dem Zug. Die können mittags nicht mal eben nach Hause fahren. Und dass müde Köpfe schlechte Klausuren schreiben, kann ich leider aus eigener Erfahrung bestätigen. Die in organischer Chemie habe ich nämlich erst im zweiten Versuch bestanden.",
+            "Deshalb bin ich für die Ruheräume, allerdings in bescheidener Form. Ein ganzes Gebäude brauchen wir nicht, zwei Zimmer mit zusammen zwanzig Liegen würden fürs Erste reichen. Reservieren sollte man höchstens dreißig Minuten, sonst wird aus der Pause ein Nachmittag. Eine Decke bringt jeder selbst mit, und ein Zimmer bleibt Frauen vorbehalten, die sich dort sicherer fühlen. Nach einem Jahr sollte die Hochschule ehrlich prüfen, ob die Liegen genutzt werden. Wenn nicht, kann man dort immer noch Stühle aufstellen.",
+            "Natürlich löst ein Nickerchen nicht alle Probleme. Wer dauerhaft erschöpft ist, braucht vermutlich einen anderen Stundenplan und keine Liege. Aber die Vorstellung, dass Müdigkeit ein Zeichen von Fleiß sei, sollten wir uns langsam abgewöhnen. Falls die Räume eröffnet werden, melde ich mich gern freiwillig für den ersten Test. Das Lehrbuch bringe ich mit, als Kopfkissen hat es sich schließlich schon bewährt."
+          ],
+          "hint": "Textsorte persönliche Stellungnahme für das Studierendenportal. Aufbau: Einstieg mit einer eigenen Erlebnisszene – Verständnis für die Bedenken – Auseinandersetzung mit beiden Zitaten – eigener Vorschlag mit Bedingungen – Rückkehr zur Anfangsszene mit Pointe. Sprachliche Mittel: Ich-Perspektive, rhetorische Frage (Wer schläft, lernt nicht?), Selbstironie, Alltagssprache in Maßen (hineingestopft, Nickerchen), Konjunktiv II (würden, sollte), Verben mit Präposition (denken an, sorgen für, sich melden für), Verknüpfungen (trotzdem, außerdem, nämlich, deshalb, allerdings, sonst, schließlich). Umfang: 366 Wörter."
+        }
+      }
+    ]
+  },
+  "muendlich": {
+    "teil1": [
+      {
+        "who": "A",
+        "themes": [
+          "Beschreiben Sie, wie die Menschen in Ihrem Heimatland wohnen. Was hat sich daran in den letzten Jahrzehnten verändert?",
+          "Sollten Hersteller verpflichtet werden, ihre Elektrogeräte zehn Jahre lang reparierbar zu halten? Begründen Sie Ihre Meinung und gehen Sie auch auf Gegenargumente ein."
+        ]
+      },
+      {
+        "who": "B",
+        "themes": [
+          "Worüber lachen die Menschen in Ihrem Heimatland? Beschreiben Sie, welche Rolle Humor im Alltag spielt und wann er zu Missverständnissen führen kann.",
+          "Sollten Unternehmen offenlegen müssen, wie viel ihre Beschäftigten verdienen? Begründen Sie Ihre Meinung."
+        ]
+      },
+      {
+        "who": "C",
+        "themes": [
+          "Stellen Sie das Schulsystem Ihres Heimatlandes vor. Welche Stärken und welche Schwächen hat es?",
+          "Sollten Menschen dafür bezahlt werden, dass sie Blut spenden? Begründen Sie Ihre Meinung."
+        ]
+      }
+    ],
+    "teil2": [
+      {
+        "no": "1",
+        "text": "„Der Historiker ist ein rückwärts gekehrter Prophet.“",
+        "author": "Friedrich Schlegel, 1772–1829, Philosoph und Schriftsteller"
+      },
+      {
+        "no": "2",
+        "text": "„Wir müssen wissen. Wir werden wissen.“",
+        "author": "David Hilbert, 1862–1943, Mathematiker"
+      },
+      {
+        "no": "3",
+        "text": "„Nicht da ist man daheim, wo man seinen Wohnsitz hat, sondern wo man verstanden wird.“",
+        "author": "Christian Morgenstern, 1871–1914, Schriftsteller"
+      }
+    ]
+  },
+  "notes": "Aus den Inhaltsdateien des Generators gebaut (portal.py, Modelltest XIII); hoertexte und muster stammen aus derselben Quelle.",
+  "index": {
+    "short": "Eine Eisenstange vor Gericht · Wie zufrieden waren Sie? · Die Frau, die den Raupen zusah",
+    "lesen": {
+      "t1": "Eine Eisenstange vor Gericht",
+      "t2": "Wie zufrieden waren Sie?",
+      "t3": "Kompass im Kopf – was unseren Orientierungssinn stärkt und schwächt",
+      "sb": "Die Frau, die den Raupen zusah"
+    },
+    "hoeren": {
+      "t1": "Studieren mit Kind – geht das gut?",
+      "t2": "Familiennamen",
+      "t3": "Zucker – vom Heilmittel zum Problemfall"
+    },
+    "schreiben": {
+      "t1": "Professuren auf Lebenszeit?",
+      "t2": "Ruheräume zum Schlafen auf dem Campus?"
+    },
+    "sprechen": {
+      "t1": [
+        {
+          "who": "A",
+          "topics": [
+            "Wohnen im Heimatland",
+            "Reparierbare Elektrogeräte"
+          ]
+        },
+        {
+          "who": "B",
+          "topics": [
+            "Humor im Heimatland",
+            "Offenlegung von Gehältern"
+          ]
+        },
+        {
+          "who": "C",
+          "topics": [
+            "Schulsystem des Heimatlandes",
+            "Bezahlung für Blutspenden"
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "no": "1",
+          "author": "Friedrich Schlegel"
+        },
+        {
+          "no": "2",
+          "author": "David Hilbert"
+        },
+        {
+          "no": "3",
+          "author": "Christian Morgenstern"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Studieren mit Kind – geht das gut?“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Meine Tochter kam im fünften Semester zur Welt, genau drei Wochen vor der Statistikklausur. Vorher habe ich mich immer für fleißig gehalten, weil ich bis zehn Uhr abends in der Bibliothek saß. Heute weiß ich, dass ich dort hauptsächlich Kaffee getrunken und Nachrichten beantwortet habe. Jetzt schläft Ida mittags ungefähr neunzig Minuten, und in diesen neunzig Minuten lese ich keine Zeile, die ich nicht wirklich brauche. Meine Eltern wohnen sechshundert Kilometer entfernt, auf die konnte ich also nie zählen. Erstaunlicherweise sind meine Ergebnisse seitdem besser geworden, nicht schlechter. Meine Kommilitoninnen erkundigen sich neuerdings, wie ich das mache. Dann sage ich: Überlegt euch einfach, was ihr lesen würdet, wenn in anderthalb Stunden jemand zu schreien anfängt. Das klingt hart, hilft aber."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "Wenn meine Freundin das Seminar vorzeitig verlässt, weil unser Sohn Fieber hat, seufzt der Dozent. Verschwinde ich aus demselben Grund, ernte ich ein anerkennendes Nicken. Neulich hatte ich den Kleinen im Tragetuch dabei, als ich ein Referat halten musste. Hinterher kamen drei Kommilitoninnen zu mir und meinten, das sei ja großartig, so ein engagierter Vater. Über den Inhalt meines Vortrags hat niemand ein Wort verloren. Meine Freundin hat in der darauffolgenden Woche genau dasselbe gemacht, am selben Institut, mit demselben Kind. Bei ihr wollte jemand wissen, ob sie sich nicht ein bisschen zu viel zumute. Wir haben gemeinsam darüber gelacht, aber eigentlich finde ich das überhaupt nicht komisch. Ich möchte jedenfalls keinen Orden dafür, dass ich mich um mein eigenes Kind kümmere."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "Ich leite den Prüfungsausschuss unserer Fakultät, und jedes Semester erlebe ich dasselbe. Da bricht jemand in der Sprechstunde beinahe in Tränen aus, weil die Hausarbeit nicht fertig wird und das Kind die ganze Woche krank war. Dann hole ich unsere Prüfungsordnung hervor und zeige auf Paragraf vierzehn. Abgabefristen lassen sich verlängern, Klausuren durch mündliche Prüfungen ersetzen, und ein Kleinkind darf man zur Not sogar mitbringen, bei mir malte neulich ein Dreijähriger zwei Stunden lang Bagger. All das gibt es mittlerweile seit neun Jahren. Im vergangenen Semester haben es genau vier Personen in Anspruch genommen. Offenbar halten die meisten das für eine persönliche Gefälligkeit, um die man niemanden bitten mag. Dabei ist es schlichtweg ihr gutes Recht, und niemand muss sich dafür schämen."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Vorweg möchte ich sagen, dass ich großen Respekt vor allen habe, die neben dem Studium ein Kind großziehen. Im vergangenen Winter waren wir in einer Projektgruppe zu viert, und eine von uns musste jeden Nachmittag um drei zur Kindertagesstätte. Selbstverständlich haben wir ihr versichert, dass wir das gemeinsam hinkriegen. Das war auch so gemeint. Hingekriegt haben wir es dann tatsächlich, nämlich zu dritt, und zwar abends und am Wochenende. Beschwert hat sich keiner, schließlich möchte niemand derjenige sein, der einer jungen Mutter Vorwürfe macht. Am Ende bekamen alle dieselbe Note, und so richtig wohl war damit niemandem, ihr übrigens am allerwenigsten. Wenn die Hochschule familienfreundlich sein möchte, finde ich das wunderbar. Dann muss sie solche Arbeitsgruppen aber auch entsprechend entlasten."
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "Unsere Kindertagesstätte liegt mitten auf dem Campus, unmittelbar neben der Physik, und darauf ist die Universität zu Recht stolz. Auf jedem Faltblatt sieht man lachende Kinder vor dem Hauptgebäude. Um siebzehn Uhr schließen wir, danach ist hier alles dunkel. Das Praktikum in der Chemie endet allerdings erst um achtzehn Uhr dreißig, das Abendseminar in Soziologie um zwanzig Uhr, und samstags finden Blockveranstaltungen statt, da haben wir überhaupt nicht geöffnet. Ich erlebe also täglich Eltern, die verschwitzt durch die Tür stürzen und sich entschuldigen. Personal für längere Öffnungszeiten bekäme ich sogar, gefragt hat mich danach bislang noch niemand. Und die Leute, die den Stundenplan machen, sitzen genau ein Stockwerk über uns. Getroffen habe ich sie bisher ausschließlich beim Sommerfest."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "Mein ältester Sohn wurde geboren, während ich an meiner Diplomarbeit schrieb, das ist mittlerweile dreißig Jahre her. Ich war vierundzwanzig. Damals haben mich sämtliche Freunde für verrückt erklärt. Warte doch, bis du eine feste Stelle hast, hieß es. Inzwischen leite ich eine Anwaltskanzlei mit vierzig Angestellten und sehe jeden Tag, wohin das Warten führt. Mit achtundzwanzig passt es nicht, weil man sich erst beweisen muss. Mit dreiunddreißig passt es nicht, weil gerade die Beförderung ansteht. Und danach kommen die wirklich bedeutenden Mandanten. Im Studium konnte ich wenigstens nachts arbeiten und vormittags auf dem Spielplatz sitzen. Meinen Mitarbeiterinnen erzähle ich das manchmal beim Mittagessen. Den richtigen Zeitpunkt gibt es nämlich nicht, und später wird er erfahrungsgemäß auch nicht richtiger."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "Zwölf Semester habe ich bis zum Bachelorabschluss gebraucht, vorgesehen sind eigentlich sechs. In jedem Vorstellungsgespräch kommt irgendwann dieser nachdenkliche Blick auf meine Unterlagen und danach die vorsichtige Erkundigung, was denn da los gewesen sei. Los war, dass ich Zwillinge bekommen und zwei Jahre ausgesetzt habe. Danach bin ich mit halber Kraft zurückgekehrt, ganz bewusst, und ich würde es jederzeit wieder so machen. Eine Freundin von mir wollte unbedingt in der Regelstudienzeit bleiben und war am Ende vollkommen erschöpft. Neulich hat eine Personalchefin tatsächlich wissen wollen, was ich in dieser Lücke gelernt hätte. Welche Lücke denn, habe ich zurückgefragt. In diesen zwei Jahren habe ich mehr organisiert als andere in ihrem gesamten Berufsleben. Das hat ihr dann gereicht."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Ich berate beim Studierendenwerk Eltern, und die meisten kommen mit der Frage, wie sie das zeitlich bewältigen sollen. Nach zehn Minuten sprechen wir über etwas vollkommen anderes, und dann wird gerechnet. Eine Dreizimmerwohnung kostet in dieser Stadt elfhundert Euro, der Nebenjob fällt mit einem Säugling weg, und die Förderung endet nach einer bestimmten Semesterzahl. Kindergeld, Wohngeld, Zuschüsse, das füllt bei mir einen ganzen Ordner, und trotzdem fehlen am Monatsende häufig dreihundert Euro. Wer Eltern mit einem dicken Konto hat, bekommt das mit der Organisation schon irgendwie hin. Die anderen brechen irgendwann ab, obwohl sie hervorragende Noten haben. Müde sind sie alle, aber an der Müdigkeit ist bei mir bislang noch keiner gescheitert."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Gesprächsstoff“",
+      "cast": "Theresa Lambrecht, Moderatorin · Dr. Ansgar Rademacher, Namenforscher",
+      "turns": [
+        {
+          "who": "Moderatorin",
+          "text": "Guten Abend und herzlich willkommen bei „Gesprächsstoff“. Beinahe jeder von uns trägt einen Familiennamen, über dessen ursprüngliche Bedeutung er erstaunlich wenig weiß. Unser heutiger Gast beschäftigt sich damit beruflich, denn Dr. Ansgar Rademacher ist Namenforscher. Herr Rademacher, irgendein mittelalterlicher Herrscher muss doch irgendwann angeordnet haben, dass fortan jeder seiner Untertanen einen Nachnamen zu führen habe?"
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Eine solche Vorschrift hat es jahrhundertelang überhaupt nicht gegeben, auch von kirchlicher Seite nicht. Den Anstoß gaben vielmehr die rasch wachsenden Städte des zwölften und dreizehnten Jahrhunderts. Damals hießen dort so viele Männer Heinrich, Konrad oder Johannes, dass man sie beim besten Willen nicht mehr auseinanderhalten konnte, und das wurde spätestens dann zum Problem, wenn jemand seine Steuern bezahlen sollte. Also notierte der Stadtschreiber hinter dem Heinrich, dass er Schmied war, einen auffälligen Bart trug oder unmittelbar am Bach wohnte."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "In meiner Nachbarschaft wohnt ein Herr Kaiser, der felsenfest überzeugt ist, in seinem Stammbaum verberge sich mindestens ein adliger Vorfahre. Darf ich ihm dazu gratulieren?"
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Bedauerlicherweise nicht, denn echte Kaiser brauchten überhaupt keinen Nachnamen, und wohlhabend war der Urahn Ihres Nachbarn höchstwahrscheinlich ebenso wenig. Vermutlich arbeitete er am kaiserlichen Hof, oder er hatte bei einem Fastnachtsspiel mit großem Erfolg die Krone getragen, was sich herumsprach und dann notfalls über Generationen an einer Familie hängen blieb. Dasselbe gilt übrigens für die Namen König, Herzog und Papst, wobei eine direkte Abstammung bei Letzterem ohnehin einigermaßen delikat wäre."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Daneben begegnen uns ständig Namen wie Bayer, Böhm oder Sachs, in denen unverkennbar eine Landschaft steckt. Was verraten sie über die betreffende Familie?"
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Vor allem, dass sie irgendwann umgezogen ist. In München jemanden Bayer zu nennen, wäre vollkommen sinnlos gewesen, schließlich waren dort sämtliche Einwohner Bayern. Ließ sich der Betreffende jedoch in Frankfurt nieder, dann unterschied ihn seine Herkunft plötzlich von allen Nachbarn, und die nannten ihn fortan so, ohne sich lange nach seinem Einverständnis zu erkundigen. Bis heute sind solche Namen deshalb gerade dort auffallend selten, wo man sie am ehesten vermuten würde."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Verbringen Sie für solche Erkenntnisse eigentlich Ihr halbes Berufsleben in staubigen Archiven, oder gibt es mittlerweile bequemere Wege?"
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Gelegentlich schon, aber unser ergiebigstes Material ist ein Verzeichnis sämtlicher deutscher Telefonanschlüsse aus dem Jahr 2005. Überträgt man daraus einen beliebigen Namen auf eine Landkarte, dann zeigt sich, dass er sich oftmals noch immer genau dort häuft, wo er vor sechshundert Jahren entstanden ist, weil die meisten Menschen über Generationen hinweg kaum vom Fleck gekommen sind. Wie viele Namen im Laufe der Zeit verloren gegangen sind oder geändert wurden, kann ich daraus allerdings nicht ablesen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Rund 850 000 verschiedene Familiennamen soll es hierzulande geben, und an der Spitze steht seit Langem unangefochten Müller, gefolgt von Schmidt und Schneider. Hinter jedem dieser Namen verbirgt sich ein ehrbares Handwerk, das leuchtet auch Laien sofort ein. Ähnlich eindeutig verhält es sich bei einem Namen wie Kohl, da genügt wohl ein kurzer Blick ins Wörterbuch."
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Genau davor kann ich nur nachdrücklich warnen. Ein Kohl konnte Gemüse anbauen, er konnte aber ebenso gut im Wald Holzkohle herstellen, und manchmal steckt dahinter sogar ein längst vergessener Vorname. Solange man die Familie nicht in mittelalterlichen Steuerlisten oder Kaufverträgen aufgespürt hat, bleibt jede Deutung Spekulation. Von der heutigen Schreibweise darf man sich dabei keinesfalls leiten lassen, denn die hing häufig davon ab, was ein schwerhöriger Beamter verstanden hatte. Oft lautet die ehrliche Antwort deshalb, dass wir es nicht wissen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Manche Namen klingen ausgesprochen unfreundlich, im Telefonbuch meiner Heimatstadt stehen beispielsweise eine Frau Sauer, ein Herr Faulhaber und eine Familie Dünnebier. Weshalb haben sich deren Vorfahren eigentlich nicht dagegen gewehrt?"
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Gewehrt haben sich bestimmt einige, nur kümmerte das die Behörden herzlich wenig. Für sie musste ein Name nicht wohlklingend sein, sondern eindeutig, und wer einmal als Faulhaber in den Akten stand, der blieb es gewöhnlich auch. Begeistert war davon sicherlich niemand, denn verstanden hat den Spott damals jeder. Allerdings klingt manches heutzutage boshafter, als es ursprünglich gemeint war, der erste Dünnebier braute vermutlich lediglich ein besonders leichtes Getränk."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Vermutlich verlief diese Entwicklung nicht überall in Deutschland im gleichen Tempo, schließlich unterscheiden sich die Regionen auch sonst beträchtlich."
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Das ist richtig, der Norden hinkte dem Süden jahrhundertelang hinterher. Am längsten hielt sich die alte Gewohnheit in Ostfriesland, wo ein Kind einfach den Vornamen des Vaters als Nachnamen bekam, sodass der Name in jeder Generation wechselte. Beendet hat das erst ein Dekret aus napoleonischer Zeit, das 1811 dauerhafte Familiennamen verlangte, sich jedoch keinerlei Beliebtheit erfreute und in manchen Dörfern noch jahrzehntelang schlichtweg ignoriert wurde."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Machen wir einen Sprung in die Gegenwart, denn seit Mai 2025 gilt in Deutschland ein neues Namensrecht. Welche zusätzlichen Möglichkeiten eröffnet es Ehepaaren?"
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Sie können nun gemeinsam einen Doppelnamen tragen, wahlweise mit oder ohne Bindestrich, während das früher lediglich einem der beiden erlaubt war. Frau Müller und Herr Schneider heißen dann also alle beide Müller Schneider, und ihre Kinder ebenfalls. Miteinander verschmelzen dürfen sie die Namen hingegen nicht, eine Familie Müschneider wird es also auch weiterhin nicht geben. Und wer seinen Namen einfach nicht mehr ausstehen kann, der benötigt nach wie vor einen triftigen Grund, um ihn loszuwerden."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Jedes Jahr verschwinden seltene Familiennamen unwiederbringlich, weil der letzte Namensträger kinderlos stirbt. Einem leidenschaftlichen Namenforscher muss das doch in der Seele wehtun."
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Überhaupt nicht, denn Namen sterben aus, seit es sie gibt, das lässt sich in jedem Kirchenbuch nachlesen. Gleichzeitig kommen durch Zuwanderung fortwährend neue hinzu, sodass Nguyen, Yılmaz und Kowalski heutzutage ganz selbstverständlich neben Huber und Petersen stehen. Insgesamt ist unsere Namenslandschaft dadurch so vielfältig wie niemals zuvor, und bedrohlich finde ich das keineswegs."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Angenommen, eine Hörerin möchte herausfinden, was es mit ihrem eigenen Familiennamen auf sich hat. Womit sollte sie sinnvollerweise anfangen?"
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Mit ihrer Großmutter, denn die weiß häufig, aus welchem Dorf die Familie stammt und wie der Name früher ausgesprochen wurde. Solches Wissen steht in keiner Datenbank, und erst danach lohnt sich der Weg ins Archiv. Finger weg dagegen von Firmen, die einem für zweihundert Euro ein angebliches Familienwappen verkaufen. Auch auf die zahlreichen Internetseiten, die ohnehin größtenteils voneinander abschreiben, würde ich mich keinesfalls verlassen."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Hand aufs Herz, Herr Rademacher, was bedeutet denn eigentlich Ihr eigener Name?"
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Ein Rademacher stellte Wagenräder her, weiter südlich hieß derselbe Handwerker Wagner. Mein Großvater hingegen war Konditor, und ich selbst scheitere regelmäßig schon an einem platten Fahrradreifen. Mit der Persönlichkeit seines Trägers hat ein Familienname nach einigen Jahrhunderten eben nicht mehr das Geringste zu tun."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Trotzdem empfinden es viele Menschen als beinahe persönliche Kränkung, sobald jemand ihren Namen falsch ausspricht oder schreibt. Wie erklären Sie sich diese Empfindlichkeit?"
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Der eigene Name ist wahrscheinlich das erste Wort, auf das wir reagieren, lange bevor wir seine Bedeutung kennen. Wer ihn achtlos verstümmelt, vermittelt seinem Gegenüber ungewollt, dass er sich keine Mühe mit ihm gibt."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Und falls jemand ausgerechnet Müller heißt und sich insgeheim nach etwas Ausgefallenerem sehnt?"
+        },
+        {
+          "who": "Dr. Rademacher",
+          "text": "Dann hat er ausnahmsweise gute Karten, denn besonders häufige Namen gelten vor dem zuständigen Amt durchaus als triftiger Grund. Ich würde ihm allerdings abraten. Siebenhunderttausend Menschen können sich nicht irren, und im Internet findet einen mit diesem Namen garantiert niemand."
+        },
+        {
+          "who": "Moderatorin",
+          "text": "Herzlichen Dank für diesen unterhaltsamen Streifzug, Herr Rademacher. Ihnen, liebe Hörerinnen und Hörer, wünschen wir einen angenehmen Abend, ganz gleich, wie Sie heißen."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Zucker – vom Heilmittel zum Problemfall“",
+      "cast": "Prof. Dr. Joachim Distler, Moderator der Ringvorlesung · Dr. Melanie Kortmann, Referentin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Liebe Studierende, liebe Gäste, herzlich willkommen zur vierten Sitzung unserer Ringvorlesung „Geschichte auf dem Teller“. Beim letzten Mal ging es um die Kartoffel, heute bleiben wir gewissermaßen unter der Erde und kommen trotzdem zu etwas vollkommen anderem. Unsere Referentin, die Ernährungshistorikerin Dr. Melanie Kortmann, befasst sich mit einem Stoff, den jeder kennt und den kaum jemand richtig einschätzt. Frau Kortmann, bitte schön."
+          ],
+          "text": "Liebe Studierende, liebe Gäste, herzlich willkommen zur vierten Sitzung unserer Ringvorlesung „Geschichte auf dem Teller“. Beim letzten Mal ging es um die Kartoffel, heute bleiben wir gewissermaßen unter der Erde und kommen trotzdem zu etwas vollkommen anderem. Unsere Referentin, die Ernährungshistorikerin Dr. Melanie Kortmann, befasst sich mit einem Stoff, den jeder kennt und den kaum jemand richtig einschätzt. Frau Kortmann, bitte schön."
+        },
+        {
+          "who": "Dr. Kortmann",
+          "paragraphs": [
+            "Vielen Dank, Herr Distler, und guten Abend. Mitgebracht habe ich Ihnen heute einen gewöhnlichen Zuckerwürfel. Er wiegt ungefähr drei Gramm, hat nicht einmal einen Cent gekostet, und wahrscheinlich würde sich niemand von Ihnen bücken, wenn er mir jetzt herunterfiele. Vor siebenhundert Jahren hätten Sie sich darum erbittert gestritten. Wie aus einer unerschwinglichen Kostbarkeit zuerst eine Selbstverständlichkeit und schließlich ein gesundheitliches Problem wurde, davon möchte ich Ihnen heute Abend erzählen, und ich verrate Ihnen gleich, dass es keine durchweg süße Geschichte ist.",
+            "Seinen Ursprung hat das Zuckerrohr vermutlich in Neuguinea. In Indien lernte man vor ungefähr zweitausend Jahren, aus dem Saft haltbare Kristalle zu gewinnen, und über die arabische Welt gelangten sie schließlich nach Europa. Verkauft wurden sie hier allerdings nicht auf dem Markt, sondern in der Apotheke, denn Zucker galt als wirksames Arzneimittel gegen Husten, Magenbeschwerden und sogar gegen Schwermut. Wer es sich leisten konnte, trug ein Stück davon in einer silbernen Dose bei sich. An den Fürstenhöfen beeindruckte man damit hingegen seine Gäste. Zuckerbäcker formten daraus ganze Burgen, Schiffe und Heiligenfiguren, die man zunächst ausgiebig bewunderte und nach dem Essen gemeinsam verspeiste.",
+            "Erschwinglich wurde Zucker erst durch ein Verbrechen. Kolumbus hatte auf seiner zweiten Reise Setzlinge in die Karibik gebracht, wo die Pflanze prächtig gedieh, und in den folgenden Jahrhunderten wurden mehrere Millionen Menschen aus Afrika verschleppt und auf den Plantagen zur Arbeit gezwungen, häufig buchstäblich bis zum Tod. In London, Paris und Amsterdam rührte man sich unterdessen den Zucker in den Tee, ohne sonderlich darüber nachzudenken, wer dafür bezahlt hatte. Widerstand regte sich erstaunlich spät. 1791 verzichteten in Großbritannien schätzungsweise dreihunderttausend Menschen demonstrativ auf Zucker, angeführt überwiegend von Frauen, die schließlich über die Einkäufe entschieden. Historiker zählen diese Aktion zu den frühesten Verbraucherboykotten überhaupt.",
+            "Unterdessen hatte in Berlin ein Chemiker eine folgenreiche Entdeckung gemacht. Andreas Sigismund Marggraf wies 1747 nach, dass in der gewöhnlichen Runkelrübe genau derselbe Stoff steckt wie im tropischen Rohr. Allerdings enthielt sie davon so wenig, dass sich niemand dafür interessierte. Erst sein Schüler Franz Carl Achard züchtete ergiebigere Sorten und eröffnete 1801 in Schlesien mit einem großzügigen Darlehen des preußischen Königs die erste Rübenzuckerfabrik der Welt. Aus hundert Kilogramm Rüben gewann er anfangs allerdings kaum mehr als vier Kilogramm. Wirtschaftlich wäre sie höchstwahrscheinlich trotzdem gescheitert, hätte nicht Napoleon ungewollt nachgeholfen. Weil er 1806 den gesamten Handel mit England verbot, blieb der Rohrzucker aus den Kolonien plötzlich aus, und überall in Europa wurden hastig Rüben angepflanzt. Heutige Züchtungen bestehen ungefähr zu einem Fünftel aus Zucker.",
+            "Damit stand dem süßen Leben nichts mehr im Wege, abgesehen von den Zähnen. Wie genau Zucker ihnen schadet, wusste man lange nicht, und der Versuch, mit dem es am Ende geklärt wurde, gehört zu den dunkelsten Kapiteln der Zahnmedizin. Ab 1945 verabreichten schwedische Forscher den Patienten einer psychiatrischen Anstalt jahrelang gewaltige Mengen besonders klebriger Karamellbonbons und beobachteten, wie deren Zähne verfaulten. Um Erlaubnis gefragt hatte man sie selbstverständlich nicht. Aufschlussreich war das Ergebnis trotzdem, denn es kommt weniger darauf an, wie viel Zucker jemand isst, als darauf, wie oft er es tut. Eine Tafel Schokolade auf einmal schadet den Zähnen demnach weniger als dieselbe Tafel, über den ganzen Tag verteilt. In Schweden entstand daraus übrigens ein Brauch, der sich bis heute gehalten hat, denn zahlreiche Kinder bekommen dort ausschließlich samstags Süßigkeiten.",
+            "Über Zucker kursieren außerdem hartnäckige Irrtümer. Viele von Ihnen werden beispielsweise überzeugt sein, dass Kinder davon zappelig werden. Zahlreiche Untersuchungen haben nach einem solchen Zusammenhang gesucht und nichts gefunden. Besonders hübsch ist ein Experiment aus dem Jahr 1994. Man erzählte Müttern, ihre Söhne hätten soeben reichlich Zucker bekommen, obwohl das Getränk lediglich Süßstoff enthielt, und prompt beschrieben sie ihr Kind als auffallend unruhig. Obendrein ermahnten und kritisierten sie es während des gemeinsamen Spielens wesentlich häufiger als die übrigen Mütter. Aufgedreht war also nicht der Junge, aufgedreht war die Erwartung seiner Mutter. Auf Geburtstagsfeiern toben Kinder vermutlich deshalb, weil sie auf einer Geburtstagsfeier sind.",
+            "Weniger harmlos sind gezielte Irreführungen. 2016 stellte sich heraus, dass die amerikanische Zuckerindustrie in den Sechzigerjahren angesehene Wissenschaftler dafür bezahlt hatte, die Gefahren für das Herz kleinzureden und stattdessen das Fett zu beschuldigen. Wer das Geld gibt, bestimmt eben leicht auch die Antworten. Dabei hinterlässt Zucker seine Spuren offenbar besonders früh. Das zeigt eine britische Untersuchung aus dem Jahr 2024, die sich einen historischen Zufall zunutze machte. In Großbritannien war Zucker nämlich bis September 1953 rationiert. Menschen, die noch während dieser Zeit zur Welt gekommen waren, erkrankten Jahrzehnte später rund ein Drittel seltener an Diabetes als diejenigen, die kurz danach geboren wurden.",
+            "Wie viel ist nun zu viel? Die Weltgesundheitsorganisation empfiehlt Erwachsenen höchstens fünfzig Gramm am Tag, vorzugsweise sogar nur die Hälfte. Gemeint ist damit der sogenannte freie Zucker, also alles, was Hersteller, Köche oder wir selbst den Speisen beimischen, einschließlich Honig, Sirup und Fruchtsaft. Wer einen Apfel isst, braucht sich darüber folglich keine Gedanken zu machen. Ein halber Liter Limonade hingegen erreicht diese Grenze bereits vollständig, und in zahlreichen Fertiggerichten, von der Tomatensoße bis zum Krautsalat, versteckt sich Zucker ausgerechnet dort, wo ihn niemand vermutet.",
+            "Mit Ermahnungen allein hat man bislang erstaunlich wenig bewirkt. Großbritannien entschied sich deshalb 2018 für eine Abgabe, deren Höhe vom Zuckergehalt eines Getränks abhängt. Bemerkenswert daran ist, dass sie hauptsächlich dort wirkte, wo niemand auf den guten Willen der Kundschaft angewiesen war. Noch bevor die Regelung überhaupt in Kraft trat, hatten zahlreiche Unternehmen nämlich ihre Rezepte geändert und den Zuckeranteil beträchtlich verringert. Die Verbraucher nahmen die Umstellung gelassen hin, gekauft wurden die Getränke anschließend annähernd genauso häufig wie zuvor.",
+            "Damit kehre ich zu meinem Zuckerwürfel zurück. Erfunden hat ihn übrigens in den Vierzigerjahren des 19. Jahrhunderts der Direktor einer mährischen Zuckerfabrik, nachdem sich seine Frau beim Zerkleinern eines Zuckerhuts in den Finger geschnitten hatte, sodass man ihn gewissermaßen als Liebeserklärung mit sechs Seiten betrachten kann. Verteufeln möchte ich den Zucker deshalb keineswegs. Ich wünsche mir lediglich, dass wir ihn wieder ein wenig mehr als das behandeln, was er jahrhundertelang gewesen ist, nämlich als etwas Besonderes. Falls ihn nachher jemand für seinen Kaffee möchte, er liegt hier vorne. Herzlichen Dank für Ihre Aufmerksamkeit."
+          ],
+          "text": "Vielen Dank, Herr Distler, und guten Abend. Mitgebracht habe ich Ihnen heute einen gewöhnlichen Zuckerwürfel. Er wiegt ungefähr drei Gramm, hat nicht einmal einen Cent gekostet, und wahrscheinlich würde sich niemand von Ihnen bücken, wenn er mir jetzt herunterfiele. Vor siebenhundert Jahren hätten Sie sich darum erbittert gestritten. Wie aus einer unerschwinglichen Kostbarkeit zuerst eine Selbstverständlichkeit und schließlich ein gesundheitliches Problem wurde, davon möchte ich Ihnen heute Abend erzählen, und ich verrate Ihnen gleich, dass es keine durchweg süße Geschichte ist. Seinen Ursprung hat das Zuckerrohr vermutlich in Neuguinea. In Indien lernte man vor ungefähr zweitausend Jahren, aus dem Saft haltbare Kristalle zu gewinnen, und über die arabische Welt gelangten sie schließlich nach Europa. Verkauft wurden sie hier allerdings nicht auf dem Markt, sondern in der Apotheke, denn Zucker galt als wirksames Arzneimittel gegen Husten, Magenbeschwerden und sogar gegen Schwermut. Wer es sich leisten konnte, trug ein Stück davon in einer silbernen Dose bei sich. An den Fürstenhöfen beeindruckte man damit hingegen seine Gäste. Zuckerbäcker formten daraus ganze Burgen, Schiffe und Heiligenfiguren, die man zunächst ausgiebig bewunderte und nach dem Essen gemeinsam verspeiste. Erschwinglich wurde Zucker erst durch ein Verbrechen. Kolumbus hatte auf seiner zweiten Reise Setzlinge in die Karibik gebracht, wo die Pflanze prächtig gedieh, und in den folgenden Jahrhunderten wurden mehrere Millionen Menschen aus Afrika verschleppt und auf den Plantagen zur Arbeit gezwungen, häufig buchstäblich bis zum Tod. In London, Paris und Amsterdam rührte man sich unterdessen den Zucker in den Tee, ohne sonderlich darüber nachzudenken, wer dafür bezahlt hatte. Widerstand regte sich erstaunlich spät. 1791 verzichteten in Großbritannien schätzungsweise dreihunderttausend Menschen demonstrativ auf Zucker, angeführt überwiegend von Frauen, die schließlich über die Einkäufe entschieden. Historiker zählen diese Aktion zu den frühesten Verbraucherboykotten überhaupt. Unterdessen hatte in Berlin ein Chemiker eine folgenreiche Entdeckung gemacht. Andreas Sigismund Marggraf wies 1747 nach, dass in der gewöhnlichen Runkelrübe genau derselbe Stoff steckt wie im tropischen Rohr. Allerdings enthielt sie davon so wenig, dass sich niemand dafür interessierte. Erst sein Schüler Franz Carl Achard züchtete ergiebigere Sorten und eröffnete 1801 in Schlesien mit einem großzügigen Darlehen des preußischen Königs die erste Rübenzuckerfabrik der Welt. Aus hundert Kilogramm Rüben gewann er anfangs allerdings kaum mehr als vier Kilogramm. Wirtschaftlich wäre sie höchstwahrscheinlich trotzdem gescheitert, hätte nicht Napoleon ungewollt nachgeholfen. Weil er 1806 den gesamten Handel mit England verbot, blieb der Rohrzucker aus den Kolonien plötzlich aus, und überall in Europa wurden hastig Rüben angepflanzt. Heutige Züchtungen bestehen ungefähr zu einem Fünftel aus Zucker. Damit stand dem süßen Leben nichts mehr im Wege, abgesehen von den Zähnen. Wie genau Zucker ihnen schadet, wusste man lange nicht, und der Versuch, mit dem es am Ende geklärt wurde, gehört zu den dunkelsten Kapiteln der Zahnmedizin. Ab 1945 verabreichten schwedische Forscher den Patienten einer psychiatrischen Anstalt jahrelang gewaltige Mengen besonders klebriger Karamellbonbons und beobachteten, wie deren Zähne verfaulten. Um Erlaubnis gefragt hatte man sie selbstverständlich nicht. Aufschlussreich war das Ergebnis trotzdem, denn es kommt weniger darauf an, wie viel Zucker jemand isst, als darauf, wie oft er es tut. Eine Tafel Schokolade auf einmal schadet den Zähnen demnach weniger als dieselbe Tafel, über den ganzen Tag verteilt. In Schweden entstand daraus übrigens ein Brauch, der sich bis heute gehalten hat, denn zahlreiche Kinder bekommen dort ausschließlich samstags Süßigkeiten. Über Zucker kursieren außerdem hartnäckige Irrtümer. Viele von Ihnen werden beispielsweise überzeugt sein, dass Kinder davon zappelig werden. Zahlreiche Untersuchungen haben nach einem solchen Zusammenhang gesucht und nichts gefunden. Besonders hübsch ist ein Experiment aus dem Jahr 1994. Man erzählte Müttern, ihre Söhne hätten soeben reichlich Zucker bekommen, obwohl das Getränk lediglich Süßstoff enthielt, und prompt beschrieben sie ihr Kind als auffallend unruhig. Obendrein ermahnten und kritisierten sie es während des gemeinsamen Spielens wesentlich häufiger als die übrigen Mütter. Aufgedreht war also nicht der Junge, aufgedreht war die Erwartung seiner Mutter. Auf Geburtstagsfeiern toben Kinder vermutlich deshalb, weil sie auf einer Geburtstagsfeier sind. Weniger harmlos sind gezielte Irreführungen. 2016 stellte sich heraus, dass die amerikanische Zuckerindustrie in den Sechzigerjahren angesehene Wissenschaftler dafür bezahlt hatte, die Gefahren für das Herz kleinzureden und stattdessen das Fett zu beschuldigen. Wer das Geld gibt, bestimmt eben leicht auch die Antworten. Dabei hinterlässt Zucker seine Spuren offenbar besonders früh. Das zeigt eine britische Untersuchung aus dem Jahr 2024, die sich einen historischen Zufall zunutze machte. In Großbritannien war Zucker nämlich bis September 1953 rationiert. Menschen, die noch während dieser Zeit zur Welt gekommen waren, erkrankten Jahrzehnte später rund ein Drittel seltener an Diabetes als diejenigen, die kurz danach geboren wurden. Wie viel ist nun zu viel? Die Weltgesundheitsorganisation empfiehlt Erwachsenen höchstens fünfzig Gramm am Tag, vorzugsweise sogar nur die Hälfte. Gemeint ist damit der sogenannte freie Zucker, also alles, was Hersteller, Köche oder wir selbst den Speisen beimischen, einschließlich Honig, Sirup und Fruchtsaft. Wer einen Apfel isst, braucht sich darüber folglich keine Gedanken zu machen. Ein halber Liter Limonade hingegen erreicht diese Grenze bereits vollständig, und in zahlreichen Fertiggerichten, von der Tomatensoße bis zum Krautsalat, versteckt sich Zucker ausgerechnet dort, wo ihn niemand vermutet. Mit Ermahnungen allein hat man bislang erstaunlich wenig bewirkt. Großbritannien entschied sich deshalb 2018 für eine Abgabe, deren Höhe vom Zuckergehalt eines Getränks abhängt. Bemerkenswert daran ist, dass sie hauptsächlich dort wirkte, wo niemand auf den guten Willen der Kundschaft angewiesen war. Noch bevor die Regelung überhaupt in Kraft trat, hatten zahlreiche Unternehmen nämlich ihre Rezepte geändert und den Zuckeranteil beträchtlich verringert. Die Verbraucher nahmen die Umstellung gelassen hin, gekauft wurden die Getränke anschließend annähernd genauso häufig wie zuvor. Damit kehre ich zu meinem Zuckerwürfel zurück. Erfunden hat ihn übrigens in den Vierzigerjahren des 19. Jahrhunderts der Direktor einer mährischen Zuckerfabrik, nachdem sich seine Frau beim Zerkleinern eines Zuckerhuts in den Finger geschnitten hatte, sodass man ihn gewissermaßen als Liebeserklärung mit sechs Seiten betrachten kann. Verteufeln möchte ich den Zucker deshalb keineswegs. Ich wünsche mir lediglich, dass wir ihn wieder ein wenig mehr als das behandeln, was er jahrhundertelang gewesen ist, nämlich als etwas Besonderes. Falls ihn nachher jemand für seinen Kaffee möchte, er liegt hier vorne. Herzlichen Dank für Ihre Aufmerksamkeit."
+        },
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Vielen Dank, Frau Kortmann, für diesen lehrreichen Vortrag. Auf dem Tisch am Ausgang stehen heute ausnahmsweise Äpfel. Und nun freuen wir uns auf Ihre Fragen."
+          ],
+          "text": "Vielen Dank, Frau Kortmann, für diesen lehrreichen Vortrag. Auf dem Tisch am Ausgang stehen heute ausnahmsweise Äpfel. Und nun freuen wir uns auf Ihre Fragen."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in A, Thema 2: Pflicht zur Reparierbarkeit (337 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Ich spreche heute über die Frage, ob Hersteller verpflichtet werden sollten, ihre Elektrogeräte zehn Jahre lang reparierbar zu halten. Auf dieses Thema hat mich unsere Waschmaschine gebracht. Nach vier Jahren ging die Tür nicht mehr auf, und der Techniker sagte, das Ersatzteil koste elf Euro, werde aber leider nicht mehr hergestellt. Eine neue Maschine hätte fünfhundert Euro gekostet. Das hat mich wirklich geärgert.",
+        "Ich gehe zuerst auf die Argumente für eine solche Pflicht ein, danach auf die Einwände, und zum Schluss erkläre ich dir, was ich selbst für richtig halte.",
+        "Dafür spricht zunächst die Umwelt. Bei einem Smartphone zum Beispiel entsteht der größte Teil der Treibhausgase nicht beim Benutzen, sondern bei der Herstellung. Wenn man das Gerät doppelt so lange verwendet, spart man also mehr als mit jedem Energiesparmodus. Außerdem geht es um Geld. Wer wenig verdient, kauft oft das billigste Gerät und zahlt am Ende zweimal. Und schließlich könnten Werkstätten entstehen, also Arbeitsplätze, die man nicht einfach ins Ausland verlagern kann.",
+        "Auf der anderen Seite verstehe ich auch die Hersteller. Sie müssten zehn Jahre lang Tausende Ersatzteile lagern, und diese Kosten würden sie vermutlich auf den Preis aufschlagen. Dazu kommt, dass sich die Technik weiterentwickelt. Ein zehn Jahre alter Kühlschrank verbraucht manchmal so viel Strom, dass ein neuer tatsächlich vernünftiger ist. Und ehrlich gesagt kaufen viele Leute auch dann ein neues Handy, wenn das alte noch funktioniert. Daran ändert kein Gesetz etwas.",
+        "Trotzdem bin ich für eine Verpflichtung, allerdings mit Unterschieden. Für große Geräte wie Waschmaschinen finde ich zehn Jahre angemessen, für Telefone würden mir sieben genügen. In der Europäischen Union gibt es inzwischen sogar erste Regeln in diese Richtung. Wichtig wäre mir außerdem, dass man am Preisschild sofort erkennt, wie gut sich ein Gerät reparieren lässt. Dann hätten die Kunden wenigstens eine echte Wahl.",
+        "Zusammenfassend meine ich: Eine Reparatur darf nicht an einem Ersatzteil für elf Euro scheitern. Unsere Waschmaschine läuft übrigens wieder. Mein Onkel hat das kaputte Teil mit einem 3-D-Drucker nachgebaut, und zwar in Grün. Vielen Dank fürs Zuhören. Hast du Fragen dazu?"
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "B",
+          "text": "Du hast darüber gesprochen, ob man Elektrogeräte zehn Jahre lang reparieren können muss, und mit eurer Waschmaschine angefangen, für die es kein Ersatzteil mehr gab. Dafür sprechen aus deiner Sicht die Umwelt, das Geld der Kunden und neue Arbeitsplätze in Werkstätten. Dagegen hast du eingewandt, dass die Lagerung teuer ist und dass alte Geräte manchmal zu viel Strom verbrauchen. Du bist trotzdem für eine Pflicht, aber mit unterschiedlichen Fristen, und du möchtest, dass man schon am Preisschild sieht, wie gut sich etwas reparieren lässt. Besonders gut gefallen hat mir euer grünes Ersatzteil."
+        },
+        {
+          "who": "B",
+          "text": "Eine Frage habe ich dazu. Wer soll eigentlich kontrollieren, ob ein Hersteller nach neun Jahren noch Ersatzteile liefert?"
+        },
+        {
+          "who": "A",
+          "text": "Das müsste wohl eine Behörde übernehmen, so ähnlich wie bei Lebensmitteln. Vielleicht würde es auch helfen, wenn Kunden solche Fälle auf einer öffentlichen Seite melden könnten. Kein Unternehmen möchte dort ganz oben stehen."
+        },
+        {
+          "who": "B",
+          "text": "Und würdest du selbst ein Gerät kaufen, das deutlich teurer ist, dafür aber länger hält?"
+        },
+        {
+          "who": "A",
+          "text": "Als Student ehrlich gesagt nicht immer. Bei einer Waschmaschine ja, bei Kopfhörern eher nicht, denn die verliere ich, bevor sie kaputtgehen."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 3: „Nicht da ist man daheim, wo man seinen Wohnsitz hat, sondern wo man verstanden wird.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Morgenstern unterscheidet hier zwischen einer Adresse und einem Zuhause. Man kann irgendwo gemeldet sein und sich trotzdem fremd fühlen. Ich denke, mit Verstehen meint er nicht nur die Sprache."
+        },
+        {
+          "who": "B",
+          "text": "Sondern?"
+        },
+        {
+          "who": "A",
+          "text": "Dass andere wissen, wie ich etwas meine. Als ich nach Deutschland kam, konnte ich mich ganz gut ausdrücken, aber niemand hat über meine Witze gelacht. Da habe ich gemerkt, was mir fehlt."
+        },
+        {
+          "who": "B",
+          "text": "Das kenne ich auch. Trotzdem finde ich, dass Morgenstern den Wohnsitz ein bisschen unterschätzt. Wenn ich in meine Heimatstadt fahre, bin ich schon am Bahnhof zu Hause, bevor ich mit irgendjemandem gesprochen habe. Das hat mit Straßen und Gerüchen zu tun, nicht mit Verständnis."
+        },
+        {
+          "who": "A",
+          "text": "Stimmt, das ist ein gutes Gegenbeispiel. Aber stell dir vor, deine Familie und deine Freunde wären alle weggezogen. Würdest du dich am Bahnhof dann immer noch daheim fühlen?"
+        },
+        {
+          "who": "B",
+          "text": "Wahrscheinlich nicht lange. Vielleicht braucht man beides, einen Ort und Menschen. Und ich würde noch etwas ergänzen. Verstanden wird man nicht von allein, man muss auch etwas von sich erzählen."
+        },
+        {
+          "who": "A",
+          "text": "Da gebe ich dir recht. Außerdem kann man an mehreren Orten daheim sein. Mit meiner besten Freundin telefoniere ich jede Woche, sie wohnt in Lissabon, und danach geht es mir jedes Mal so, als wäre ich kurz zu Hause gewesen."
+        },
+        {
+          "who": "B",
+          "text": "Dann könnten wir festhalten: Einen Wohnsitz bekommt man auf dem Amt, ein Zuhause nur durch andere Menschen, und das dauert meistens länger als eine Anmeldung."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1293 @@
+{
+  "id": 16,
+  "lesen": {
+    "t1": {
+      "instruction": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden. Markieren Sie Ihre Lösungen für die Aufgaben 1–6 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "intro": "In einem Wirtschaftsmagazin lesen Sie den folgenden Artikel:",
+      "title": "Viel Wind um Zwiebeln",
+      "paragraphs": [
+        "Im Winter 1636 auf 1637, so wird gern erzählt, verlor ein ganzes Volk den Verstand. Holländische Schornsteinfeger und Dienstmädchen verkauften angeblich Haus und Hof, um mit Tulpenzwiebeln zu spekulieren, deren Preise täglich weiter stiegen, bis die Blase plötzlich platzte und unzählige Existenzen vernichtete. Eine einzige Zwiebel soll damals so viel gekostet haben wie ein stattliches Haus an einer Amsterdamer Gracht. {{0}} Überprüft wurde sie dagegen erstaunlich selten.",
+        "Nachgeholt hat das die Historikerin Anne Goldgar, die jahrelang Kaufverträge, Gerichtsakten und Testamente aus Haarlem, Amsterdam und weiteren Städten auswertete. {{1}} Auch für eine Wirtschaftskrise, die das gesamte Land erschüttert hätte, fanden sich keinerlei Belege.",
+        "Gehandelt wurde vorwiegend in den Hinterzimmern bestimmter Wirtshäuser, wo man nach festgelegten Regeln Gebote abgab und jeden Abschluss gemeinsam begoss. {{2}} Viele von ihnen waren obendrein miteinander verwandt oder gehörten derselben Kirchengemeinde an, weshalb man einander zunächst bedenkenlos vertraute.",
+        "Besonders begehrt waren Sorten, deren Blütenblätter wie von leuchtenden Flammen durchzogen wirkten. {{3}} Hervorgerufen werden sie nämlich durch ein Virus, das Blattläuse von Pflanze zu Pflanze übertragen. Da befallene Zwiebeln sich nur langsam vermehren, blieben ausgerechnet die prächtigsten Exemplare selten und dementsprechend kostspielig.",
+        "Tulpenzwiebeln überwintern bekanntlich in der Erde, sodass in den entscheidenden Monaten lediglich Zettel den Besitzer wechselten, auf denen Sorte und Gewicht vermerkt waren. {{4}} Spöttische Beobachter sprachen deshalb von Windhandel, schließlich wurde hier etwas verkauft, was niemand gesehen hatte, und zwar gegen Geld, das keiner besaß.",
+        "Anfang Februar 1637 meldete sich bei einer Versteigerung in Haarlem unerwartet kein einziger Bieter mehr, und innerhalb weniger Tage kam das Geschäft überall zum Erliegen. {{5}} Erst nach langwierigen Streitigkeiten beschloss die Stadt, dass sich sämtliche Verträge gegen eine geringfügige Entschädigung auflösen ließen. Enttäuscht waren vor allem die Züchter, die übrige Wirtschaft nahm davon kaum Notiz.",
+        "Ihren zweifelhaften Ruhm verdankt die Episode gehässigen Flugschriften, in denen fromme Zeitgenossen die Habgier ihrer Mitbürger anprangerten. Auf diese Texte stieß zwei Jahrhunderte später der schottische Journalist Charles Mackay, als er Beispiele für den Wahnsinn der Massen zusammentrug. {{6}} Seither wandert die Legende unverändert von Lehrbuch zu Lehrbuch, und mit jeder neuen Finanzkrise blüht sie zuverlässig wieder auf. Die niederländischen Blumenhändler dürfte das kaum stören, eine bessere Werbung hätten sie sich schließlich nicht ausdenken können."
+      ],
+      "sentences": [
+        {
+          "letter": "a",
+          "text": "Weil bis dahin kaum Geld geflossen war, verweigerten die meisten Käufer schlicht die Zahlung."
+        },
+        {
+          "letter": "b",
+          "text": "Dass diese Muster das Anzeichen einer Krankheit sind, konnte damals niemand ahnen."
+        },
+        {
+          "letter": "c",
+          "text": "Er nahm für bare Münze, was als Satire gemeint war, und machte daraus einen Bestseller."
+        },
+        {
+          "letter": "d",
+          "text": "Auf massenhafte Bankrotte unter den Spekulanten deutet in diesen Unterlagen nichts hin."
+        },
+        {
+          "letter": "e",
+          "text": "Innerhalb weniger Wochen mussten daraufhin zahllose Familien ihre Häuser räumen, und der niederländische Überseehandel brach für Jahrzehnte vollständig zusammen."
+        },
+        {
+          "letter": "f",
+          "text": "Zur Kundschaft zählten nicht etwa mittellose Dienstboten, sondern wohlhabende Kaufleute und angesehene Handwerker."
+        },
+        {
+          "letter": "g",
+          "text": "Geliefert und bezahlt werden sollte erst im Sommer, nach dem Ausgraben der Ware."
+        },
+        {
+          "letter": "h",
+          "text": "Vor dem ersten Frost holte man sie deshalb sorgfältig in den Keller."
+        }
+      ],
+      "example": {
+        "letter": "z",
+        "text": "Kaum ein Vortrag über Börsenkrisen kommt ohne diese Geschichte aus."
+      },
+      "items": [
+        {
+          "no": "1",
+          "answer": "d"
+        },
+        {
+          "no": "2",
+          "answer": "f"
+        },
+        {
+          "no": "3",
+          "answer": "b"
+        },
+        {
+          "no": "4",
+          "answer": "g"
+        },
+        {
+          "no": "5",
+          "answer": "a"
+        },
+        {
+          "no": "6",
+          "answer": "c"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Lesen Sie den folgenden Text. In welchem Textabsatz a–e finden Sie die Antworten auf die Fragen 7–12? Es gibt jeweils nur eine richtige Lösung. Jeder Absatz kann Antworten auf mehrere Fragen enthalten. Markieren Sie Ihre Lösungen für die Aufgaben 7–12 auf dem Antwortbogen.",
+      "title": "Elf Minuten für ein Nein",
+      "sections": [
+        {
+          "letter": "a",
+          "text": "Meine Freundin Judith wollte mir am Donnerstag lediglich mitteilen, ob sie am Samstag zum Essen kommt. Ihre Antwort dauerte elf Minuten und vierzehn Sekunden. Ich stand damit in der Warteschlange der Post, das Telefon am Ohr wie eine Muschel, und erfuhr zunächst alles über ihren defekten Geschirrspüler. Es folgten der neue Nachbar, der offenbar Trompete lernt, zwei kräftige Niesanfälle und eine längere Passage, in der ausschließlich ihr Autoschlüssel klapperte. Als ich endlich am Schalter stand, lief gerade Minute neun, und ich musste der Angestellten durch Handzeichen zu verstehen geben, dass ich ein Paket abholen wollte. „Jedenfalls“, sagte Judith irgendwann, „Samstag wird leider nichts.“ Vor lauter Trompete hätte ich den Satz beinahe überhört. Zu Hause spielte ich die gesamte Aufnahme sicherheitshalber noch einmal ab, weil ich vergessen hatte, was eigentlich mit dem Geschirrspüler passiert war."
+        },
+        {
+          "letter": "b",
+          "text": "Nun gehöre ich keineswegs zu denen, die jede Neuerung reflexartig verteufeln. Im vergangenen Herbst studierte unsere Tochter ein Semester lang in Finnland, und ihre getippten Mitteilungen lauteten zuverlässig: „Alles super!“ Dann schickte sie mir eines Abends zwanzig Sekunden gesprochenen Text, der ebenfalls mit „Alles super“ begann, und ich buchte noch in derselben Stunde einen Flug. Getippt hätte mich derselbe Satz vollkommen beruhigt. Ein winziges Zögern vor dem zweiten Wort hatte genügt, um sämtliche mütterlichen Alarmglocken läuten zu lassen. Kein Smiley dieser Welt verrät, dass jemand gerade geweint hat, eine Stimme kann es dagegen kaum verbergen. Auch meinem Schwiegervater, dessen Finger seit Jahren zittern, haben die Aufnahmen ein beachtliches Stück Selbstständigkeit zurückgegeben. Vor der winzigen Tastatur kapitulierte er regelmäßig, inzwischen versorgt er unsere gesamte Verwandtschaft mit Wetterberichten aus Bad Hersfeld, täglich und in erfreulicher Kürze."
+        },
+        {
+          "letter": "c",
+          "text": "Wie ungerecht die Angelegenheit ist, zeigt sich erst, wenn man den Zeitaufwand genauer betrachtet. Für einen durchschnittlichen Text benötigen wir zum Sprechen beinahe doppelt so lange wie zum Lesen. Wer aufnimmt, spart sich folglich das lästige Tippen, wer empfängt, muss jede Abschweifung in voller Länge ertragen, denn überfliegen lässt sich gesprochene Sprache nun einmal nicht. Die Anstrengung verschwindet demnach keineswegs, sie wechselt bloß die Seite, und die Rechnung bekommt der andere. Das klingt kleinlich, summiert sich bei sieben redseligen Freundinnen aber zu einem halben Arbeitstag pro Woche. Aufschlussreich finde ich in diesem Zusammenhang, dass die Anbieter vor einigen Jahren einen kleinen Knopf eingebaut haben, mit dem sich Aufnahmen in doppelter Geschwindigkeit abspielen lassen. Deutlicher kann ein Unternehmen kaum zugeben, dass seine Erfindung den Leuten auf die Nerven geht. Judith klingt seitdem wie eine aufgeregte Zeichentrickente, was dem Ernst mancher Themen nicht unbedingt gerecht wird."
+        },
+        {
+          "letter": "d",
+          "text": "Verteidiger dieser Technik behaupten gern, sie bringe uns das vertraute Gespräch zurück. Das Gegenteil trifft zu, denn zu einem Gespräch gehören bekanntlich zwei. Am Telefon kann ich nachhaken, sobald ich etwas nicht begreife, ich kann widersprechen, seufzen oder im richtigen Augenblick schweigen. Bei einer Aufnahme bleibt mir nur, mit wachsender Verwunderung zuzuhören, während sich ein vollkommen harmloses Versehen über mehrere Minuten hinweg zu einem ausgewachsenen Vorwurf entwickelt. Neulich beklagte sich meine Schwester ausführlich über eine Einladung, die ich niemals ausgesprochen hatte. Bis ich das richtigstellen konnte, war sie bereits gekränkt schlafen gegangen. Jüngere Kolleginnen erklären mir allerdings, gerade diese Unterbrechungen fänden sie anstrengend, ein Anruf überfalle einen ja regelrecht. Seither frage ich vorher schriftlich an, ob ich sie anrufen dürfe, was mir selbst einigermaßen verrückt vorkommt."
+        },
+        {
+          "letter": "e",
+          "text": "Mit Judith habe ich mich mittlerweile geeinigt. Zuerst kommt die Antwort, danach darf der Geschirrspüler folgen, und nach spätestens zwei Minuten ist Schluss. Ich höre seitdem entspannter zu, und sie bekommt, wie sie behauptet, wesentlich freundlichere Reaktionen. Damit die Vereinbarung nicht einseitig bleibt, habe ich versuchsweise ebenfalls etwas aufgesprochen. Nach dem vierzehnten Anlauf gab ich auf, weil sich jeder meiner Sätze anhörte wie eine Durchsage am Bahnhof. Beim anschließenden Aufräumen des Speichers stieß ich allerdings auf eine Datei, die ich längst vergessen hatte. Zwölf Sekunden, aufgenommen im Februar vor drei Jahren. „Kind, ruf mal zurück, es ist nichts Schlimmes“, sagt darin mein Vater, und im Hintergrund pfeift sein Teekessel. Im April darauf ist er gestorben. Gelöscht habe ich an jenem Abend ungefähr vierhundert Nachrichten, diese eine hingegen besitze ich inzwischen auf drei verschiedenen Geräten."
+        }
+      ],
+      "exampleLead": "In welchem Abschnitt …",
+      "example": {
+        "stem": "rechnet die Autorin vor, wer bei dieser Form der Mitteilung Zeit gewinnt und wer sie verliert?",
+        "answer": "c"
+      },
+      "itemsLead": "In welchem Abschnitt …",
+      "items": [
+        {
+          "no": "7",
+          "stem": "bemängelt die Autorin, dass sich Missverständnisse nicht sofort ausräumen lassen?",
+          "answer": "d"
+        },
+        {
+          "no": "8",
+          "stem": "macht die Autorin anschaulich, wie lange man mitunter auf das Wesentliche warten muss?",
+          "answer": "a"
+        },
+        {
+          "no": "9",
+          "stem": "wertet die Autorin eine nachträglich eingebaute Funktion als Eingeständnis?",
+          "answer": "c"
+        },
+        {
+          "no": "10",
+          "stem": "berichtet die Autorin von einer Absprache, die beiden Seiten das Leben erleichtert?",
+          "answer": "e"
+        },
+        {
+          "no": "11",
+          "stem": "gesteht die Autorin der Stimme eine Fähigkeit zu, die Geschriebenem fehlt?",
+          "answer": "b"
+        },
+        {
+          "no": "12",
+          "stem": "verrät die Autorin, weshalb sie sich von einer Aufnahme niemals trennen würde?",
+          "answer": "e"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Lesen Sie den folgenden Text und die Aussagen 13–23. Welche der Aussagen sind richtig (r), falsch (f) oder gar nicht im Text enthalten (–)? Es gibt jeweils nur eine richtige Lösung. Markieren Sie Ihre Lösungen für die Aufgaben 13–23 auf dem Antwortbogen.",
+      "title": "",
+      "paragraphs": [
+        "Jonas Wendland hat seine Armbanduhr abgelegt, sein Smartphone abgegeben und in einem fensterlosen Raum Platz genommen, der nichts enthält außer einem Stuhl und einem leuchtend roten Knopf. Drücken soll der Geografiestudent ihn genau dann, wenn seiner Überzeugung nach fünf Minuten vergangen sind, wobei lautes oder leises Mitzählen ausdrücklich untersagt ist. Nach drei Minuten und zwölf Sekunden ertönt nebenan das vereinbarte Signal, und die Psychologin Franziska Behrendt notiert die Zahl, ohne sonderlich überrascht zu wirken. Dabei zählt ihr Versuchsteilnehmer keineswegs zu den ungeduldigen Menschen, zumindest behauptet er das hinterher mit Nachdruck.",
+        "Für Licht besitzen wir Augen, für Schallwellen Ohren und für Temperaturen immerhin die Haut. Ein vergleichbares Sinnesorgan für die Zeit hat dagegen bislang niemand entdeckt, obwohl es uns mühelos gelingt, gemeinsam im Takt zu klatschen oder rechtzeitig die Milch vom Herd zu nehmen. Wie das Gehirn diese erstaunliche Leistung zustande bringt, gehört zu den hartnäckigsten Rätseln der Hirnforschung. Manche Wissenschaftler vermuten irgendwo einen inneren Taktgeber, andere halten es für wahrscheinlicher, dass wir aus Herzschlag, Atmung und sonstigen Körpersignalen unbewusst auf die verstrichene Dauer schließen.",
+        "Wie gründlich dieses Gefühl uns täuschen kann, bewies 1962 der französische Höhlenforscher Michel Siffre. Zwei Monate lang hauste der Dreiundzwanzigjährige ohne Uhr und Tageslicht in einer eiskalten Alpenhöhle und meldete sich ausschließlich telefonisch, sobald er aufwachte, etwas aß oder schlafen ging. Als seine Mitarbeiter ihm am 14. September das vereinbarte Ende des Experiments verkündeten, hielt er das zunächst für einen schlechten Scherz, schließlich lag seiner Überzeugung nach noch beinahe ein ganzer Monat vor ihm. Seinen eigenen, gewissenhaft geführten Aufzeichnungen zufolge schrieb man gerade einmal den 20. August.",
+        "Bemerkenswerterweise funktionierte sein Körper währenddessen beinahe wie ein Uhrwerk. Siffre schlief und wachte in einem regelmäßigen Rhythmus von ungefähr vierundzwanzigeinhalb Stunden, ohne selbst das Geringste davon zu bemerken. Bat man ihn hingegen, in Gedanken langsam bis hundertzwanzig zu zählen, und zwar möglichst im Sekundentakt, so benötigte er dafür ganze fünf Minuten. Behrendt schließt daraus, dass der Mensch über mehrere voneinander unabhängige Uhren verfügt. Diejenige für den Tagesablauf arbeitet ausgesprochen zuverlässig, diejenige für Sekunden und Minuten lässt sich dagegen verblüffend leicht beeinflussen.",
+        "Als besonders wirksames Mittel gilt in dieser Hinsicht die Todesangst. Wer schon einmal einen schweren Verkehrsunfall erlebt hat, schwört häufig, alles sei in Zeitlupe abgelaufen. Der amerikanische Hirnforscher David Eagleman wollte das genauer wissen und ließ seine Versuchspersonen rücklings von einem hohen Turm in ein Sicherheitsnetz stürzen. Tatsächlich schätzten sie ihren eigenen Sturz um mehr als ein Drittel länger ein als denjenigen anderer Teilnehmer. Ein Gerät am Handgelenk, dessen Ziffern so schnell wechselten, dass sie gewöhnlich niemand unterscheiden kann, blieb jedoch auch während des Fallens unlesbar. Verletzt wurde dabei übrigens niemand. Gedehnt hatte sich folglich nicht der Augenblick selbst, sondern lediglich die nachträgliche Erinnerung daran.",
+        "Beschleunigen lässt sich unsere innere Uhr außerdem durch Körperwärme. Aufgefallen war das bereits 1932 dem amerikanischen Physiologen Hudson Hoagland, dessen Ehefrau mit hohem Fieber im Bett lag. Obwohl er lediglich zwanzig Minuten in der Apotheke gewesen war, warf sie ihm vor, stundenlang fortgeblieben zu sein. Statt sich gekränkt zu verteidigen, holte der Wissenschaftler eine Stoppuhr und ließ seine Patientin wiederholt sechzig Sekunden abzählen. Je höher das Thermometer kletterte, desto früher war sie damit fertig. Behrendt erzählt diese Anekdote besonders gern, schon um daran zu erinnern, dass wissenschaftliche Neugier und eheliche Zärtlichkeit einander nicht ausschließen müssen.",
+        "Verwirrend wird die Angelegenheit, sobald man den Rückblick einbezieht. Eine Urlaubswoche voller ungewohnter Eindrücke vergeht im Nu, erscheint uns später auf dem heimischen Sofa jedoch, als hätte sie einen ganzen Monat gedauert. Mit einem Nachmittag im Wartezimmer verhält es sich genau umgekehrt, denn er zieht sich endlos hin und schrumpft hinterher zu einem kümmerlichen Rest zusammen. „Unser Gedächtnis misst nicht in Stunden, sondern in Ereignissen“, erläutert die Psychologin. Wo nichts geschehen sei, gebe es im Nachhinein auch nichts, was sich durchwandern lasse. In der Fachliteratur hat sich dafür die Bezeichnung Urlaubsparadox eingebürgert.",
+        "Dass die Jahre mit zunehmendem Alter schneller verfliegen, halten die meisten Menschen für eine unumstößliche Tatsache. Zwei Münchner Wissenschaftler befragten deshalb rund fünfhundert Personen zwischen vierzehn und vierundneunzig Jahren. Ob es dabei um die vorige Woche oder um das zurückliegende Jahr ging, die Antworten der Generationen lagen überraschend dicht beieinander. Beinahe sämtliche Befragten fanden, die Zeit rase geradezu. Erst beim Blick auf das gesamte vergangene Jahrzehnt zeigte sich der erwartete, wenngleich ausgesprochen bescheidene Unterschied zwischen Jugendlichen und Rentnern. Von einem unaufhaltsam wachsenden Tempo kann demnach kaum die Rede sein.",
+        "Als wahrscheinlichste Ursache gilt die Gewohnheit. In der Jugend jagt ein erstes Mal das nächste, vom ersten Kuss bis zum ersten eigenen Mietvertrag, während später ein Dienstag dem anderen gleicht. Behrendt empfiehlt deshalb allen, denen ihre Jahre davonlaufen, regelmäßige kleine Störungen des Vertrauten. Teuer brauche so etwas keineswegs zu sein. Man könne einen anderen Heimweg wählen, unbekannte Gerichte kochen oder mit fünfzig noch ein Musikinstrument lernen. Langsamer vergehe dadurch zwar keine einzige Minute, dafür besitze man am Jahresende immerhin Erinnerungen, die sich voneinander unterscheiden ließen.",
+        "Mitunter hängt das Tempo freilich schlicht davon ab, wo jemand lebt. In den Neunzigerjahren verglich der amerikanische Sozialpsychologe Robert Levine einunddreißig Länder miteinander. Er ließ messen, wie zügig Fußgänger in den Großstädten vorankamen, wie viel Zeit der Verkauf einer Briefmarke beanspruchte und wie genau öffentliche Uhren gingen. Die Spitzenplätze belegten die Schweiz, Irland und Deutschland, wohingegen man sich in Brasilien, Indonesien und Mexiko am wenigsten hetzen ließ. Je kühler das Klima und je leistungsfähiger die Wirtschaft, desto eiliger hatten es durchschnittlich die Einwohner.",
+        "Ernsthafte Folgen kann das trügerische Zeitgefühl vor Gericht haben. Augenzeugen, denen man Filmaufnahmen eines halbminütigen Banküberfalls vorführte, schätzten dessen Dauer im Mittel ungefähr auf das Fünffache. Für ein Strafverfahren ist das alles andere als belanglos, denn zuweilen entscheidet gerade die Frage, ob jemand Sekunden oder Minuten zum Nachdenken hatte, über etliche Jahre im Gefängnis. Behrendt wünscht sich daher, dass entsprechende Angaben in Vernehmungsprotokollen grundsätzlich als das gekennzeichnet werden, was sie sind, nämlich als persönliche Schätzungen.",
+        "Unterdessen hat Wendland sein Smartphone zurückerhalten und beantwortet erleichtert elf ungelesene Nachrichten. Wie lange er sich insgesamt im Labor aufgehalten habe, möchte die Psychologin zum Abschied noch wissen. Anderthalb Stunden, antwortet er nach kurzem Überlegen, tatsächlich waren es fünfzig Minuten. Ob sie selbst solche Aufgaben eigentlich zuverlässiger löse, erkundigt er sich beim Hinausgehen. Behrendt zögert einen Augenblick. Ihre Doktorarbeit, gesteht sie schließlich, habe sie ursprünglich innerhalb von zwei Jahren fertigstellen wollen. „Und wie lange hat es dann gedauert?“ Sie lächelt verlegen. „Gefühlt oder gemessen?“"
+      ],
+      "itemsLead": "Aussagen 13–23",
+      "items": [
+        {
+          "no": "13",
+          "text": "Wendland kam das Warten länger vor, als es tatsächlich war.",
+          "answer": "r"
+        },
+        {
+          "no": "14",
+          "text": "Mit welchem Teil unseres Körpers wir Zeit messen, ließ sich noch nicht feststellen.",
+          "answer": "r"
+        },
+        {
+          "no": "15",
+          "text": "Siffre überschätzte die Zahl der Tage, die er bereits unter der Erde zugebracht hatte.",
+          "answer": "f"
+        },
+        {
+          "no": "16",
+          "text": "Nach seiner Rückkehr ans Tageslicht litt der Höhlenforscher monatelang an Schlafstörungen.",
+          "answer": "n"
+        },
+        {
+          "no": "17",
+          "text": "Während des Sturzes erkannten die Versuchspersonen etwas, was ihnen gewöhnlich entgeht.",
+          "answer": "f"
+        },
+        {
+          "no": "18",
+          "text": "Der Kranken erschien eine kurze Abwesenheit ihres Mannes ausgesprochen lang.",
+          "answer": "r"
+        },
+        {
+          "no": "19",
+          "text": "Zeiten, in denen wenig passiert, kommen uns nachträglich besonders ausgedehnt vor.",
+          "answer": "f"
+        },
+        {
+          "no": "20",
+          "text": "Kinder können Zeitspannen erst ab dem Schulalter verlässlich einschätzen.",
+          "answer": "n"
+        },
+        {
+          "no": "21",
+          "text": "Wer mit Routinen bricht, gewinnt zwar keine Zeit, aber einen reicheren Rückblick.",
+          "answer": "r"
+        },
+        {
+          "no": "22",
+          "text": "In Levines Untersuchung zählten die Deutschen zu den gemächlichsten Teilnehmern.",
+          "answer": "f"
+        },
+        {
+          "no": "23",
+          "text": "Vor Gericht werden für die Zeitangaben von Zeugen neuerdings Sachverständige hinzugezogen.",
+          "answer": "n"
+        }
+      ],
+      "headline": {
+        "instruction": "Welche der Überschriften a, b oder c trifft die Aussage des Textes am besten? Markieren Sie Ihre Lösung für die Aufgabe 24 auf dem Antwortbogen.",
+        "no": "24",
+        "options": {
+          "a": "Die Uhr im Kopf – warum sie bei allen Menschen dasselbe Tempo hält",
+          "b": "Die Uhr im Kopf – warum Minuten sich dehnen und Jahre schrumpfen",
+          "c": "Die Uhr im Kopf – wie man mit ein wenig Übung jede Dauer exakt trifft"
+        },
+        "answer": "b"
+      }
+    },
+    "sb": {
+      "instruction": "Lesen Sie den folgenden Text. Welche Lösung (a, b, c oder d) ist jeweils richtig? Markieren Sie Ihre Lösungen für die Aufgaben 25–46 auf dem Antwortbogen. Lücke (0) ist ein Beispiel.",
+      "title": "Eine Wäscheliste macht Geschichte",
+      "paragraphs": [
+        "Plakate, Landkarten und Notenblätter verdanken ihre massenhafte Verbreitung einem Mann, {{0}} es ursprünglich lediglich darum ging, seine eigenen Theaterstücke preiswert zu vervielfältigen. Alois Senefelder, 1771 als Sohn eines Schauspielers geboren, musste nach dem frühen Tod des Vaters sein Jurastudium {{25}} und versuchte fortan, seinen Lebensunterhalt mit selbst verfassten Komödien zu {{26}}.",
+        "Weil die Druckkosten den bescheidenen Gewinn regelmäßig {{27}}, beschloss er, die Herstellung künftig eigenhändig zu übernehmen. Eine Presse konnte er sich jedoch nicht leisten, {{28}} er mit den verschiedensten Materialien experimentierte. Statt auf kostspieligem Kupfer übte er das seitenverkehrte Schreiben auf Kalksteinplatten, {{29}} sie in der Umgebung von Solnhofen abgebaut und üblicherweise als Fußbodenbelag verwendet werden.",
+        "Der entscheidende Zufall soll sich 1796 ereignet haben. {{30}} die Wäscherin bereits ungeduldig wartete und nirgendwo ein Blatt Papier zu finden war, notierte Senefelder die abgegebenen Hemden kurzerhand mit seiner selbst gemischten Tinte aus Wachs, Seife und Ruß auf einem herumliegenden Stein. Bevor er die Liste wieder entfernte, {{31}} ihm der Gedanke, die Platte mit verdünnter Säure zu {{32}}. Die beschrifteten Stellen blieben unversehrt, alles Übrige wurde weggeätzt.",
+        "Das daraus weiterentwickelte Verfahren beruht auf der einfachen {{33}}, dass Fett und Wasser {{34}} abstoßen. Gezeichnet wird mit fetthaltiger Kreide, danach befeuchtet man den Stein, {{35}} die ebenfalls fettige Druckfarbe ausschließlich an der Zeichnung haftet. {{36}} zum Kupferstich braucht also nichts mehr mühsam eingraviert zu werden.",
+        "Als {{37}} erwies sich die Erfindung insbesondere für Musikverlage, denn Noten mussten bis dahin Zeichen für Zeichen aufwendig in Metall gestochen werden. Gemeinsam mit dem befreundeten Komponisten Franz Gleißner gründete Senefelder eine kleine Druckerei. Vom bayerischen Kurfürsten erhielt er 1799 ein Privileg, das ihn fünfzehn Jahre lang {{38}} Nachahmern schützen sollte. Noch im selben Jahr verkaufte er sein Geheimnis {{39}} den Offenbacher Verleger Johann Anton André, und wenig später gingen {{40}} bis nach England.",
+        "Nachdem andere jahrelang seine Verdienste für sich {{41}} hatten, veröffentlichte er 1818 ein Lehrbuch, {{42}} er sämtliche Arbeitsschritte ausführlich beschrieb. Seine Technik verbesserte er anschließend {{43}} weiter. Künstler wie Goya, Daumier und Toulouse-Lautrec schufen Steindrucke von Weltrang, und {{44}} moderne Zeitungen entstehen nach demselben Prinzip, {{45}} der Stein längst durch dünne Metallplatten ersetzt wurde. {{46}} die Wäscherin damals sämtliche Hemden vollzählig zurückbrachte, ist leider nicht überliefert."
+      ],
+      "example": {
+        "options": {
+          "a": "dem",
+          "b": "den",
+          "c": "der",
+          "d": "dessen"
+        },
+        "answer": "a"
+      },
+      "items": [
+        {
+          "no": "25",
+          "options": {
+            "a": "aufgeben",
+            "b": "aufheben",
+            "c": "aufhören",
+            "d": "auflösen"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "26",
+          "options": {
+            "a": "beschreiten",
+            "b": "besteigen",
+            "c": "bestellen",
+            "d": "bestreiten"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "27",
+          "options": {
+            "a": "erschlugen",
+            "b": "umschlangen",
+            "c": "unterschlugen",
+            "d": "verschlangen"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "28",
+          "options": {
+            "a": "weshalb",
+            "b": "wofür",
+            "c": "wohingegen",
+            "d": "worüber"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "29",
+          "options": {
+            "a": "als",
+            "b": "welche",
+            "c": "wie",
+            "d": "wo"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "30",
+          "options": {
+            "a": "Da",
+            "b": "Damit",
+            "c": "Ehe",
+            "d": "Falls"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "31",
+          "options": {
+            "a": "fiel",
+            "b": "ging",
+            "c": "kam",
+            "d": "stand"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "32",
+          "options": {
+            "a": "abhandeln",
+            "b": "behandeln",
+            "c": "handeln",
+            "d": "verhandeln"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "33",
+          "options": {
+            "a": "Hauptsache",
+            "b": "Sache",
+            "c": "Tatsache",
+            "d": "Ursache"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "34",
+          "options": {
+            "a": "aneinander",
+            "b": "einander",
+            "c": "gegeneinander",
+            "d": "voneinander"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "35",
+          "options": {
+            "a": "sodass",
+            "b": "sofern",
+            "c": "sooft",
+            "d": "sowie"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "36",
+          "options": {
+            "a": "Im Anschluss",
+            "b": "Im Einklang",
+            "c": "Im Gegensatz",
+            "d": "Im Gegenteil"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "37",
+          "options": {
+            "a": "Anreiz",
+            "b": "Segen",
+            "c": "Vorsatz",
+            "d": "Zuspruch"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "38",
+          "options": {
+            "a": "gegen",
+            "b": "unter",
+            "c": "von",
+            "d": "vor"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "39",
+          "options": {
+            "a": "an",
+            "b": "auf",
+            "c": "bei",
+            "d": "zu"
+          },
+          "answer": "a"
+        },
+        {
+          "no": "40",
+          "options": {
+            "a": "Liezensen",
+            "b": "Liezenzen",
+            "c": "Lizensen",
+            "d": "Lizenzen"
+          },
+          "answer": "d"
+        },
+        {
+          "no": "41",
+          "options": {
+            "a": "angesprochen",
+            "b": "beansprucht",
+            "c": "entsprochen",
+            "d": "versprochen"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "42",
+          "options": {
+            "a": "woraus",
+            "b": "worin",
+            "c": "worüber",
+            "d": "wovon"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "43",
+          "options": {
+            "a": "kontinnuierlich",
+            "b": "kontinnuirlich",
+            "c": "kontinuierlich",
+            "d": "kontinuirlich"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "44",
+          "options": {
+            "a": "derart",
+            "b": "ohnehin",
+            "c": "sogar",
+            "d": "unlängst"
+          },
+          "answer": "c"
+        },
+        {
+          "no": "45",
+          "options": {
+            "a": "als ob",
+            "b": "auch wenn",
+            "c": "geschweige denn",
+            "d": "ohne dass"
+          },
+          "answer": "b"
+        },
+        {
+          "no": "46",
+          "options": {
+            "a": "Bis",
+            "b": "Damit",
+            "c": "Falls",
+            "d": "Ob"
+          },
+          "answer": "d"
+        }
+      ]
+    }
+  },
+  "hoeren": {
+    "t1": {
+      "instruction": "Sie hören die Meinungen von acht Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, welche Aussage (a–j) zu welcher Person (Sprecher/in 1–8) passt. Zwei Aussagen passen nicht. Markieren Sie Ihre Lösungen für die Aufgaben 47–54 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aussagen a–j. Sie haben dazu eine Minute Zeit.",
+      "title": "Referate im Seminar: unverzichtbar oder überholt?",
+      "statements": [
+        {
+          "letter": "a",
+          "text": "Sicheres Auftreten erwirbt man nur durch wiederholte Praxis."
+        },
+        {
+          "letter": "b",
+          "text": "Gewinn zieht daraus vor allem, wer vorne steht, kaum das Publikum."
+        },
+        {
+          "letter": "c",
+          "text": "Ohne ehrliche Kritik bleibt der ganze Aufwand vergebens."
+        },
+        {
+          "letter": "d",
+          "text": "Für schüchterne Menschen ist ein solcher Auftritt nicht zumutbar."
+        },
+        {
+          "letter": "e",
+          "text": "Die Lehrenden machen es sich mit diesem Verfahren auffallend bequem."
+        },
+        {
+          "letter": "f",
+          "text": "Ein ungewohnter Blickwinkel hilft selbst erfahrenen Fachleuten weiter."
+        },
+        {
+          "letter": "g",
+          "text": "Bei gemeinsamen Vorträgen leistet selten jeder den gleichen Beitrag."
+        },
+        {
+          "letter": "h",
+          "text": "Aufmerksam bleibt man eher, wenn man selbst etwas zu tun hat."
+        },
+        {
+          "letter": "i",
+          "text": "Eine schriftliche Arbeit verrät weit mehr über das Können als ein mündlicher Beitrag."
+        },
+        {
+          "letter": "j",
+          "text": "Mit etwas Fantasie lässt sich die angestaubte Form neu beleben."
+        }
+      ],
+      "items": [
+        {
+          "no": "47",
+          "label": "Sprecherin 1",
+          "answer": "j"
+        },
+        {
+          "no": "48",
+          "label": "Sprecher 2",
+          "answer": "e"
+        },
+        {
+          "no": "49",
+          "label": "Sprecherin 3",
+          "answer": "a"
+        },
+        {
+          "no": "50",
+          "label": "Sprecher 4",
+          "answer": "h"
+        },
+        {
+          "no": "51",
+          "label": "Sprecherin 5",
+          "answer": "c"
+        },
+        {
+          "no": "52",
+          "label": "Sprecher 6",
+          "answer": "g"
+        },
+        {
+          "no": "53",
+          "label": "Sprecherin 7",
+          "answer": "b"
+        },
+        {
+          "no": "54",
+          "label": "Sprecher 8",
+          "answer": "f"
+        }
+      ]
+    },
+    "t2": {
+      "instruction": "Sie hören eine Radiosendung. Sie hören die Sendung nur einmal. Entscheiden Sie beim Hören, welche Aussage (a, b oder c) am besten passt. Markieren Sie Ihre Lösungen für die Aufgaben 55–64 auf dem Antwortbogen.",
+      "readNote": "Lesen Sie jetzt die Aufgaben 55–64. Sie haben dazu drei Minuten Zeit.",
+      "items": [
+        {
+          "no": "55",
+          "stem": "Mit der Zauberei begann Frau Grabowski",
+          "options": {
+            "a": "aufgrund eines Weihnachtsgeschenks.",
+            "b": "nach dem Besuch eines Zirkus.",
+            "c": "während eines Klinikaufenthalts."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "56",
+          "stem": "Ein Trick gelingt vor allem dann, wenn",
+          "options": {
+            "a": "die Finger sehr schnell arbeiten.",
+            "b": "das Publikum anderswohin schaut.",
+            "c": "gute Geräte vorhanden sind."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "57",
+          "stem": "Beim Versuch mit dem Ball behaupteten viele Zuschauer,",
+          "options": {
+            "a": "sie hätten ihn fliegen sehen.",
+            "b": "er sei in der Hand geblieben.",
+            "c": "sie seien kurz abgelenkt gewesen."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "58",
+          "stem": "Unmittelbar vor dem Wurf richtete sich der Blick meistens",
+          "options": {
+            "a": "auf die Hand mit dem Ball.",
+            "b": "auf eine Stelle hoch in der Luft.",
+            "c": "auf das Gesicht des Zauberers."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "59",
+          "stem": "Kleine Kinder sind schwer zu täuschen, weil sie",
+          "options": {
+            "a": "über schärfere Augen verfügen.",
+            "b": "Hinweise kaum beachten.",
+            "c": "Tricks schneller verstehen."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "60",
+          "stem": "Im Labor untersucht Frau Grabowski,",
+          "options": {
+            "a": "wie frei wir unsere Wahl treffen.",
+            "b": "weshalb Menschen an Magie glauben.",
+            "c": "wie schnell Pupillen reagieren."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "61",
+          "stem": "Wer über den Kartentrick aufgeklärt wird,",
+          "options": {
+            "a": "hält die Wahl weiterhin für die eigene.",
+            "b": "fühlt sich nachträglich betrogen.",
+            "c": "misstraut künftig all seinen Entscheidungen."
+          },
+          "answer": "a"
+        },
+        {
+          "no": "62",
+          "stem": "Houdini kämpfte in erster Linie gegen",
+          "options": {
+            "a": "Kollegen, die seine Nummern stahlen.",
+            "b": "Reporter, die Tricks verrieten.",
+            "c": "Geschäfte mit der Trauer anderer."
+          },
+          "answer": "c"
+        },
+        {
+          "no": "63",
+          "stem": "In der Therapie dienen Zaubertricks dazu,",
+          "options": {
+            "a": "Schmerzen für kurze Zeit zu vergessen.",
+            "b": "die Hände beweglicher zu machen.",
+            "c": "das Gedächtnis gezielt zu trainieren."
+          },
+          "answer": "b"
+        },
+        {
+          "no": "64",
+          "stem": "Ihre Tricks verrät Frau Grabowski nicht, weil",
+          "options": {
+            "a": "sie sich dazu verpflichtet hat.",
+            "b": "sonst jeder sie nachahmt.",
+            "c": "die Erklärung nur enttäuscht."
+          },
+          "answer": "c"
+        }
+      ]
+    },
+    "t3": {
+      "instruction": "Sie hören einen Vortrag. Sie hören den Vortrag nur einmal. Sie haben Handzettel mit den Folien der Präsentation erhalten. Schreiben Sie die fehlenden Informationen stichwortartig in die freien Zeilen 65–74 in der rechten Spalte.",
+      "exampleNote": "Die Lösung 0 ist ein Beispiel.",
+      "readNote": "Lesen Sie jetzt die Stichworte. Sie haben dazu eine Minute Zeit.",
+      "finalNote": "Sie haben jetzt fünf Minuten Zeit, Ihre Antworten zu den Aufgaben 65–74 auf den Antwortbogen zu übertragen.",
+      "exampleAnswer": "Unter unseren Füßen",
+      "slides": [
+        {
+          "title": "Ringvorlesung",
+          "lines": [
+            {
+              "no": "0",
+              "bullet": false,
+              "dash": false,
+              "text": "„…“"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Thema heute: Was unter der Straße fließt"
+            },
+            {
+              "no": "",
+              "bullet": false,
+              "dash": false,
+              "text": "Referent: Dr. Carsten Pohlmann, Stadthistoriker"
+            }
+          ]
+        },
+        {
+          "title": "Das alte Rom",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "Cloaca Maxima: 6. Jahrhundert v. Chr."
+            },
+            {
+              "no": "65",
+              "bullet": true,
+              "dash": false,
+              "text": "wozu man sie anfangs brauchte: …"
+            }
+          ]
+        },
+        {
+          "title": "Die Toilette",
+          "lines": [
+            {
+              "no": "66",
+              "bullet": true,
+              "dash": false,
+              "text": "Londoner Erfindung von 1775: …"
+            },
+            {
+              "no": "67",
+              "bullet": true,
+              "dash": false,
+              "text": "Nebenwirkung für die Bevölkerung: …"
+            }
+          ]
+        },
+        {
+          "title": "Die Cholera",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "1854: John Snow und die Pumpe"
+            },
+            {
+              "no": "68",
+              "bullet": true,
+              "dash": false,
+              "text": "was die meisten Ärzte fürchteten: …"
+            }
+          ]
+        },
+        {
+          "title": "Joseph Bazalgette",
+          "lines": [
+            {
+              "no": "69",
+              "bullet": true,
+              "dash": false,
+              "text": "warum er dickere Rohre wählte: …"
+            },
+            {
+              "no": "70",
+              "bullet": true,
+              "dash": false,
+              "text": "was noch unter den Uferstraßen liegt: …"
+            }
+          ]
+        },
+        {
+          "title": "Hamburg",
+          "lines": [
+            {
+              "no": "",
+              "bullet": true,
+              "dash": false,
+              "text": "1842: Neubeginn nach dem Großen Brand"
+            },
+            {
+              "no": "71",
+              "bullet": true,
+              "dash": false,
+              "text": "was 1892 nur Altona besaß: …"
+            }
+          ]
+        },
+        {
+          "title": "Heute und morgen",
+          "lines": [
+            {
+              "no": "72",
+              "bullet": true,
+              "dash": false,
+              "text": "häufigster Grund für Verstopfungen: …"
+            },
+            {
+              "no": "73",
+              "bullet": true,
+              "dash": false,
+              "text": "Fachbegriff für laufende Kontrollen auf Krankheitserreger: …"
+            },
+            {
+              "no": "74",
+              "bullet": true,
+              "dash": false,
+              "text": "Rohstoff, den Klärwerke ab 2029 liefern müssen: …"
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "no": "65",
+          "solution": "(sumpfiges) Tal trockenlegen (auch „Entwässerung“)"
+        },
+        {
+          "no": "66",
+          "solution": "gebogenes Rohr (gegen Geruch) (auch „Siphon“)"
+        },
+        {
+          "no": "67",
+          "solution": "schmutziges Trinkwasser (auch „Themse verschmutzt“)"
+        },
+        {
+          "no": "68",
+          "solution": "schlechte Luft (Dämpfe)"
+        },
+        {
+          "no": "69",
+          "solution": "Reserve (für Unvorhergesehenes)"
+        },
+        {
+          "no": "70",
+          "solution": "Gasleitungen, Wasserrohre, U-Bahn (2 von 3 erforderlich)"
+        },
+        {
+          "no": "71",
+          "solution": "Filter (aus Sand) für das Wasser"
+        },
+        {
+          "no": "72",
+          "solution": "feuchtes Toilettenpapier (auch „Feuchttücher“)"
+        },
+        {
+          "no": "73",
+          "solution": "Abwassermonitoring (Fachbegriff erforderlich)"
+        },
+        {
+          "no": "74",
+          "solution": "Phosphor (für Dünger)"
+        }
+      ]
+    }
+  },
+  "schreiben": {
+    "instruction": "Wählen Sie eines der folgenden zwei Themen. Schreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt dazu erarbeiten und argumentativ darlegen. Ihr Text soll mindestens 350 Wörter umfassen. Sie haben 70 Minuten Zeit.",
+    "minWords": 350,
+    "minutes": 70,
+    "themes": [
+      {
+        "no": "1",
+        "paragraphs": [
+          "In einem Soziologieseminar wird diskutiert, ob Doktortitel weiterhin im Personalausweis stehen sollten.",
+          "Erörtern Sie Argumente für und gegen diesen Eintrag, greifen Sie die Zitate auf und beziehen Sie eigene Erfahrungen ein. Ziehen Sie ein begründetes Fazit."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Ein Ausweis soll zeigen, wer jemand ist, nicht, was er geleistet hat.“",
+          "„Wer jahrelang geforscht hat, darf darauf ruhig stolz sein.“"
+        ],
+        "model": {
+          "title": "Zwei Buchstaben vor dem Namen",
+          "paragraphs": [
+            "In kaum einem anderen Land genießt der Doktortitel ein so hohes Ansehen wie in Deutschland, wo er auf Wunsch sogar im Personalausweis vermerkt wird. Während die einen darin eine bewährte Tradition sehen, halten andere den Eintrag für überholt. Im Folgenden sollen die wichtigsten Argumente beider Seiten gegeneinander abgewogen werden.",
+            "Gegen den Eintrag spricht vor allem die Funktion des Dokuments. Ein Personalausweis dient dazu, eine Person zweifelsfrei zu identifizieren, und dazu trägt ein akademischer Grad nichts bei. Genau darauf zielt das erste Zitat ab. Würden dort besondere Leistungen gewürdigt, so müsste man fragen, weshalb die Handwerksmeisterin oder der Rettungssanitäter leer ausgeht. Hinzu kommt, dass der Zusatz im Ausland gelegentlich Verwirrung stiftet, weil Grenzbeamte ihn für einen Teil des Namens halten. Nicht zuletzt verführt ein Titel dazu, Menschen unterschiedlich zu behandeln, obwohl er über ihren Charakter nicht das Geringste aussagt.",
+            "Auf der anderen Seite steckt hinter einer Promotion jahrelange, oft schlecht bezahlte Arbeit. Das zweite Zitat erinnert zu Recht daran, dass man eine solche Leistung nicht zu verstecken braucht. Überdies wird niemand gezwungen, den Grad eintragen zu lassen, und der Verwaltung entsteht dadurch kaum zusätzlicher Aufwand. Manche empfinden den Titel nach so langer Zeit schlicht als Teil ihrer Persönlichkeit. Man könnte also fragen, wem mit einem Verbot dieses Eintrags eigentlich geholfen wäre.",
+            "Nachdenklich gemacht hat mich eine eigene Erfahrung. Als ich vor zwei Jahren mit einem Freund eine Wohnung suchte, erhielten wir zwölf Absagen hintereinander. Dann wurde er promoviert, schickte dem dreizehnten Vermieter eine Kopie seines neuen Ausweises, und noch am selben Abend bekamen wir die Zusage. Gefreut haben wir uns beide, gerecht fanden wir es nicht, denn an unserem Einkommen hatte sich ja nichts geändert. In Portugal, wo ich aufgewachsen bin, wäre das übrigens genauso denkbar, denn dort wird sogar jeder Hochschulabsolvent mit einem Titel angeredet.",
+            "Nach Abwägung aller Argumente halte ich es daher für sinnvoll, den Eintrag abzuschaffen. Niemand verliert dadurch seinen akademischen Grad, er steht weiterhin auf der Urkunde, auf dem Türschild und auf jeder Veröffentlichung, also überall dort, wo er fachlich von Bedeutung ist. Ein staatliches Dokument hingegen sollte alle Menschen gleich behandeln. Wer tatsächlich etwas geleistet hat, wird auch ohne zwei Buchstaben vor dem Namen überzeugen."
+          ],
+          "hint": "Textsorte Erörterung für ein Seminar. Aufbau: Einleitung mit Ausgangslage und Ankündigung – Argumente gegen den Eintrag mit Bezug auf Zitat 1 – Argumente dafür mit Bezug auf Zitat 2 – eigene Erfahrung – Fazit mit begründeter Empfehlung. Sprachliche Mittel: sachlicher Stil, uneingeleiteter Konditionalsatz (Würden dort besondere Leistungen gewürdigt, so müsste man fragen …), Konjunktiv II (geholfen wäre, wäre denkbar), Passiv (vermerkt wird, wird gezwungen), Nominalstil (Nach Abwägung aller Argumente), feste Verbindungen (Verwirrung stiften, leer ausgehen, von Bedeutung sein), Konnektoren der Abwägung (vor allem, hinzu kommt, nicht zuletzt, auf der anderen Seite, überdies, hingegen, daher). Umfang: 359 Wörter."
+        }
+      },
+      {
+        "no": "2",
+        "paragraphs": [
+          "Ihre Hochschule möchte die Einführungswoche für Erstsemester abschaffen und durch eine Reihe kurzer Videos ersetzen. Das Campusmagazin bittet um Beiträge.",
+          "Nehmen Sie persönlich Stellung: Legen Sie dar, was für und was gegen den Vorschlag spricht, beziehen Sie die Zitate ein und begründen Sie Ihre Meinung."
+        ],
+        "quoteLead": "Die folgenden Zitate geben Ihnen erste Ideen:",
+        "quotes": [
+          "„Den Weg zum Hörsaal finde ich auch mit dem Handy.“",
+          "„Freundschaften beginnen selten vor einem Bildschirm.“"
+        ],
+        "model": {
+          "title": "Elf Unbekannte vor einer verschlossenen Tür",
+          "paragraphs": [
+            "Am ersten Tag meiner Einführungswoche stand ich mit elf Unbekannten vor einer verschlossenen Tür im Keller, weil unser Tutor den Lageplan falsch herum gehalten hatte. Wir haben eine halbe Stunde lang gelacht, danach kannte jeder jeden. Genau diese Woche soll nun abgeschafft und durch ein paar Filmchen ersetzt werden.",
+            "Ich verstehe durchaus, was dafür spricht. Fünf Tage Programm kosten Geld, und manches davon war ehrlich gesagt überflüssig. Den dreistündigen Vortrag über die Prüfungsordnung hätte ich gern vorgespult. Wer nebenbei arbeitet oder ein Kind betreut, kann sich ein Video außerdem nachts um elf ansehen, und zwar so oft, bis wirklich alles verstanden ist. Das hilft gerade denjenigen, für die Deutsch eine Fremdsprache ist. Auch gegen das erste Zitat lässt sich wenig einwenden, denn den Weg zum Hörsaal zeigt mir mein Telefon deutlich zuverlässiger als unser damaliger Tutor.",
+            "Trotzdem geht der Vorschlag an der Hauptsache vorbei. In dieser Woche lernt man nämlich nicht in erster Linie Räume kennen, sondern Menschen. Als ich hier ankam, kannte ich in der ganzen Stadt nur meine Vermieterin, und die sprach am liebsten über Mülltrennung. Hätte man mir damals acht Filme geschickt, so hätte ich sie allein in meinem Zimmer angeschaut und wäre hinterher genauso einsam gewesen wie vorher, nur besser informiert. Das zweite Zitat bringt es deshalb auf den Punkt. Meine Lerngruppe, mein Nebenjob und sogar mein Fahrrad gehen auf Leute zurück, die ich in jenen fünf Tagen getroffen habe. Ich bin überzeugt, dass so manches Studium nicht an der Statistik scheitert, sondern daran, dass niemand merkt, wenn jemand fehlt.",
+            "Mein Vorschlag lautet, beides miteinander zu verbinden. Alles, was sich ohnehin nur vorlesen lässt, gehört in ein Video, von der Prüfungsordnung bis zum Druckerpasswort. Die gewonnene Zeit nutzen wir dann für das, was kein Bildschirm leisten kann, also zusammen kochen, sich verlaufen und dumme Fragen stellen. Drei Tage würden dafür genügen. Tutorinnen und Tutoren fänden sich bestimmt, denn die meisten von uns erinnern sich gern an ihren eigenen Anfang.",
+            "Unser Tutor von damals schreibt inzwischen seine Masterarbeit, und zwar in Geografie. Lagepläne liest er nach eigener Aussage noch immer am liebsten nach Gefühl, und trotzdem treffen wir uns jedes Mal am richtigen Ort."
+          ],
+          "hint": "Textsorte persönliche Stellungnahme für das Campusmagazin. Aufbau: Einstieg mit einer Anekdote – Verständnis für den Vorschlag mit Bezug auf Zitat 1 – Einwände mit Bezug auf Zitat 2 – Gegenvorschlag – Pointe, die den Einstieg aufgreift. Sprachliche Mittel: Ich-Perspektive, anschauliche Beispiele, leichte Ironie (nur besser informiert), uneingeleiteter Konditionalsatz (Hätte man mir damals acht Filme geschickt, so hätte ich …), Konjunktiv II (würden genügen, fänden sich), feste Wendungen (etwas auf den Punkt bringen, an der Hauptsache vorbeigehen), Verknüpfungen (durchaus, außerdem, trotzdem, nämlich, deshalb, ohnehin). Umfang: 357 Wörter."
+        }
+      }
+    ]
+  },
+  "muendlich": {
+    "teil1": [
+      {
+        "who": "A",
+        "themes": [
+          "Beschreiben Sie einen typischen Markt in Ihrem Heimatland. Was wird dort angeboten, und welche Rolle spielt er im Alltag der Menschen?",
+          "Sollte im Internet jeder unter seinem richtigen Namen schreiben müssen? Begründen Sie Ihre Meinung und gehen Sie auch auf Gegenargumente ein."
+        ]
+      },
+      {
+        "who": "B",
+        "themes": [
+          "Stellen Sie eine App vor, die Sie regelmäßig benutzen. Was kann sie, und wo liegen ihre Grenzen?",
+          "Sollten Laubbläser verboten werden? Begründen Sie Ihre Meinung."
+        ]
+      },
+      {
+        "who": "C",
+        "themes": [
+          "Beschreiben Sie, was man in Ihrem Heimatland tut, wenn man krank wird. Wie läuft ein Arztbesuch dort ab?",
+          "Sollte der Staat allen Menschen ein bedingungsloses Grundeinkommen zahlen? Begründen Sie Ihre Meinung."
+        ]
+      }
+    ],
+    "teil2": [
+      {
+        "no": "1",
+        "text": "„Es würde alles besser gehen, wenn man mehr ginge.“",
+        "author": "Johann Gottfried Seume, 1763–1810, Schriftsteller"
+      },
+      {
+        "no": "2",
+        "text": "„Mit jeder Sprache mehr, die du erlernst, befreist du einen bis daher in dir gebundnen Geist.“",
+        "author": "Friedrich Rückert, 1788–1866, Dichter und Orientalist"
+      },
+      {
+        "no": "3",
+        "text": "„Kultur ist Reichtum an Problemen.“",
+        "author": "Egon Friedell, 1878–1938, Schriftsteller"
+      }
+    ]
+  },
+  "notes": "Aus den Inhaltsdateien des Generators gebaut (portal.py, Modelltest XVI); hoertexte und muster stammen aus derselben Quelle.",
+  "index": {
+    "short": "Viel Wind um Zwiebeln · Elf Minuten für ein Nein · Eine Wäscheliste macht Geschichte",
+    "lesen": {
+      "t1": "Viel Wind um Zwiebeln",
+      "t2": "Elf Minuten für ein Nein",
+      "t3": "Die Uhr im Kopf – warum Minuten sich dehnen und Jahre schrumpfen",
+      "sb": "Eine Wäscheliste macht Geschichte"
+    },
+    "hoeren": {
+      "t1": "Referate im Seminar: unverzichtbar oder überholt?",
+      "t2": "Zauberkunst und Wahrnehmung",
+      "t3": "Was unter der Straße fließt"
+    },
+    "schreiben": {
+      "t1": "Doktortitel im Personalausweis?",
+      "t2": "Videos statt Einführungswoche?"
+    },
+    "sprechen": {
+      "t1": [
+        {
+          "who": "A",
+          "topics": [
+            "Markt im Heimatland",
+            "Klarnamenpflicht im Internet"
+          ]
+        },
+        {
+          "who": "B",
+          "topics": [
+            "Regelmäßig benutzte App",
+            "Verbot von Laubbläsern"
+          ]
+        },
+        {
+          "who": "C",
+          "topics": [
+            "Arztbesuch im Heimatland",
+            "Bedingungsloses Grundeinkommen"
+          ]
+        }
+      ],
+      "t2": [
+        {
+          "no": "1",
+          "author": "Johann Gottfried Seume"
+        },
+        {
+          "no": "2",
+          "author": "Friedrich Rückert"
+        },
+        {
+          "no": "3",
+          "author": "Egon Friedell"
+        }
+      ]
+    }
+  },
+  "hoertexte": {
+    "t1": {
+      "title": "Meinungen zum Thema „Referate im Seminar: unverzichtbar oder überholt?“",
+      "turns": [
+        {
+          "who": "Sprecherin 1",
+          "text": "Ich unterrichte Kunstgeschichte, und vor zwei Jahren habe ich in meinen Seminaren sämtliche Folien verboten. Anfangs gab es Protest. Dann standen die ersten drei Studentinnen auf und machten Rembrandt den Prozess, mit Staatsanwältin, Verteidiger und einer Zeugin, die sein Schwiegervater sein wollte. Es ging um seine Schulden, und wir haben Tränen gelacht. Seitdem gab es einen Rundgang mit verbundenen Augen, eine gefälschte Radiosendung von 1911 und ein Bewerbungsgespräch mit einer Marmorstatue. Inhaltlich ist das kein bisschen flacher als früher, die Leute lesen sogar deutlich mehr, weil sie im Verhör schließlich antworten müssen. Neulich saßen bei mir zwei Biologen, die gar nicht angemeldet waren. Mit zwanzig Folien und einem gemurmelten „Vielen Dank“ ist mir das in fünfzehn Jahren nicht passiert."
+        },
+        {
+          "who": "Sprecher 2",
+          "text": "In der ersten Sitzung geht bei uns eine Liste herum. Vierzehn Termine, achtundzwanzig Themen, und jeder trägt sich irgendwo ein. Damit ist das gesamte Semester für den Professor praktisch erledigt. Er setzt sich in die letzte Reihe, hakt etwas ab und sagt am Schluss, wir müssten nun leider zum nächsten Vortrag kommen. Ich habe einmal mitgezählt. In einem halben Jahr hat er selbst zusammengerechnet vierzig Minuten gesprochen, sämtliche Begrüßungen eingeschlossen. Dabei bin ich seinetwegen überhaupt erst in diese Stadt gezogen, der Mann hat großartige Bücher geschrieben. Gekommen bin ich, um von ihm zu lernen, und bekommen habe ich die Zusammenfassungen von Leuten, die genauso wenig wissen wie ich. Vorbereiten muss er sich darauf wahrscheinlich gar nicht."
+        },
+        {
+          "who": "Sprecherin 3",
+          "text": "Ich verkaufe heute Windkraftanlagen, und zwar an Gemeinderäte, die vorher schon wissen, dass sie dagegen sind. Mein erstes Referat war eine Katastrophe. Ich war so schüchtern, dass ich im Laden nie nach etwas gefragt habe, und dann fielen mir vor vierzig Leuten auch noch die Karteikarten herunter. Beim zweiten Mal zitterte bloß noch die Stimme. Beim fünften habe ich zum ersten Mal jemandem dabei in die Augen geschaut. Wer mir damals das Reden erspart hätte, hätte es bestimmt gut gemeint, aber geholfen hätte er mir nicht. Bücher über Rhetorik besitze ich übrigens drei, alle ungelesen. Schwimmen lernt ja auch keiner am Beckenrand. Letzte Woche habe ich vor dreihundert wütenden Anwohnern gesprochen, und hinterher war ich sogar ein bisschen stolz auf mich."
+        },
+        {
+          "who": "Sprecher 4",
+          "text": "Ich werde Lehrer, und im Praxissemester habe ich mich bewusst nach hinten gesetzt und einmal nur die Zuhörer beobachtet. Vorne redet jemand über die Weimarer Verfassung, und in den Reihen werden Schuhe bestellt, Fahrkarten gebucht und Urlaubsfotos sortiert. Böse gemeint ist das nicht, die Leute haben einfach nichts zu tun. In meinem eigenen Kurs verteile ich deshalb vorher Karten. Auf einer steht „Finde den Denkfehler“, auf einer anderen „Stell am Ende die unangenehmste Frage“. Der Dritte muss alles in einem einzigen Satz zusammenfassen. Sie glauben gar nicht, wie still es dann wird. Neulich hat eine Schülerin den Vortragenden sogar gebeten, etwas langsamer zu sprechen, weil sie ihren Fehler noch nicht gefunden hatte."
+        },
+        {
+          "who": "Sprecherin 5",
+          "text": "Im Laufe meines Studiums habe ich elf Referate gehalten. Nach jedem haben alle freundlich auf den Tisch geklopft, die Dozentin fand es ausnahmslos hochinteressant, und dann kam der Nächste dran. Ich war also fest davon überzeugt, dass ich das beherrsche. Dann durfte ich in Wien auf einer internationalen Tagung sprechen, und hinterher nahm mich eine ältere Wissenschaftlerin aus Triest beiseite. Sie erklärte mir, ich drehe dem Publikum den Rücken zu, ich sage in jedem dritten Satz „sozusagen“, und verstanden habe sie leider überhaupt nichts. Im ersten Moment hätte ich heulen können. Aber warum hat mir das in fünf Jahren kein einziger Mensch gesagt? Elfmal gewissenhaft vorbereitet, elfmal furchtbar aufgeregt, und besser geworden bin ich in einer einzigen Kaffeepause. Der Dame schreibe ich bis heute zu Weihnachten."
+        },
+        {
+          "who": "Sprecher 6",
+          "text": "Wir waren zu viert und sollten über den Wiener Kongress sprechen. Eine wollte sich um die Bilder kümmern, einer um das Handout, einer übernahm großzügig die Begrüßung. Zwei Tage vorher war das Handout krank, die Bilder kamen nachts um halb zwei, und den Inhalt habe ich geschrieben, und zwar komplett. Im Seminar sprach dann der mit der Begrüßung am längsten, er macht das ja auch wirklich gut. Gelobt wurden wir alle vier, ausdrücklich für die gelungene Zusammenarbeit. Meine Schwester studiert in Leipzig Maschinenbau und erzählt genau dasselbe, nur heißt der mit der Begrüßung dort Marvin. Beim nächsten Mal übernehme ich freiwillig ein Thema ganz allein, auch wenn ich dann drei Wochen lang praktisch nichts anderes mache."
+        },
+        {
+          "who": "Sprecherin 7",
+          "text": "Fragen Sie mich etwas über Korallen, ganz egal was. Vor vier Semestern habe ich darüber gesprochen, zwanzig Minuten lang, und das könnte ich heute noch im Schlaf. Drei Wochen lang habe ich dafür Fachartikel gelesen, stundenlang im Aquarium gesessen und mit einer Taucherin telefoniert. Das werde ich niemals vergessen. In demselben Seminar gab es allerdings noch dreizehn andere Vorträge, und bei denen war ich ebenfalls anwesend, jede Woche, ausgeschlafen und mit Kaffee. Wissen Sie, was davon übrig geblieben ist? Jemand trug ein T-Shirt mit einer Ente darauf. Das war es. Den anderen geht es mit meinen Korallen vermutlich genauso. Meine Hausarbeit zum selben Thema war übrigens viel schwächer als der Vortrag, da habe ich hauptsächlich abgeschrieben, was andere über Korallen geschrieben haben."
+        },
+        {
+          "who": "Sprecher 8",
+          "text": "Seit einunddreißig Jahren beschäftige ich mit Balladen, und den Erlkönig habe ich bestimmt zwanzigmal im Seminar behandelt. Ich dachte, dazu könne mir niemand mehr etwas erzählen. Dann hielt im Winter ein Student aus Ghana sein Referat und fragte zum Einstieg, warum eigentlich keiner von uns dem Kind glaube. In seiner Familie hätte man angehalten und nachgesehen. Zuerst haben alle gelacht, danach war es ziemlich lange still. Ich bin an diesem Abend zu Fuß nach Hause gegangen und habe ein ganzes Kapitel meines neuen Buches gestrichen. Sein Name steht jetzt im Vorwort. Manche Kollegen würden diese Vorträge ja am liebsten abschaffen, weil Anfänger angeblich nichts Wesentliches beizutragen haben. Denen erzähle ich dann gern vom Erlkönig."
+        }
+      ]
+    },
+    "t2": {
+      "title": "Radiosendung „Unter der Lupe“",
+      "cast": "Fabian Wessels, Moderator · Dr. Leonie Grabowski, Psychologin und Zauberkünstlerin",
+      "turns": [
+        {
+          "who": "Moderator",
+          "text": "Guten Abend und herzlich willkommen zu „Unter der Lupe“. Mein heutiger Gast bringt tagsüber Versuchspersonen dazu, an ihrer Wahrnehmung zu zweifeln, und abends zahlendes Publikum. Bei mir ist die Psychologin und Zauberkünstlerin Dr. Leonie Grabowski. Frau Grabowski, womit hat das alles angefangen, mit dem berühmten Zauberkasten unter dem Weihnachtsbaum?"
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Einen solchen Kasten habe ich tatsächlich einmal von meiner Großmutter bekommen, und drei Jahre lang verstaubte er ungeöffnet im Schrank. Auch in einem Zirkus war ich noch nie gewesen. Mit neun brach ich mir dann das Bein und lag wochenlang im Krankenhaus, wo ein gelangweilter Straßenbahnfahrer aus dem Nachbarzimmer regelmäßig Münzen aus meinem Gipsverband hervorholte. Als ich entlassen wurde, beherrschte ich das ebenfalls, und mein Klavierlehrer hat mich danach nur noch selten gesehen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Es heißt ja immer, die Hand sei schneller als das Auge. Wie viele Stunden täglich muss man eigentlich üben, bis die Finger die erforderliche Geschwindigkeit erreichen?"
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Diesen Satz haben vermutlich Zauberkünstler erfunden, um von der Wahrheit abzulenken. Das Auge arbeitet erheblich schneller als jede Hand, hastige Bewegungen erregen sofort Verdacht, und auf raffinierte Apparate lässt sich meistens verzichten. Entscheidend ist vielmehr, worauf die Leute gerade achten und worüber sie nachdenken. Während ein ganzer Saal über eine gelungene Bemerkung lacht, könnte ich in aller Ruhe einen ausgewachsenen Elefanten auf die Bühne führen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das hätte ich ausgesprochen gern miterlebt. In dem bekanntesten Experiment Ihres Fachgebiets verschwindet allerdings kein Elefant, sondern bloß ein unscheinbarer roter Ball. Könnten Sie unseren Hörerinnen und Hörern beschreiben, was dabei genau geschieht?"
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Der Zauberer wirft diesen Ball zweimal in die Höhe und fängt ihn wieder auf. Beim dritten Mal tut er lediglich so, während der Ball in Wirklichkeit in der Hand verborgen bleibt. Hinterher schwören ungefähr zwei Drittel der Zuschauer, er sei nach oben geflogen und habe sich in der Luft aufgelöst. Dass er die Hand niemals verlassen hat, bemerken die wenigsten, und unaufmerksam gewesen sein will selbstverständlich niemand."
+        },
+        {
+          "who": "Moderator",
+          "text": "Zwei Drittel, das ist ein ausgesprochen beachtlicher Anteil des Publikums. Dann müssen ihre Augen ja ebenfalls erwartungsvoll zur Decke gewandert sein."
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Genau das haben die Befragten auch angegeben, die Messgeräte zeichneten jedoch etwas anderes auf. Kurz vor jedem Wurf schauten die meisten dem Zauberer ins Gesicht. Blickt er selbst erwartungsvoll nach oben, so glaubt unser Gehirn zu wissen, was als Nächstes geschieht, und liefert das passende Bild gleich mit. Sieht er stattdessen auf seine Hand, dann funktioniert die Täuschung nur noch bei jedem Dritten."
+        },
+        {
+          "who": "Moderator",
+          "text": "Wenn sich bereits Erwachsene derart mühelos hereinlegen lassen, wären kleine Kinder eigentlich leichte Beute. Ich vermute allerdings, dass sie in Wirklichkeit Ihr anspruchsvollstes Publikum sind."
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Da haben Sie vollkommen recht, obwohl die meisten Erwachsenen das Gegenteil vermuten. Fünfjährige bringen meine Kollegen regelmäßig zur Verzweiflung, obwohl sie weder besser sehen noch klüger sind als wir. Schaue ich bedeutungsvoll nach links, so folgen mir die Erwachsenen höflich, während ein Kindergartenkind seelenruhig weiter auf meine rechte Hosentasche starrt. Und verschwindet tatsächlich etwas, dann wundert es sich kaum, denn in seiner Welt passiert so etwas andauernd."
+        },
+        {
+          "who": "Moderator",
+          "text": "Bleiben wir noch ein wenig bei den Erwachsenen, die sich bekanntlich für unbestechlich halten. Seit gut zwanzig Jahren interessiert sich die Wissenschaft wieder ernsthaft für die Zauberkunst, an mehreren Universitäten sind eigene Arbeitsgruppen entstanden, und eine davon leiten Sie. Von der Bühne ins Labor also. Welche Frage möchten Sie dort beantworten?"
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Mich beschäftigt, wie selbstständig wir uns tatsächlich entscheiden. Dafür verwende ich eine uralte Methode der Kartenkunst, bei der ich ein Spiel auffächere und jemanden bitte, eine beliebige Karte zu ziehen, obwohl ich längst weiß, welche es sein wird. Bei neun von zehn Versuchspersonen gelingt das mühelos. Ob sie an übernatürliche Kräfte glauben, frage ich dagegen gar nicht erst, und die Geschwindigkeit ihrer Pupillen überlasse ich gern den Medizinern."
+        },
+        {
+          "who": "Moderator",
+          "text": "Das klingt, mit Verlaub, ein wenig unheimlich. Wie reagieren Ihre Versuchspersonen, wenn Sie ihnen anschließend verraten, was Sie soeben mit ihnen angestellt haben?"
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Überwiegend mit energischem Widerspruch, denn beinahe alle beteuern, die Karte habe sie einfach angesprochen, und manche liefern ausführliche Begründungen. Ein Rechtsanwalt erklärte mir, die Herz Drei erinnere ihn an seine drei Töchter. Böse ist mir deswegen niemand, dafür sind sie viel zu überzeugt davon, dass ich mich irre. Mich selbst macht das eher nachdenklich, denn im Supermarkt oder im Reisebüro fächert uns schließlich ebenfalls ständig jemand etwas auf."
+        },
+        {
+          "who": "Moderator",
+          "text": "Berühmte Vertreter Ihrer Zunft haben ihr Wissen auch öffentlich eingesetzt, am bekanntesten ist wohl der Entfesselungskünstler Harry Houdini. Mit wem hat er sich in seinen letzten Lebensjahren angelegt?"
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Vor allem mit Betrügern, die angeblich Verstorbene herbeirufen konnten und nach dem Ersten Weltkrieg an verzweifelten Familien ein Vermögen verdienten. Houdini besuchte ihre Sitzungen mit falschem Bart und in Begleitung eines Polizisten, und sobald der Tisch zu schweben begann, knipste er seine Taschenlampe an. Verklagt hat er gelegentlich auch Kollegen, die ihn nachahmten, doch das betrachtete er als gewöhnliches Geschäft. Die Zeitungen wiederum liebten ihn, denn er lieferte ihnen jede Woche eine neue Schlagzeile."
+        },
+        {
+          "who": "Moderator",
+          "text": "Heutzutage begegnet man der Zauberkunst mitunter sogar in Krankenhäusern, und zwar nicht bloß bei der Weihnachtsfeier auf der Kinderstation. Vermutlich lenkt sie die kleinen Patienten vorübergehend von ihren Schmerzen ab?"
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Das mag nebenbei geschehen, gemeint ist jedoch etwas anderes. In London lernen Kinder, die seit einer Hirnverletzung eine Hand kaum bewegen können, zwei Wochen lang Zauberkunststücke. Besonders viel merken muss man sich dafür nicht, damit eine Münze verschwindet, sind jedoch genau diejenigen Drehungen von Finger und Handgelenk erforderlich, die auch die Physiotherapie verlangt. Auf die gewöhnlichen Übungen hat verständlicherweise niemand Lust, um den großen Bruder zu verblüffen, trainieren sie dagegen freiwillig sechs Stunden täglich."
+        },
+        {
+          "who": "Moderator",
+          "text": "Ich wüsste nun wahnsinnig gern, wie Sie den Leuten diese eine Karte unterschieben, aber vermutlich mussten Sie bei der Aufnahme in den Zauberverein ewiges Schweigen schwören."
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Unterschrieben habe ich dort lediglich eine Einzugsermächtigung für den Mitgliedsbeitrag. Und nachahmen könnte mich ohnehin jeder, das meiste steht längst im Internet. Ich schweige aus reinem Mitleid. Die Lösung ist nämlich beinahe immer jämmerlich banal, ein Faden, ein Magnet, eine zweite Karte. Eben haben die Leute noch ein Wunder erlebt, und plötzlich möchten sie am liebsten ihr Eintrittsgeld zurück. Verblüffung hält jahrelang, die Auflösung höchstens bis zur Garderobe."
+        },
+        {
+          "who": "Moderator",
+          "text": "Kann man eine so erfahrene Zauberkünstlerin eigentlich noch hinters Licht führen?"
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Ohne Weiteres, und darüber bin ich ausgesprochen froh, denn erst vergangenen Sommer hat mir ein vierzehnjähriges Mädchen in Graz meine eigene Armbanduhr verkauft. Ich wusste genau, worauf ich achten musste, und habe trotzdem dorthin geschaut, wo sie mich haben wollte. Wissen schützt erstaunlich schlecht, das gilt für Kartentricks ebenso wie für Sonderangebote."
+        },
+        {
+          "who": "Moderator",
+          "text": "Unter diesen Umständen dürften Taschendiebe zu Ihren gelehrigsten Schülern gehören."
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Eher zu unseren strengsten Lehrern, denn am Bahnhof arbeiten sie mit denselben Mitteln, bloß klatscht hinterher niemand. Jemand rempelt Sie an, ein anderer entschuldigt sich überschwänglich, und während Sie höflich antworten, reist Ihre Brieftasche bereits ohne Sie weiter."
+        },
+        {
+          "who": "Moderator",
+          "text": "Und was machen Sie, wenn auf der Bühne einmal etwas gründlich schiefgeht?"
+        },
+        {
+          "who": "Dr. Grabowski",
+          "text": "Weiterreden. Solange niemand weiß, was geplant war, hat auch niemand einen Fehler gesehen. Einmal ist mir mitten in der Vorstellung das Kaninchen vom Tisch gesprungen und unter den Sitzreihen verschwunden. Für keinen anderen Abend meiner Laufbahn habe ich so langen Applaus bekommen."
+        },
+        {
+          "who": "Moderator",
+          "text": "Damit wäre dann auch diese Sendung gerettet. Herzlichen Dank für dieses Gespräch, Frau Grabowski. Und Ihnen, liebe Hörerinnen und Hörer, empfehle ich, vorsichtshalber noch einmal nach Ihrer Armbanduhr zu schauen."
+        }
+      ]
+    },
+    "t3": {
+      "title": "Vortrag „Was unter der Straße fließt“",
+      "cast": "Dr. Malte Baumgart, Moderator der Ringvorlesung · Dr. Carsten Pohlmann, Referent",
+      "turns": [
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Guten Abend, meine Damen und Herren, herzlich willkommen zur vierten Veranstaltung unserer Ringvorlesung „Unter unseren Füßen“. Vergangene Woche sind wir durch verlassene Bergwerke gewandert, heute wird es, wenn Sie mir das Wortspiel verzeihen, ein wenig anrüchig. Dr. Carsten Pohlmann ist Stadthistoriker und erforscht ein Bauwerk, das wir alle täglich benutzen und kaum jemand jemals gesehen hat. Herr Pohlmann, steigen Sie bitte mit uns hinab."
+          ],
+          "text": "Guten Abend, meine Damen und Herren, herzlich willkommen zur vierten Veranstaltung unserer Ringvorlesung „Unter unseren Füßen“. Vergangene Woche sind wir durch verlassene Bergwerke gewandert, heute wird es, wenn Sie mir das Wortspiel verzeihen, ein wenig anrüchig. Dr. Carsten Pohlmann ist Stadthistoriker und erforscht ein Bauwerk, das wir alle täglich benutzen und kaum jemand jemals gesehen hat. Herr Pohlmann, steigen Sie bitte mit uns hinab."
+        },
+        {
+          "who": "Dr. Pohlmann",
+          "paragraphs": [
+            "Vielen Dank, Herr Baumgart, und guten Abend. Stellen Sie sich vor, Sie drücken morgens auf die Spülung, und nichts geschieht. Am ersten Tag wäre das lediglich ärgerlich, nach spätestens einer Woche müsste man die gesamte Stadt wahrscheinlich evakuieren. Unter Deutschlands Straßen verlaufen mehr als sechshunderttausend Kilometer öffentliche Kanäle, aneinandergereiht ergäbe das fünfzehn Runden um den Äquator. Ich möchte Ihnen heute zeigen, wie lange die Menschheit gebraucht hat, um auf diesen Gedanken zu kommen, und wie häufig sie dabei aus den falschen Gründen das Richtige getan hat.",
+            "Beginnen wir im antiken Rom, das in dieser Hinsicht einen ausgezeichneten Ruf genießt. Noch heute lässt sich dort der Ausgang der Cloaca Maxima besichtigen, eines gewaltigen Kanals, der bereits im sechsten Jahrhundert vor Christus angelegt wurde. Mit Toiletten hatte er ursprünglich allerdings überhaupt nichts zu tun, denn zwischen den Hügeln lag ein sumpfiges Tal, das man trockenlegen wollte, und ausgerechnet dort entstand anschließend das berühmte Forum. Angeschlossen wurden später zwar einige öffentliche Latrinen, die meisten Mietshäuser dagegen niemals, deren Bewohner leerten ihre Nachttöpfe kurzerhand aus dem Fenster.",
+            "Die erste Toilette mit Wasserspülung konstruierte 1596 ein englischer Dichter, Sir John Harington, und zwar für seine Patentante, Königin Elisabeth die Erste. Durchgesetzt hat sie sich trotzdem nicht, denn aus dem Abfluss stiegen unerträgliche Gerüche ins Zimmer. Gelöst wurde dieses unappetitliche Problem erst 1775, als ein Londoner Uhrmacher auf den genial einfachen Gedanken kam, das Rohr zu verbiegen. In der Krümmung bleibt seither immer ein wenig Wasser stehen, das den Gestank zuverlässig zurückhält. Sie finden diese Erfindung bis heute unter jedem Waschbecken, und ich behaupte, dass kein anderer Uhrmacher der Menschheit einen größeren Dienst erwiesen hat.",
+            "Der Erfolg hatte freilich eine Kehrseite, denn bis dahin hatten die Londoner ihre Fäkalien in Gruben gesammelt und als Dünger an die umliegenden Bauern verkauft. Nun spülten Zehntausende von Haushalten gewaltige Wassermengen hinterher, die Gruben liefen über, und alles gelangte durch alte Regenkanäle direkt in die Themse. Aus derselben Themse bezogen mehrere Gesellschaften wiederum das Trinkwasser, mit dem sie die Stadt belieferten. Der technische Fortschritt im Badezimmer verwandelte den Fluss, mit anderen Worten, innerhalb weniger Jahrzehnte in eine offene Kloake.",
+            "Als 1831 in England erstmals die Cholera auftrat, starben Tausende, und die meisten Ärzte waren sich darüber einig, dass die schlechte Luft daran schuld sei. Krankheiten, so lautete die herrschende Lehre, entstünden durch faulige Dämpfe. Ein Mediziner namens John Snow behauptete zwar, die Gefahr stecke im Wasser, und wies 1854 sogar nach, dass sich die Todesfälle rund um eine einzige Pumpe häuften. Überzeugen konnte er damit jedoch die wenigsten, man entfernte zwar vorübergehend den Griff der betreffenden Pumpe, blieb ansonsten aber bei seiner Meinung.",
+            "Dann kam der glühend heiße Sommer von 1858, der als Großer Gestank in die Geschichte eingegangen ist. Im Parlament, das unmittelbar am Ufer liegt, tränkte man die Vorhänge mit Chlorkalk, und die Abgeordneten hielten sich während der Sitzungen Taschentücher vor die Nase. Was jahrzehntelang unbezahlbar gewesen war, wurde plötzlich innerhalb von achtzehn Tagen beschlossen. London erhielt unterirdische Sammelkanäle, die das Abwasser weit vor die Stadt leiteten. Gebaut hat man sie gegen den Geruch, verschwunden ist mit ihm jedoch auch die Cholera.",
+            "Verantwortlich dafür war der Ingenieur Joseph Bazalgette, dem ich persönlich ein Denkmal auf jedem Marktplatz gönnen würde. Er berechnete zunächst den Bedarf der am dichtesten besiedelten Viertel und verdoppelte anschließend den Durchmesser der Rohre. So etwas, soll er gesagt haben, baue man nur ein einziges Mal, und mit dem Unvorhergesehenen müsse man immer rechnen. Ohne diese Reserve wäre das System vermutlich schon vor sechzig Jahren zusammengebrochen. Nebenbei ließ er neue Uferstraßen aufschütten, unter denen neben dem Hauptkanal auch Gasleitungen, Wasserrohre und eine Strecke der U-Bahn Platz fanden.",
+            "In Deutschland machte ausgerechnet ein Unglück den Anfang. Im Mai 1842 brannte ungefähr ein Drittel der Hamburger Altstadt nieder, und weil man ohnehin alles neu errichten musste, überredete der englische Ingenieur William Lindley den Senat, zuerst unter der Erde zu bauen. Hamburg bekam auf diese Weise das erste moderne Kanalnetz auf dem europäischen Festland, und der Stolz darauf war so beträchtlich, dass 1904 sogar Kaiser Wilhelm der Zweite hinabstieg, um es vom Boot aus zu besichtigen. Eigens für diesen Anlass errichtete man am Hafen ein Häuschen, in dem sich Seine Majestät in Ruhe umziehen konnte.",
+            "Umso bitterer war eine Erfahrung, die man zwölf Jahre zuvor gemacht hatte. 1892 starben in Hamburg innerhalb weniger Wochen mehr als achttausend Menschen an der Cholera, im benachbarten Altona dagegen nur rund dreihundert. Beide Städte tranken aus der Elbe, doch in Altona floss das Wasser vorher durch dicke Schichten aus Sand. Die Hamburger hatten über die Kosten einer solchen Filteranlage jahrelang gestritten. Robert Koch, den man eilig aus Berlin herbeirief, soll beim Anblick der Elendsviertel ausgerufen haben: „Meine Herren, ich vergesse, dass ich in Europa bin.“",
+            "Damit sind wir in der Gegenwart angekommen, die bekanntlich ihre eigenen Sorgen hat. 2017 entdeckten Londoner Kanalarbeiter einen sogenannten Fettberg, zweihundertfünfzig Meter lang und hundertdreißig Tonnen schwer. Ein Stück davon konnte man später sogar im Museum bestaunen. Fett allein verstopft allerdings noch keinen Kanal, gefährlich wird es erst durch feuchtes Toilettenpapier, das sich im Gegensatz zum trockenen nicht auflöst und an dem alles Übrige hängen bleibt. Tun Sie den Beschäftigten der Stadtentwässerung bitte einen Gefallen und benutzen Sie dafür den Mülleimer.",
+            "Erfreulicher ist, dass Abwasser neuerdings auch Auskunft gibt. Kranke Menschen scheiden Erreger aus, häufig bevor sie selbst etwas davon merken. Untersucht man regelmäßig Proben aus dem Klärwerk, so erkennt man eine Infektionswelle mehrere Tage, ehe sich die Arztpraxen füllen, und zwar ohne einen einzigen Menschen zu testen. Während der Corona-Pandemie hat sich dieses Verfahren bewährt, seitdem gehört das Abwassermonitoring fest zur Gesundheitsvorsorge. John Snow, dem seinerzeit kaum jemand glauben wollte, hätte vermutlich seine helle Freude daran gehabt.",
+            "Zum Schluss ein Blick nach vorn. Im neunzehnten Jahrhundert empfanden es manche als Verschwendung, dass man wertvollen Dünger ins Meer spülte, und dieser Ansicht ist man inzwischen wieder. Unser Abwasser enthält reichlich Phosphor, einen Stoff, ohne den keine Pflanze wächst und den Europa beinahe vollständig einführen muss. Ab 2029 sind größere deutsche Klärwerke deshalb verpflichtet, ihn zurückzugewinnen. Was Generationen von Ingenieuren möglichst schnell loswerden wollten, verwandelt sich damit wieder in ein begehrtes Handelsgut. Vielleicht denken Sie morgen früh einen Augenblick daran, bevor Sie auf die Spülung drücken. Vielen Dank."
+          ],
+          "text": "Vielen Dank, Herr Baumgart, und guten Abend. Stellen Sie sich vor, Sie drücken morgens auf die Spülung, und nichts geschieht. Am ersten Tag wäre das lediglich ärgerlich, nach spätestens einer Woche müsste man die gesamte Stadt wahrscheinlich evakuieren. Unter Deutschlands Straßen verlaufen mehr als sechshunderttausend Kilometer öffentliche Kanäle, aneinandergereiht ergäbe das fünfzehn Runden um den Äquator. Ich möchte Ihnen heute zeigen, wie lange die Menschheit gebraucht hat, um auf diesen Gedanken zu kommen, und wie häufig sie dabei aus den falschen Gründen das Richtige getan hat. Beginnen wir im antiken Rom, das in dieser Hinsicht einen ausgezeichneten Ruf genießt. Noch heute lässt sich dort der Ausgang der Cloaca Maxima besichtigen, eines gewaltigen Kanals, der bereits im sechsten Jahrhundert vor Christus angelegt wurde. Mit Toiletten hatte er ursprünglich allerdings überhaupt nichts zu tun, denn zwischen den Hügeln lag ein sumpfiges Tal, das man trockenlegen wollte, und ausgerechnet dort entstand anschließend das berühmte Forum. Angeschlossen wurden später zwar einige öffentliche Latrinen, die meisten Mietshäuser dagegen niemals, deren Bewohner leerten ihre Nachttöpfe kurzerhand aus dem Fenster. Die erste Toilette mit Wasserspülung konstruierte 1596 ein englischer Dichter, Sir John Harington, und zwar für seine Patentante, Königin Elisabeth die Erste. Durchgesetzt hat sie sich trotzdem nicht, denn aus dem Abfluss stiegen unerträgliche Gerüche ins Zimmer. Gelöst wurde dieses unappetitliche Problem erst 1775, als ein Londoner Uhrmacher auf den genial einfachen Gedanken kam, das Rohr zu verbiegen. In der Krümmung bleibt seither immer ein wenig Wasser stehen, das den Gestank zuverlässig zurückhält. Sie finden diese Erfindung bis heute unter jedem Waschbecken, und ich behaupte, dass kein anderer Uhrmacher der Menschheit einen größeren Dienst erwiesen hat. Der Erfolg hatte freilich eine Kehrseite, denn bis dahin hatten die Londoner ihre Fäkalien in Gruben gesammelt und als Dünger an die umliegenden Bauern verkauft. Nun spülten Zehntausende von Haushalten gewaltige Wassermengen hinterher, die Gruben liefen über, und alles gelangte durch alte Regenkanäle direkt in die Themse. Aus derselben Themse bezogen mehrere Gesellschaften wiederum das Trinkwasser, mit dem sie die Stadt belieferten. Der technische Fortschritt im Badezimmer verwandelte den Fluss, mit anderen Worten, innerhalb weniger Jahrzehnte in eine offene Kloake. Als 1831 in England erstmals die Cholera auftrat, starben Tausende, und die meisten Ärzte waren sich darüber einig, dass die schlechte Luft daran schuld sei. Krankheiten, so lautete die herrschende Lehre, entstünden durch faulige Dämpfe. Ein Mediziner namens John Snow behauptete zwar, die Gefahr stecke im Wasser, und wies 1854 sogar nach, dass sich die Todesfälle rund um eine einzige Pumpe häuften. Überzeugen konnte er damit jedoch die wenigsten, man entfernte zwar vorübergehend den Griff der betreffenden Pumpe, blieb ansonsten aber bei seiner Meinung. Dann kam der glühend heiße Sommer von 1858, der als Großer Gestank in die Geschichte eingegangen ist. Im Parlament, das unmittelbar am Ufer liegt, tränkte man die Vorhänge mit Chlorkalk, und die Abgeordneten hielten sich während der Sitzungen Taschentücher vor die Nase. Was jahrzehntelang unbezahlbar gewesen war, wurde plötzlich innerhalb von achtzehn Tagen beschlossen. London erhielt unterirdische Sammelkanäle, die das Abwasser weit vor die Stadt leiteten. Gebaut hat man sie gegen den Geruch, verschwunden ist mit ihm jedoch auch die Cholera. Verantwortlich dafür war der Ingenieur Joseph Bazalgette, dem ich persönlich ein Denkmal auf jedem Marktplatz gönnen würde. Er berechnete zunächst den Bedarf der am dichtesten besiedelten Viertel und verdoppelte anschließend den Durchmesser der Rohre. So etwas, soll er gesagt haben, baue man nur ein einziges Mal, und mit dem Unvorhergesehenen müsse man immer rechnen. Ohne diese Reserve wäre das System vermutlich schon vor sechzig Jahren zusammengebrochen. Nebenbei ließ er neue Uferstraßen aufschütten, unter denen neben dem Hauptkanal auch Gasleitungen, Wasserrohre und eine Strecke der U-Bahn Platz fanden. In Deutschland machte ausgerechnet ein Unglück den Anfang. Im Mai 1842 brannte ungefähr ein Drittel der Hamburger Altstadt nieder, und weil man ohnehin alles neu errichten musste, überredete der englische Ingenieur William Lindley den Senat, zuerst unter der Erde zu bauen. Hamburg bekam auf diese Weise das erste moderne Kanalnetz auf dem europäischen Festland, und der Stolz darauf war so beträchtlich, dass 1904 sogar Kaiser Wilhelm der Zweite hinabstieg, um es vom Boot aus zu besichtigen. Eigens für diesen Anlass errichtete man am Hafen ein Häuschen, in dem sich Seine Majestät in Ruhe umziehen konnte. Umso bitterer war eine Erfahrung, die man zwölf Jahre zuvor gemacht hatte. 1892 starben in Hamburg innerhalb weniger Wochen mehr als achttausend Menschen an der Cholera, im benachbarten Altona dagegen nur rund dreihundert. Beide Städte tranken aus der Elbe, doch in Altona floss das Wasser vorher durch dicke Schichten aus Sand. Die Hamburger hatten über die Kosten einer solchen Filteranlage jahrelang gestritten. Robert Koch, den man eilig aus Berlin herbeirief, soll beim Anblick der Elendsviertel ausgerufen haben: „Meine Herren, ich vergesse, dass ich in Europa bin.“ Damit sind wir in der Gegenwart angekommen, die bekanntlich ihre eigenen Sorgen hat. 2017 entdeckten Londoner Kanalarbeiter einen sogenannten Fettberg, zweihundertfünfzig Meter lang und hundertdreißig Tonnen schwer. Ein Stück davon konnte man später sogar im Museum bestaunen. Fett allein verstopft allerdings noch keinen Kanal, gefährlich wird es erst durch feuchtes Toilettenpapier, das sich im Gegensatz zum trockenen nicht auflöst und an dem alles Übrige hängen bleibt. Tun Sie den Beschäftigten der Stadtentwässerung bitte einen Gefallen und benutzen Sie dafür den Mülleimer. Erfreulicher ist, dass Abwasser neuerdings auch Auskunft gibt. Kranke Menschen scheiden Erreger aus, häufig bevor sie selbst etwas davon merken. Untersucht man regelmäßig Proben aus dem Klärwerk, so erkennt man eine Infektionswelle mehrere Tage, ehe sich die Arztpraxen füllen, und zwar ohne einen einzigen Menschen zu testen. Während der Corona-Pandemie hat sich dieses Verfahren bewährt, seitdem gehört das Abwassermonitoring fest zur Gesundheitsvorsorge. John Snow, dem seinerzeit kaum jemand glauben wollte, hätte vermutlich seine helle Freude daran gehabt. Zum Schluss ein Blick nach vorn. Im neunzehnten Jahrhundert empfanden es manche als Verschwendung, dass man wertvollen Dünger ins Meer spülte, und dieser Ansicht ist man inzwischen wieder. Unser Abwasser enthält reichlich Phosphor, einen Stoff, ohne den keine Pflanze wächst und den Europa beinahe vollständig einführen muss. Ab 2029 sind größere deutsche Klärwerke deshalb verpflichtet, ihn zurückzugewinnen. Was Generationen von Ingenieuren möglichst schnell loswerden wollten, verwandelt sich damit wieder in ein begehrtes Handelsgut. Vielleicht denken Sie morgen früh einen Augenblick daran, bevor Sie auf die Spülung drücken. Vielen Dank."
+        },
+        {
+          "who": "Moderator",
+          "paragraphs": [
+            "Herzlichen Dank, Herr Pohlmann, für diese überraschend appetitliche Reise in die Tiefe. Nächste Woche erfahren wir, was Archäologen beim Bau einer U-Bahn finden, und jetzt freuen wir uns auf Ihre Fragen."
+          ],
+          "text": "Herzlichen Dank, Herr Pohlmann, für diese überraschend appetitliche Reise in die Tiefe. Nächste Woche erfahren wir, was Archäologen beim Bau einer U-Bahn finden, und jetzt freuen wir uns auf Ihre Fragen."
+        }
+      ]
+    }
+  },
+  "muster": {
+    "praes": {
+      "name": "Präsentation",
+      "head": "Teilnehmer/in B, Thema 2: Verbot von Laubbläsern (338 Wörter, ca. 3 Minuten)",
+      "paragraphs": [
+        "Mein Thema sind Laubbläser, und bevor du lachst, stell dir bitte einen Samstag im November vor. Es ist halb acht, du hast bis drei Uhr gelernt, und plötzlich startet unter deinem Fenster ein Hubschrauber. Nur ist es kein Hubschrauber, sondern unser Hausmeister, Herr Kruse. Er pustet ungefähr vierzig Blätter von links nach rechts.",
+        "Ich möchte zuerst erklären, warum viele Leute diese Geräte verbieten wollen, und danach, warum sie trotzdem benutzt werden. Zum Schluss sage ich dir, was ich selbst für richtig halte.",
+        "Das wichtigste Argument ist natürlich der Lärm. Ein Gerät mit Benzinmotor ist fast so laut wie ein Presslufthammer, und das hören nicht nur die Nachbarn, sondern vor allem derjenige, der es den ganzen Tag auf dem Rücken trägt. Dazu kommt etwas, woran ich früher nie gedacht habe. Im Laub leben Käfer, Spinnen und manchmal sogar ein Igel, und für die ist das ein Orkan. Außerdem wirbelt der Luftstrom Staub und Abgase auf, und die atmen dann die Kinder ein, die nebenan spielen.",
+        "Andererseits muss man fair sein. In unserer Stadt stehen Tausende von Bäumen, und im Oktober kommt alles auf einmal herunter. Nasses Laub auf dem Gehweg ist gefährlich, meine Großmutter hat sich so das Handgelenk gebrochen. Mit dem Besen dauert die Arbeit viel länger, und mein Cousin, der bei der Stadtreinigung arbeitet, sagt, nach einem Tag mit der Harke könne er abends keine Tasse mehr halten.",
+        "Ein komplettes Verbot fände ich deshalb übertrieben. Ich würde aber drei Regeln einführen. Erstens nur noch Geräte mit Akku, denn die sind deutlich leiser. Zweitens nur auf Straßen und Wegen, unter Hecken darf das Laub ruhig liegen bleiben. Und drittens niemals vor neun Uhr morgens. Wer nur einen kleinen Garten hat, kann auch eine Harke nehmen, das ist sogar gesund.",
+        "Für mich heißt das: Wir brauchen sichere Wege, aber keine perfekte Ordnung, und beides geht auch leise. Herrn Kruse habe ich übrigens zum Geburtstag einen Besen geschenkt. Er hat sich sehr gefreut und ihn an die Wand gehängt. Danke, dass du mir zugehört hast. Möchtest du etwas dazu fragen?"
+      ]
+    },
+    "zus": {
+      "name": "Zusammenfassung und Anschlussfragen",
+      "head": "",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Du hast über Laubbläser gesprochen und mit einem sehr lauten Samstagmorgen angefangen. Gegen die Geräte spricht für dich der Lärm, außerdem schaden sie den Tieren im Laub, und sie wirbeln Staub und Abgase auf. Dafür spricht, dass die Arbeit schneller geht und dass nasse Wege gefährlich sind. Du willst kein Verbot, sondern drei Regeln, nämlich leise Geräte mit Akku, nur auf Wegen und erst ab neun Uhr. Bemerkenswert fand ich, dass du auch an die Arbeiter gedacht hast und nicht nur an die Nachbarn."
+        },
+        {
+          "who": "A",
+          "text": "Meine Frage wäre, wer diese Regeln eigentlich kontrollieren soll. Die Polizei hat doch sicher andere Sorgen."
+        },
+        {
+          "who": "B",
+          "text": "Das stimmt, man kann nicht in jeden Garten jemanden stellen. Aber man könnte Geräte mit Benzinmotor einfach nicht mehr verkaufen, dann löst sich ein Teil des Problems nach ein paar Jahren von selbst."
+        },
+        {
+          "who": "A",
+          "text": "Und was sagst du Leuten, die einen Garten voller Blätter unordentlich finden?"
+        },
+        {
+          "who": "B",
+          "text": "Die lade ich im Dezember zu uns ein. Unter unserer Hecke schläft seit zwei Jahren ein Igel, und seitdem hat sich bei uns niemand mehr über das Laub beschwert."
+        }
+      ]
+    },
+    "disk": {
+      "name": "Diskussion",
+      "head": "Zitat 1: „Es würde alles besser gehen, wenn man mehr ginge.“ (Ausschnitt)",
+      "turns": [
+        {
+          "who": "A",
+          "text": "Das ist ja ein Wortspiel, oder? Einmal heißt „gehen“, dass etwas funktioniert, und einmal meint er wirklich die Füße."
+        },
+        {
+          "who": "B",
+          "text": "So verstehe ich das auch. Seume ist, soweit ich weiß, zu Fuß von Sachsen bis nach Sizilien gelaufen. Der wusste also, wovon er spricht."
+        },
+        {
+          "who": "A",
+          "text": "Dann hat er es jedenfalls selbst ausprobiert. Ich glaube, er meint, dass man beim Gehen mehr sieht und besser nachdenkt. Wer in einer Kutsche sitzt, schaut nur von oben auf die Leute herab."
+        },
+        {
+          "who": "B",
+          "text": "Und heute sitzt man im Auto und schaut aufs Navi. Bei mir stimmt der Satz tatsächlich. Wenn ich bei einer Hausarbeit nicht weiterkomme, laufe ich einmal um den See, und danach weiß ich meistens, wie der nächste Absatz anfängt."
+        },
+        {
+          "who": "A",
+          "text": "Das kenne ich. Aber „alles“ geht mir zu weit. Wenn der Notarzt zu Fuß kommt, wird bestimmt nichts besser."
+        },
+        {
+          "who": "B",
+          "text": "Klar, wörtlich darf man das nicht nehmen. Meine Eltern wohnen auf dem Land, da ist der nächste Supermarkt elf Kilometer entfernt. Denen kann ich nicht einfach sagen, dass sie mehr laufen sollen."
+        },
+        {
+          "who": "A",
+          "text": "Vielleicht geht es ihm eher um das Tempo. Wir wollen immer so schnell wie möglich ankommen und wundern uns dann, dass wir vom Weg nichts mehr wissen."
+        },
+        {
+          "who": "B",
+          "text": "Das ist ein guter Punkt. Und wer zu Fuß geht, trifft andere. In meiner alten Straße kannte ich jeden, weil ich zur Schule gelaufen bin. Hier fahre ich mit der U-Bahn und kenne nach drei Jahren gerade mal den Kontrolleur."
+        },
+        {
+          "who": "A",
+          "text": "Nur kann eben nicht jeder gut laufen. Meine Tante sitzt im Rollstuhl, und sie ist trotzdem der neugierigste Mensch, den ich kenne."
+        },
+        {
+          "who": "B",
+          "text": "Dann macht sie genau das, was Seume meint, bloß auf Rädern. Es kommt wohl darauf an, dass man unterwegs ist und hinschaut, ganz egal wie."
+        },
+        {
+          "who": "A",
+          "text": "Damit bin ich einverstanden. Also nehmen wir nachher die Treppe?"
+        },
+        {
+          "who": "B",
+          "text": "Gern, aber nur, wenn wir im vierten Stock dann auch wirklich bessere Ideen haben."
+        }
+      ]
+    }
+  }
+}
