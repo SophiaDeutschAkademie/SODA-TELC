@@ -45,6 +45,23 @@ telc의 응시 안내(Tipps zum Prüfungsablauf)에 따르면 모든 글은 한 
 2. ElevenLabs flow `FKWTEa8rIajPRuLOpzoF`에서 녹음마다 노드에 글과 목소리를 넣고 한 번씩 실행합니다. 진행자, 손님, 강연의 긴 글은 목록 노드에 넣어 연결합니다. 결과(`creative_get_flow_run_status`)를 파일로 저장합니다.
 3. 작업 폴더에서 `holen.py <결과 파일>`을 실행하면 `roh/<이름>.mp3`가 생깁니다. 안내 녹음도 생성 번호로 내려받아 함께 둡니다.
 4. `pruefen.py 21` → `nachhoeren.py 21` → `schnitt.py 21` → `raender.py 21.1 21.2 21.3` → `endpruefung.py 21.1 21.2 21.3` 순서로 실행합니다. 결과는 `fertig/`에 생깁니다.
-5. MP3를 음원 저장소에 올리고 `../in-arbeit/README.md`의 순서를 따릅니다.
+5. `wortpruefung.py <MP3 폴더> 21.1 21.2 21.3`으로 완성된 파일을 대본과 낱말마다 비교합니다(아래 참고). 정말 잘못 읽은 곳이 있으면 고칩니다.
+6. MP3를 음원 저장소에 올리고 `../in-arbeit/README.md`의 순서를 따릅니다.
 
 `ffmpeg`, `numpy`와 무료 인식기 sherpa-onnx가 필요합니다. 인식기 폴더를 환경 변수 `SHERPA`, 모델(`sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8`) 폴더를 `SHERPA_MODELL`에 넣습니다. 녹음 파일은 저장소에 올리지 않습니다. 생성 번호(`gen`)로 ElevenLabs에서 다시 내려받을 수 있습니다(크레딧이 들지 않음).
+
+## 완성된 파일을 대본과 비교하기 (2026-12-25)
+
+`wortpruefung.py`는 완성된 MP3를 크레딧 없이 대본과 비교합니다. 한 파일에 약 2분 걸립니다. Parakeet이 다르게 들은 곳만 다른 구간으로 세 번, Whisper turbo로 두 번, 그래도 다르면 다른 인식기 세 개로 다시 듣습니다. 다섯 인식기가 똑같이 다르게 들으면 정말 잘못 읽은 것입니다. `II.`과 `der Zweite`, `§`와 `Paragraf`처럼 적는 법만 다른 곳도 나오니 읽고 판단합니다. 억양과 낱말의 강세는 이 방법으로 알 수 없습니다.
+
+모델은 https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models 에 있습니다. `SHERPA_WHISPER`에는 `sherpa-onnx-whisper-turbo` 폴더를, `SHERPA_DREI`에는 `sherpa-onnx-nemo-fast-conformer-ctc-en-de-es-fr-14288-int8`, `sherpa-onnx-streaming-zipformer-de-kroko-2025-08-06`, `sherpa-onnx-nemo-canary-180m-flash-en-es-de-fr-int8`을 푼 폴더를 넣습니다.
+
+9–20회 파일 36개(41,372낱말)를 이렇게 확인했습니다. 잘못 읽은 곳은 세 곳입니다.
+
+| 파일 | 때 | 대본 | 읽은 말 | 처리 |
+|---|---|---|---|---|
+| 15.1, 여덟 번째 사람 | 8:18 | Man sieht **darauf** vierzig Herren | dann auf | 고침 |
+| 20.1, 세 번째 사람 | 4:02 | in der Tür **geirrt** | beirrt | 고침 |
+| 9.2, 진행자 | 5:10 | **Das** klingt nach einem bedauerlichen Schaden | Es | 뜻과 문법이 맞아 그대로 둠 |
+
+두 곳은 `wortersatz.py`로 고쳤습니다. 같은 녹음의 다른 문장에 있는 바른 소리를 넣어서 목소리와 크기가 같고, 파일의 길이도 그대로입니다. **`schnitt.py`로 15회나 20회를 다시 만들면 고친 곳이 사라지므로 `wortersatz.py`를 다시 실행합니다.**
