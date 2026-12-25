@@ -3,7 +3,7 @@
 
 python3 digital-src/build-index.py        # 이 앱 폴더의 index.html을 다시 씁니다
 
-필요한 것: 이 앱 폴더의 `telc C1 HS Modelltest N.pdf`, `telc C1 HS Modelltest N.1.mp3` ~ `N.3.mp3`, digital-src/data/mtN.json
+필요한 것: 이 앱 폴더의 `telc C1 HS Modelltest N.pdf`, 음원 길이(audiolib.py: 1–8회는 이 앱 폴더의 MP3, 9회부터는 SODA-TELC-AUDIO 저장소의 telc-c1-hs/ 또는 audio.json), digital-src/data/mtN.json
 (`index` 블록: 목록용 제목·주제), ffprobe(음원 길이)
 
 digital-src/in-arbeit/mtN.json이 있는 회차(음원 대기)는 두 목록에 링크 없는 「작업 중」 줄로만 나옵니다.
@@ -20,6 +20,9 @@ import sys
 from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import audiolib  # noqa: E402
+
 LEVEL = "C1 Hochschule"   # Anzeige (Titel, Überschriften)
 FILE = "C1 HS"            # Dateinamen: telc C1 HS Modelltest N.pdf
 PREFIX = "sodaTelcC1HS.v1."
@@ -48,12 +51,6 @@ def check_glyphs(font_path, text):
         print("Hinweis: Diese Zeichen fehlen in fonts/pretendard-index.woff und erscheinen in der Systemschrift:", "".join(missing))
 
 
-def duration(path):
-    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
-                         capture_output=True, text=True, check=True).stdout.strip()
-    return float(out)
-
-
 def mmss(sec):
     s = int(round(sec))
     return f"{s // 60}:{s % 60:02d}"
@@ -69,19 +66,14 @@ class Test:
         self.d = json.load(open(os.path.join(HERE, "data", f"mt{n}.json"), encoding="utf-8"))
         self.nr = str(self.d["id"])
         self.pdf = quote(f"telc {FILE} Modelltest {n}.pdf")
-        self.dur = []
-        for k in range(1, 4):
-            fp = os.path.join(repo, f"telc {FILE} Modelltest {n}.{k}.mp3")
-            if not os.path.exists(fp):
-                sys.exit(f"Audio fehlt: {fp}")
-            self.dur.append(duration(fp))
+        self.dur = audiolib.durations(n, repo)
         pdf_path = os.path.join(repo, f"telc {FILE} Modelltest {n}.pdf")
         if not os.path.exists(pdf_path):
             sys.exit(f"PDF fehlt: Modelltest {n}")
         self.pages = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", pdf_path], capture_output=True, text=True, check=True).stdout).group(1))
 
     def mp3(self, k):
-        return quote(f"telc {FILE} Modelltest {self.n}.{k}.mp3")
+        return audiolib.src(self.n, k)
 
     def pg(self, p):
         return f'{self.pdf}#page={p}'

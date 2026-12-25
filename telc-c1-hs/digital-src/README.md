@@ -6,9 +6,11 @@
 |---|---|
 | `template.html` | 시험 화면 코드. 모든 Modelltest가 함께 씁니다. 이 파일을 직접 고칩니다(telc B1 화면에서 출발해 C1 Hochschule용으로 바꾼 최종본) |
 | `data/mtN.json` | Modelltest N의 지문, 문항, 정답, 쓰기 과제, 모범 답안, 구술 과제, 목록 페이지용 `index` 블록. 형식은 `SCHEMA.md`. 해설용 `hoertexte`(Hörtexte), `muster`(말하기 모범 예시)는 `erklaerung/pdf-texte.py`가 PDF에서 넣고, `build-digital.py`는 시험 화면에 넣지 않습니다 |
-| `in-arbeit/` | 음원을 기다리는 Modelltest(지금 9–20회)의 PDF와 `mtN.json`. 목록에는 「작업 중」으로 보이고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md` |
-| `build-digital.py` | `data`와 `template.html`을 합쳐 이 앱 폴더의 `digital.html`을 만듭니다. 음원 길이는 이 폴더의 MP3에서 읽습니다 |
-| `build-index.py` | `data`, PDF, MP3로 이 앱 폴더의 `index.html`(표지·응시 방식·목록·시험별 페이지)을 만듭니다. `in-arbeit/`에 있는 회차는 「작업 중」 줄로 넣습니다. 다시 만든 뒤에는 저장소 루트에서 `python3 tools/add-sprechen-links.py`, `python3 tools/add-paper-submit.py telc-c1-hs`를 한 번씩 실행합니다 |
+| `in-arbeit/` | 음원을 기다리는 Modelltest의 PDF와 `mtN.json`(지금은 없습니다). 목록에는 「작업 중」으로 보이고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md` |
+| `audiolib.py`, `audio.json` | 듣기 음원의 주소와 길이. 1–8회 MP3는 이 앱 폴더에, 9회부터는 `SODA-TELC-AUDIO` 저장소의 `telc-c1-hs/`에 있습니다 |
+| `audio-src/` | 9회부터의 듣기 음원을 만드는 원본: 배역, 읽는 글, 검사하고 자르는 스크립트(`audio-src/README.md`) |
+| `build-digital.py` | `data`와 `template.html`을 합쳐 이 앱 폴더의 `digital.html`을 만듭니다. 음원 주소와 길이는 `audiolib.py`에서 읽습니다 |
+| `build-index.py` | `data`, PDF, 음원 길이로 이 앱 폴더의 `index.html`(표지·응시 방식·목록·시험별 페이지)을 만듭니다. `in-arbeit/`에 있는 회차는 「작업 중」 줄로 넣습니다. 다시 만든 뒤에는 저장소 루트에서 `python3 tools/add-sprechen-links.py`, `python3 tools/add-paper-submit.py telc-c1-hs`를 한 번씩 실행합니다 |
 | `index-style.css` | `index.html`의 스타일 |
 | `validate.py` | `data/mtN.json` 형식 검사. 정답 64개를 PDF 20쪽 Lösungsschlüssel과 대조하고 본문이 PDF에 모두 있는지 찾습니다(해설용 `hoertexte`, `muster`는 대조하지 않습니다). `data/`에 없는 번호는 `in-arbeit/`의 파일을 읽습니다 |
 | `guidelib.py`, `build-guide.py`, `build-sprechen.py` | 쓰기·말하기 시험 대비 가이드(`../schreiben-guide.html`, `../sprechen-guide.html`)를 만듭니다. 글은 `guide-data.json`, `sprechen-data.json`에 있고, 모범 답안(350~420단어)과 모범 발표·요약·토론의 단어 수가 범위를 벗어나면 빌드가 멈춥니다 |
@@ -20,7 +22,7 @@
 ## 다시 만들기
 
 ```
-python3 digital-src/validate.py 1 2 3 4 5 6 7 8
+python3 digital-src/validate.py 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
 python3 digital-src/build-digital.py
 python3 digital-src/build-index.py
 python3 -I digital-src/build-guide.py
@@ -31,9 +33,9 @@ python3 -I digital-src/build-sprechen.py
 
 ## 새 Modelltest 추가
 
-1. 이 앱 폴더에 `telc C1 HS Modelltest N.pdf`와 `telc C1 HS Modelltest N.1.mp3` ~ `N.3.mp3`를 올립니다.
+1. 음원 `telc C1 HS Modelltest N.1.mp3` ~ `N.3.mp3`를 `SODA-TELC-AUDIO` 저장소의 `telc-c1-hs/`에 올리고, 이 앱 폴더에는 `telc C1 HS Modelltest N.pdf`만 넣습니다. 음원을 만드는 방법은 `audio-src/README.md`에 있습니다.
 2. `SCHEMA.md` 형식으로 `data/mtN.json`을 만들고 `validate.py`로 확인합니다. 정답은 PDF 20쪽의 Lösungsschlüssel과 대조됩니다.
-3. `build-digital.py`, `build-index.py`를 차례로 실행합니다.
+3. 음원 저장소를 이 저장소 옆에 내려받거나 환경 변수 `SODA_TELC_AUDIO`에 그 폴더를 적고 `build-digital.py`, `build-index.py`를 차례로 실행합니다. 길이가 `audio.json`에 적히므로 그다음부터는 음원 저장소가 없어도 다시 만들 수 있습니다.
 4. 해설을 만들 때는 `erklaerung/README.md`를 따릅니다(`pdf-texte.py` → `erkN_lesen.py`, `erkN_hoeren.py` → `build.py … web` → `build-index.py`).
 
 시험 화면 주소는 `digital.html#N-lesen`, `digital.html#N-hoeren`, `digital.html#N-schreiben`입니다. 학생의 답과 결과는 학생 브라우저에만 저장됩니다(키 접두어 `sodaTelcC1HS.v1.`).
