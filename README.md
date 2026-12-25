@@ -9,7 +9,7 @@ telc Deutsch A2, B1, B2, C1 Hochschule 모의고사(Modelltest)입니다. 페이
 | `telc-a2/` | telc Deutsch A2(Start Deutsch 2), Modelltest 5개, 쓰기·말하기 시험 대비 가이드, 회차별 해설(`… 해설.html`). 듣기 음원은 `SODA-TELC-AUDIO` 저장소의 `telc-a2/`에 있습니다 |
 | `telc-b1/` | telc Deutsch B1, Modelltest 10개, 쓰기·말하기 시험 대비 가이드. 9회부터 듣기 음원은 `SODA-TELC-AUDIO` 저장소의 `telc-b1/`에 있습니다 |
 | `telc-b2/` | telc Deutsch B2, Modelltest 9개(10–12회는 작업 중, 페이퍼·디지털 모두), 쓰기·말하기 시험 대비 가이드, Modelltest 1–5 작문 연습(`… 작문 연습.html`, B1 답안을 B2 표현으로 고쳐 쓰기). 8회부터 듣기 음원은 `SODA-TELC-AUDIO` 저장소의 `telc-b2/`에 있습니다 |
-| `telc-c1-hs/` | telc Deutsch C1 Hochschule, Modelltest 20개(Mündlich는 PDF로만, 디지털 화면 없음), 쓰기·말하기 시험 대비 가이드, 1–8회 해설(`… 해설.html`). 9회부터 듣기 음원은 `SODA-TELC-AUDIO` 저장소의 `telc-c1-hs/`에 있습니다 |
+| `telc-c1-hs/` | telc Deutsch C1 Hochschule, Modelltest 20개(Mündlich는 PDF로만, 디지털 화면 없음), 쓰기·말하기 시험 대비 가이드, 회차별 해설(`… 해설.html`). 9회부터 듣기 음원은 `SODA-TELC-AUDIO` 저장소의 `telc-c1-hs/`에 있습니다 |
 | `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py`, 검색용 태그와 `sitemap.xml`을 만드는 `seo.py` |
 | `assets/` | 시작 페이지의 로고와 글꼴 |
 | `index.html` | 이 저장소의 시작 페이지 (네 앱 목록, Lehrwerk 목차로 가는 링크) |

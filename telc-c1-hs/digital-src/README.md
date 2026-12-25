@@ -36,7 +36,7 @@ python3 -I digital-src/build-sprechen.py
 1. 음원 `telc C1 HS Modelltest N.1.mp3` ~ `N.3.mp3`를 `SODA-TELC-AUDIO` 저장소의 `telc-c1-hs/`에 올리고, 이 앱 폴더에는 `telc C1 HS Modelltest N.pdf`만 넣습니다. 음원을 만드는 방법은 `audio-src/README.md`에 있습니다.
 2. `SCHEMA.md` 형식으로 `data/mtN.json`을 만들고 `validate.py`로 확인합니다. 정답은 PDF 20쪽의 Lösungsschlüssel과 대조됩니다.
 3. 음원 저장소를 이 저장소 옆에 내려받거나 환경 변수 `SODA_TELC_AUDIO`에 그 폴더를 적고 `build-digital.py`, `build-index.py`를 차례로 실행합니다. 길이가 `audio.json`에 적히므로 그다음부터는 음원 저장소가 없어도 다시 만들 수 있습니다.
-4. 해설을 만들 때는 `erklaerung/README.md`를 따릅니다(`pdf-texte.py` → `erkN_lesen.py`, `erkN_hoeren.py` → `build.py … web` → `build-index.py`).
+4. 해설을 만들 때는 `erklaerung/README.md`를 따릅니다(`erkN_lesen.py`, `erkN_hoeren.py` → `build.py … web` → `build-index.py`). `mtN.json`에 `hoertexte`와 `muster`가 없으면 먼저 `pdf-texte.py`를 실행합니다.
 
 시험 화면 주소는 `digital.html#N-lesen`, `digital.html#N-hoeren`, `digital.html#N-schreiben`입니다. 학생의 답과 결과는 학생 브라우저에만 저장됩니다(키 접두어 `sodaTelcC1HS.v1.`).
 
