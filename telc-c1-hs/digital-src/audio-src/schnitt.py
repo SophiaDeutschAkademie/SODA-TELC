@@ -11,7 +11,7 @@ from hoer import SR, angleichen, entrauschen, ff, laut, lies, lies_mit, lufs, ra
 S = segmente(); FERTIG = {}; BERICHT = []
 GRENZE = {'s': 285, 'm': 280, 'g': 280, 'v': 262, 'r': 270, 'a': 262, 'n': 999}   # höchstens so viele Silben/min (gemessen an den veröffentlichten telc-Aufnahmen)
 LAENGSTE = 1.05      # längste Pause innerhalb eines Beitrags (s)
-RAUSCHEN = -66       # ab diesem Grundrauschen (dBFS bei −16 LUFS) wird es gesenkt
+RAUSCHEN = -66.2     # ab diesem Grundrauschen (dBFS bei −16 LUFS) wird es gesenkt
 BEGRENZER = 'aresample=176400,alimiter=limit=%.2f:level=false:attack=3:release=60,aresample=44100'
 KLANG = {'20t01': ('vor', 'galopp', -22.0, 0.7), '20t22a': ('nach', 'parkett', -25.0, 0.5)}   # {Teil: (Platz, Geräusch, LUFS, Abstand zur Stimme in s)}
 
