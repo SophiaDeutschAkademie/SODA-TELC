@@ -11,7 +11,7 @@ telc Deutsch A2, B1, B2, C1 Hochschule 모의고사(Modelltest)입니다. 페이
 | `telc-b2/` | telc Deutsch B2, Modelltest 12개, 쓰기·말하기 시험 대비 가이드, Modelltest 1–5 작문 연습(`… 작문 연습.html`, B1 답안을 B2 표현으로 고쳐 쓰기). 8회부터 듣기 음원은 `SODA-TELC-AUDIO` 저장소의 `telc-b2/`에 있습니다 |
 | `telc-c1-hs/` | telc Deutsch C1 Hochschule, Modelltest 20개(Mündlich는 PDF로만, 디지털 화면 없음), 쓰기·말하기 시험 대비 가이드, 회차별 해설(`… 해설.html`). 9회부터 듣기 음원은 `SODA-TELC-AUDIO` 저장소의 `telc-c1-hs/`에 있습니다 |
 | `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py`, 검색용 태그와 `sitemap.xml`을 만드는 `seo.py` |
-| `assets/` | 시작 페이지의 로고와 글꼴 |
+| `assets/` | 시작 페이지의 로고와 한글 글꼴, 모든 화면이 부르는 독일어 글씨체(`schrift/`, 아래 「독일어 글씨체」), 학습 포탈 로그인 확인(`portal-login.js`) |
 | `index.html` | 이 저장소의 시작 페이지 (네 앱 목록, Lehrwerk 목차로 가는 링크) |
 
 ## 웹 주소
@@ -86,6 +86,18 @@ telc B1 1~8회, telc B2 1~12회, telc C1 Hochschule 1~20회의 Sprechen(Mündlic
 ## 학습 저장(다른 기기에서 이어 풀기)
 
 학습 포탈에 로그인한 학생의 답과 결과는 서버에 저장되어, 다른 기기에서 포탈에 로그인하면 그대로 이어집니다. 목록 페이지(`index.html`)와 디지털 시험 화면(`digital.html`)이 `<meta charset>` 바로 뒤에서 `<script id="soda-sync" src="/SODA-LERNPORTAL/sync.js"></script>`를 불러옵니다. `tools/soda-theme.py`가 다크 모드 스위치와 함께 이 줄을 넣으므로, 파일을 다시 만들어도 빠지지 않습니다. 자세한 내용은 SODA-LERNPORTAL README의 「학습 기록 자동 저장」에 있습니다.
+
+## 독일어 글씨체 (2026.12.26)
+
+목록, 디지털 시험, 가이드, 해설, 작문 연습의 독일어 글씨체는 SODA-Lehrwerk의 모든 앱과 같은 SODA Deutsch입니다. Atkinson Hyperlegible Next를 고친 것으로, 대문자 I · 소문자 l · 숫자 1이 뚜렷하게 구분됩니다. 한글은 전과 같이 Pretendard이고, PDF는 바꾸지 않았습니다.
+
+- 글꼴은 `assets/schrift/deutsch.css` 한 파일에 들어 있고, 모든 화면이 `<head>`에서 이 파일을 부릅니다. SODA-Lehrwerk의 `assets/schrift/deutsch.css`와 같은 파일입니다. 그쪽에서 글꼴을 다시 만들면(`tools/schrift.py`) 이 파일도 복사해 바꿉니다. 자세한 내용은 SODA-Lehrwerk README의 「독일어 글씨체」에 있습니다.
+- 글꼴 이름은 CSS 변수의 맨 앞에 `"SODA Deutsch"`로 적혀 있습니다. 디지털 시험은 `digital-src/template.html`의 `--font`, 목록은 `index-style.css`, 가이드는 `guidelib.py`, 해설과 작문 연습은 `erklaerung/style.css`의 `--sans`입니다. 원본에 들어 있어서 화면을 다시 만들어도 유지됩니다.
+- 새 화면을 손으로 만들면 `<head>`에 `<link rel="stylesheet" href="../assets/schrift/deutsch.css">`를 넣고 글꼴 이름 맨 앞에 `"SODA Deutsch"`를 적습니다.
+- 해설과 작문 연습의 오프라인판(학생에게 파일로 주는 것)에는 글꼴이 파일 안에 들어갑니다.
+- `digital-src/fonts/`의 Pretendard 조각은 한글에 씁니다.
+- **휴대폰에서 함께 고친 곳.** 새 글씨체를 확인하다 찾은 문제이고, 전부터 있었습니다. B1 · B2 · C1 Hochschule의 결과 화면에서 정답 표가 카드 밖으로 나가 오른쪽이 잘렸으므로, telc A2처럼 문제 아래에 내 답과 정답을 나란히 놓았습니다(`table.rv`, 560px 이하). 400px 이하에서는 아래쪽 단추와 탭의 여백을 줄여 「Übersicht」 단추가 「‹」 단추에 덮이지 않습니다. telc A2 목록은 360px 휴대폰에서 디지털 시험 설명이 화면 밖으로 나가던 것을 고쳤습니다.
+- **확인(2026.12.26).** 디지털 시험은 네 앱의 모든 회차를 시작부터 결과 화면까지(화면 1,019개) 360 · 390 · 768 · 1280px 폭에서, 목록 · 가이드 · 해설 · 작문 연습은 360 · 390 · 1280px 폭에서 예전 화면과 견줬습니다. 옆으로 밀리는 화면과 새로 잘린 글은 없습니다. 리눅스의 크롬으로 본 것이고, 사파리 · 파이어폭스와 실제 휴대폰에서는 열어 보지 못했습니다.
 
 ## 다크 모드와 목차 버튼
 

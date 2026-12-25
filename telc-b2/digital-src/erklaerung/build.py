@@ -378,6 +378,9 @@ f.save(buf)
 FONT64 = base64.b64encode(buf.getvalue()).decode()
 LOGO64 = base64.b64encode(open(os.path.join(APP, "digital-src", "logo-small.png"), "rb").read()).decode()
 
+# 독일어 글씨체 SODA Deutsch(저장소의 assets/schrift/deutsch.css): 저장소용은 그 파일을 부르고, 오프라인판은 파일 안에 넣습니다
+DEUTSCH = ('<link rel="stylesheet" href="../assets/schrift/deutsch.css">' if WEB else
+           "<style>" + open(os.path.join(APP, "..", "assets", "schrift", "deutsch.css"), encoding="utf-8").read() + "</style>")
 CSS = open(os.path.join(HERE, "style.css"), encoding="utf-8").read().replace("__FONT__", FONT64)
 NAV = [("key", "정답표"), ("l1", "Lesen 1"), ("l2", "Lesen 2"), ("l3", "Lesen 3"), ("s1", "SB 1"), ("s2", "SB 2"),
        ("h1", "Hören 1"), ("h2", "Hören 2"), ("h3", "Hören 3"), ("w", "Schreiben"), ("m", "Sprechen")]
@@ -401,6 +404,7 @@ page = f"""<!doctype html>
 <meta name="theme-color" content="#14181E">
 <title>telc {LEVEL} Modelltest {NR} 해설 | SODA Modelltest</title>
 {st.TITLE_JS}
+{DEUTSCH}
 <style>{CSS}</style>
 {EXTRA_HEAD}<style id="soda-dark">{st.BUTTON_CSS}</style>
 </head>

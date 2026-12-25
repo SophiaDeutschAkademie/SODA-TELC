@@ -1,5 +1,5 @@
 :root{--navy:#2E3A55;--navy-2:#3B4863;--ivory:#FBF8F1;--mist:#F5F2E9;--line:#E4DFD3;--ochre:#B87830;--ochre-ink:#85571F;--red:#AA483C;--ink:#2E3A55;--ink-2:#4A5570;--ink-3:#626C80;
---sans:"Pretendard SODA",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;--serif:var(--sans)}
+--sans:"SODA Deutsch","Pretendard SODA",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;--serif:var(--sans)}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
