@@ -21,4 +21,4 @@
 6. `git diff`로 앞 회차 화면이 달라지지 않았는지 확인합니다.
 7. 저장소 README, 시작 페이지(`index.html`), SODA-Lehrwerk 목차의 개수를 고칩니다.
 
-해설 페이지는 9회부터 아직 없습니다. 해설을 만들면 `build-index.py`가 「해설」 버튼을 넣습니다(`../erklaerung/README.md`). 9–20회의 `hoertexte`와 `muster`는 원고에서 바로 넣었으므로 `pdf-texte.py`는 실행하지 않습니다. PDF에서 다시 읽으면 강연의 단락 나눔이 달라집니다.
+해설 페이지는 1–20회 모두 있습니다. 새 회차의 해설을 만들면 `build-index.py`가 「해설」 버튼을 넣습니다(`../erklaerung/README.md`). 9–20회의 `hoertexte`와 `muster`는 원고에서 바로 넣었으므로 `pdf-texte.py`는 실행하지 않습니다. PDF에서 다시 읽으면 강연의 단락 나눔이 달라집니다.
