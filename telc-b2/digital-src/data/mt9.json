@@ -768,7 +768,7 @@
       }
     ]
   },
-  "notes": "Aus telc-B2-Modelltest-IX.json erzeugt (tools/to_repo.py). Audio fehlt noch. LIX: LV 1 49.6, LV 2 49.5, LV 3 49.7, SB 1 51.7, SB 2 52.2, HV 1 50.0, HV 2 45.3, HV 3 47.2.",
+  "notes": "Aus telc-B2-Modelltest-IX.json erzeugt (tools/to_repo.py). Audio: SODA-TELC-AUDIO, telc-b2/ (audio-src/README.md). LIX: LV 1 49.6, LV 2 49.5, LV 3 49.7, SB 1 51.7, SB 2 52.2, HV 1 50.0, HV 2 45.3, HV 3 47.2.",
   "kommentar": {
     "intro": "Fallen und Distraktoren je Aufgabe. Anspruchsniveau B2+: Die Aufgaben paraphrasieren den Text, die Distraktoren greifen Wörter aus dem Text auf. LV 1 stammt wie im Original aus zwei Themenbereichen (Arbeit und Beruf: 1, 4, 5; Wohnen und Bauen: 2, 3). Falsche Hör-Aussagen werden immer durch den Text widerlegt, nie nur „nicht erwähnt“.",
     "l3_intro": "Aufbau wie im Original: zwei Themenfelder (Familie und Kinder, Natur und Wissenschaft) mit ähnlichen Angeboten, genau eine x-Lösung, drei Info-Texte (a, e, k) bleiben übrig.",

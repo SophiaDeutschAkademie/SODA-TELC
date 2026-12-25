@@ -187,19 +187,24 @@
   ],
   "aufnahmehinweise": {
     "allgemein": "Alle Hörtexte laufen nur einmal; natürliches Sprechtempo ohne Verlangsamung. Alle Pausen zum Lesen und Markieren sind auf der Aufnahme; die Wiedergabe wird nicht angehalten. Ablauf, Stimmenwahl und Pegel nach Leitfaden Abschnitt 6 (Anweisungen mit derselben Stimme wie in allen telc-Modelltests).",
-    "teil1": "Ein Nachrichtensprecher (männlich; in MT VII las eine Sprecherin), sachlich und zügig; zwischen den Meldungen ein kurzer Absatz. Die Meldung ohne Aufgabe (Wetter) steht an sechster Stelle nach Meldung 45, unmittelbar vor der Verabschiedung.",
+    "teil1": "Ein Nachrichtensprecher (männlich), sachlich und zügig; zwischen den Meldungen ein kurzer Absatz. Die Meldung ohne Aufgabe (Wetter) steht an sechster Stelle nach Meldung 45, unmittelbar vor der Verabschiedung.",
     "teil2": "Moderator und Gast Theresa Kallweit: lockerer, sportlicher Magazinton, der Moderator etwas lebhafter; Sendungsjingle vor und nach dem Gespräch.",
     "teil3": {
-      "56": "Radiowerbung mit fröhlichem Musikbett (Akustikgitarre), unter der Stimme abgesenkt.",
-      "57": "Lautsprecherdurchsage im Freien auf einem Stadtfest: Durchsagegong, Stimmengewirr und leise Musik im Hintergrund, Stimme mit Lautsprecherfilter.",
-      "58": "Signalton des Anrufbeantworters, freundliche Praxismitarbeiterin mit Telefonklang, leises Praxis-Hintergrundgeräusch.",
-      "59": "Radiomoderatorin mit ruhiger Musik (Holzbläser oder Klavier), unter der Stimme abgesenkt.",
-      "60": "Anruf mit Freizeichen, danach automatische Telefonansage mit neutraler Stimme und Telefonfilter."
+      "56": "Radiowerbung: Akustikgitarre, unter der Stimme leise, mit eigenem Schluss.",
+      "57": "Lautsprecherdurchsage auf dem Stadtfest: Durchsagegong, Menschen im Hintergrund, Lautsprecherklang.",
+      "58": "Anrufbeantworter: Signalton, Telefonklang, sehr leise die Praxis.",
+      "59": "Radiotipp: Musik nur vor und nach der Stimme.",
+      "60": "Telefonansage: Freizeichen, Telefonklang, ohne Hintergrund."
     },
     "umsetzung": {
-      "status": "Audio noch nicht erzeugt. Vorgehen wie bei Modelltest VII (Leitfaden Abschnitt 6).",
-      "sprachmodell": "ElevenLabs; Modell vorher klären (MT VI eleven_v4, MT VII eleven_v3)",
-      "stimmen": "Anweisungen: Anneke – German Non-Fiction Educational. Alle übrigen Rollen mit Stimmen besetzen, die in MT VI und MT VII noch nicht vorkamen; Moderator männlich, Gast weiblich, Nachrichten männlich.",
+      "status": "Audio erzeugt am 25.12.2026 (audio-src/README.md). Die MP3-Dateien liegen im Repository SODA-TELC-AUDIO unter telc-b2/.",
+      "sprachmodell": "ElevenLabs eleven_v4",
+      "stimmen": "Anweisungen: Anneke. Nachrichten: Stefan Rank. Moderation: Robby, Gast: Corinna Core. 56: Jens Hentschel. 57: Hartmut Werner. 58: Silke. 59: Doreen Pelz. 60: Emily E.",
+      "dauer": {
+        "teil1": "4:13",
+        "teil2": "7:06",
+        "teil3": "5:52"
+      },
       "aussprache": "Im Sprachskript: „Ultimate“ und „Spirit of the Game“ englisch; „egapark“ als „Ega-Park“; „112“ als „Eins-Eins-Zwei“; „760.000“ als „siebenhundertsechzigtausend“; Datumsangaben als Ordnungszahl."
     }
   }

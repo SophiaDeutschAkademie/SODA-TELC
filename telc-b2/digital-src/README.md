@@ -1,10 +1,13 @@
 # telc Deutsch B2 디지털 시험 (digital.html)
 
-- `data/mt1–7.json`: 문제 데이터 (PDF에서 옮긴 것, 정답은 Lösungsschlüssel S. 20과 대조). 형식은 `SCHEMA.md`.
-- `in-arbeit/`: 음원을 기다리는 Modelltest(지금 8–12회)의 PDF, `mtN.json`, 듣기 대본. 목록에는 「작업 중」으로 보이고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md`.
+- `data/mt1–9.json`: 문제 데이터 (PDF에서 옮긴 것, 정답은 Lösungsschlüssel S. 20과 대조). 형식은 `SCHEMA.md`.
+- `in-arbeit/`: 음원을 기다리는 Modelltest(지금 10–12회)의 PDF, `mtN.json`, 듣기 대본. 목록에는 「작업 중」으로 보이고 열리지 않습니다. 여는 방법은 `in-arbeit/README.md`.
 - `template.html`: 시험 화면 (HTML/CSS/JS 한 파일). `build-digital.py`가 데이터·로고·글꼴을 넣어 이 앱 폴더에 `digital.html`을 만듭니다.
-- 검사: `python3 digital-src/validate.py 1 2 3 4 5 6 7`
-- 빌드: `python3 digital-src/build-digital.py`
+- `open-test.py`: 음원이 준비된 회차를 엽니다(파일 옮기기, 목록 두 줄, `#mN` · `#dN` 페이지, 번호 범위).
+- `audiolib.py`, `audio.json`: 듣기 음원의 주소와 길이. 1–7회 MP3는 이 앱 폴더에, 8회부터는 `SODA-TELC-AUDIO` 저장소의 `telc-b2/`에 있습니다.
+- `audio-src/`: 8회부터의 듣기 음원을 만드는 원본(대본, 배역, 소리, 자르고 섞는 스크립트). `audio-src/README.md`에 재생 순서와 만드는 방법이 있습니다.
+- 검사: `python3 digital-src/validate.py 1 2 3 4 5 6 7 8 9`
+- 빌드: `python3 digital-src/build-digital.py`. 음원 저장소를 이 저장소 옆에 내려받거나 환경 변수 `SODA_TELC_AUDIO`에 그 폴더를 적으면 길이를 다시 재서 `audio.json`에 적습니다. 그다음부터는 음원 저장소가 없어도 다시 만들 수 있습니다.
 - `guidelib.py`, `build-guide.py`, `build-sprechen.py`: 쓰기·말하기 시험 대비 가이드(`schreiben-guide.html`, `sprechen-guide.html`)를 만듭니다. 글은 `guide-data.json`, `sprechen-data.json`에 있고, 모범 답안(본문 150~185단어)과 모범 대화의 단어 수가 범위를 벗어나면 빌드가 멈춥니다.
 - 가이드 빌드: `python3 -I digital-src/build-guide.py`, `python3 -I digital-src/build-sprechen.py`
 - 응시 방식 화면의 가이드 카드 두 장은 `index.html`에 직접 넣었습니다(이 폴더에는 `index.html`을 만드는 스크립트가 없습니다).
@@ -26,7 +29,7 @@
 
 ## 해설
 
-시험 페이지마다 Lösungsschlüssel 앞에 「해설」 버튼이 있고, `telc B2 Modelltest N 해설.html`로 연결됩니다. 원본과 다시 만드는 방법은 `erklaerung/README.md`에 있습니다.
+1–7회 시험 페이지에는 Lösungsschlüssel 앞에 「해설」 버튼이 있고, `telc B2 Modelltest N 해설.html`로 연결됩니다. 원본과 다시 만드는 방법은 `erklaerung/README.md`에 있습니다.
 
 ## 작문 연습
 

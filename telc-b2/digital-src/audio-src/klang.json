@@ -1,0 +1,15 @@
+[
+{"name": "stadtfest", "was": "야외 축제의 사람들", "sek": 20.0, "flow": "VGp79dxKfQUWK13Q4JKi", "node": "EdJJ6JouOxy19sBAMI6e", "gen": "dNagrX5hCdyTHzVEbpNI"},
+{"name": "messe", "was": "박람회장의 사람들", "sek": 20.0, "flow": "VGp79dxKfQUWK13Q4JKi", "node": "KNMhz6mNQU4QvSJKZWQw", "gen": "6afPL091icQ41XtmtORz"},
+{"name": "altstadt", "was": "구시가지 광장", "sek": 20.0, "flow": "GZ8jAopLSFn3aUAlYdtP", "node": "JpDyJx3WQfDmwjKg087P", "gen": "LGcCi3kw9pbSX6LABmjD"},
+{"name": "rezeption", "was": "조용한 접수대", "sek": 14.0, "flow": "GZ8jAopLSFn3aUAlYdtP", "node": "bata1uMT60CVqr5SDrPA", "gen": "msMQYb0We1Z9iib87EQO"},
+{"name": "buero", "was": "사무실: 자판, 프린터, 먼 전화벨", "sek": 14.0, "flow": "44ffIC4L7KUjC7h4WpSZ", "node": "8f8YGaVdnKJwroqRcWMf", "gen": "PWnLjmBtXnSe3860wXIz"},
+{"name": "weihnachtsblaeser", "was": "성탄절 금관 합주", "sek": 18.0, "flow": "VGp79dxKfQUWK13Q4JKi", "node": "SQit6hHL65qmR8yDlbVY", "gen": "X3e5C2ahpOIL81UKoOdI"},
+{"name": "musik-a", "was": "라디오 배경 음악", "sek": 45.0, "flow": "jTJmVH8OvCHDHGVcxpFU", "node": "uAOoRfVD7ElbbcsO0dYP", "gen": "mIsnvCtoRjQ5m2YGWMxc"},
+{"name": "werbung-a", "was": "광고 음악(통기타)", "sek": 40.0, "flow": "jTJmVH8OvCHDHGVcxpFU", "node": "m0wPjpjr3maiNvPbkpUF", "gen": "CepMyy0e6XWmzfZo1Wqn"},
+{"name": "werbung-b", "was": "광고 음악(글로켄슈필)", "sek": 40.0, "flow": "jTJmVH8OvCHDHGVcxpFU", "node": "m0wPjpjr3maiNvPbkpUF", "gen": "CjeczqnskhaZKWb2f90I"},
+{"name": "nachrichten-a", "was": "뉴스 시작 신호", "sek": 4.0, "flow": "f8q7JGkyz663iAQSHtxK", "node": "OJPEWtFhXLbb7QswrY1a", "gen": "z3zj5VCPUkcXWhhTKqX9"},
+{"name": "nachrichten-b", "was": "뉴스 시작 신호", "sek": 4.0, "flow": "f8q7JGkyz663iAQSHtxK", "node": "OJPEWtFhXLbb7QswrY1a", "gen": "4RkjIo0fA55zmHm0pqws"},
+{"name": "jingle-a", "was": "인터뷰 시작 신호", "sek": 4.0, "flow": "jTJmVH8OvCHDHGVcxpFU", "node": "pChtsu8D3qVCZkw6GnqM", "gen": "2f1ga2kEnF590v2ZADje"},
+{"name": "sport", "was": "스포츠 방송 시작 신호", "sek": 3.0, "flow": "44ffIC4L7KUjC7h4WpSZ", "node": "aoOmMIzMwAOWUXpLcaPu", "gen": "xmpVfjQa9uLQBUcz5V9j"}
+]

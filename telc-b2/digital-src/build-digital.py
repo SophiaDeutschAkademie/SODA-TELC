@@ -16,14 +16,10 @@ import sys
 from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import audiolib  # noqa: E402
 PAGES = {"loesung": 20, "muster": 21, "kommentar": 26, "hoertexte": 24}  # PDF-Seiten (Lösungsschlüssel, Musterlösungen, Kommentar, Hörtexte)
 PAGES_OVERRIDE = {}  # z. B. {6: {"loesung": 18, "muster": 19, "kommentar": 21, "hoertexte": 23}}
-
-
-def duration(path):
-    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
-                         capture_output=True, text=True, check=True).stdout.strip()
-    return round(float(out), 2)
 
 
 def check_glyphs(font_path, text):
@@ -61,14 +57,8 @@ def main():
             continue
         p = os.path.join(HERE, "data", f"mt{n}.json")
         d = strip_notes(json.load(open(p, encoding="utf-8")))
-        audio = []
-        for k in range(1, 4):
-            fn = f"telc B2 Modelltest {n}.{k}.mp3"
-            fp = os.path.join(a.repo, fn)
-            if not os.path.exists(fp):
-                sys.exit(f"Audio fehlt: {fp}")
-            audio.append({"src": quote(fn), "dur": duration(fp)})
-        d["audio"] = audio
+        dur = audiolib.durations(n, a.repo)
+        d["audio"] = [{"src": audiolib.src(n, k), "dur": dur[k - 1]} for k in (1, 2, 3)]
         d["pdf"] = quote(f"telc B2 Modelltest {n}.pdf")
         d["pages"] = PAGES_OVERRIDE.get(n, PAGES)
         tests[str(n)] = d

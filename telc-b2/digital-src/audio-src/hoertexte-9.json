@@ -187,19 +187,24 @@
   ],
   "aufnahmehinweise": {
     "allgemein": "Alle Hörtexte laufen nur einmal; natürliches Sprechtempo ohne Verlangsamung. Alle Pausen zum Lesen und Markieren sind auf der Aufnahme; die Wiedergabe wird nicht angehalten. Ablauf, Stimmenwahl und Pegel nach Leitfaden Abschnitt 6 (Anweisungen mit derselben Stimme wie in allen telc-Modelltests).",
-    "teil1": "Eine Nachrichtensprecherin (in MT VIII ein Sprecher), sachlich und zügig; zwischen den Meldungen ein kurzer Absatz. Die Meldung ohne Aufgabe (Stadtschreiberin) steht an zweiter Stelle nach Meldung 41. Die letzte Meldung etwas wärmer im Ton.",
-    "teil2": "Moderatorin und Gast Clemens Radermacher (männlich, Mitte 60, ruhig und humorvoll, leichte rheinische Färbung möglich); Sendungsjingle vor und nach dem Gespräch.",
+    "teil1": "Eine Nachrichtensprecherin, sachlich und zügig; zwischen den Meldungen ein kurzer Absatz. Die Meldung ohne Aufgabe (Stadtschreiberin) steht an zweiter Stelle nach Meldung 41. Die letzte Meldung etwas wärmer im Ton.",
+    "teil2": "Moderatorin und Gast Clemens Radermacher (männlich, Mitte 60, ruhig und humorvoll, ohne Dialekt); Sendungsjingle vor und nach dem Gespräch.",
     "teil3": {
-      "56": "Signalton der Mailbox, geschäftliche Männerstimme mit Telefonklang, leise Bürogeräusche.",
-      "57": "Durchsagegong in einer Messehalle, Stimmengewirr im Hintergrund, Stimme mit Lautsprecherfilter und leichtem Hall.",
-      "58": "Freizeichen, danach automatische Telefonansage mit freundlicher Stimme und Telefonfilter.",
-      "59": "Radiowerbung mit fröhlichem Musikbett (Glockenspiel), unter der Stimme abgesenkt.",
-      "60": "Radiomoderator mit weihnachtlicher Bläsermusik, unter der Stimme abgesenkt."
+      "56": "Mailbox: Signalton, Telefonklang, sehr leise das Büro.",
+      "57": "Durchsage in der Messehalle: Durchsagegong, Menschen im Hintergrund, Lautsprecherklang mit etwas Nachhall.",
+      "58": "Telefonansage: Freizeichen, Telefonklang, ohne Hintergrund.",
+      "59": "Radiowerbung: Glockenspiel, unter der Stimme leise, mit eigenem Schluss.",
+      "60": "Radiotipp: Blechbläser nur vor und nach der Stimme."
     },
     "umsetzung": {
-      "status": "Audio noch nicht erzeugt. Vorgehen wie bei Modelltest VII (Leitfaden Abschnitt 6).",
-      "sprachmodell": "ElevenLabs eleven_v3 (wie für MT VII und VIII gewünscht), vor der Erzeugung bestätigen",
-      "stimmen": "Anweisungen: Anneke – German Non-Fiction Educational. Alle übrigen Rollen mit Stimmen besetzen, die in MT VI bis MT VIII noch nicht vorkamen; Moderatorin weiblich, Gast männlich, Nachrichten weiblich.",
+      "status": "Audio erzeugt am 25.12.2026 (audio-src/README.md). Die MP3-Dateien liegen im Repository SODA-TELC-AUDIO unter telc-b2/.",
+      "sprachmodell": "ElevenLabs eleven_v4",
+      "stimmen": "Anweisungen: Anneke. Nachrichten: Jane. Moderation: Juli, Gast: Volker. 56: Patrick. 57: Joana. 58: Martin. 59: Lola. 60: Matthias.",
+      "dauer": {
+        "teil1": "4:18",
+        "teil2": "7:22",
+        "teil3": "5:35"
+      },
       "aussprache": "Im Sprachskript: „Vaals“ als „Fahls“; „Kelmis“ auf der ersten Silbe betont; „Lüttich“ deutsch; „Montreal“ und „Halifax“ englisch; „11.400“ als „elftausendvierhundert“; „6.200 Euro“ als „sechstausendzweihundert Euro“."
     }
   }

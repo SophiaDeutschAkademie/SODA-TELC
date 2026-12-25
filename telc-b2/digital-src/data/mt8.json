@@ -789,7 +789,7 @@
       }
     ]
   },
-  "notes": "Aus telc-B2-Modelltest-VIII.json erzeugt (tools/to_repo.py). Audio fehlt noch. LIX: LV 1 50.3, LV 2 49.9, LV 3 49.7, SB 1 52.0, SB 2 52.2, HV 1 48.5, HV 2 45.5, HV 3 46.8.",
+  "notes": "Aus telc-B2-Modelltest-VIII.json erzeugt (tools/to_repo.py). Audio: SODA-TELC-AUDIO, telc-b2/ (audio-src/README.md). LIX: LV 1 50.3, LV 2 49.9, LV 3 49.7, SB 1 52.0, SB 2 52.2, HV 1 48.5, HV 2 45.5, HV 3 46.8.",
   "kommentar": {
     "intro": "Fallen und Distraktoren je Aufgabe. Anspruchsniveau B2+: Die Aufgaben paraphrasieren den Text, die Distraktoren greifen Wörter aus dem Text auf. LV 1 stammt wie im Original aus zwei Themenbereichen (Reisen und Verkehr: 1, 3, 4; Handwerk und Tradition: 2, 5). Falsche Hör-Aussagen werden immer durch den Text widerlegt, nie nur „nicht erwähnt“.",
     "l3_intro": "Aufbau wie im Original: zwei Themenfelder (Feste und Feiern, Geschichte und Erinnerung) mit ähnlichen Angeboten, genau eine x-Lösung, drei Info-Texte (c, h, k) bleiben übrig.",
