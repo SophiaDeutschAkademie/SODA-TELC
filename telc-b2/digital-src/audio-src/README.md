@@ -1,15 +1,15 @@
 # audio-src
 
-telc B2 듣기 음원(MP3)을 만드는 원본입니다. 완성된 MP3는 `SODA-TELC-AUDIO`의 `telc-b2/`에 있습니다. Modelltest 8 · 9를 이 스크립트로 만들었습니다(2026.12.25). 1–7회 음원은 앱 폴더에 있고 이 스크립트로 만든 것이 아닙니다.
+telc B2 듣기 음원(MP3)을 만드는 원본입니다. 완성된 MP3는 `SODA-TELC-AUDIO`의 `telc-b2/`에 있습니다. Modelltest 8–12를 이 스크립트로 만들었습니다(2026.12.25). 1–7회 음원은 앱 폴더에 있고 이 스크립트로 만든 것이 아닙니다.
 
 | 파일 | 내용 |
 |---|---|
 | `hoertexte-N.json` | 듣기 대본(Teil 1–3, 화자)과 녹음 안내. 음원이 아직 없는 회차의 것은 `../in-arbeit/`에 있습니다 |
 | `segmente.py` | 배역(목소리 번호)과 숫자 · 고유 명사를 소리대로 바꾸는 목록. 대본으로 `segmente.json`을 채웁니다 |
-| `segmente.json` | 녹음 조각 82개: 이름, 목소리, 읽는 글, ElevenLabs 노드와 생성 번호, 문장이 끝나는 때 |
+| `segmente.json` | 녹음 조각 205개: 이름, 목소리, 읽는 글, ElevenLabs 노드와 생성 번호, 문장이 끝나는 때 |
 | `holen.py` | 생성이 끝난 조각을 내려받고 생성 번호와 문장 끝을 `segmente.json`에 적습니다 |
 | `pruefen.py` | 내려받은 조각을 대본과 비교하고 말 속도, 쉼, 잡음, 크기를 잽니다 |
-| `klang.py`, `klang.json` | Teil 3의 장면마다 배경음과 신호음을 넣습니다 / 소리 13개의 생성 번호 |
+| `klang.py`, `klang.json` | Teil 3의 장면마다 배경음과 신호음을 넣습니다 / 소리 32개의 생성 번호 |
 | `schnitt.py` | 조각을 자르고 붙여 회차마다 MP3 세 개를 만듭니다 |
 | `endpruefung.py` | 완성된 MP3를 처음부터 끝까지 대본과 비교하고 크기와 쉼을 잽니다 |
 | `hoer.py` | 위 스크립트가 함께 쓰는 함수 |
@@ -26,10 +26,13 @@ telc B2 듣기 음원(MP3)을 만드는 원본입니다. 완성된 MP3는 `SODA-
 
 ## 정한 것
 
-- 모든 목소리는 `eleven_v4`입니다. 조각마다 **한 번만** 생성하고(`generations_count: 1`), 잘못 읽은 조각만 다시 만듭니다. 글자당 0.5크레딧이고, 두 회차에 약 13,000크레딧(소리 약 100 포함)이 들었습니다. 더 비싼 목소리도 있으니(Stefan Rank는 글자당 약 1.26) 먼저 `estimate_only`로 봅니다.
+- 모든 목소리는 `eleven_v4`입니다. 조각마다 **한 번만** 생성하고(`generations_count: 1`), 잘못 읽은 조각만 다시 만듭니다. 글자당 0.5크레딧이고, 8 · 9회에 약 13,000크레딧, 10–12회에 약 20,700크레딧(음악과 소리 약 1,100 포함)이 들었습니다. 글자당 약 1.25인 목소리도 있으니(Stefan Rank, Norbert News, Aurel Rieger) 먼저 `estimate_only`로 봅니다.
 - 한 회차에 목소리 8개와 안내 목소리 1개이고 모두 다른 사람입니다. 앞 회차(6 · 7회 포함)의 목소리는 다시 쓰지 않습니다. 안내는 모든 회차에서 Anneke이고, 6회 음원에서 잘라 씁니다(다시 만들지 않음).
-- 이름이 달라도 같은 사람인 목소리가 있습니다: Martin ≈ Marcus(광고), Lola The Ad Voice = Lola Fresh & Dynamic, Voice Agent Conversational = Christian Plasa, Marlena Lark ≈ Dr. Hansen, Daniel Sales = Finn.
-- 크기: 글마다 −16 LUFS, 완성된 파일도 −16.0 LUFS, 최고점 −2 dBTP 아래.
+- 이름이 달라도 같은 사람인 목소리가 있습니다: Martin ≈ Marcus(광고), Lola The Ad Voice = Lola Fresh & Dynamic, Voice Agent Conversational = Christian Plasa, Marlena Lark ≈ Dr. Hansen, Daniel Sales = Finn, Hans-Peter Lorenz = Tilmann Roth = Keno, Norbert News = Peter Hartlapp, Judith Maas = Maya, Annika ≈ Katrin.
+- 미리듣기에서는 다르게 들리던 두 목소리가 녹음에서는 비슷하게 나오기도 합니다. 녹음한 뒤에 한 번 더 비교해서 비슷하면 바꿉니다(11회 57번은 Thomas, 12회 57번은 Mary K.로 바꿈).
+- 인식기가 대본과 다르게 들은 곳은 다른 무료 인식기(sherpa-onnx의 Whisper turbo)로 다시 확인합니다. 둘 다 똑같이 다르게 들으면 다시 만듭니다. 10회 인터뷰의 「vor der Bäckerei」와 12회 뉴스의 「stellt ihm」을 그렇게 고쳤습니다.
+- 빠르기: 인터뷰 목소리가 평균 1분에 300음절보다 빠르면 300음절까지 느리게 합니다(10회 진행자 7 %, 11회 진행자 5 %). 확성기 안내 방송도 300음절까지입니다.
+- 크기: 글마다, 그리고 완성된 파일 전체가 −16 LUFS, 최고점 −2 dBTP 아래. 10회부터는 완성된 MP3에서 글마다 다시 재서 차이를 0.2 LU 안으로 맞춥니다.
 - 배경음은 상황이 있는 글에만 넣습니다. telc 공식 음원은 들을 수 없었고 공식 대본에는 소리 표시가 없어서, 어디에 넣을지는 상황을 보고 정했습니다.
   - Teil 1 뉴스와 Teil 2 인터뷰는 스튜디오 방송이므로 말 밑에는 아무것도 넣지 않습니다. 앞뒤에 짧은 신호만 있습니다.
   - Teil 3은 안내 방송(징, 사람들, 확성기), 전화와 메일박스(신호음, 전화 음질), 라디오 광고(작은 음악)에만 넣습니다. 라디오 소개 글은 음악이 말 앞뒤에만 나옵니다.
@@ -42,16 +45,19 @@ telc B2 듣기 음원(MP3)을 만드는 원본입니다. 완성된 MP3는 `SODA-
 |---|---|---|---|---|---|---|---|
 | 8 | 뉴스 신호 | 스포츠 방송 신호 | 광고, 작은 음악 | 거리 축제 안내 방송: 징, 사람들, 확성기 | 병원 자동 응답: 신호음, 전화 음질 | 라디오 소개: 앞뒤에만 음악 | 전화 안내: 연결음, 전화 음질 |
 | 9 | 뉴스 신호 | 인터뷰 신호 | 메일박스: 신호음, 전화 음질, 아주 작은 사무실 | 박람회장 안내 방송: 징, 사람들, 확성기 | 전화 안내: 연결음, 전화 음질 | 광고, 작은 음악 | 라디오 소개: 앞뒤에만 금관 합주 |
+| 10 | 뉴스 신호 | 인터뷰 신호 | 전화 안내: 연결음, 전화 음질 | 광고, 작은 오케스트라 음악 | 라디오 소개: 앞뒤에만 피리 음악 | 자동 응답기: 신호음, 전화 음질, 아주 작은 파도 | 놀이공원 안내 방송: 징, 사람들과 먼 회전목마, 확성기 |
+| 11 | 뉴스 신호 | 인터뷰 신호 | 라디오 소개: 앞뒤에만 댄스 오케스트라 | 메일박스: 신호음, 전화 음질, 아주 작은 목공소 | 광고, 작은 음악 | 자전거 경주 출발선 안내 방송: 사람들, 확성기 | 전화 안내: 연결음, 전화 음질 |
+| 12 | 뉴스 신호 | 인터뷰 신호 | 자동 응답기: 신호음, 전화 음질, 아주 작은 사무실 | 라디오 소개: 앞뒤에만 추리극 음악 | 관광버스 안내 방송: 달리는 버스 안, 마이크 | 전화 안내: 연결음, 전화 음질 | 광고: 커피콩 쏟는 소리, 작은 기타 음악 |
 
-소리 파일과 녹음 조각은 저장소에 올리지 않습니다. `klang.json`과 `segmente.json`의 번호(`gen`)로 ElevenLabs에서 다시 내려받을 수 있습니다(크레딧이 들지 않음).
+소리 파일과 녹음 조각은 저장소에 올리지 않습니다. `klang.json`과 `segmente.json`의 번호(`gen`)로 ElevenLabs에서 다시 내려받을 수 있습니다(크레딧이 들지 않음). 10–12회의 flow는 `2zJt2fM0wWi8W0LwpK96`입니다. 8 · 9회의 flow는 2026.12.25 저녁에는 접근 권한이 없다고 나와서 열리지 않았습니다.
 
 ## 새 회차 만들기
 
-1. `segmente.py`의 `STIMMEN`과 `SPRECH`에 회차를 넣고 `python3 segmente.py 10`을 실행합니다. 새로 만들 조각과 글자 수가 나옵니다.
-2. ElevenLabs flow `VGp79dxKfQUWK13Q4JKi`에서 목소리마다 목록 노드(text, 줄마다 한 조각)와 음성 노드(`eleven_v4`, `language_code: de`) 하나를 잇고(목록은 `each`), 먼저 `estimate_only`로 값을 본 뒤 한 번씩 실행합니다. 결과(`creative_get_flow_run_status`)를 파일로 저장합니다.
+1. `segmente.py`의 `STIMMEN`과 `SPRECH`에 회차를 넣고 `python3 segmente.py 13`을 실행합니다. 새로 만들 조각과 글자 수가 나옵니다.
+2. ElevenLabs에서 새 flow를 만들고, 목소리마다 목록 노드(text, 줄마다 한 조각)와 음성 노드(`eleven_v4`, `language_code: de`) 하나를 잇고(목록은 `each`), 먼저 `estimate_only`로 값을 본 뒤 한 번씩 실행합니다. 결과(`creative_get_flow_run_status`)를 파일로 저장합니다.
 3. 작업 폴더에서 `holen.py <결과 파일>`을 실행하면 `roh/<이름>.mp3`가 생깁니다.
 4. `klang.py`의 `szene`과 `SIGNAL`에 회차의 장면을, `schnitt.py`의 `WIRKUNG`에 전화 · 확성기 · 라디오 음질을 넣습니다. 없는 소리만 새로 만들고, 무료 인식기로 낱말이 들리지 않는지 확인합니다. 소리는 `klang/<이름>.mp3`로 둡니다.
-5. 작업 폴더에서 `pruefen.py 10` → `schnitt.py 10` → `endpruefung.py 10.1 10.2 10.3` 순서로 실행합니다. 결과는 `fertig/`에 생깁니다.
+5. 작업 폴더에서 `pruefen.py 13` → `schnitt.py 13` → `endpruefung.py 13.1 13.2 13.3` 순서로 실행합니다. 결과는 `fertig/`에 생깁니다.
 6. MP3를 음원 저장소에 올리고 `../in-arbeit/README.md`의 순서를 따릅니다.
 
 `ffmpeg`, `numpy`, `scipy`와 무료 인식기 sherpa-onnx가 필요합니다. 인식기 폴더를 환경 변수 `SHERPA`, 모델(`sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8`) 폴더를 `SHERPA_MODELL`에 넣습니다.

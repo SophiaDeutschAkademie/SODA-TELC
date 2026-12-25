@@ -16,6 +16,15 @@ STIMMEN = {
     9: {'news': ('hOBDmVrVUuqtp1I3KsIq', 'Jane'), 'M': ('b7rYqIwPfdKfLiwkAgFs', 'Juli'), 'gast': ('76ZsWRKclBS6MNPWxaLc', 'Volker'),
         '56': ('DXnPgGs5huxMEWkm71e9', 'Patrick'), '57': ('1sMdrffmr4S0A4EXDOXd', 'Joana'), '58': ('ztKVRvw89zjvli0JDeZR', 'Martin'),
         '59': ('gSZiss4v1BGsE1cTgoWF', 'Lola'), '60': ('IjzWbKYMxVKfZ9CP4TjX', 'Matthias')},
+    10: {'news': ('MLFHn2hZ3zKifXrugl26', 'Hans-Peter Lorenz'), 'M': ('YblQpRGYaTWA8ahrJMOf', 'Alex'), 'gast': ('C12oi2vHZzgkiAkDfAdK', 'Alexis'),
+         '56': ('H1RPikOCj3XUOKuTygkn', 'German Explainer'), '57': ('8TNORCp6eNHocastvLyb', 'Katrin'), '58': ('cllvQaMvj0ZKxH88HGEn', 'Gesa G. Tess'),
+         '59': ('b07hJVVJyFDBHxFNr1Qb', 'Ithaka O.'), '60': ('R8LDlP0ElEBxjf7UfXNM', 'Aurel Rieger')},
+    11: {'news': ('p3PXBllUMbQE3CpehWbA', 'Clara West'), 'M': ('yMouMDT5kvrfmH76gqc1', 'Nadine'), 'gast': ('oBxDyxCfcEVc2144Kxhs', 'Steffen Hartmann'),
+         '56': ('tlyh3QkkGhMOYP1g9Yuq', 'Daniel'), '57': ('Hqyd3XBJktluPCob5vrJ', 'Thomas'), '58': ('t0Y4hGP9K8xPIGau5ZuH', 'Lina'),
+         '59': ('eXhTUjcG8xueVRISdiBv', 'Tobias'), '60': ('6CS8keYmkwxkspesdyA7', 'Ramona')},
+    12: {'news': ('z5BOyiMj15k5OugxHBej', 'Norbert News'), 'M': ('mZG4dFUFTQnJMVDT0YM7', 'Freddy Flow'), 'gast': ('nGISSznGHAgSTKaMXEPO', 'Agent Irene'),
+         '56': ('p7FTKB9DAMyyHRrRupXc', 'Ole'), '57': ('iFSsEDGbm0FiEd2IVH4w', 'Mary K.'), '58': ('MTTjXkEpZepLTqO0xH0f', 'Marlena Lark'),
+         '59': ('vYm4B0DErmDBF04R0grX', 'Konrad'), '60': ('43H9TfBpRZiNdzjX9Acg', 'Hans')},
 }
 # Geschrieben -> gesprochen (jede Ersetzung muss vorkommen)
 SPRECH = {
@@ -25,8 +34,16 @@ SPRECH = {
         'Dr. Rößler': 'Doktor Rößler', 'ab 20 Uhr': 'ab zwanzig Uhr', 'ab 14 Uhr': 'ab vierzehn Uhr', 'um 16 Uhr': 'um sechzehn Uhr'},
     9: {'um 17 Uhr': 'um siebzehn Uhr', 'Vaals': 'Fahls', '11.400': 'elftausendvierhundert', '19-jährige': 'neunzehnjährige', '6.200 Euro': 'sechstausendzweihundert Euro',
         '130 Euro': 'hundertdreißig Euro'},
+    10: {'Ruess': 'Ruëss', '240 Euro': 'zweihundertvierzig Euro', '9.000': 'neuntausend', 'zwischen 14 und 18 Jahren': 'zwischen vierzehn und achtzehn Jahren',
+         '82-jährige': 'zweiundachtzigjährige', 'mit 28 Jahren': 'mit achtundzwanzig Jahren', '2.300': 'zweitausenddreihundert',
+         'mich ganz bewusst auf': 'mich, ganz bewusst, auf'},
+    11: {'300.000 Euro': 'dreihunderttausend Euro', 'Mit 52 Jahren': 'Mit zweiundfünfzig Jahren', 'Jahr 1931': 'Jahr neunzehnhunderteinunddreißig', '4.000 Euro': 'viertausend Euro',
+         '120 Musiktitel': 'hundertzwanzig Musiktitel', '24 Euro': 'vierundzwanzig Euro'},
+    12: {'Kjell': 'Schell', '3.200': 'dreitausendzweihundert', '15.40 Uhr': 'fünfzehn Uhr vierzig', 'Jahr 1846': 'Jahr achtzehnhundertsechsundvierzig', 'TSV': 'T-S-V',
+         '61 zu 68': 'einundsechzig zu achtundsechzig', 'Jahr 1865': 'Jahr achtzehnhundertfünfundsechzig', '13.45 Uhr': 'dreizehn Uhr fünfundvierzig',
+         '16.20 Uhr': 'sechzehn Uhr zwanzig', '31. März': 'einunddreißigsten März'},
 }
-TON = {'8d56': '[cheerfully] ', '9d59': '[cheerfully] '}   # Hinweis zur Sprechweise vor dem Text
+TON = {'8d56': '[cheerfully] ', '9d59': '[cheerfully] ', '11d58': '[cheerfully] '}   # Hinweis zur Sprechweise vor dem Text
 ZAHL = {'56': 'sechsundfünfzig', '57': 'siebenundfünfzig', '58': 'achtundfünfzig', '59': 'neunundfünfzig', '60': 'sechzig'}
 
 

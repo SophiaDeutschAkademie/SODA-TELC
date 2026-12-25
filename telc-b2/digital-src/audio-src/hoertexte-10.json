@@ -190,17 +190,22 @@
     "teil1": "Ein Nachrichtensprecher (in MT IX eine Sprecherin), sachlich und zügig; zwischen den Meldungen ein kurzer Absatz. Die Meldung ohne Aufgabe (Keksdose im Schuldach) steht an dritter Stelle nach Meldung 42.",
     "teil2": "Moderator und Gast Amelie Dangel (weiblich, 28, lebhaft und bodenständig, leichte schwäbische Färbung möglich); Sendungsjingle vor und nach dem Gespräch.",
     "teil3": {
-      "56": "Freizeichen, danach automatische Telefonansage mit frischer Männerstimme und Telefonfilter.",
-      "57": "Radiowerbung mit Orchestermusik (eigene, einfache Melodie), unter der Stimme abgesenkt.",
-      "58": "Radiomoderatorin mit ruhigem Musikbett, unter der Stimme abgesenkt.",
-      "59": "Signalton des Anrufbeantworters, junge Frauenstimme mit Telefonklang, im Hintergrund Meeresrauschen und Stimmen.",
-      "60": "Durchsagegong im Freien, Freizeitparkgeräusche, Stimme mit Lautsprecherfilter und leichtem Hall."
+      "56": "Telefonansage: Freizeichen, Telefonklang, ohne Hintergrund.",
+      "57": "Radiowerbung: kleines Orchester, unter der Stimme leise, mit eigenem Schluss.",
+      "58": "Radiotipp: Bambusflöte nur vor und nach der Stimme.",
+      "59": "Anrufbeantworter: Signalton, Telefonklang, sehr leise das Meer.",
+      "60": "Durchsage im Freizeitpark: Durchsagegong, Besucher und weit entfernt ein Karussell, Lautsprecherklang."
     },
     "umsetzung": {
-      "status": "Audio noch nicht erzeugt. Vorgehen wie bei Modelltest VII (Leitfaden Abschnitt 6).",
-      "sprachmodell": "ElevenLabs eleven_v3 (wie für MT VII und VIII gewünscht), vor der Erzeugung bestätigen",
-      "stimmen": "Anweisungen: Anneke – German Non-Fiction Educational. Alle übrigen Rollen mit Stimmen besetzen, die in MT VI bis MT IX noch nicht vorkamen; Moderator männlich, Gast weiblich, Nachrichten männlich.",
-      "aussprache": "Im Sprachskript: „9.000“ als „neuntausend“; „2.300“ als „zweitausenddreihundert“; „82-jährige“ als „zweiundachtzigjährige“; „Ruess“ zweisilbig."
+      "status": "Audio erzeugt am 25.12.2026 (audio-src/README.md). Die MP3-Dateien liegen im Repository SODA-TELC-AUDIO unter telc-b2/.",
+      "sprachmodell": "ElevenLabs eleven_v4",
+      "stimmen": "Anweisungen: Anneke. Nachrichten: Hans-Peter Lorenz. Moderation: Alex, Gast: Alexis. 56: German Explainer. 57: Katrin. 58: Gesa G. Tess. 59: Ithaka O. 60: Aurel Rieger.",
+      "dauer": {
+        "teil1": "4:10",
+        "teil2": "7:08",
+        "teil3": "5:30"
+      },
+      "aussprache": "Im Sprachskript: „9.000“ als „neuntausend“; „2.300“ als „zweitausenddreihundert“; „82-jährige“ als „zweiundachtzigjährige“; „Ruess“ klingt wie „Rüss“."
     }
   }
 }

@@ -190,16 +190,21 @@
     "teil1": "Eine Nachrichtensprecherin (in MT X ein Sprecher), sachlich und zügig; zwischen den Meldungen ein kurzer Absatz. Die Meldung ohne Aufgabe (Kochbuch nach 52 Jahren) steht an vierter Stelle nach Meldung 43.",
     "teil2": "Moderatorin und Gast Götz Reinwald (männlich, um die 50, ruhig, trockener Humor, leichte sächsische Färbung möglich); Sendungsjingle vor und nach dem Gespräch.",
     "teil3": {
-      "56": "Radiomoderator mit leisem Musikbett (Tanzorchester, eigene Melodie), unter der Stimme abgesenkt.",
-      "57": "Signalton der Mailbox, Frauenstimme mit Telefonklang, im Hintergrund leise Werkstattgeräusche (Hobel, Säge entfernt).",
-      "58": "Radiowerbung mit frischer Frauenstimme und kurzer, eigener Melodie.",
-      "59": "Durchsage im Freien über Lautsprecher, Stimmengewirr, Fahrradklingeln und Freilaufgeräusche, leichter Hall, Männerstimme.",
-      "60": "Freizeichen, danach automatische Telefonansage mit ruhiger Frauenstimme und Telefonfilter."
+      "56": "Radiotipp: Tanzorchester nur vor und nach der Stimme.",
+      "57": "Mailbox: Signalton, Männerstimme mit Telefonklang, sehr leise die Werkstatt.",
+      "58": "Radiowerbung: E-Piano, unter der Stimme leise, mit eigenem Schluss.",
+      "59": "Durchsage am Start des Radrennens: Menschen im Hintergrund, Lautsprecherklang, kein Gong.",
+      "60": "Telefonansage: Freizeichen, Telefonklang, ohne Hintergrund."
     },
     "umsetzung": {
-      "status": "Audio noch nicht erzeugt. Vorgehen wie bei Modelltest VII (Leitfaden Abschnitt 6).",
-      "sprachmodell": "ElevenLabs eleven_v3 (wie für MT VII und VIII gewünscht), vor der Erzeugung bestätigen",
-      "stimmen": "Anweisungen: Anneke – German Non-Fiction Educational. Alle übrigen Rollen mit Stimmen besetzen, die in MT VI bis MT X noch nicht vorkamen; Moderatorin weiblich, Gast männlich, Nachrichten weiblich.",
+      "status": "Audio erzeugt am 25.12.2026 (audio-src/README.md). Die MP3-Dateien liegen im Repository SODA-TELC-AUDIO unter telc-b2/.",
+      "sprachmodell": "ElevenLabs eleven_v4",
+      "stimmen": "Anweisungen: Anneke. Nachrichten: Clara West. Moderation: Nadine, Gast: Steffen Hartmann. 56: Daniel. 57: Thomas. 58: Lina. 59: Tobias. 60: Ramona.",
+      "dauer": {
+        "teil1": "4:13",
+        "teil2": "7:29",
+        "teil3": "5:31"
+      },
       "aussprache": "Im Sprachskript: „300.000“ als „dreihunderttausend“; „52“ als „zweiundfünfzig“; „1931“ als „neunzehnhunderteinunddreißig“; „4.000“ als „viertausend“; „Erlengrund“ mit Betonung auf der ersten Silbe."
     }
   }

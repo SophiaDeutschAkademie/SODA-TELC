@@ -82,7 +82,7 @@ def main():
     theme = os.path.join(HERE, "..", "..", "tools", "soda-theme.py")
     if os.path.exists(theme):
         subprocess.run([sys.executable, theme, out, "--kind", "exam"], check=True)
-    print(f"geschrieben: {out} ({len(html.encode('utf-8')) / 1024:.0f} KB), Modelltests: {', '.join(sorted(tests))}, build {build}")
+    print(f"geschrieben: {out} ({len(html.encode('utf-8')) / 1024:.0f} KB), Modelltests: {', '.join(sorted(tests, key=int))}, build {build}")
 
 
 if __name__ == "__main__":

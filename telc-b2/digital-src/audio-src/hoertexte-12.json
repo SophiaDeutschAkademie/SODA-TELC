@@ -190,16 +190,21 @@
     "teil1": "Ein Nachrichtensprecher (in MT XI eine Sprecherin), sachlich und zügig; zwischen den Meldungen ein kurzer Absatz. Die Meldung ohne Aufgabe (entschärfte Fliegerbombe) steht an erster Stelle vor Meldung 41.",
     "teil2": "Moderator und Gast Maike Feddersen (weiblich, um die 35, bodenständig, trockener Humor, leichte norddeutsche Färbung möglich); Sendungsjingle vor und nach dem Gespräch.",
     "teil3": {
-      "56": "Signalton des Anrufbeantworters, junge Männerstimme mit Telefonklang, im Hintergrund leises Büro.",
-      "57": "Radiomoderatorin mit leisem, geheimnisvollem Musikbett (eigene Melodie), unter der Stimme abgesenkt.",
-      "58": "Durchsage im Bus über Lautsprecher, gleichmäßiges Fahrgeräusch, Frauenstimme mit leichtem Mikrofonklang.",
-      "59": "Freizeichen, danach automatische Telefonansage mit ruhiger Männerstimme und Telefonfilter.",
-      "60": "Radiowerbung mit warmer Männerstimme und kurzer, eigener Melodie, am Anfang rieselnde Kaffeebohnen."
+      "56": "Anrufbeantworter: Signalton, Telefonklang, sehr leise das Büro.",
+      "57": "Radiotipp: geheimnisvolle Musik nur vor und nach der Stimme.",
+      "58": "Durchsage im fahrenden Reisebus: gleichmäßiges Fahrgeräusch, Mikrofonklang.",
+      "59": "Telefonansage: Freizeichen, Telefonklang, ohne Hintergrund.",
+      "60": "Radiowerbung: am Anfang rieselnde Kaffeebohnen, danach leise Gitarrenmusik mit eigenem Schluss."
     },
     "umsetzung": {
-      "status": "Audio noch nicht erzeugt. Vorgehen wie bei Modelltest VII (Leitfaden Abschnitt 6).",
-      "sprachmodell": "ElevenLabs eleven_v3 (wie für MT VII und VIII gewünscht), vor der Erzeugung bestätigen",
-      "stimmen": "Anweisungen: Anneke – German Non-Fiction Educational. Alle übrigen Rollen mit Stimmen besetzen, die in MT VI bis MT XI noch nicht vorkamen; Moderator männlich, Gast weiblich, Nachrichten männlich.",
+      "status": "Audio erzeugt am 25.12.2026 (audio-src/README.md). Die MP3-Dateien liegen im Repository SODA-TELC-AUDIO unter telc-b2/.",
+      "sprachmodell": "ElevenLabs eleven_v4",
+      "stimmen": "Anweisungen: Anneke. Nachrichten: Norbert News. Moderation: Freddy Flow, Gast: Agent Irene. 56: Ole. 57: Mary K. 58: Marlena Lark. 59: Konrad. 60: Hans.",
+      "dauer": {
+        "teil1": "4:04",
+        "teil2": "7:18",
+        "teil3": "5:38"
+      },
       "aussprache": "Im Sprachskript: „3.200“ als „dreitausendzweihundert“; „1846“ als „achtzehnhundertsechsundvierzig“; „1865“ als „achtzehnhundertfünfundsechzig“; „TSV“ als „T-S-V“; „Kjell“ wie „Schell“; „Feddersen“ mit Betonung auf der ersten Silbe; Uhrzeiten ausgeschrieben."
     }
   }

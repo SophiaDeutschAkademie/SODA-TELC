@@ -10,14 +10,19 @@ from hoer import HERE, SR, ff, lies, lufs, rahmen, segmente, silben, still
 
 S = segmente(); PLAN = []; KLANG = '--ohne-klang' not in sys.argv
 SATZ = {'m': 0.45, 't': 0.34, 'd': 0.42}      # Mindestpause nach einem Satz (s): Nachrichten, Interview, kurze Texte
-DURCHSAGE = ('8d57', '9d57')                  # Lautsprecher: ruhiger, Satzpause mindestens 0,6 s
-SCHNELL = {'d': 318, 'durchsage': 300}        # höchstens so viele Silben/min; das Interview wird nur an die eigene Stimme angeglichen (±9 %)
+DURCHSAGE = ('8d57', '9d57', '10d60', '11d59', '12d58')   # Lautsprecher: ruhiger, Satzpause mindestens 0,6 s
+SCHNELL = {'d': 318, 'durchsage': 300, 't': 300}   # höchstens so viele Silben/min; das Interview wird an die eigene Stimme angeglichen (±9 %), im Mittel höchstens 300
 LANGSAMER = {'8t12': 1.06}                    # einzelne Stellen, an denen eine wichtige Zahl sonst zu flüchtig klingt
 TELEFON = 'highpass=f=290:p=2,highpass=f=290:p=2,lowpass=f=3500:p=2,lowpass=f=3500:p=2,aresample=8000,aresample=44100,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=1.5'
 LAUTSPRECHER = 'highpass=f=170:p=2,lowpass=f=7000:p=2,equalizer=f=2200:t=q:w=1.1:g=2.5,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=1.5'
 RADIO = 'highpass=f=85:p=2,acompressor=threshold=-22dB:ratio=3:attack=5:release=90:makeup=2,equalizer=f=170:t=q:w=1:g=1.5,equalizer=f=3400:t=q:w=1.2:g=2,lowpass=f=12000'
 WIRKUNG = {'8d56': RADIO, '8d57': LAUTSPRECHER, '8d58': TELEFON, '8d59': RADIO, '8d60': TELEFON,
-           '9d56': TELEFON, '9d57': LAUTSPRECHER, '9d58': TELEFON, '9d59': RADIO, '9d60': RADIO}
+           '9d56': TELEFON, '9d57': LAUTSPRECHER, '9d58': TELEFON, '9d59': RADIO, '9d60': RADIO,
+           '10d56': TELEFON, '10d57': RADIO, '10d58': RADIO, '10d59': TELEFON, '10d60': LAUTSPRECHER,
+           '11d56': RADIO, '11d57': TELEFON, '11d58': RADIO, '11d59': LAUTSPRECHER, '11d60': TELEFON,
+           '12d56': TELEFON, '12d57': RADIO, '12d58': LAUTSPRECHER, '12d59': TELEFON, '12d60': RADIO}
+GRUSS = {12: 2}                               # Begrüßung der Nachrichten aus zwei Sätzen (sonst einer)
+ERSATZ = {12: {'56': (10, '59')}}             # zweiter Satz („Sie hören eine Nachricht auf Ihrem Anrufbeantworter.“) aus der deutlicheren Aufnahme
 # Anweisungen und Schlussansage (Anneke, Eleven v4) stehen seit Modelltest 6 fest: Datei, von, bis (s)
 ANSAGEN = {'a1': ('6.1', 0.95, 34.20), 'a2': ('6.2', 0.95, 34.60), 'a3': ('6.3', 0.95, 27.35), 'e': ('6.3', 336.40, 339.40)}
 NUMMERN = '56 57 58 59 60'.split()
@@ -74,14 +79,14 @@ def faktor(k, art):
     if art == 'm': return 1.0
     v = S[k]['v']
     if v not in MITTEL: MITTEL[v] = float(np.mean([tempo(j) for j in S if S[j]['v'] == v and re.match(r'\d+t', j)]))
-    r = q / MITTEL[v]; return r / 1.09 if r > 1.09 else r / 0.91 if r < 0.91 else 1.0
+    r = q / MITTEL[v]; return max(1.0, MITTEL[v] / SCHNELL['t']) * (r / 1.09 if r > 1.09 else r / 0.91 if r < 0.91 else 1.0)
 
 
 def sprich(k):
     """Stimme einer Stelle: Satzpausen, Tempo, Klangweg, Lautheit."""
     if k not in FERTIG:
         art = re.match(r'\d+([a-z])', k).group(1); satz = S[k]['satz']; ziel = [0.6 if k in DURCHSAGE else SATZ[art]] * len(satz)
-        if art == 'm' and k.endswith('m1'): ziel[0] = 1.0     # nach der Begrüßung
+        if art == 'm' and k.endswith('m1'): ziel[GRUSS.get(int(k[:-2]), 1) - 1] = 1.0     # nach der Begrüßung
         if art == 'm' and k.endswith('m6'): ziel[-1] = 1.0    # vor der Verabschiedung
         x, info = satzpausen(satz, lies(f'roh/{k}.mp3'), ziel); x = trimm(x); f = faktor(k, art); x = x if abs(f - 1) < 0.012 else ff(x, f'atempo={1 / f:.5f}'); x = ff(x, 'highpass=f=60:p=2')
         x = gleichlaut(x, WIRKUNG.get(k, '')); PLAN.append((k, S[k]['stimme'], round(tempo(k)), round(f, 3), info)); FERTIG[k] = x
@@ -95,8 +100,12 @@ def ansage(k):
 
 def nummern(N):
     """„Nummer 56. Sie hören …“: eine Aufnahme mit langen Pausen, an jedem zweiten Satzende geteilt"""
-    k = f'{N}n'; x = ff(lies(f'roh/{k}.mp3'), 'highpass=f=60:p=2'); satz = S[k]['satz']; assert len(satz) == 9, len(satz)
-    P = [0] + [int((satz[i][2] + satz[i][3]) / 2 * SR) for i in (1, 3, 5, 7)] + [len(x)]; return {n: gleichlaut(trimm(x[a:b])) for n, a, b in zip(NUMMERN, P, P[1:])}
+    def teile(M):
+        k = f'{M}n'; x = ff(lies(f'roh/{k}.mp3'), 'highpass=f=60:p=2'); z = S[k]['satz']; assert len(z) == 9, len(z)
+        P = [0] + [int((q[2] + q[3]) / 2 * SR) for q in z] + [len(x)]; return {n: (x[P[2 * i]:P[2 * i + 1]], x[P[2 * i + 1]:P[2 * i + 2]]) for i, n in enumerate(NUMMERN)}
+    A = teile(N)
+    for n, (M, m) in ERSATZ.get(N, {}).items(): A[n] = (A[n][0], teile(M)[m][1])
+    return {n: gleichlaut(trimm(np.concatenate(a))) for n, a in A.items()}
 
 
 def schlussgong():
@@ -123,17 +132,17 @@ def ablauf(N):
 def bau(N):
     os.makedirs('fertig', exist_ok=True); Z = {}
     for t, T in enumerate(ablauf(N), 1):
-        X = []; p = 0; Z[t] = []
-        for nm, a in T: y = still(a) if nm == 'st' else a; Z[t].append((nm, p / SR, (p + len(y)) / SR)); X.append(y); p += len(y)
-        x = np.concatenate(X); o = f'fertig/telc B2 Modelltest {N}.{t}.mp3'; g = 0.0
-        for _ in range(5):   # Lautheit der fertigen Datei auf −16,0 LUFS nachführen
+        X = [(nm, still(a) if nm == 'st' else a) for nm, a in T]; P = np.cumsum([0] + [len(y) for _, y in X]); Z[t] = [(nm, p / SR, q / SR) for (nm, _), p, q in zip(X, P, P[1:])]
+        o = f'fertig/telc B2 Modelltest {N}.{t}.mp3'; g = 0.0; K = np.zeros(len(X)); reden = [j for j, (nm, _) in enumerate(X) if nm not in ('st', 'signal', 'gong')]
+        for _ in range(6):   # Lautheit in der fertigen Datei nachführen: jede Sprechstelle und die ganze Datei auf −16,0 LUFS
+            x = np.concatenate([y * 10 ** (k / 20) for (_, y), k in zip(X, K)])
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'aresample=176400,alimiter=limit=0.76:level=false:attack=3:release=60,aresample=44100',
                             '-c:a', 'libmp3lame', '-b:a', '128k', '-ac', '1', '-metadata', f'title=telc B2 Modelltest {N} – Hörverstehen Teil {t}', '-metadata', 'artist=Sophia Deutsch Akademie',
                             '-metadata', 'album=telc B2 Modelltest', '-metadata', f'track={t}/3', '-id3v2_version', '3', o], input=(x * 10 ** (g / 20)).astype(np.float32).tobytes(), check=True)
-            z = lies(o); i, spitze, _ = lufs(z)
-            if abs(i + 16.0) < 0.08: break
-            g += -16.0 - i
-        d = round(len(z) / SR); print(o, f'{d // 60}:{d % 60:02d}', f'{i} LUFS, Spitze {spitze} dBTP', flush=True)
+            z = lies(o); i, spitze, _ = lufs(z); L = np.array([lufs(np.tile(z[P[j]:P[j + 1]], 1 if P[j + 1] - P[j] > 3 * SR else 3))[0] for j in reden])
+            if abs(i + 16.0) < 0.08 and np.abs(L + 16.0).max() < 0.25: break
+            g += -16.0 - i; K[reden] += np.clip(i - L, -1.0, 1.0)
+        d = round(len(z) / SR); print(o, f'{d // 60}:{d % 60:02d}', f'{i} LUFS, Spitze {spitze} dBTP, Sprechstellen {L.min():.1f} bis {L.max():.1f}', flush=True)
     json.dump(Z, open(f'fertig/zeiten{N}.json', 'w'), ensure_ascii=False)
 
 
