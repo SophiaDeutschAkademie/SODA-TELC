@@ -386,6 +386,9 @@ else:
     theme_js = st.THEME_JS.replace("__TOC__", "")
     EXTRA_HEAD = ""
 
+# 독일어 글씨체 SODA Deutsch(저장소의 assets/schrift/deutsch.css): 저장소용은 그 파일을 부르고, 오프라인판은 파일 안에 넣습니다
+DEUTSCH = ('<link rel="stylesheet" href="../assets/schrift/deutsch.css">' if WEB else
+           "<style>" + open(os.path.join(APP, "..", "assets", "schrift", "deutsch.css"), encoding="utf-8").read() + "</style>")
 CSS = (open(os.path.join(HERE, "..", "erklaerung", "style.css"), encoding="utf-8").read()
        + open(os.path.join(HERE, "style.css"), encoding="utf-8").read())
 LOGO64 = base64.b64encode(open(os.path.join(APP, "digital-src", "logo-small.png"), "rb").read()).decode()
@@ -402,6 +405,7 @@ def page(font64):
 <meta name="theme-color" content="#14181E">
 <title>{TITLE} | SODA Modelltest</title>
 {st.TITLE_JS}
+{DEUTSCH}
 <style>{CSS.replace("__FONT__", font64)}</style>
 {EXTRA_HEAD}<style id="soda-dark">{st.BUTTON_CSS}</style>
 <script id="soda-portal-login" src="../assets/portal-login.js?v=20261130a"></script>

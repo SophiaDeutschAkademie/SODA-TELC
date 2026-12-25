@@ -6,6 +6,7 @@
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex,nofollow">
 <title>telc B2 디지털 시험 | SODA Modelltest</title>
+<link rel="stylesheet" href="../assets/schrift/deutsch.css">
 <style>
 /* Pretendard (SIL Open Font License 1.1, digital-src/fonts/Pretendard-OFL.txt), Teilmenge mit den hier verwendeten Zeichen */
 @font-face{font-family:"Pretendard SODA";src:url(data:font/woff;base64,__UI_FONT__) format("woff");font-weight:45 930;font-style:normal;font-display:swap}
@@ -15,7 +16,7 @@
   --acc:#1f5a9e;--acc-2:#17457a;--acc-w:#e6eef8;--acc-line:#9db9dc;
   --warn:#a8322a;--warn-w:#fbecea;--mark:#ffe680;
   --fs:16px;
-  --font:"Pretendard SODA",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  --font:"SODA Deutsch","Pretendard SODA",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -625,15 +626,33 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
   #prev .tx{display:none}
   #prev{padding:0 11px}
   .sheet{padding:22px 18px}
-  .sheet h1{font-size:23px}
+  .sheet h1{font-size:23px;letter-spacing:-.01em}
   .abar{padding:8px 12px;gap:10px}
   .abar .sx{display:none}
   .vol input{width:44px}
   .ovw{flex:0 1 auto}
+  /* Ergebnisliste: Aufgabe oben, darunter Antwort und Lösung nebeneinander */
+  table.rv,table.rv tbody{display:block}
+  table.rv thead{display:none}
+  table.rv tr{display:grid;grid-template-columns:26px minmax(0,1fr) minmax(0,1fr) auto;column-gap:8px;padding:9px 0;border-bottom:1px solid var(--line-2)}
+  table.rv td{display:block;border:0;padding:0;overflow-wrap:break-word;hyphens:auto}
+  table.rv td.n{width:auto;grid-row:1 / span 2;padding-left:4px}
+  table.rv td.rvq{grid-column:2 / 4;padding-bottom:5px}
+  table.rv td.g{grid-column:2;grid-row:2}
+  table.rv td:nth-child(4){grid-column:3;grid-row:2}
+  table.rv td.g::before,table.rv td:nth-child(4)::before{display:block;font-size:11.5px;font-weight:400;color:var(--muted)}
+  table.rv td.g::before{content:"Ihre Antwort"}
+  table.rv td:nth-child(4)::before{content:"Lösung"}
+  table.rv td.m,table.rv td.m.r{width:auto;min-width:26px;grid-column:4;grid-row:1 / span 2;align-self:center}
+  table.rv tr.tp{display:block;padding:0;border:0}
+  table.rv tr.tp td{padding:7px 8px}
 }
 @media (max-width:400px){
   .top .logo{display:none}
   .top .id{padding-left:0;border-left:0}
+  .tab{padding:0 9px}
+  .nav{gap:6px}
+  .foot .btn,#prev{padding:0 8px}
 }
 @media print{.top,.tabs,.foot,.abar{display:none}}
 </style>

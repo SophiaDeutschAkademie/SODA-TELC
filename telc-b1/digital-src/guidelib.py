@@ -73,6 +73,7 @@ def page(skill, d, nav, secs, css_extra=""):
 <title>telc B1 {skill} · {e(d["title"])} | SODA Modelltest</title>
 <link rel="icon" href="../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/pretendard.css">
+<link rel="stylesheet" href="../assets/schrift/deutsch.css">
 <style>
 {CSS}{css_extra}</style>
 </head>
@@ -97,7 +98,7 @@ def page(skill, d, nav, secs, css_extra=""):
 
 
 CSS = """:root{--navy:#2E3A55;--navy-2:#3B4863;--ivory:#FBF8F1;--mist:#F5F2E9;--line:#E4DFD3;--ochre:#B87830;--ochre-ink:#85571F;--red:#AA483C;--ink:#2E3A55;--ink-2:#4A5570;--ink-3:#626C80;--card:#FFFFFF;
---sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+--sans:"SODA Deutsch","Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
 html[data-theme="dark"]{--card:#1B2028}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
