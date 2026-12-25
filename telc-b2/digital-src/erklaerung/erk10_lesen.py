@@ -151,7 +151,7 @@ SB1 = {
                "b": "meinem은 남성·중성 3격입니다. Masterarbeit는 여성 명사이므로 meinem이 올 수 없습니다."}},
     {"no": "22", "ans": "a",
      "sent": "Meine Professorin hat mir Ihr Haus empfohlen, da bei Ihnen überdurchschnittlich viele Angestellte seit mehr als zehn Jahren arbeiten …",
-     "ko": "제 지도 교수님께서 귀 호텔을 추천해 주셨습니다. 10년 넘게 일하는 직원이 평균보다 훨씬 많기 때문입니다 …",
+     "ko": "제 지도 교수님께서 귀 호텔을 추천해 주셨습니다. 10년 넘게 일하는 직원이 평균보다 많기 때문입니다 …",
      "why": "da는 이유를 나타내는 종속접속사(= weil)입니다. 동사 arbeiten이 문장 끝에 있으므로 da가 맞습니다.",
      "wrong": {"b": "denn도 이유를 나타내지만 등위접속사라서 동사가 두 번째 자리에 옵니다: denn bei Ihnen arbeiten viele Angestellte seit mehr als zehn Jahren.",
                "c": "deshalb는 결과를 나타내는 부사이고 바로 뒤에 동사가 옵니다: deshalb arbeiten … 뜻도 이유와 결과가 뒤바뀝니다."}},
