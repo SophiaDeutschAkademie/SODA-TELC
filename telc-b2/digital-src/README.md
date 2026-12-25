@@ -29,7 +29,7 @@
 
 ## 해설
 
-1–7회 시험 페이지에는 Lösungsschlüssel 앞에 「해설」 버튼이 있고, `telc B2 Modelltest N 해설.html`로 연결됩니다. 원본과 다시 만드는 방법은 `erklaerung/README.md`에 있습니다.
+1–12회 시험 페이지에는 Lösungsschlüssel 앞에 「해설」 버튼이 있고, `telc B2 Modelltest N 해설.html`로 연결됩니다. 원본과 다시 만드는 방법은 `erklaerung/README.md`에 있습니다.
 
 ## 작문 연습
 

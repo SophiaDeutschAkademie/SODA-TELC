@@ -24,7 +24,7 @@ APPS = {  # 폴더: (시험 이름, 말하기 연습 앱의 시험 id 앞부분,
     'telc-b2': ('telc B2', 'telc-b2'),
     'telc-c1-hs': ('telc C1 Hochschule', ''),
 }
-SP_MAX = {'telc-b1': 8, 'telc-b2': 7}   # 말하기 실전 연습에 있는 마지막 회차(add-sprechen-links.py의 MAXN과 같게). 그 뒤 회차에는 말하기 문장을 넣지 않습니다
+SP_MAX = {'telc-b1': 8, 'telc-b2': 12}   # 말하기 실전 연습에 있는 마지막 회차(add-sprechen-links.py의 MAXN과 같게). 그 뒤 회차에는 말하기 문장을 넣지 않습니다
 MARK = 'soda-psub'
 PORTAL_TAG = '<script id="soda-portal-login" src="../assets/portal-login.js?v=20261130a"></script>'
 

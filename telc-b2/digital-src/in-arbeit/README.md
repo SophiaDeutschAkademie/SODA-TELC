@@ -19,6 +19,6 @@
    - 페이지에 나오는 제목은 `open-test.py`의 `SEITEN`에 있습니다(12회까지 적어 둠).
 3. `validate.py N`, `build-digital.py`를 실행합니다. 글꼴에 없는 글자가 있다는 안내가 나오면 `make-font.py`를 먼저 실행합니다.
 4. `hoertexte-N.json`의 녹음 안내(`umsetzung`)를 완성된 음원에 맞게 고칩니다.
-5. 「해설」 버튼은 해설 페이지를 만든 뒤에 넣습니다. 말하기 실전 연습(SODA-Lehrwerk `sprechen/`)에는 7회까지 있어서 8회부터는 그 줄이 없습니다. 새 회차를 거기에 넣은 뒤에는 `../template.html`의 `SPRECHEN_MAX`, 저장소 `tools/add-sprechen-links.py`의 `MAXN`, `tools/add-paper-submit.py`의 `SP_MAX`를 함께 올립니다.
+5. 「해설」 버튼은 해설 페이지를 만든 뒤에 넣습니다. 말하기 실전 연습(SODA-Lehrwerk `sprechen/`)에는 12회까지 있어서 13회부터는 그 줄이 없습니다. 새 회차를 거기에 넣은 뒤에는(서버 저장소 soda-sprechen-worker의 `EXAM_MAP`이 먼저입니다) `../template.html`의 `SPRECHEN_MAX`, 저장소 `tools/add-sprechen-links.py`의 `MAXN`, `tools/add-paper-submit.py`의 `SP_MAX`를 함께 올립니다.
 6. `git diff`로 앞 회차 화면이 달라지지 않았는지 확인합니다.
 7. 저장소 README, 시작 페이지(`index.html`), SODA-Lehrwerk 목차의 개수를 고치고 저장소 루트에서 `python3 tools/seo.py`를 실행합니다.
