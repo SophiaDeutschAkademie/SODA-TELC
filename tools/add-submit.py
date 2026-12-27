@@ -60,7 +60,7 @@ JS = r"""  /* ---------- SODA-SUBMIT: 선생님께 제출하기 (소피아 독�
       '<p>제출하면 ' + (M.writing ? '작성한 글' : '점수와 답안') + '이 선생님 메일로 전송됩니다. 제출 전에 이름을 확인하십시오.</p>';
     if (SPRECHEN_ID) {
       h += '<p class="mem">' + (sp ? '말하기 기록 포함: Teil ' + sp.teile.join(', ') + ' (' + esc(sp.user || '') + ' · ' + esc(String(sp.updated || '').slice(0, 10)) + ')' : '말하기 기록: 이 브라우저에는 이 Modelltest의 말하기 연습 기록이 없습니다.') + '</p>' +
-        '<p>말하기는 <a href="' + SPRECHEN + '#' + (String(R.mt) === '1' ? SPRECHEN_ID : SPRECHEN_ID + '-' + R.mt) + '" target="_blank" rel="noopener">말하기 실전 연습</a>(수강생 로그인)에서 연습합니다. 같은 브라우저에서 연습한 기록은 제출할 때 자동으로 함께 전송됩니다.</p>';
+        '<p>말하기는 <a href="' + SPRECHEN + '#' + (String(R.mt) === '1' ? SPRECHEN_ID : SPRECHEN_ID + '-' + R.mt) + '" target="_blank" rel="noopener">말하기 실전 연습</a>(자격증 대비반 전용)에서 연습합니다. 같은 브라우저에서 연습한 기록은 제출할 때 자동으로 함께 전송됩니다.</p>';
     }
     h += '<label class="nm">이름 <input id="subName" type="text" maxlength="60" autocomplete="name" value="' + esc(res.name || '') + '"></label>' +
       '<div class="acts" style="margin-top:8px"><button class="btn pri" id="sb" type="button">' + (done ? '다시 제출하기' : '선생님께 제출하기') + '</button>' +

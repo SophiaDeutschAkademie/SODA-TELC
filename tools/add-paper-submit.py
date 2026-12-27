@@ -55,7 +55,7 @@ def box(n, label, base):
          '<p>종이 시험지에 푼 답안을 스캔하거나 사진으로 찍어 PDF로 만든 뒤 올리면 선생님 메일로 전송됩니다. PDF만 올릴 수 있고(최대 5개, 합계 15MB 이하), 점수는 자동으로 계산되지 않습니다. 선생님이 확인한 뒤 알려 드립니다.</p>\n') % (n, label, n, exam_id)
     if base:
         h += ('<p class="psp">말하기 기록: 확인 중</p>\n'
-              '<p>말하기는 <a href="%s#%s" target="_blank" rel="noopener">말하기 실전 연습</a>(수강생 로그인)에서 연습합니다. 같은 브라우저에서 연습한 기록은 제출할 때 자동으로 함께 전송됩니다.</p>\n') % (SPRECHEN, exam_id)
+              '<p>말하기는 <a href="%s#%s" target="_blank" rel="noopener">말하기 실전 연습</a>(자격증 대비반 전용)에서 연습합니다. 같은 브라우저에서 연습한 기록은 제출할 때 자동으로 함께 전송됩니다.</p>\n') % (SPRECHEN, exam_id)
     h += ('<label>이름 <input class="pname" type="text" maxlength="60" autocomplete="name"></label>\n'
           '<label>PDF 파일 <input class="pfile" type="file" accept="application/pdf,.pdf" multiple></label>\n'
           '<div class="plist"></div>\n'
