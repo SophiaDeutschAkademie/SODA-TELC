@@ -22,7 +22,7 @@ APPS = {  # 폴더: (시험 이름, 말하기 연습 앱의 시험 id 앞부분,
     'goethe-b2': ('Goethe B2', 'goethe-b2'),
     'telc-b1': ('telc B1', 'telc-b1'),
     'telc-b2': ('telc B2', 'telc-b2'),
-    'telc-c1-hs': ('telc C1 Hochschule', ''),
+    'telc-c1-hs': ('telc C1 Hochschule', 'telc-c1-hs'),
 }
 MARK = 'SODA-SUBMIT'
 
