@@ -8,7 +8,8 @@ python3 digital-src/validate.py 1 --no-pdf   # ohne PDF-Vergleich
 2. Loesungsschluessel: liest Seite 19 der PDF und vergleicht jede Antwort.
 3. Textabdeckung: vergleicht die Woerter der Seiten 2-14 (PDF) mit den Woertern der JSON-Datei
    in beiden Richtungen und die Musterloesung (Seite 20) in einer Richtung.
-   Hat eine PDF keine Textebene (Modelltest 1-4 sind Vektorgrafiken), werden Punkt 2 und 3 uebersprungen;
+   Hat eine PDF keine Textebene, werden Punkt 2 und 3 uebersprungen. Bei Modelltest 1-4 sind nur die im
+   Dezember 2026 neu gesetzten Seiten (3, 4, 7-10, 19, 22-24) Text, die uebrigen Vektorgrafiken: verglichen werden diese;
    dort wurden Loesungsschluessel und Text per Bildvergleich und OCR geprueft (siehe README).
 Exit-Code 1 bei Strukturfehlern oder falschen Antworten. Abweichungen der Textabdeckung werden
 ausgegeben und muessen von Hand geprueft werden (Zeilenumbruch-Trennstriche, Spaltenreihenfolge).
@@ -384,14 +385,21 @@ def check_coverage(d, pdf):
     """jedes Stueck (5 Woerter) des JSON-Textes muss im PDF-Text vorkommen (Leerzeichen und Satzzeichen egal)"""
     skip = ("kind", "answer", "no", "letter", "design", "deco", "label", "notes", "model", "marks", "index", "minutes")
     strs = list(walk_strings({k: v for k, v in d.items() if k not in ("notes", "id")}, skip))
+    ohne = [s for s in range(2, 15) if not pdf_flat(pdf, s, s)]
+    if ohne:      # Modelltest 1-4: nur die neu gesetzten Seiten 3, 4, 7-10 haben eine Textebene
+        L = d["lesen"]
+        t2 = {k: L["t2"][k] for k in ("instruction", "title", "lead", "paragraphs")}
+        teile = {3: L["t1"]["texts"], 4: t2, 7: L["t3"]["infos"][:6], 8: L["t3"]["infos"][6:], 9: L["sb1"], 10: L["sb2"]}
+        strs = [x for s, o in teile.items() if s not in ohne for x in walk_strings(o, skip)]
+        print(f"  PDF-Seiten ohne Textebene: {ohne} (deren Text wird nicht verglichen)")
     body = pdf_flat(pdf, 2, 14)
     miss = [c for c in chunks(strs) if despace(c) not in body]
     n = sum(1 for _ in chunks(strs))
     print(f"  Textabdeckung PDF S.2-14: {n} Textstuecke geprueft, {len(miss)} nicht im PDF gefunden")
     for c in miss[:40]:
         print("   ?", c)
-    models = [d["schreiben"]["task"]["model"]["text"]]
     pm = pdf_flat(pdf, 20, 20)
+    models = [d["schreiben"]["task"]["model"]["text"]] if pm else []
     mm = [c for c in chunks(models) if despace(c) not in pm]
     print(f"  Musterloesung: {len(mm)} Textstuecke nicht im PDF gefunden")
     for c in mm[:20]:

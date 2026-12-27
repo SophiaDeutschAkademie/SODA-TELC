@@ -39,7 +39,7 @@ HOEREN1 = {
 HOEREN2 = {
   "title": "인터뷰",
   "intro": "라디오 시리즈 „Mein Beruf“. 어린이집(Kita)에서 일하는 남성 보육교사(Erzieher) Jonas Feld(26세)와의 인터뷰입니다. 두 번 듣습니다.",
-  "tip": "Teil 2는 문항 순서와 대화 순서가 같습니다. 이번 인터뷰에서는 기자가 먼저 추측하거나(Ich vermute …) 일반적인 이야기를 하고(Viele sagen …), Herr Feld가 이를 부정하는 경우가 많습니다. 기자의 말이 아니라 Herr Feld의 대답을 근거로 답하십시오.",
+  "tip": "Teil 2는 문항 순서와 대화 순서가 같습니다. 이번 인터뷰에서는 기자가 먼저 추측하거나(Ich vermute …) 조사하면서 들은 이야기를 꺼내고(das habe ich … immer wieder gehört), Herr Feld가 이를 부정하는 경우가 많습니다. 기자의 말이 아니라 Herr Feld의 대답을 근거로 답하십시오.",
   "items": [
     {"no": "46", "ans": "F",
      "st": "Das Gespräch wird im Radiostudio aufgenommen.",
@@ -103,7 +103,7 @@ HOEREN3 = {
      "st": "Herr Aydin kann sein Auto heute noch bis 20 Uhr abholen.",
      "stko": "Aydin 씨는 오늘 20시까지 차를 찾아갈 수 있습니다.",
      "basis": [["Sie können den Wagen heute noch bis 18 Uhr abholen – ach, Moment, heute ist ja Donnerstag, da haben wir bis 20 Uhr geöffnet. Also bis 20 Uhr", "오늘 18시까지 차를 찾아가실 수 있습니다. 아, 잠깐만요, 오늘은 목요일이네요. 목요일에는 20시까지 엽니다. 그러니까 20시까지입니다."]],
-     "why": "처음에는 18시라고 말하지만 ach, Moment(아, 잠깐만요) 뒤에서 목요일이라 20시까지 연다고 스스로 정정합니다. 정정한 뒤의 정보가 맞는 정보입니다. 수리비(380유로)와 카드 결제 이야기는 문장과 관계없습니다."},
+     "why": "처음에는 18시라고 말하지만 ach, Moment(아, 잠깐만요) 뒤에서 목요일이라 20시까지 연다고 스스로 정정합니다. 정정한 뒤의 정보가 맞는 정보입니다. 브레이크를 교체했다는 이야기는 문장과 관계없습니다."},
     {"no": "57", "ans": "F",
      "st": "Wer einen Sitzplatz reserviert hatte, bekommt im Intercity den gleichen Platz.",
      "stko": "좌석을 예약했던 사람은 인터시티에서 같은 자리를 받습니다.",

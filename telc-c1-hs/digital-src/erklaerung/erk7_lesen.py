@@ -10,7 +10,7 @@ LESEN1 = {
          "basis": [["Bei den Ärzten war die Sterblichkeit weitaus höher: 1846 starben 11,4 Prozent der Mütter, bei den Hebammen lediglich 2,8 Prozent.", "의사들이 맡은 병동의 사망률이 훨씬 높았습니다. 1846년에 의사 병동에서는 산모의 11.4퍼센트가 숨졌지만, 조산사 병동에서는 2.8퍼센트뿐이었습니다."],
                    ["Manche entbanden sogar lieber auf der Straße", "어떤 사람들은 차라리 길에서 아이를 낳기까지 했습니다 …"]],
          "why": "c의 das(그것)는 앞 문장의 ‘의사들 쪽 사망률이 훨씬 높다’는 사실을 받습니다. 많은 임신부가 의사들의 병동을 두려워했기 때문에, 뒤 문장의 ‘차라리 길에서 낳기까지 했다’(sogar lieber auf der Straße)가 그 두려움을 한 단계 더 보여 줍니다.",
-         "trap": "e(길에서 낳은 여자들도 병원에 받아들여졌다)는 길에서 낳는 이야기가 먼저 나와야 이해되는데, 그 이야기는 빈칸 1 뒤에야 나옵니다. e는 보기 가운데 가장 긴 문장이기도 합니다.",
+         "trap": "e(길에서 낳은 여자들도 병원에 받아들여졌다)는 길에서 낳는 이야기가 먼저 나와야 이해되는데, 그 이야기는 빈칸 1 뒤에야 나옵니다.",
          "vocab": [["die Sterblichkeit", "사망률"], ["sich herumsprechen", "(소문이) 퍼지다"]]},
         {"no": "2", "ans": "h",
          "stko": "제멜바이스는 시험 삼아 산모들이 옆으로 누운 자세로 아이를 낳게 하기까지 했습니다.",

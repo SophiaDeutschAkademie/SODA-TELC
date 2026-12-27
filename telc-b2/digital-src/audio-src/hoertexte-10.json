@@ -7,15 +7,15 @@
     },
     {
       "no": "41",
-      "text": "Das Parken vor der eigenen Haustür wird für viele Ulmerinnen und Ulmer teurer. Der Gemeinderat hat gestern Abend neue Gebühren für Bewohnerparkausweise beschlossen. Wie viel man künftig bezahlt, hängt von der Länge des Fahrzeugs ab: Für Kleinwagen steigt der Preis nur geringfügig, während für besonders große Autos bis zu 240 Euro im Jahr fällig werden. Der ursprüngliche Vorschlag, sich am Schadstoffausstoß zu orientieren, fand dagegen keine Mehrheit."
+      "text": "Das Parken vor der eigenen Haustür wird für viele Ulmerinnen und Ulmer teurer. Der Gemeinderat hat gestern Abend neue Gebühren für Bewohnerparkausweise beschlossen. Wie viel man künftig bezahlt, hängt von der Länge des Fahrzeugs ab: Für Kleinwagen steigt der Preis nur geringfügig, für besonders große Autos werden bis zu 240 Euro im Jahr fällig. Der ursprüngliche Vorschlag, sich am Schadstoffausstoß zu orientieren, fand dagegen keine Mehrheit."
     },
     {
       "no": "42",
-      "text": "Gute Nachrichten für Reisende mit Kinderwagen oder schwerem Gepäck: Die Aufzüge am Ulmer Hauptbahnhof sind früher wieder in Betrieb als angekündigt. Eigentlich sollten sie bis Ende September stillstehen. Weil die Ersatzteile schneller geliefert wurden als erwartet, können die meisten Anlagen bereits ab kommendem Montag benutzt werden. Lediglich an Gleis sieben dauern die Arbeiten noch bis zum Monatsende."
+      "text": "Gute Nachrichten für Reisende mit Kinderwagen oder schwerem Gepäck: Die Aufzüge am Ulmer Hauptbahnhof sind früher wieder in Betrieb als angekündigt. Eigentlich sollten sie bis Ende September stillstehen. Die Ersatzteile kamen jedoch schneller als erwartet, und die meisten Anlagen stehen bereits ab kommendem Montag wieder zur Verfügung. Lediglich an Gleis sieben dauern die Arbeiten noch bis zum Monatsende."
     },
     {
       "no": "",
-      "text": "Bei Dacharbeiten an einer Schule in Blaubeuren haben Handwerker eine rostige Keksdose entdeckt, die zwei Berufskollegen dort vor mehr als sechzig Jahren versteckt hatten. Darin lag ein gut erhaltener Brief, in dem sich die beiden ausführlich über das schlechte Wetter, ihren strengen Meister und die niedrige Bezahlung beklagen. Die Schule möchte das Schreiben demnächst ausstellen und sucht nun nach den Familien der Verfasser."
+      "text": "Bei Dacharbeiten an einer Schule in Blaubeuren haben Handwerker eine rostige Keksdose entdeckt. Zwei Berufskollegen hatten sie dort vor mehr als sechzig Jahren versteckt. In der Dose lag ein Brief, und darin beklagen sich die beiden ausführlich über das Wetter, den Meister und die Bezahlung. Die Schule möchte das Schreiben demnächst ausstellen und sucht nun nach den Familien der Verfasser."
     },
     {
       "no": "43",
@@ -23,11 +23,11 @@
     },
     {
       "no": "44",
-      "text": "Im Auwiesensee bei Erbach darf wieder gebadet werden. Das Gesundheitsamt hat das Verbot heute Morgen aufgehoben, nachdem drei Wasserproben hintereinander unauffällig waren. Vor zwei Wochen waren dort nach anhaltender Hitze giftige Algen festgestellt worden. Die Behörde empfiehlt lediglich, sich nach dem Schwimmen gründlich abzuduschen und das Wasser zu meiden, falls es sich erneut grün verfärbt."
+      "text": "Im Auwiesensee bei Erbach darf wieder gebadet werden. Das Gesundheitsamt hat das Verbot heute Morgen aufgehoben, weil drei Wasserproben hintereinander unauffällig waren. Vor zwei Wochen hatte die Behörde dort giftige Algen festgestellt. Nach dem Schwimmen sollte man sich lediglich gründlich abduschen, und bei grünem Wasser bleibt man besser an Land."
     },
     {
       "no": "45",
-      "text": "Zum Schluss ein Blick auf den gestrigen Treppenlauf im Ulmer Münster. Die schnellste Teilnehmerin erreichte die oberste Plattform nach weniger als vier Minuten. Den größten Applaus bekam jedoch der 82-jährige Alfons Botzenhart, der nach einer Viertelstunde als Letzter oben ankam. Für den Rentner aus Wiblingen war es bereits die zwanzigste Teilnahme."
+      "text": "Zum Schluss ein Blick auf den gestrigen Treppenlauf im Ulmer Münster. Die schnellste Teilnehmerin erreichte die oberste Plattform nach weniger als vier Minuten. Den größten Applaus bekam jedoch der 82-jährige Alfons Botzenhart: Er kam nach einer Viertelstunde als Letzter oben an. Für den Rentner aus Wiblingen war es bereits die zwanzigste Teilnahme."
     },
     {
       "no": "",
@@ -42,7 +42,7 @@
     "turns": [
       {
         "who": "Moderator",
-        "text": "Guten Abend und willkommen zu „Ortstermin“ auf Radio Donautal. Vor genau hundert Tagen hat in der Gemeinde Lauterstetten eine neue Bürgermeisterin ihr Amt angetreten, die mit 28 Jahren die jüngste im gesamten Landkreis ist. Heute zieht Amelie Dangel bei uns eine erste Bilanz. Frau Dangel, Sie wollten vermutlich schon als Schülerin in die Politik?"
+        "text": "Guten Abend und willkommen zu „Ortstermin“ auf Radio Donautal. Vor genau hundert Tagen hat in der Gemeinde Lauterstetten eine neue Bürgermeisterin ihr Amt angetreten, und mit 28 Jahren ist sie die jüngste im gesamten Landkreis. Heute zieht Amelie Dangel bei uns eine erste Bilanz. Frau Dangel, Sie wollten vermutlich schon als Schülerin in die Politik?"
       },
       {
         "who": "Amelie Dangel",
@@ -50,11 +50,11 @@
       },
       {
         "who": "Moderator",
-        "text": "Eine Kandidatur verändert ja das ganze Leben, und deshalb würde mich interessieren, wie Ihre Familie und Ihre Freunde reagiert haben, als Sie ihnen davon erzählten."
+        "text": "Eine Kandidatur verändert ja das ganze Leben. Wie haben denn Ihre Familie und Ihre Freunde auf die Nachricht reagiert?"
       },
       {
         "who": "Amelie Dangel",
-        "text": "Meine Eltern waren sofort begeistert und haben Plakate geklebt. Ausgerechnet meine beste Freundin hat mir aber dringend abgeraten, weil sie befürchtete, dass ich kein Privatleben mehr haben würde."
+        "text": "Meine Eltern waren sofort begeistert und haben Plakate geklebt. Ausgerechnet meine beste Freundin hat mir aber dringend abgeraten, denn sie hatte Angst um mein Privatleben."
       },
       {
         "who": "Moderator",
@@ -70,7 +70,7 @@
       },
       {
         "who": "Amelie Dangel",
-        "text": "Damit hatte ich auch gerechnet, aber es kam völlig anders. Gerade die älteren Kollegen, die seit Langem im Rat sitzen, haben mir geduldig erklärt, wie man einen Haushaltsplan aufstellt, und mich bei schwierigen Entscheidungen beraten."
+        "text": "Damit hatte ich auch gerechnet, aber es kam völlig anders. Gerade die älteren Kollegen haben mir geduldig den Haushaltsplan erklärt und mich bei schwierigen Entscheidungen beraten; manche sitzen schon seit Jahrzehnten im Rat."
       },
       {
         "who": "Moderator",
@@ -82,11 +82,11 @@
       },
       {
         "who": "Moderator",
-        "text": "Und woher nimmt eine so kleine Gemeinde eigentlich das Geld, das man für ein derart aufwendiges Vorhaben benötigt?"
+        "text": "Und woher nimmt eine so kleine Gemeinde eigentlich das Geld für ein derart aufwendiges Vorhaben?"
       },
       {
         "who": "Amelie Dangel",
-        "text": "Etwa die Hälfte bezahlt das Land, und außerdem sparen wir eine Menge, weil an drei Samstagen jeweils mehr als dreißig Freiwillige aus dem Ort gekommen sind, um alte Fliesen zu entfernen und Wände zu streichen."
+        "text": "Etwa die Hälfte bezahlt das Land, und außerdem sparen wir eine Menge: An drei Samstagen sind jeweils mehr als dreißig Freiwillige aus dem Ort gekommen und haben alte Fliesen entfernt und Wände gestrichen."
       },
       {
         "who": "Moderator",
@@ -102,15 +102,15 @@
       },
       {
         "who": "Amelie Dangel",
-        "text": "Nur die jüngeren, und deshalb gibt es zusätzlich jeden Donnerstag eine Sprechstunde, für die ich mich ganz bewusst auf die Bank vor der Bäckerei setze. Dort kommen an manchen Tagen zwanzig Leute vorbei."
+        "text": "Nur die jüngeren, und deshalb gibt es zusätzlich jeden Donnerstag eine Sprechstunde. Dafür setze ich mich ganz bewusst auf die Bank vor der Bäckerei, und an manchen Tagen kommen dort zwanzig Leute vorbei."
       },
       {
         "who": "Moderator",
-        "text": "Zwanzig Leute, die sich vermutlich der Reihe nach über Schlaglöcher, Hundehaufen und Baustellen beschweren – dafür braucht man bestimmt starke Nerven."
+        "text": "Zwanzig Leute, und vermutlich beschweren sich alle der Reihe nach über Schlaglöcher, Hundehaufen und Baustellen – dafür braucht man bestimmt starke Nerven."
       },
       {
         "who": "Amelie Dangel",
-        "text": "Das denkt man, aber die meisten kommen mit eigenen und oft erstaunlich guten Vorschlägen. Die Idee für den beleuchteten Schulweg zum Beispiel, den wir gerade bauen, stammt von einer Zehnjährigen."
+        "text": "Das denkt man, aber die meisten kommen mit eigenen und oft erstaunlich guten Vorschlägen. Wir bauen zum Beispiel gerade einen beleuchteten Schulweg, und die Idee dafür stammt von einer Zehnjährigen."
       },
       {
         "who": "Moderator",
@@ -118,7 +118,7 @@
       },
       {
         "who": "Amelie Dangel",
-        "text": "Auf sachliche Kritik antworte ich immer persönlich. Beleidigende Kommentare lese ich dagegen gar nicht mehr, darum kümmert sich ein Kollege aus der Verwaltung, der in zwei Fällen auch die Polizei eingeschaltet hat."
+        "text": "Auf sachliche Kritik antworte ich immer persönlich. Beleidigende Kommentare lese ich dagegen gar nicht mehr, darum kümmert sich ein Kollege aus der Verwaltung, und in zwei Fällen hat er auch die Polizei eingeschaltet."
       },
       {
         "who": "Moderator",
@@ -126,7 +126,7 @@
       },
       {
         "who": "Amelie Dangel",
-        "text": "Das hoffe ich sehr, und deshalb veranstalte ich nach den Sommerferien einen Informationsabend für Frauen, die sich eine Kandidatur für den Gemeinderat vorstellen können."
+        "text": "Das hoffe ich sehr, und deshalb veranstalte ich nach den Sommerferien einen Informationsabend für Frauen mit Interesse an einer Kandidatur für den Gemeinderat."
       },
       {
         "who": "Moderator",
@@ -154,7 +154,7 @@
       },
       {
         "who": "Moderator",
-        "text": "Das war „Ortstermin“ mit Amelie Dangel, der Bürgermeisterin von Lauterstetten. In der nächsten Woche besuchen wir eine Gemeinde, in der es mehr Kühe als Einwohner gibt."
+        "text": "Das war „Ortstermin“ mit Amelie Dangel, der Bürgermeisterin von Lauterstetten. In der nächsten Woche besuchen wir eine Gemeinde mit mehr Kühen als Einwohnern."
       }
     ]
   },

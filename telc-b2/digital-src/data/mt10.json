@@ -768,7 +768,7 @@
       }
     ]
   },
-  "notes": "Aus telc-B2-Modelltest-X.json erzeugt (tools/to_repo.py). Audio: SODA-TELC-AUDIO, telc-b2/ (audio-src/README.md). LIX: LV 1 49.5, LV 2 49.5, LV 3 49.6, SB 1 51.7, SB 2 52.3, HV 1 49.4, HV 2 45.4, HV 3 46.9.",
+  "notes": "Aus telc-B2-Modelltest-X.json erzeugt (tools/to_repo.py). Audio: SODA-TELC-AUDIO, telc-b2/ (audio-src/README.md). LIX: LV 1 49.5, LV 2 49.5, LV 3 49.6, SB 1 51.7, SB 2 52.3, HV 1 46.2, HV 2 44.6, HV 3 46.9.",
   "kommentar": {
     "intro": "Fallen und Distraktoren je Aufgabe. Anspruchsniveau B2+: Die Aufgaben paraphrasieren den Text, die Distraktoren greifen Wörter aus dem Text auf. LV 1 stammt wie im Original aus zwei Themenbereichen (Tiere und Natur: 1, 2, 5; Medien und Unterhaltung: 3, 4). Falsche Hör-Aussagen werden immer durch den Text widerlegt, nie nur „nicht erwähnt“.",
     "l3_intro": "Aufbau wie im Original: zwei Themenfelder (Wohnen und Haushalt, Kunst und Theater) mit ähnlichen Angeboten, genau eine x-Lösung, drei Info-Texte (d, f, l) bleiben übrig.",
@@ -821,7 +821,7 @@
       "46": "– Gegen die Vermutung „schon als Schülerin“: „Überhaupt nicht, ich wollte Tierärztin werden“.",
       "47": "– Ohne Vermutung widerlegt: „Ausgerechnet meine beste Freundin hat mir aber dringend abgeraten“.",
       "48": "+ Sie wird beim Einkaufen angesprochen, „selbst am Sonntag klingelt manchmal jemand“ (↔ Freizeit).",
-      "49": "+ Korrigierte Vermutung als Richtig-Aussage: „Gerade die älteren Kollegen, die seit Langem im Rat sitzen,“ haben ihr vieles erklärt (↔ erfahren, Einarbeitung).",
+      "49": "+ Korrigierte Vermutung als Richtig-Aussage: „Gerade die älteren Kollegen“ haben ihr vieles erklärt, „manche sitzen schon seit Jahrzehnten im Rat“ (↔ erfahren, Einarbeitung).",
       "50": "– Gegen die Vermutung „längst gemütlich beim Abendessen“: Es dauert „mindestens bis zum nächsten Sommer“.",
       "51": "+ An drei Samstagen sind „jeweils mehr als dreißig Freiwillige aus dem Ort“ gekommen (↔ Einwohner, kostenlos).",
       "52": "– Ohne Vermutung widerlegt: Sie setzt sich „ganz bewusst auf die Bank vor der Bäckerei“.",

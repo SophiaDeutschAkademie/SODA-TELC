@@ -27,6 +27,10 @@
 - Hören 문항은 대본에 근거가 나오는 순서로 번호를 붙입니다.
 - Hören 음원에서 번호 안내(„Aufgabe sechsundfünfzig“ …, „Sprecher eins“ …)가 제 글 바로 앞에 있는지, 문항마다 끝까지 나오는지 확인합니다. telc B1 4 · 5회 Teil 3에서 57 · 58번은 말이 중간에 끊기고 59 · 60번은 빠진 적이 있습니다.
 
+## 2026.12.27에 고친 것
+
+8 · 9 · 10회의 문장 난도를 공식 문제에 맞췄습니다. 8회는 Lesen Teil 1 · 2, Sprachbausteine 두 편, Hören Teil 1 · 2, 9회는 Lesen Teil 1, Sprachbausteine 두 편, Hören Teil 1 · 2, 10회는 Hören Teil 1 · 2의 문장을 고쳤습니다. 문항과 정답은 그대로입니다. PDF는 `SODA-Modelltest-QUELLEN`의 `telc-b2/werkzeuge/`로 전체를 다시 만들었고, 음원은 `audio-src/README.md`를 보십시오.
+
 ## 해설
 
 1–12회 시험 페이지에는 Lösungsschlüssel 앞에 「해설」 버튼이 있고, `telc B2 Modelltest N 해설.html`로 연결됩니다. 원본과 다시 만드는 방법은 `erklaerung/README.md`에 있습니다.

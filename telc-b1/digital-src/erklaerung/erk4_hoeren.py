@@ -22,7 +22,7 @@ HOEREN1 = {
      "st": "Für die Sprecherin ist das Gespräch beim Einkaufen ebenso wichtig wie der Einkauf selbst.",
      "stko": "이 여성에게는 장 보면서 나누는 대화가 장보기 자체만큼 중요합니다.",
      "basis": [["Und was für mich mindestens genauso zählt: Beim Einkaufen komme ich unter Leute. Ein Schwätzchen mit der Verkäuferin, ein Gruß vom Metzger – das gehört für mich dazu", "그리고 저에게 적어도 그만큼 중요한 것은 장을 보면서 사람들을 만난다는 점입니다. 점원과 나누는 수다, 정육점 주인의 인사도 저에게는 장보기의 일부입니다."]],
-     "why": "mindestens genauso zählt(적어도 그만큼 중요하다)가 문장의 ebenso wichtig wie(~만큼 중요하다)와 같습니다. 물건을 직접 보고 만지는 것이 첫 번째 이유이고, 사람들과 이야기하는 것도 그만큼 중요하다고 말합니다. 마지막의 „Einkaufen ist für mich nicht nur Besorgung“(단순한 볼일이 아니다)도 같은 생각입니다."},
+     "why": "mindestens genauso zählt(적어도 그만큼 중요하다)가 문장의 ebenso wichtig wie(~만큼 중요하다)와 같습니다. 물건을 직접 보고 만지는 것이 첫 번째 이유이고, 사람들과 이야기하는 것도 그만큼 중요하다고 말합니다. 이런 만남이 없으면 하루가 꽤 조용할 것이라는(sonst wäre der Tag ziemlich still) 말도 같은 생각입니다."},
     {"no": "44", "ans": "R",
      "st": "Der Sprecher ist bereit, im Geschäft etwas mehr zu bezahlen als im Internet.",
      "stko": "이 남성은 가게에서라면 인터넷보다 돈을 조금 더 낼 생각이 있습니다.",
@@ -33,7 +33,7 @@ HOEREN1 = {
      "st": "Die Sprecherin stört es nicht, dass jede Woche viele Pakete kommen.",
      "stko": "이 여성은 매주 소포가 많이 오는 것이 거슬리지 않습니다.",
      "basis": [["Was mich allerdings stört, sind die Berge von Kartons, die jede Woche vor der Tür stehen – das kann doch nicht richtig sein.", "다만 거슬리는 건 매주 문 앞에 쌓이는 상자 더미입니다. 이건 정말 아니라고 생각합니다."]],
-     "why": "stört(거슬리게 한다)라고 분명히 말합니다. 문장의 stört es nicht와 반대입니다. 그래서 이웃 두 사람과 함께 한 달에 한 번만 주문합니다. 앞부분의 ‘인터넷 없이는 아이 셋을 키우기 어렵다’는 말만 듣고 richtig로 고르면 틀립니다."},
+     "why": "stört(거슬리게 한다)라고 분명히 말합니다. 문장의 stört es nicht와 반대입니다. 앞부분의 ‘인터넷 없이는 아이 셋을 키우기 어렵다’는 말만 듣고 richtig로 고르면 틀립니다."},
   ]}
 
 HOEREN2 = {
@@ -61,7 +61,7 @@ HOEREN2 = {
      "stko": "Voss 씨는 합창단 연습을 직접 지휘합니다.",
      "basis": [["Nein, um Himmels willen, dafür verstehe ich viel zu wenig von Musik.", "아니요, 당치도 않습니다. 그러기엔 저는 음악을 너무 모릅니다."],
                ["Die Proben leitet Jonas, ein Musikstudent.", "연습은 음대생 Jonas가 지휘합니다."]],
-     "why": "연습을 지휘하는 사람은 Jonas입니다. Voss 씨는 장소, 일정, 공연 같은 나머지 일을 맡습니다. 진행자가 „Die Proben leiten Sie aber nicht selbst, oder?“라고 물을 때 이미 답이 짐작되고, Voss 씨가 Nein으로 확인합니다."},
+     "why": "연습을 지휘하는 사람은 Jonas입니다. 진행자가 „Die Proben leiten Sie aber nicht selbst, oder?“라고 물을 때 이미 답이 짐작되고, Voss 씨가 Nein으로 확인합니다."},
     {"no": "50", "ans": "R",
      "st": "Ein Teil der Mitgliedsbeiträge geht an den Chorleiter.",
      "stko": "회비의 일부는 합창단 지휘자에게 갑니다.",

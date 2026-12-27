@@ -12,7 +12,7 @@ Modelltest N의 해설은 파이썬 파일 두 개입니다. **Modelltest 1의 `
 | Hörtexte(듣기 대본) | 22–23쪽 |
 | Kommentar(함정과 오답 해설, 교사용) | 24쪽 |
 
-PDF 쪽은 `pdftoppm -r 150 -f 22 -l 22 -png "telc B1 Modelltest N.pdf" out`으로 그림으로 만들어 읽습니다. Modelltest 5만 글자층이 있어 `pdftotext -layout -f 22 -l 23`도 됩니다. **정답은 mtN.json이 기준**이고 Kommentar와 어긋나면 보고합니다.
+PDF 쪽은 `pdftoppm -r 150 -f 22 -l 22 -png "telc B1 Modelltest N.pdf" out`으로 그림으로 만들어 읽습니다. 1–5회의 22–24쪽(2026.12.27에 새로 조판)과 6–10회에는 글자층이 있어 `pdftotext -layout -f 22 -l 23`도 됩니다. **정답은 mtN.json이 기준**이고 Kommentar와 어긋나면 보고합니다.
 
 ## 변수
 

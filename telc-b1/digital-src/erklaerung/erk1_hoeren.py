@@ -4,7 +4,7 @@
 HOEREN1 = {
   "title": "다섯 사람의 의견",
   "intro": "주제: „Stadt oder Land – wo lebt man besser?“ 거리 인터뷰 다섯 개. 한 번만 듣습니다.",
-  "tip": "Teil 1은 말하는 사람의 태도와 생각(Haltung)을 묻습니다. 앞부분의 단정적인 말만 듣고 답하지 마십시오. obwohl, aber, allerdings, ehrlich gesagt 뒤에서 생각이 바뀌는 경우가 많습니다.",
+  "tip": "Teil 1은 말하는 사람의 태도와 생각(Haltung)을 묻습니다. 앞부분의 단정적인 말만 듣고 답하지 마십시오. obwohl, aber, ehrlich gesagt 뒤에서 생각이 바뀌는 경우가 많습니다.",
   "items": [
     {"no": "41", "ans": "F",
      "st": "Die Sprecherin hat ihren Umzug aufs Land noch nie in Frage gestellt.",
@@ -15,7 +15,7 @@ HOEREN1 = {
      "st": "Der Sprecher schließt nicht aus, später wieder auf dem Land zu leben.",
      "stko": "이 남성은 나중에 다시 시골에 살 가능성을 배제하지 않습니다.",
      "basis": [["Zurück aufs Land? Vielleicht, wenn ich mal Kinder habe; die sollen auch mal auf einen Baum klettern können.", "다시 시골로요? 언젠가 아이가 생기면 그럴지도 모르죠. 아이들도 나무에 올라가 볼 수 있어야 하니까요."]],
-     "why": "vielleicht(아마도)라고 했으므로 가능성을 열어 두었습니다. nicht ausschließen(배제하지 않다) = 가능성이 있다. 여자 친구가 반대한다는 말과 ‘지금은 부족한 게 없다’는 말은 함정입니다."},
+     "why": "vielleicht(아마도)라고 했으므로 가능성을 열어 두었습니다. nicht ausschließen(배제하지 않다) = 가능성이 있다. ‘지금은 부족한 게 없다’는 마지막 말만 듣고 falsch로 고르면 틀립니다."},
     {"no": "43", "ans": "R",
      "st": "Die Sprecherin meint, dass man sich nicht zwischen Stadt und Land entscheiden muss.",
      "stko": "이 여성은 도시와 시골 중 하나를 고를 필요가 없다고 생각합니다.",

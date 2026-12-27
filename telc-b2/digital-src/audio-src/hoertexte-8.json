@@ -7,7 +7,7 @@
     },
     {
       "no": "41",
-      "text": "In Erfurt alarmiert seit dieser Woche eine neue App ehrenamtliche Ersthelferinnen und Ersthelfer, wenn in ihrer unmittelbaren Nähe jemand einen Herzstillstand erleidet. Registrieren können sich alle, die eine medizinische Ausbildung abgeschlossen haben, beispielsweise Pflegekräfte oder Rettungssanitäter. Die Stadtverwaltung betont allerdings, dass die App den Notruf keinesfalls ersetzt: Wer einen Notfall bemerkt, muss weiterhin die 112 wählen. Erst die Leitstelle schickt dann zusätzlich zum Rettungswagen die nächstgelegenen Helfer los, die häufig einige Minuten früher am Einsatzort eintreffen."
+      "text": "In Erfurt alarmiert seit dieser Woche eine neue App bei einem Herzstillstand ehrenamtliche Ersthelferinnen und Ersthelfer in der unmittelbaren Nähe. Registrieren können sich Menschen mit einer abgeschlossenen medizinischen Ausbildung, beispielsweise Pflegekräfte oder Rettungssanitäter. Den Notruf ersetzt die App nach Angaben der Stadtverwaltung allerdings keinesfalls: Wer einen Notfall bemerkt, muss weiterhin die 112 wählen. Erst die Leitstelle schickt dann zusätzlich zum Rettungswagen die nächstgelegenen Helfer los; häufig treffen sie einige Minuten früher am Einsatzort ein."
     },
     {
       "no": "42",
@@ -19,7 +19,7 @@
     },
     {
       "no": "44",
-      "text": "Das Studierendenwerk sucht ältere Menschen, die bei sich zu Hause ein Zimmer frei haben. Beim Projekt „Wohnen für Hilfe“ wohnen Studierende ohne Miete bei Seniorinnen und Senioren und unterstützen sie dafür im Alltag, beispielsweise beim Einkaufen oder bei der Gartenarbeit. Als Faustregel gilt eine Stunde Hilfe pro Monat für jeden Quadratmeter Wohnfläche. Die Kosten für Strom, Wasser und Heizung übernehmen die Studierenden selbst; Pflegeaufgaben sind ausdrücklich ausgeschlossen."
+      "text": "Das Studierendenwerk sucht ältere Menschen mit einem freien Zimmer in der eigenen Wohnung. Beim Projekt „Wohnen für Hilfe“ wohnen Studierende ohne Miete bei Seniorinnen und Senioren und unterstützen sie dafür im Alltag, beispielsweise beim Einkaufen oder bei der Gartenarbeit. Als Faustregel gilt eine Stunde Hilfe pro Monat für jeden Quadratmeter Wohnfläche. Die Kosten für Strom, Wasser und Heizung übernehmen die Studierenden selbst; Pflegeaufgaben sind ausdrücklich ausgeschlossen."
     },
     {
       "no": "45",
@@ -42,7 +42,7 @@
     "turns": [
       {
         "who": "Moderator",
-        "text": "Willkommen bei „Abseits“, unserem Magazin für Sportarten, die man nur selten im Fernsehen zu sehen bekommt. Am Wochenende findet in Erfurt die Deutsche Meisterschaft im Ultimate Frisbee statt, und bei mir im Studio ist Theresa Kallweit, Spielerin und Trainerin der Erfurter Mauersegler. Frau Kallweit, für alle, die noch nie zugeschaut haben: Worum geht es bei diesem Spiel?"
+        "text": "Willkommen bei „Abseits“, unserem Magazin für wenig bekannte Sportarten. Am Wochenende findet in Erfurt die Deutsche Meisterschaft im Ultimate Frisbee statt, und bei mir im Studio ist Theresa Kallweit, Spielerin und Trainerin der Erfurter Mauersegler. Frau Kallweit, für alle Neulinge: Worum geht es bei diesem Spiel?"
       },
       {
         "who": "Theresa Kallweit",
@@ -50,7 +50,7 @@
       },
       {
         "who": "Moderator",
-        "text": "Das klingt komplizierter, als ich erwartet hätte, denn ehrlich gesagt habe ich bei Frisbee bisher eher an ein gemütliches Spiel am Strand gedacht, nach dem man sich entspannt in die Sonne legt."
+        "text": "Das klingt komplizierter als erwartet, denn ehrlich gesagt habe ich bei Frisbee bisher eher an ein gemütliches Spiel am Strand gedacht."
       },
       {
         "who": "Theresa Kallweit",
@@ -58,7 +58,7 @@
       },
       {
         "who": "Moderator",
-        "text": "Bei so viel Tempo entstehen bestimmt häufig knappe Situationen. Da braucht man doch sicher Schiedsrichter, die entscheiden, ähnlich wie beim Fußball oder beim Handball."
+        "text": "Bei so viel Tempo entstehen bestimmt häufig knappe Situationen. Da braucht man doch sicher Schiedsrichter, ähnlich wie beim Fußball oder beim Handball."
       },
       {
         "who": "Theresa Kallweit",
@@ -70,7 +70,7 @@
       },
       {
         "who": "Theresa Kallweit",
-        "text": "Nach jedem Spiel bewerten sich beide Mannschaften gegenseitig: Kannte der Gegner die Regeln, war er respektvoll? Das fairste Team erhält am Ende eine eigene Auszeichnung, auf die viele stolzer sind als auf einen Turniersieg."
+        "text": "Nach jedem Spiel bewerten sich beide Mannschaften gegenseitig: Kannte der Gegner die Regeln, war er respektvoll? Das fairste Team erhält am Ende eine eigene Auszeichnung, und darauf sind viele stolzer als auf einen Turniersieg."
       },
       {
         "who": "Moderator",
@@ -102,7 +102,7 @@
       },
       {
         "who": "Theresa Kallweit",
-        "text": "Bei der Ausrüstung täuschen Sie sich, denn eine Scheibe kostet ungefähr 15 Euro, und dazu braucht man lediglich Stollenschuhe. Ins Geld gehen vielmehr die Fahrten zu den Turnieren, für die wir Fahrgemeinschaften bilden."
+        "text": "Bei der Ausrüstung täuschen Sie sich, denn eine Scheibe kostet ungefähr 15 Euro, und dazu braucht man lediglich Stollenschuhe. Ins Geld gehen vielmehr die Fahrten zu den Turnieren, deshalb bilden wir Fahrgemeinschaften."
       },
       {
         "who": "Moderator",
@@ -118,7 +118,7 @@
       },
       {
         "who": "Theresa Kallweit",
-        "text": "Auf sechs Spielfeldern finden gleichzeitig spannende Begegnungen statt, und am Sonntagvormittag bieten wir außerdem zwischen den Spielen ein Schnuppertraining an, für das wir die Scheiben zur Verfügung stellen."
+        "text": "Auf sechs Spielfeldern finden gleichzeitig spannende Begegnungen statt, und am Sonntagvormittag bieten wir außerdem zwischen den Spielen ein Schnuppertraining an; die Scheiben stellen wir zur Verfügung."
       },
       {
         "who": "Moderator",

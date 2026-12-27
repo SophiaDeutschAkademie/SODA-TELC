@@ -106,7 +106,7 @@ HOEREN3 = {
      "st": "Der Elternabend findet am Mittwoch statt.",
      "stko": "학부모 모임은 수요일에 열립니다.",
      "basis": [["Neuer Termin ist der Donnerstag, 19 Uhr 30 – ach, Entschuldigung, ich sehe gerade, dass der Raum am Donnerstag belegt ist. Es wird also der Mittwoch, ebenfalls 19 Uhr 30", "새 날짜는 목요일 19시 30분입니다. 아, 죄송합니다, 지금 보니 목요일에는 교실을 이미 다른 데서 쓰네요. 그러니까 수요일, 똑같이 19시 30분입니다."]],
-     "why": "화요일 모임이 미뤄지는데, 처음에 목요일이라고 했다가 스스로 수요일로 고쳐 말합니다(Entschuldigung …). 고쳐 말한 뒤의 정보가 맞는 정보입니다. 마지막 인사 „bis Mittwoch“도 수요일을 다시 확인해 줍니다. 화요일(Dienstag)은 원래 날짜와 쪽지를 보내는 기한입니다."},
+     "why": "화요일 모임이 미뤄지는데, 처음에 목요일이라고 했다가 스스로 수요일로 고쳐 말합니다(Entschuldigung …). 고쳐 말한 뒤의 정보가 맞는 정보입니다. 마지막 인사 „bis Mittwoch“도 수요일을 다시 확인해 줍니다. 화요일(Dienstag)은 미뤄지기 전의 원래 날짜입니다."},
     {"no": "58", "ans": "F",
      "st": "Auch die kleinen Becher desselben Joghurts müssen zurückgegeben werden.",
      "stko": "같은 요구르트의 작은 컵도 반품해야 합니다.",
