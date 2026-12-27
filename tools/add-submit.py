@@ -10,6 +10,8 @@
   웹 앱이 선생님 메일로 전달합니다. 스크립트와 설정 방법은 tools/제출 받기/ 에 있습니다.
 - 이미 들어 있으면 건너뛰므로 몇 번을 실행해도 결과가 같습니다.
 - build-digital.py 로 digital.html 을 다시 만들면 template.html 의 내용이 그대로 들어갑니다(이 스크립트를 다시 실행할 필요 없음).
+- 말하기 기록을 넣는 부분은 2026-12-27에 template.html에서 고쳤습니다(speakingId · speakingReady · speakingLine · postNow, /SODA-Lehrwerk/assets/sprechen-mdt.js).
+  새 앱 폴더는 지금 있는 앱의 template.html을 본으로 삼으십시오.
 """
 import re, sys, os
 
@@ -20,6 +22,7 @@ APPS = {  # 폴더: (시험 이름, 말하기 연습 앱의 시험 id 앞부분,
     'goethe-a2': ('Goethe A2', 'goethe-a2'),
     'goethe-b1': ('Goethe B1', 'goethe-b1'),
     'goethe-b2': ('Goethe B2', 'goethe-b2'),
+    'telc-a2': ('telc A2', 'telc-a2'),
     'telc-b1': ('telc B1', 'telc-b1'),
     'telc-b2': ('telc B2', 'telc-b2'),
     'telc-c1-hs': ('telc C1 Hochschule', 'telc-c1-hs'),

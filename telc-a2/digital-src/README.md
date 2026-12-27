@@ -62,4 +62,4 @@ PDF 쪽 번호(Lösungsschlüssel 18, Musterlösungen 19, 말하기 예시 20, H
 
 모두 60점이고 36점(60%)부터 합격입니다. 디지털 화면은 실제 시험처럼 읽기와 쓰기를 한 모듈(50분)로 묶습니다. 듣기, 읽기, 신청서 빈칸은 자동으로 채점하고 이메일은 모범 답안과 비교하게 합니다. 듣기 Teil 1과 신청서는 철자가 조금 틀려도 무슨 단어인지 알 수 있으면 맞는 것으로 봅니다(숫자, 날짜, 이름은 정확해야 합니다). 자동 판정이 틀렸을 때는 결과 화면의 ✓/✗ 버튼으로 고칩니다.
 
-telc A2에는 「말하기 실전 연습」(SODA-Lehrwerk `sprechen/`) 링크가 없습니다. 그 연습 서버에 telc A2 과제가 아직 없기 때문입니다.
+「말하기 실전 연습」(SODA-Lehrwerk `sprechen/`)은 1~5회가 있습니다(2026.12.27). 새 회차를 거기에 넣은 뒤에는 저장소 루트의 `tools/add-sprechen-links.py`(`MAXN`), `tools/add-paper-submit.py`(`SP_MAX`), `template.html`·`digital.html`의 `SPRECHEN_MAX`를 함께 올립니다.

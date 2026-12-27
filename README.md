@@ -77,7 +77,7 @@ python3 tools/seo.py
 
 ## 말하기 실전 연습 링크
 
-telc B1 1~8회, telc B2 1~12회, telc C1 Hochschule 1~20회의 Sprechen(Mündlicher Ausdruck) 영역(페이퍼 페이지와 디지털 페이지 모두)에 「말하기 실전 연습」 줄이 있습니다. 누르면 SODA-Lehrwerk의 `sprechen/` 페이지가 새 탭으로 열리고, 그 시험이 맨 위에 놓인 로그인 화면이 보입니다. 소피아 독일어학원 수강생이 아이디와 비밀번호로 로그인해야 연습할 수 있습니다. `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-sprechen-links.py`를 한 번 실행하십시오(이미 들어 있으면 건너뜁니다). 페이퍼 시험 페이지(`m1`, `m2` …)의 「풀이 PDF 제출하기」(PDF 업로드 → 선생님 메일, 수강생 전용 안내 포함)도 `index.html`에 들어 있습니다. `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-paper-submit.py`도 한 번 실행하십시오(이미 들어 있으면 건너뜁니다). telc A2에는 이 줄이 없습니다. 말하기 실전 연습 서버에 telc A2 과제가 아직 없기 때문입니다.
+telc A2 1~5회, telc B1 1~10회, telc B2 1~12회, telc C1 Hochschule 1~20회의 Sprechen(Mündlicher Ausdruck) 영역(페이퍼 페이지와 디지털 페이지 모두)에 「말하기 실전 연습」 줄이 있습니다. 누르면 SODA-Lehrwerk의 `sprechen/` 페이지가 새 탭으로 열리고, 그 시험이 맨 위에 놓인 로그인 화면이 보입니다. 소피아 독일어학원 수강생이 아이디와 비밀번호로 로그인해야 연습할 수 있습니다. `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-sprechen-links.py`를 한 번 실행하십시오(이미 들어 있으면 건너뜁니다). 페이퍼 시험 페이지(`m1`, `m2` …)의 「풀이 PDF 제출하기」(PDF 업로드 → 선생님 메일, 수강생 전용 안내 포함)도 `index.html`에 들어 있습니다. `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-paper-submit.py`도 한 번 실행하십시오(이미 들어 있으면 건너뜁니다).
 
 ## 같은 주소를 쓰는 저장 공간
 
@@ -95,7 +95,7 @@ telc B1 1~8회, telc B2 1~12회, telc C1 Hochschule 1~20회의 Sprechen(Mündlic
 - 글꼴 이름은 CSS 변수의 맨 앞에 `"SODA Deutsch"`로 적혀 있습니다. 디지털 시험은 `digital-src/template.html`의 `--font`, 목록은 `index-style.css`, 가이드는 `guidelib.py`, 해설과 작문 연습은 `erklaerung/style.css`의 `--sans`입니다. 원본에 들어 있어서 화면을 다시 만들어도 유지됩니다.
 - 새 화면을 손으로 만들면 `<head>`에 `<link rel="stylesheet" href="../assets/schrift/deutsch.css">`를 넣고 글꼴 이름 맨 앞에 `"SODA Deutsch"`를 적습니다.
 - 해설과 작문 연습의 오프라인판(학생에게 파일로 주는 것)에는 글꼴이 파일 안에 들어갑니다.
-- `digital-src/fonts/`의 Pretendard 조각은 한글에 씁니다.
+- `digital-src/fonts/`의 Pretendard 조각은 한글에 씁니다. 조각에 없는 글자(제출 상자의 새 문구, 학생 이름 등)는 목록과 디지털 시험이 `<head>`에서 함께 부르는 `assets/pretendard.css`(Pretendard 전체)가 채웁니다(2026.12.27).
 - **휴대폰에서 함께 고친 곳.** 새 글씨체를 확인하다 찾은 문제이고, 전부터 있었습니다. B1 · B2 · C1 Hochschule의 결과 화면에서 정답 표가 카드 밖으로 나가 오른쪽이 잘렸으므로, telc A2처럼 문제 아래에 내 답과 정답을 나란히 놓았습니다(`table.rv`, 560px 이하). 400px 이하에서는 아래쪽 단추와 탭의 여백을 줄여 「Übersicht」 단추가 「‹」 단추에 덮이지 않습니다. telc A2 목록은 360px 휴대폰에서 디지털 시험 설명이 화면 밖으로 나가던 것을 고쳤습니다.
 - **확인(2026.12.26).** 디지털 시험은 네 앱의 모든 회차를 시작부터 결과 화면까지(화면 1,019개) 360 · 390 · 768 · 1280px 폭에서, 목록 · 가이드 · 해설 · 작문 연습은 360 · 390 · 1280px 폭에서 예전 화면과 견줬습니다. 옆으로 밀리는 화면과 새로 잘린 글은 없습니다. 리눅스의 크롬으로 본 것이고, 사파리 · 파이어폭스와 실제 휴대폰에서는 열어 보지 못했습니다.
 
@@ -109,7 +109,7 @@ python3 tools/soda-theme.py telc-b1/index.html --kind index
 
 ## 선생님께 제출하기
 
-디지털 시험 결과 화면의 「선생님께 제출하기」는 소피아 독일어학원 수강생 전용입니다. 필기 결과와, 같은 브라우저에서 한 말하기 실전 연습 기록(telc B1·B2·C1 Hochschule)을 한 통으로 Google Apps Script 웹 앱에 보내고, 웹 앱이 선생님 메일로 전달합니다. 스크립트와 설정 방법은 SODA-Goethe 저장소의 `tools/제출 받기/`에 있고, 이 저장소의 시험 화면도 같은 웹 앱 주소를 씁니다. 주소는 `python3 tools/set-submit-url.py "<웹 앱 URL>"`로 한 번에 넣습니다. telc B2 작문 연습(`telc-b2/telc B2 Modelltest N 작문 연습.html`)의 「선생님께 제출하기」도 같은 주소로 보냅니다. 학습 기록 형식(`app: 'lehrwerk'`)이라 메일 제목은 「[SODA 학습 기록] telc B2 Modelltest N 작문 연습 · 이름」이고, `set-submit-url.py`가 이 페이지들의 주소도 함께 바꿉니다. 새 앱 폴더에는 `python3 tools/add-submit.py <폴더>`로 기능을 넣습니다(지금 template.html에는 이미 들어 있습니다).
+디지털 시험 결과 화면의 「선생님께 제출하기」는 소피아 독일어학원 수강생 전용입니다. 필기 결과와, 같은 브라우저에서 한 말하기 실전 연습 기록을 한 통으로 Google Apps Script 웹 앱에 보내고, 웹 앱이 선생님 메일로 전달합니다. 말하기 기록에서 무엇을 넣을지는 `/SODA-Lehrwerk/assets/sprechen-mdt.js`가 정합니다(2026.12.27): 전에 한 연습도 말하기 앱에 로그인하지 않고 들어가고, 한 번 보낸 기록은 다시 보내지 않습니다. 자세한 내용은 SODA-Lehrwerk README의 「Modelltest 제출과 말하기 기록」에 있습니다. 스크립트와 설정 방법은 SODA-Goethe 저장소의 `tools/제출 받기/`에 있고, 이 저장소의 시험 화면도 같은 웹 앱 주소를 씁니다. 주소는 `python3 tools/set-submit-url.py "<웹 앱 URL>"`로 한 번에 넣습니다. telc B2 작문 연습(`telc-b2/telc B2 Modelltest N 작문 연습.html`)의 「선생님께 제출하기」도 같은 주소로 보냅니다. 학습 기록 형식(`app: 'lehrwerk'`)이라 메일 제목은 「[SODA 학습 기록] telc B2 Modelltest N 작문 연습 · 이름」이고, `set-submit-url.py`가 이 페이지들의 주소도 함께 바꿉니다. 새 앱 폴더에는 `python3 tools/add-submit.py <폴더>`로 기능을 넣습니다(지금 template.html에는 이미 들어 있습니다).
 
 디지털 시험은 끝나면(Abgeben을 누르거나 시간이 다 되면) 결과가 선생님께 자동으로 제출됩니다. 학습 포탈에 로그인하지 않은 브라우저에서는 자동 제출하지 않고 안내만 보입니다. 결과 화면의 「선생님께 제출하기」는 로그인한 뒤 제출하거나 Hören Teil 3 ✓/✗를 바꾼 뒤 다시 제출하는 용도입니다(telc A2는 Hören Teil 1과 Schreiben Teil 1의 ✓/✗). 새 앱 폴더에는 `python3 tools/add-auto-submit.py <폴더>`로 넣습니다(add-submit.py 다음에 실행).
 

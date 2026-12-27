@@ -19,14 +19,15 @@ APPS = {  # 폴더: (시험 이름, 말하기 연습 앱의 시험 id 앞부분,
     'goethe-a2': ('Goethe A2', 'goethe-a2'),
     'goethe-b1': ('Goethe B1', 'goethe-b1'),
     'goethe-b2': ('Goethe B2', 'goethe-b2'),
-    'telc-a2': ('telc A2', ''),
+    'telc-a2': ('telc A2', 'telc-a2'),
     'telc-b1': ('telc B1', 'telc-b1'),
     'telc-b2': ('telc B2', 'telc-b2'),
     'telc-c1-hs': ('telc C1 Hochschule', 'telc-c1-hs'),
 }
-SP_MAX = {'telc-b1': 8, 'telc-b2': 12, 'telc-c1-hs': 20}   # 말하기 실전 연습에 있는 마지막 회차(add-sprechen-links.py의 MAXN과 같게). 그 뒤 회차에는 말하기 문장을 넣지 않습니다
+SP_MAX = {'telc-a2': 5, 'telc-b1': 10, 'telc-b2': 12, 'telc-c1-hs': 20}   # 말하기 실전 연습에 있는 마지막 회차(add-sprechen-links.py의 MAXN과 같게). 그 뒤 회차에는 말하기 문장을 넣지 않습니다
 MARK = 'soda-psub'
 PORTAL_TAG = '<script id="soda-portal-login" src="../assets/portal-login.js?v=20261130a"></script>'
+SPRECHEN_TAG = '<script id="soda-sprechen-mdt" src="/SODA-Lehrwerk/assets/sprechen-mdt.js?v=20261227a"></script>'   # 함께 보낼 말하기 기록을 정하는 SodaSp(SODA-Lehrwerk README)
 
 CSS = """.psub{margin:34px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;max-width:700px}
 .psub h3{margin:0 0 4px;font-size:17px;line-height:1.4}
@@ -71,10 +72,16 @@ JS = r"""<script id="soda-psub">
   function nowStr() { var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; }; return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes()); }
   function speaking(box) {
     var id = box.getAttribute('data-sp'); if (!id) return null;
+    if (window.SodaSp) return window.SodaSp.rec(id);   /* /SODA-Lehrwerk/assets/sprechen-mdt.js: 앞서 보낸 기록은 뺍니다 */
     try { var v = window.localStorage.getItem('soda-sprechen:mdt:' + id), o = v ? JSON.parse(v) : null; return o && o.text ? o : null; } catch (e) { return null; }
   }
   function showSp(box) {
-    var el = $('.psp', box); if (!el) return;
+    var el = $('.psp', box), id = box.getAttribute('data-sp'); if (!el) return;
+    if (window.SodaSp) {
+      var put = function () { el.textContent = window.SodaSp.line(id); };
+      put(); if (box.offsetParent) window.SodaSp.ready(id, put);   /* 전에 한 연습은 말하기 앱에 로그인하지 않아도 넣습니다 */
+      return;
+    }
     var sp = speaking(box);
     el.textContent = sp ? '말하기 기록 포함: Teil ' + (sp.teile || []).join(', ') + ' (' + (sp.user || '') + ' · ' + String(sp.updated || '').slice(0, 10) + ')' : '말하기 기록: 이 브라우저에는 이 Modelltest의 말하기 연습 기록이 없습니다.';
   }
@@ -107,6 +114,8 @@ JS = r"""<script id="soda-psub">
     var done = false, timer = setTimeout(function () { fail('응답이 없습니다. 인터넷 연결을 확인하고 다시 눌러 주십시오.'); }, 180000);
     function fail(msg) { if (done) return; done = true; clearTimeout(timer); btn.disabled = false; status(box, 'no', msg); }
     Promise.all(c.files.map(read)).then(function (files) {
+      return new Promise(function (ok) { var go = function () { ok(files); }; if (window.SodaSp) window.SodaSp.ready(box.getAttribute('data-sp'), go); else go(); });
+    }).then(function (files) {
       if (done) return;
       var sp = speaking(box);
       var payload = {
@@ -120,7 +129,8 @@ JS = r"""<script id="soda-psub">
         if (!j || !j.ok) { fail((j && j.message) || '제출하지 못했습니다. 잠시 뒤 다시 눌러 주십시오.'); return; }
         done = true; clearTimeout(timer); btn.disabled = false;
         $('.pfile', box).value = ''; $('.plist', box).textContent = '';
-        status(box, 'ok', nowStr() + ' 제출했습니다.' + (sp ? ' 말하기 기록도 함께 제출되었습니다.' : ''));
+        if (window.SodaSp) { window.SodaSp.sent(box.getAttribute('data-sp'), sp, '풀이 PDF'); showSp(box); }
+        status(box, 'ok', nowStr() + ' 제출했습니다.' + (sp && (!sp._neu || sp._neu.length) ? ' 말하기 기록도 함께 제출되었습니다.' : ''));
       });
     }).catch(function () { fail('제출하지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주십시오. 파일이 크면 용량을 줄여 다시 시도하십시오.'); });
   }
@@ -163,6 +173,8 @@ def patch(folder, label, base):
     # 학습 포탈 로그인 확인(제출 버튼은 로그인했을 때만, 이름은 포탈 아이디)
     if 'id="soda-portal-login"' not in s:
         s = s.replace('</head>', PORTAL_TAG + '\n</head>', 1)
+    if 'id="soda-sprechen-mdt"' not in s:
+        s = s.replace('</head>', SPRECHEN_TAG + '\n</head>', 1)
     # 페이퍼 구역마다 상자와 바로가기
     count = 0
     for m in list(re.finditer(r'<section class="page mdt" id="m(\d+)"', s))[::-1]:

@@ -230,6 +230,7 @@ def main():
            "document.documentElement.setAttribute('data-page',p);})();</script>\n"
            f'<title>telc {LEVEL} 모의고사 | SODA Modelltest</title>\n'
            '<link rel="stylesheet" href="../assets/schrift/deutsch.css">\n'
+           '<link rel="stylesheet" href="../assets/pretendard.css">\n'
            '<style>/* Pretendard (SIL Open Font License 1.1, digital-src/fonts/Pretendard-OFL.txt), Teilmenge mit den hier verwendeten Zeichen */'
            f'@font-face{{font-family:"Pretendard SODA";src:url(data:font/woff;base64,{font}) format("woff");font-weight:45 930;font-style:normal;font-display:swap}}</style>\n'
            f'<style>\n{css}</style>\n</head>\n<body>\n')

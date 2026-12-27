@@ -7,6 +7,7 @@
 <meta name="robots" content="noindex,nofollow">
 <title>telc A2 디지털 시험 | SODA Modelltest</title>
 <link rel="stylesheet" href="../assets/schrift/deutsch.css">
+<link rel="stylesheet" href="../assets/pretendard.css">
 <style>
 /* Pretendard (SIL Open Font License 1.1, digital-src/fonts/Pretendard-OFL.txt), Teilmenge mit den hier verwendeten Zeichen */
 @font-face{font-family:"Pretendard SODA";src:url(data:font/woff;base64,__UI_FONT__) format("woff");font-weight:45 930;font-style:normal;font-display:swap}
@@ -16,7 +17,7 @@
   --acc:#1f5a9e;--acc-2:#17457a;--acc-w:#e6eef8;--acc-line:#9db9dc;
   --warn:#a8322a;--warn-w:#fbecea;--mark:#ffe680;
   --fs:16px;
-  --font:"SODA Deutsch","Pretendard SODA",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  --font:"SODA Deutsch","Pretendard SODA","Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -477,6 +478,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
 @media print{.top,.tabs,.foot,.abar{display:none}}
 </style>
 <script id="soda-portal-login" src="../assets/portal-login.js?v=20261130a"></script>
+<script id="soda-sprechen-mdt" src="/SODA-Lehrwerk/assets/sprechen-mdt.js?v=20261227a"></script>
 </head>
 <body>
 <div id="app"></div>
@@ -489,7 +491,8 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
   /* SODA-SUBMIT: 제출 주소(Google Apps Script 웹 앱). tools/제출 받기/ 설정 안내.md 참고. */
   var SUBMIT_URL = 'https://script.google.com/macros/s/AKfycbxMAWjrhVgLqgKBYa3tZBIxbfnQ7Y1DYzmKO9fOonJbSdHE6_g1TDEXeykziZo1ujTt7g/exec';
   var EXAM_LABEL = 'telc A2';
-  var SPRECHEN_ID = '';
+  var SPRECHEN_ID = 'telc-a2';
+  var SPRECHEN_MAX = 5;   /* 말하기 실전 연습(SODA-Lehrwerk sprechen/)에 있는 마지막 회차 */
   var NO_NAME = '(이름 없음)';
   var SPRECHEN = 'https://sophiadeutschakademie.github.io/SODA-Lehrwerk/sprechen/';
 
@@ -1359,9 +1362,19 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
   function portalName() { var u = window.SODAPortal ? window.SODAPortal.user() : null; return u ? u.id : ''; }
   function portalLine() { return window.SODAPortal ? window.SODAPortal.lineHtml(true) : '<p class="pl-line pl-need">학습 포탈에 로그인해야 제출할 수 있습니다.</p>'; }
   /* ---------- SODA-SUBMIT: 선생님께 제출하기 (소피아 독일어학원 수강생 전용) ---------- */
+  /* 말하기 실전 연습 기록: 무엇을 넣을지는 /SODA-Lehrwerk/assets/sprechen-mdt.js(SodaSp)가 정합니다.
+     전에 한 연습은 말하기 앱에 로그인하지 않아도 들어가고, 앞서 보낸 기록은 다시 보내지 않습니다. 그 파일을 불러오지 못하면 저장된 글을 그대로 보냅니다. */
+  function speakingId() { return SPRECHEN_ID && +R.mt <= SPRECHEN_MAX ? (String(R.mt) === '1' ? SPRECHEN_ID : SPRECHEN_ID + '-' + R.mt) : ''; }
+  function speakingReady(fn) { if (window.SodaSp) window.SodaSp.ready(speakingId(), fn); else if (fn) fn(); }
+  function speakingLine() {
+    if (window.SodaSp) return window.SodaSp.line(speakingId());
+    var sp = speakingRec();
+    return sp ? '말하기 기록 포함: Teil ' + (sp.teile || []).join(', ') + ' (' + (sp.user || '') + ' · ' + String(sp.updated || '').slice(0, 10) + ')' : '말하기 기록: 이 브라우저에는 이 Modelltest의 말하기 연습 기록이 없습니다.';
+  }
+  function speakingShow() { var el = $('#spLine'); if (el) el.textContent = speakingLine(); }
   function speakingRec() {
-    if (!SPRECHEN_ID) return null;
-    var id = String(R.mt) === '1' ? SPRECHEN_ID : SPRECHEN_ID + '-' + R.mt;
+    var id = speakingId(); if (!id) return null;
+    if (window.SodaSp) return window.SodaSp.rec(id);
     try {
       var v = window.localStorage.getItem('soda-sprechen:mdt:' + id);
       var o = v ? JSON.parse(v) : null;
@@ -1369,7 +1382,8 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
     } catch (e) { return null; }
   }
   /* 제출 내용을 Apps Script 웹 앱에 보냅니다. 직접 제출하기와 시험 종료 때의 자동 제출이 함께 씁니다. */
-  function postSubmission(res, nm, onOk, onFail) {
+  function postSubmission(res, nm, onOk, onFail) { speakingReady(function () { postNow(res, nm, onOk, onFail); }); }
+  function postNow(res, nm, onOk, onFail) {
     var sp = speakingRec();
     var body = resultText(res).replace(/^Name: .*$/m, 'Name: ' + nm);
     var payload = {
@@ -1388,7 +1402,8 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
       var at = nowStr();
       if (nm !== NO_NAME) lsSet('name', nm);
       lsSet(RESULT_KEY + '.sent', { finished: res.finished, at: at });
-      onOk(at, sp);
+      if (window.SodaSp) { window.SodaSp.sent(speakingId(), sp, MOD[R.mod].name); speakingShow(); }
+      onOk(at, sp && (!sp._neu || sp._neu.length) ? sp : null);
     }, function () { fail('서버에 연결하지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주십시오. 계속 안 되면 위의 txt 저장으로 파일을 받아 선생님께 보내 주십시오.'); });
   }
   /* 시험이 끝나면(제출하기를 눌렀거나 시간이 다 되었을 때) 결과를 자동으로 선생님께 보냅니다. 실패하면 4초 뒤 한 번 더 보냅니다. */
@@ -1409,14 +1424,14 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
     })();
   }
   function submitBox(res) {
-    var sp = speakingRec(), sent = lsGet(RESULT_KEY + '.sent');
+    var sent = lsGet(RESULT_KEY + '.sent');
     var done = sent && sent.finished === res.finished;
     var h = '<div class="sub" id="subbox"><h3>선생님께 제출하기<em>소피아 독일어학원 수강생 전용</em></h3>' +
       '<p>이 제출하기는 <b>소피아 독일어학원 수강생 전용</b>입니다. 수강생이 아니라면 제출하지 말고 위의 복사·txt 저장으로 결과를 보관하십시오.</p>' +
       '<p>제출하면 ' + (M.text ? '점수와 답안, 작성한 이메일' : '점수와 답안') + '이 선생님 메일로 전송됩니다. 학습 포탈에 로그인한 상태에서 시험이 끝나면 자동으로 제출되며, ✓/✗를 바꾼 뒤에는 다시 제출하십시오. 이름은 학습 포탈 아이디로 갑니다.</p>';
-    if (SPRECHEN_ID) {
-      h += '<p class="mem">' + (sp ? '말하기 기록 포함: Teil ' + sp.teile.join(', ') + ' (' + esc(sp.user || '') + ' · ' + esc(String(sp.updated || '').slice(0, 10)) + ')' : '말하기 기록: 이 브라우저에는 이 Modelltest의 말하기 연습 기록이 없습니다.') + '</p>' +
-        '<p>말하기는 <a href="' + SPRECHEN + '#' + (String(R.mt) === '1' ? SPRECHEN_ID : SPRECHEN_ID + '-' + R.mt) + '" target="_blank" rel="noopener">말하기 실전 연습</a>(수강생 로그인)에서 연습합니다. 같은 브라우저에서 연습한 기록은 제출할 때 자동으로 함께 전송됩니다.</p>';
+    if (speakingId()) {
+      h += '<p class="mem" id="spLine">' + esc(speakingLine()) + '</p>' +
+        '<p>말하기는 <a href="' + SPRECHEN + '#' + speakingId() + '" target="_blank" rel="noopener">말하기 실전 연습</a>(수강생 로그인)에서 연습합니다. 같은 브라우저에서 연습한 기록은 제출할 때 자동으로 함께 전송됩니다.</p>';
     }
     h += portalLine() +
       '<div class="acts" style="margin-top:8px"><button class="btn pri" id="sb" type="button" data-portal-gate' + (portalName() ? '' : ' disabled') + '>' + (done ? '다시 제출하기' : '선생님께 제출하기') + '</button>' +
@@ -1426,6 +1441,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
   function bindSubmit(res, txt) {
     var btn = $('#sb'), st = $('#subSt');
     if (!btn) return;
+    speakingReady(speakingShow);
     btn.addEventListener('click', function () {
       var nm = portalName();
       if (!nm) { toast('학습 포탈에 로그인해야 제출할 수 있습니다.', true); return; }
@@ -1628,6 +1644,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
     if (rr) { showResult(rr); return; }
   }
   showStart();
+  setTimeout(function () { speakingReady(); }, 1500);   /* 전에 한 말하기 연습을 제출용 글로 미리 적어 둡니다(시험이 끝났을 때 기다리지 않게) */
   window.__exam = {
     model: M, data: T,
     state: function () { return S; },

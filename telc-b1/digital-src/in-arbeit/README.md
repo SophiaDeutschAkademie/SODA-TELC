@@ -18,7 +18,7 @@
 3. `git mv`로 PDF는 앱 폴더에, `mtN.json`은 `../data/`에 옮깁니다.
 4. 음원 저장소의 위치를 환경 변수 `SODA_TELC_AUDIO`에 적고(이 저장소 옆에 있으면 필요 없음) 앱 폴더에서 `validate.py N`, `build-digital.py`를 실행합니다. 길이가 `../audio.json`에 적힙니다. 글꼴에 없는 독일어 글자가 있다는 안내가 나오면 `make-font.py`를 먼저 실행합니다.
 5. `build-index.py`를 실행하면 그 회차는 화살표가 있는 줄이 되고 `#N`, `#dN` 페이지가 생깁니다. 남은 회차는 계속 「작업 중」으로 나옵니다.
-6. 저장소 루트에서 `python3 tools/add-sprechen-links.py`와 `python3 tools/add-paper-submit.py telc-b1`을 실행합니다. 말하기 실전 연습(SODA-Lehrwerk `sprechen/`)에는 지금 8회까지 있어서 9회부터는 그 줄이 나오지 않습니다. 새 회차를 거기에 넣은 뒤에는 `add-sprechen-links.py`의 `MAXN`, `add-paper-submit.py`의 `SP_MAX`, `../template.html`의 `SPRECHEN_MAX`를 함께 올립니다.
+6. 저장소 루트에서 `python3 tools/add-sprechen-links.py`와 `python3 tools/add-paper-submit.py telc-b1`을 실행합니다. 말하기 실전 연습(SODA-Lehrwerk `sprechen/`)에는 지금 10회까지 있어서 11회부터는 그 줄이 나오지 않습니다. 새 회차를 거기에 넣은 뒤에는 `add-sprechen-links.py`의 `MAXN`, `add-paper-submit.py`의 `SP_MAX`, `../template.html`의 `SPRECHEN_MAX`를 함께 올립니다.
 7. `git diff`로 앞 회차 화면이 달라지지 않았는지 확인합니다.
 8. 저장소 README, 시작 페이지(`index.html`), SODA-Lehrwerk 목차의 개수를 고칩니다.
 
