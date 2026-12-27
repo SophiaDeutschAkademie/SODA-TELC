@@ -165,8 +165,8 @@ telc B1 has **one** writing task: an e-mail answer with four Leitpunkte (30 minu
 "index": {
   "short": "Ein Laden, der allen gehört · Neuanfang mit 45 · …",
   "hoeren": { "t1": "Fünf kurze Texte", "t2": "Gespräch mit Lukas Berger: Neuanfang mit 45", "t3": "Fünf kurze Texte" },
-  "sb1": "Beschwerde: Kinderwagen",
-  "sb2": "E-Mail an Jonas: Neu in Wien",
+  "sb1": "E-Mail an Jonas: Neu in Wien",
+  "sb2": "Beschwerde: Kinderwagen",
   "schreiben": "Antwort an Julia: Besuch im Mai",
   "sprechen": { "t2": "Handys in der Schule", "t3": "Tagesausflug" }
 }

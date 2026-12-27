@@ -11,7 +11,7 @@ C1 Hochschule 해설은 이 폴더의 `build.py`로 만듭니다. 쓰는 규칙�
 | 말하기 모범 예시(Präsentation, Zusammenfassung, Diskussion) | `mtN.json`의 `muster` (시험지 Musterlösungen) |
 | Kommentar für Lehrende(문항별 근거, 오답 이유, 채점 기준, 쓰기의 흔한 약점) | 시험지 31–34쪽 — `pdftotext -layout -f 31 -l 34 "telc C1 HS Modelltest N.pdf" -`로 읽습니다 |
 
-`hoertexte`, `muster`는 `pdf-texte.py`가 PDF에서 옮겨 넣습니다(`pdftotext -layout`, 줄 끝 하이픈은 다음 줄이 소문자로 시작할 때만 없앰). **정답은 mtN.json이 기준**이고 Kommentar와 어긋나면 보고합니다. Kommentar 끝의 분량 점검(Umfangskontrolle), 보기 길이 점검, 어학 검토 다섯 단계는 출제자용 기록이라 해설에 옮기지 않습니다.
+`hoertexte`, `muster`는 `pdf-texte.py`가 PDF에서 옮겨 넣습니다(`pdftotext -layout`, 줄 끝 하이픈은 다음 줄이 소문자로 시작할 때만 없앰). **정답은 mtN.json이 기준**이고 Kommentar와 어긋나면 보고합니다. Kommentar 끝의 분량 점검(Umfangskontrolle), 보기 길이 점검, 어학 검토 다섯 단계는 출제자용 기록이라 해설에 옮기지 않습니다. 어느 보기가 가장 긴지도 쓰지 않습니다.
 
 ## erkN_lesen.py
 

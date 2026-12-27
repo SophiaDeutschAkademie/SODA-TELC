@@ -66,8 +66,15 @@ PDF 쪽 번호(Lösungsschlüssel 19, Musterlösung 20, Hörtexte 22, Kommentar 
 
 필기(Lesen·Hören·Schreiben) 합격선은 60 %(225점 중 135점)입니다. 디지털 화면은 Lesen과 Hören을 자동 채점하고 Schreiben은 모범 답안과 Leitpunkt 해설을 보여 줍니다.
 
+## 2026.12.27에 고친 것
+
+- **1–5회 분량:** Lesen, Sprachbausteine, Hören의 글을 telc Übungstest 1의 낱말 수에 맞춰 줄였습니다(Teil마다 ±10 % 안). 문항과 정답 글자는 그대로입니다.
+- **1–5회 Sprachbausteine 순서:** 공식 문제와 6–10회처럼 Teil 1을 친구에게 쓰는 편지, Teil 2를 격식을 갖춘 편지로 바꿨습니다. 문제 유형과 번호(21–30 a/b/c, 31–40 단어 상자)는 그대로이고, 두 편지의 자리가 바뀌면서 21–40번 문항은 새로 냈습니다. 그 전에 푼 기록의 결과 화면에는 정답이 달라졌다는 안내가 나옵니다.
+- **7–9회 문장:** Lesen, Sprachbausteine, Hören에서 관계문과 부문장이 많던 문장을 나누거나 줄였습니다. 문항과 정답은 그대로입니다.
+- PDF는 1–5회는 `SODA-Modelltest-QUELLEN`의 `telc-b1/1-5/seiten.py`로 열 쪽만, 7–9회는 같은 저장소의 원고로 전체를 다시 만들었습니다. 음원은 `audio-src/README.md`를 보십시오.
+
 ## 데이터를 만든 방법
 
-- Modelltest 1–4의 PDF에는 글자층이 없습니다(글자가 윤곽선 도형). 글자 모양을 맞춰 읽고 사전으로 고친 뒤 tesseract OCR과 대조해 오류를 잡았고, 광고 상자는 사람이 직접 옮겨 적었습니다. 정답은 Lösungsschlüssel 쪽(19쪽)의 이미지와 눈으로 대조했습니다. 이 네 시험은 `validate.py`가 PDF와의 자동 대조를 건너뜁니다.
+- Modelltest 1–4의 처음 PDF에는 글자층이 없었습니다(글자가 윤곽선 도형). 글자 모양을 맞춰 읽고 사전으로 고친 뒤 tesseract OCR과 대조해 오류를 잡았고, 광고 상자는 사람이 직접 옮겨 적었습니다. 정답은 Lösungsschlüssel 쪽(19쪽)의 이미지와 눈으로 대조했습니다. 2026.12.27에 새로 조판한 열 쪽(3, 4, 7–10, 19, 22–24)에는 글자층이 있어서 `validate.py`가 정답과 이 쪽들의 글을 자동으로 대조하고, 나머지 쪽은 건너뜁니다.
 - Modelltest 5의 PDF에는 글자층이 있어 `validate.py`가 정답과 본문을 PDF와 자동으로 대조합니다.
 - Hören 시간은 시험지에 적혀 있지 않아 음원 길이에서 계산합니다.
