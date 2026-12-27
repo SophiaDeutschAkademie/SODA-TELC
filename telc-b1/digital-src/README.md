@@ -70,6 +70,7 @@ PDF 쪽 번호(Lösungsschlüssel 19, Musterlösung 20, Hörtexte 22, Kommentar 
 
 - **1–5회 분량:** Lesen, Sprachbausteine, Hören의 글을 telc Übungstest 1의 낱말 수에 맞춰 줄였습니다(Teil마다 ±10 % 안). 문항과 정답 글자는 그대로입니다.
 - **1–5회 Sprachbausteine 순서:** 공식 문제와 6–10회처럼 Teil 1을 친구에게 쓰는 편지, Teil 2를 격식을 갖춘 편지로 바꿨습니다. 문제 유형과 번호(21–30 a/b/c, 31–40 단어 상자)는 그대로이고, 두 편지의 자리가 바뀌면서 21–40번 문항은 새로 냈습니다. 그 전에 푼 기록의 결과 화면에는 정답이 달라졌다는 안내가 나옵니다.
+- **풀다가 만 시험:** 자리를 바꾸기 전 판(`build`가 202612271942보다 앞)에서 시작해 아직 내지 않은 1–5회 시험을 「Prüfung fortsetzen」으로 이어 풀면, 다른 문항의 답이 된 21–40번을 지우고 알림 창을 띄웁니다. 듣기는 음원이 짧아졌으므로 멈춘 Teil의 처음부터 들려줍니다(`template.html`의 `SB_TAUSCH`). 이미 낸 결과의 점수는 그대로이고, 결과 화면에 문항을 고쳤다는 안내가 나옵니다.
 - **7–9회 문장:** Lesen, Sprachbausteine, Hören에서 관계문과 부문장이 많던 문장을 나누거나 줄였습니다. 문항과 정답은 그대로입니다.
 - PDF는 1–5회는 `SODA-Modelltest-QUELLEN`의 `telc-b1/1-5/seiten.py`로 열 쪽만, 7–9회는 같은 저장소의 원고로 전체를 다시 만들었습니다. 음원은 `audio-src/README.md`를 보십시오.
 

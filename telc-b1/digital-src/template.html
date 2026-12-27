@@ -1222,11 +1222,17 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
   function setVol(v) { v = Math.max(0, Math.min(1, v)); AUD.volume = v; lsSet('vol', v); }
 
   /* ---------- exam shell ---------- */
+  /* 이 판부터 Modelltest 1–5의 Sprachbausteine 두 편지가 자리를 바꾸고 듣기 음원이 짧아졌습니다. 그 전에 시작해 아직 내지 않은 시험을 이어서 풀 때,
+     21–40번의 답은 다른 문항의 답이므로 지우고 알리며, 듣기는 멈춘 Teil의 처음부터 들려줍니다. */
+  var SB_TAUSCH = '202612271942';
   function begin(state, withTour) {
     clearTimeout(probeTimer); probeTimer = null;
     if (R.mod === 'hoeren') { audioAllowPause = true; try { AUD.pause(); } catch (e) { /* ignore */ } audioAllowPause = false; }
     S = state;
     warned = {}; markMode = false;
+    var alt = S.build !== D.build && +R.mt <= 5 && S.build < SB_TAUSCH, weg = false;
+    if (alt && R.mod === 'lesen') for (var n = 21; n <= 40; n++) if (S.answers[n] != null) { delete S.answers[n]; weg = true; }
+    if (alt && R.mod === 'hoeren' && S.audio) S.audio.pos = 0;
     if (S.build !== D.build) { S.marks = {}; S.build = D.build; }
     if (typeof S.font !== 'number') S.font = 0;
     if (!(S.page >= 0 && S.page < M.pages.length)) S.page = 0;
@@ -1234,6 +1240,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--acc-2)
     if (S.remaining < 60 * 5) warned[5] = true;
     renderExam();
     if (withTour) runTour(function () { startClock(); });
+    else if (weg) modal('Aufgaben 21–40 sind neu', ['Die zwei Texte der Sprachbausteine haben die Plätze getauscht. Ihre Antworten zu 21–40 passen nicht mehr und wurden gelöscht.', 'Sprachbausteine 두 편지의 순서가 바뀌었습니다. 전에 고른 21–40번의 답은 맞지 않아 지웠으니 다시 풀어 주십시오. 다른 답은 그대로입니다.'], [{ label: 'Weiter', pri: true, fn: startClock }], true);
     else startClock();
   }
 
