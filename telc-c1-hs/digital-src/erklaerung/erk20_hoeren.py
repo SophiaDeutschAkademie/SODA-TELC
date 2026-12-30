@@ -304,22 +304,6 @@ SPRECHEN = {
     },
     "t2": {
         "zitate": [
-            {"ko": "북을 치고 두려워하지 마십시오!",
-             "deutung": "옳다고 생각하는 것을 겁내지 말고 크게 알리라는 뜻입니다. 하이네의 시 Doktrin의 첫머리에 나옵니다(시험지 Kommentar). 부당한 일을 보고 목소리를 내는 용기, 시위와 인터넷 운동, 큰 소리와 좋은 논거의 차이로 토론할 수 있습니다.",
-             "pro": [
-                 ["Wer immer schweigt, kann nichts verändern.", "늘 침묵하는 사람은 아무것도 바꿀 수 없습니다."],
-                 ["Oft trauen sich andere erst, wenn einer anfängt.", "흔히 한 사람이 시작해야 다른 사람들도 용기를 냅니다."]],
-             "contra": [
-                 ["Wer am lautesten ruft, hat nicht immer recht.", "가장 크게 외치는 사람이 늘 옳은 것은 아닙니다."],
-                 ["Manchmal erreicht man mit einem ruhigen Gespräch mehr.", "때로는 차분한 대화로 더 많은 것을 이룹니다."]]},
-            {"ko": "우리는 언제나 연기하고 있습니다. 그것을 아는 사람이 현명합니다.",
-             "deutung": "사람은 누구나 일상에서 어떤 역할을 맡아 살고, 그 사실을 아는 사람이 현명하다는 뜻입니다. 슈니츨러의 희곡 Paracelsus에 나옵니다(시험지 Kommentar). 직장과 집에서 다른 내 모습, 사회 관계망에 올리는 사진, 예의와 솔직함의 경계로 토론할 수 있습니다.",
-             "pro": [
-                 ["Bei der Arbeit rede ich ganz anders als mit meinen Freunden.", "직장에서 저는 친구들과 있을 때와 전혀 다르게 말합니다."],
-                 ["Im Internet zeigen viele nur die schönen Seiten ihres Lebens.", "인터넷에서는 많은 사람이 삶의 아름다운 면만 보여 줍니다."]],
-             "contra": [
-                 ["Meiner Familie muss ich nichts vorspielen.", "가족 앞에서는 꾸밀 필요가 없습니다."],
-                 ["Wer ständig an seine Wirkung denkt, wirkt nicht mehr ehrlich.", "남에게 어떻게 보일지만 생각하는 사람은 솔직해 보이지 않습니다."]]},
             {"ko": "나는 나이고, 점점 더 내가 되기를 바랍니다.",
              "deutung": "사람은 다 완성된 채 살아가는 것이 아니라 시간이 가면서 점점 더 자기다워진다는 뜻입니다. 모더존베커가 1906년 2월 라이너 마리아 릴케에게 쓴 편지에 나옵니다(시험지 Kommentar). 부모의 기대와 자기의 길, 새 나라와 새 언어에서 달라지는 모습, 자기다움과 이기심의 차이로 토론할 수 있습니다.",
              "pro": [
@@ -327,8 +311,7 @@ SPRECHEN = {
                  ["Auf einer langen Reise entdeckt man oft neue Seiten an sich.", "긴 여행을 하면 흔히 자기의 새로운 면을 발견합니다."]],
              "contra": [
                  ["Menschen verändern sich, ein festes Ich gibt es vielleicht gar nicht.", "사람은 변합니다. 고정된 나는 어쩌면 아예 없을 것입니다."],
-                 ["Wer nur sich selbst sucht, vergisst leicht die anderen.", "자기만 찾는 사람은 다른 사람을 쉽게 잊습니다."]]},
-        ],
-        "muster": "모범 토론은 Zitat 3(모더존베커)입니다. B가 이미 나인데 어떻게 점점 더 내가 되느냐고 의문을 말하자, A는 처음에는 부모와 학교와 친구에게서 많은 것을 그대로 받아들이고, 시간이 지나야 무엇이 자기에게 맞는지 알게 된다는 뜻으로 풉니다. B는 그렇다면 더해지는 것이 아니라 줄어드는 것이라고 하고, A는 돌을 깎아 내는 조각가에 견줍니다. 이기적이지 않으냐는 B의 반대에 A는 그때 여성은 먼저 누구의 딸이고 다음에는 누구의 아내였다고 시대를 설명합니다. B는 새 언어로는 처음에 예의만 차리고 재치 있게 말하지 못한 경험을 들려주고, 두 사람은 이 문장이 지금의 B에게도 꼭 맞는다고 합의합니다. 두 사람은 du로 말합니다.",
+                 ["Wer nur sich selbst sucht, vergisst leicht die anderen.", "자기만 찾는 사람은 다른 사람을 쉽게 잊습니다."]]}],
+        "muster": "B가 이미 나인데 어떻게 점점 더 내가 되느냐고 의문을 말하자, A는 처음에는 부모와 학교와 친구에게서 많은 것을 그대로 받아들이고, 시간이 지나야 무엇이 자기에게 맞는지 알게 된다는 뜻으로 풉니다. B는 그렇다면 더해지는 것이 아니라 줄어드는 것이라고 하고, A는 돌을 깎아 내는 조각가에 견줍니다. 이기적이지 않으냐는 B의 반대에 A는 그때 여성은 먼저 누구의 딸이고 다음에는 누구의 아내였다고 시대를 설명합니다. B는 새 언어로는 처음에 예의만 차리고 재치 있게 말하지 못한 경험을 들려주고, 두 사람은 이 문장이 지금의 B에게도 꼭 맞는다고 합의합니다. 두 사람은 du로 말합니다.",
     },
 }

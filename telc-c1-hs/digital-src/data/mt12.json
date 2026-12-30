@@ -950,16 +950,6 @@
     "teil2": [
       {
         "no": "1",
-        "text": "„Das Bekannte überhaupt ist darum, weil es bekannt ist, nicht erkannt.“",
-        "author": "Georg Wilhelm Friedrich Hegel, 1770–1831, Philosoph"
-      },
-      {
-        "no": "2",
-        "text": "„Die Menschenrechte haben kein Geschlecht.“",
-        "author": "Hedwig Dohm, 1831–1919, Schriftstellerin und Frauenrechtlerin"
-      },
-      {
-        "no": "3",
         "text": "„Ein Buch muss die Axt sein für das gefrorene Meer in uns.“",
         "author": "Franz Kafka, 1883–1924, Schriftsteller"
       }
@@ -1010,14 +1000,6 @@
       "t2": [
         {
           "no": "1",
-          "author": "Georg Wilhelm Friedrich Hegel"
-        },
-        {
-          "no": "2",
-          "author": "Hedwig Dohm"
-        },
-        {
-          "no": "3",
           "author": "Franz Kafka"
         }
       ]
@@ -1254,7 +1236,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 3: „Ein Buch muss die Axt sein für das gefrorene Meer in uns.“ (Ausschnitt)",
+      "head": "Zitat: „Ein Buch muss die Axt sein für das gefrorene Meer in uns.“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",

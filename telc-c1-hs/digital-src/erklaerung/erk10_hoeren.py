@@ -305,14 +305,6 @@ SPRECHEN = {
     },
     "t2": {
         "zitate": [
-            {"ko": "가설은 그물이어서, 던지는 사람만 무언가를 잡습니다.",
-             "deutung": "틀릴지 모르더라도 먼저 가설을 세워 보아야 새로운 것을 알 수 있다는 뜻입니다. 노발리스의 글 Dialoge(1798)에 나오는 말입니다(시험지 Kommentar). 학문에서 가설과 실험의 역할, 실패를 두려워하지 않는 태도, 근거 없는 추측의 위험으로 토론할 수 있습니다.",
-             "pro": [
-                 ["Ohne eine Vermutung weiß man gar nicht, wonach man suchen soll.", "짐작이 없으면 무엇을 찾아야 하는지조차 모릅니다."],
-                 ["Auch eine falsche Hypothese bringt die Forschung oft weiter.", "틀린 가설도 연구를 앞으로 나아가게 할 때가 많습니다."]],
-             "contra": [
-                 ["Manche Entdeckungen, zum Beispiel das Penicillin, verdanken wir dem Zufall.", "페니실린처럼 우연히 이루어진 발견도 있습니다."],
-                 ["Wer zu sehr an seine Hypothese glaubt, übersieht leicht, was nicht dazu passt.", "자기 가설을 지나치게 믿는 사람은 거기에 맞지 않는 것을 쉽게 놓칩니다."]]},
             {"ko": "다른 사람들이 자기에게 관심을 갖기를 바란다면 다른 사람들에게 관심을 가지십시오.",
              "deutung": "관심은 먼저 주어야 받을 수 있다는 뜻입니다. 크니게의 책 Über den Umgang mit Menschen(1788)에 나오는 문장입니다(시험지 Kommentar). 먼저 다가가는 태도, 목적을 위해 꾸민 관심과 진짜 관심의 차이, 소셜 미디어에서 자기 이야기만 하는 사람들로 토론할 수 있습니다.",
              "pro": [
@@ -320,16 +312,7 @@ SPRECHEN = {
                  ["Viele reden nur über sich selbst und wundern sich, dass niemand nach ihnen fragt.", "자기 이야기만 하면서 왜 아무도 자기에게 묻지 않는지 의아해하는 사람이 많습니다."]],
              "contra": [
                  ["Wenn Interesse nur ein Mittel zum Zweck ist, merkt das Gegenüber es schnell.", "관심이 목적을 이루기 위한 수단일 뿐이면 상대는 금방 알아차립니다."],
-                 ["Manche Menschen kümmern sich ihr Leben lang um andere und bekommen wenig zurück.", "평생 남을 돌보고도 돌려받는 것이 거의 없는 사람도 있습니다."]]},
-            {"ko": "변화 말고는 아무것도 오래가지 않습니다.",
-             "deutung": "모든 것은 바뀌고, 늘 있는 것은 변화뿐이라는 뜻입니다. 뵈르네가 1825년 장 파울을 추모한 연설에 나오는 말입니다(시험지 Kommentar). 기술과 직업의 변화, 이사와 이별, 변하지 않는 가치가 있는지로 토론할 수 있습니다.",
-             "pro": [
-                 ["Viele Berufe, die es heute gibt, kannte vor dreißig Jahren noch niemand.", "오늘날 있는 많은 직업을 30년 전에는 아무도 몰랐습니다."],
-                 ["Wer akzeptiert, dass sich alles verändert, kommt mit Krisen besser zurecht.", "모든 것이 바뀐다는 것을 받아들이는 사람은 위기를 더 잘 이겨 냅니다."]],
-             "contra": [
-                 ["Manche Werte, zum Beispiel Ehrlichkeit, sind seit Jahrhunderten wichtig.", "정직함처럼 몇백 년 동안 소중하게 여겨진 가치도 있습니다."],
-                 ["Eine gute Freundschaft kann ein ganzes Leben lang halten.", "좋은 우정은 평생 이어질 수 있습니다."]]},
-        ],
-        "muster": "모범 토론은 Zitat 2(크니게)입니다. A가 관심을 바라기 전에 먼저 관심을 주어야 한다는 뜻으로 풀자, C는 문장 속의 „wenn“이 거슬린다며 관심이 목적을 위한 수단처럼 들린다고 합니다. A는 이사 온 뒤 날마다 한 사람에게 진짜 질문을 하기로 했는데, 처음에는 계산이었지만 2주 뒤에는 정말로 답이 궁금해졌다는 경험을 듭니다. C는 어느 정도 동의하면서도 듣는 척만 하는 사람은 금방 드러난다고 하고, A는 소셜 미디어의 예를 덧붙입니다. C가 평생 남을 돌보았지만 늙어서는 찾는 사람이 거의 없던 할머니의 예로 이의를 제기하자, 두 사람은 이 문장을 보장이 아니라 먼저 다가가라는 권유로 읽기로 합의합니다. 두 사람은 du로 말합니다.",
+                 ["Manche Menschen kümmern sich ihr Leben lang um andere und bekommen wenig zurück.", "평생 남을 돌보고도 돌려받는 것이 거의 없는 사람도 있습니다."]]}],
+        "muster": "A가 관심을 바라기 전에 먼저 관심을 주어야 한다는 뜻으로 풀자, C는 문장 속의 „wenn“이 거슬린다며 관심이 목적을 위한 수단처럼 들린다고 합니다. A는 이사 온 뒤 날마다 한 사람에게 진짜 질문을 하기로 했는데, 처음에는 계산이었지만 2주 뒤에는 정말로 답이 궁금해졌다는 경험을 듭니다. C는 어느 정도 동의하면서도 듣는 척만 하는 사람은 금방 드러난다고 하고, A는 소셜 미디어의 예를 덧붙입니다. C가 평생 남을 돌보았지만 늙어서는 찾는 사람이 거의 없던 할머니의 예로 이의를 제기하자, 두 사람은 이 문장을 보장이 아니라 먼저 다가가라는 권유로 읽기로 합의합니다. 두 사람은 du로 말합니다.",
     },
 }

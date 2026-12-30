@@ -304,14 +304,6 @@ SPRECHEN = {
     },
     "t2": {
         "zitate": [
-            {"ko": "낱말은 가까이서 볼수록 더 먼 곳에서 되돌아봅니다.",
-             "deutung": "늘 쓰던 낱말도 자세히 들여다보면 뜻과 유래가 오히려 낯설어진다는 말입니다. 크라우스의 책 Pro domo et mundo(1912)에 나옵니다(시험지 Kommentar). 외국어를 배울 때의 경험, 낱말의 유래, 광고와 정치에서 쓰는 말로 토론할 수 있습니다.",
-             "pro": [
-                 ["Seit ich Deutsch lerne, frage ich mich auch bei koreanischen Wörtern, woher sie kommen.", "독일어를 배운 뒤로는 한국어 낱말도 어디서 왔는지 궁금해집니다."],
-                 ["Wenn man ein Wort zwanzigmal wiederholt, klingt es plötzlich ganz fremd.", "낱말 하나를 스무 번 되풀이하면 갑자기 아주 낯설게 들립니다."]],
-             "contra": [
-                 ["Im Alltag ist es wichtiger, dass man ein Wort schnell versteht.", "일상에서는 낱말을 빨리 알아듣는 것이 더 중요합니다."],
-                 ["Ein gutes Wörterbuch bringt mich einem Wort näher und nicht weiter weg.", "좋은 사전을 보면 낱말에서 멀어지는 것이 아니라 가까워집니다."]]},
             {"ko": "지금은 그 물음들을 살아 보십시오.",
              "deutung": "바로 답을 얻으려고 서두르지 말고, 풀리지 않은 물음을 안고 살면서 겪어 보라는 뜻입니다. 릴케가 1903년 7월 16일 프란츠 크사버 카푸스에게 보낸 편지에 나옵니다(시험지 Kommentar). 전공과 직업 고르기, 무엇이든 바로 검색하는 습관, 기다림과 핑계의 차이로 토론할 수 있습니다.",
              "pro": [
@@ -319,16 +311,7 @@ SPRECHEN = {
                  ["Manche Antworten findet man nicht im Internet, sondern nur durch eigene Erfahrung.", "어떤 답은 인터넷이 아니라 자기 경험으로만 찾을 수 있습니다."]],
              "contra": [
                  ["Wer jede Entscheidung aufschiebt, verpasst gute Gelegenheiten.", "결정을 매번 미루는 사람은 좋은 기회를 놓칩니다."],
-                 ["Wenn ich krank bin, brauche ich sofort eine Antwort vom Arzt.", "아플 때는 의사에게서 바로 답을 들어야 합니다."]]},
-            {"ko": "지성의 목소리는 작지만, 사람들이 귀를 기울일 때까지 멈추지 않습니다.",
-             "deutung": "이성의 말은 감정이나 소문보다 작게 들려도 끝내는 받아들여진다는 뜻입니다. 프로이트의 Die Zukunft einer Illusion(1927)에 나옵니다(시험지 Kommentar). 가짜 뉴스, 뒤늦게 인정받은 발견, 목소리 큰 사람이 이기는 토론으로 토론할 수 있습니다.",
-             "pro": [
-                 ["Viele Entdeckungen wurden zuerst belächelt und später anerkannt.", "많은 발견이 처음에는 비웃음을 샀지만 나중에 인정받았습니다."],
-                 ["Gute Argumente wirken oft erst, wenn sich alle beruhigt haben.", "좋은 근거는 모두가 진정한 뒤에야 통할 때가 많습니다."]],
-             "contra": [
-                 ["Im Internet bekommt meistens der Lauteste die größte Aufmerksamkeit.", "인터넷에서는 대개 가장 시끄러운 사람이 가장 큰 관심을 받습니다."],
-                 ["Manchmal siegt die Vernunft zu spät, zum Beispiel beim Schutz der Umwelt.", "때로는 이성이 너무 늦게 이깁니다. 예를 들어 환경을 지키는 일이 그렇습니다."]]},
-        ],
-        "muster": "모범 토론은 Zitat 2(릴케)입니다. A가 모든 것을 바로 알고 싶어 하던 젊은이에게 보낸 편지라고 소개하며, 풀리지 않은 물음을 견디라는 뜻으로 풉니다. C는 잊거나 생각만 하라는 것이 아니라 ‘살라’(leben)고 한 점에 주목합니다. A는 학교를 마치고 무엇을 공부할지 모르다가 원예 농장에서 1년 일하고 나니 답이 생긴 경험을 말하고, C는 집세를 내야 하는 사람에게는 그럴 시간이 없다고 맞섭니다. 두 사람은 금요일까지 정해야 하는 물음과 겪어 보아야 답이 나오는 물음을 구분합니다. C가 기다림이 핑계가 되면 안 된다며 30년째 담배를 끊을지 고민만 하는 삼촌을 예로 들자, A는 어떤 물음에는 스스로 답하고 어떤 물음에는 삶이 답하지만 어느 쪽이든 길은 나서야 한다고 정리합니다. 두 사람은 du로 말합니다.",
+                 ["Wenn ich krank bin, brauche ich sofort eine Antwort vom Arzt.", "아플 때는 의사에게서 바로 답을 들어야 합니다."]]}],
+        "muster": "A가 모든 것을 바로 알고 싶어 하던 젊은이에게 보낸 편지라고 소개하며, 풀리지 않은 물음을 견디라는 뜻으로 풉니다. C는 잊거나 생각만 하라는 것이 아니라 ‘살라’(leben)고 한 점에 주목합니다. A는 학교를 마치고 무엇을 공부할지 모르다가 원예 농장에서 1년 일하고 나니 답이 생긴 경험을 말하고, C는 집세를 내야 하는 사람에게는 그럴 시간이 없다고 맞섭니다. 두 사람은 금요일까지 정해야 하는 물음과 겪어 보아야 답이 나오는 물음을 구분합니다. C가 기다림이 핑계가 되면 안 된다며 30년째 담배를 끊을지 고민만 하는 삼촌을 예로 들자, A는 어떤 물음에는 스스로 답하고 어떤 물음에는 삶이 답하지만 어느 쪽이든 길은 나서야 한다고 정리합니다. 두 사람은 du로 말합니다.",
     },
 }

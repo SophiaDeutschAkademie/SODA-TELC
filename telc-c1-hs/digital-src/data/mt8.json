@@ -957,16 +957,6 @@
     "teil2": [
       {
         "no": "1",
-        "text": "„Der Mensch ist, was er isst.“",
-        "author": "Ludwig Feuerbach, 1804–1872, Philosoph"
-      },
-      {
-        "no": "2",
-        "text": "„Die Gedanken entstehen erst beim Reden.“",
-        "author": "nach Heinrich von Kleist, 1777–1811, Schriftsteller"
-      },
-      {
-        "no": "3",
         "text": "„Lieber Geld verlieren als Vertrauen.“",
         "author": "Robert Bosch, 1861–1942, Unternehmer"
       }
@@ -1017,14 +1007,6 @@
       "t2": [
         {
           "no": "1",
-          "author": "Ludwig Feuerbach"
-        },
-        {
-          "no": "2",
-          "author": "Heinrich von Kleist"
-        },
-        {
-          "no": "3",
           "author": "Robert Bosch"
         }
       ]
@@ -1260,7 +1242,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 3: „Lieber Geld verlieren als Vertrauen.“ (Ausschnitt)",
+      "head": "Zitat: „Lieber Geld verlieren als Vertrauen.“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",

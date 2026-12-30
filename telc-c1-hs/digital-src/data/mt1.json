@@ -971,18 +971,8 @@
   "teil2": [
    {
     "no": "1",
-    "text": "„Man muss das Wahre immer wiederholen, weil auch der Irrtum um uns her immer wieder gepredigt wird.“",
-    "author": "Johann Wolfgang von Goethe, 1749–1832, Dichter"
-   },
-   {
-    "no": "2",
     "text": "„Phantasie ist wichtiger als Wissen, denn Wissen ist begrenzt.“",
     "author": "Albert Einstein, 1879–1955, Physiker"
-   },
-   {
-    "no": "3",
-    "text": "„Im Grunde sind es immer die Verbindungen mit Menschen, die dem Leben seinen Wert geben.“",
-    "author": "Wilhelm von Humboldt, 1767–1835, Gelehrter und Bildungsreformer"
    }
   ]
  },
@@ -1031,15 +1021,7 @@
    "t2": [
     {
      "no": "1",
-     "author": "Johann Wolfgang von Goethe"
-    },
-    {
-     "no": "2",
      "author": "Albert Einstein"
-    },
-    {
-     "no": "3",
-     "author": "Wilhelm von Humboldt"
     }
    ]
   }
@@ -1255,7 +1237,7 @@
   },
   "disk": {
    "name": "Diskussion",
-   "head": "Zitat 2: „Phantasie ist wichtiger als Wissen, denn Wissen ist begrenzt.“ (Ausschnitt, ca. 3 Minuten)",
+   "head": "Zitat: „Phantasie ist wichtiger als Wissen, denn Wissen ist begrenzt.“ (Ausschnitt, ca. 3 Minuten)",
    "turns": [
     {
      "who": "A",

@@ -937,16 +937,6 @@
     "teil2": [
       {
         "no": "1",
-        "text": "„Der Historiker ist ein rückwärts gekehrter Prophet.“",
-        "author": "Friedrich Schlegel, 1772–1829, Philosoph und Schriftsteller"
-      },
-      {
-        "no": "2",
-        "text": "„Wir müssen wissen. Wir werden wissen.“",
-        "author": "David Hilbert, 1862–1943, Mathematiker"
-      },
-      {
-        "no": "3",
         "text": "„Nicht da ist man daheim, wo man seinen Wohnsitz hat, sondern wo man verstanden wird.“",
         "author": "Christian Morgenstern, 1871–1914, Schriftsteller"
       }
@@ -997,14 +987,6 @@
       "t2": [
         {
           "no": "1",
-          "author": "Friedrich Schlegel"
-        },
-        {
-          "no": "2",
-          "author": "David Hilbert"
-        },
-        {
-          "no": "3",
           "author": "Christian Morgenstern"
         }
       ]
@@ -1240,7 +1222,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 3: „Nicht da ist man daheim, wo man seinen Wohnsitz hat, sondern wo man verstanden wird.“ (Ausschnitt)",
+      "head": "Zitat: „Nicht da ist man daheim, wo man seinen Wohnsitz hat, sondern wo man verstanden wird.“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",

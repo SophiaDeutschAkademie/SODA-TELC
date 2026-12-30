@@ -952,16 +952,6 @@
   "teil2": [
    {
     "no": "1",
-    "text": "„Es gibt nichts Gutes, außer: Man tut es.“",
-    "author": "Erich Kästner, 1899–1974, Schriftsteller"
-   },
-   {
-    "no": "2",
-    "text": "„Wo aber Gefahr ist, wächst das Rettende auch.“",
-    "author": "Friedrich Hölderlin, 1770–1843, Dichter"
-   },
-   {
-    "no": "3",
     "text": "„Wer es einmal so weit gebracht hat, dass er nicht mehr irrt, der hat auch zu arbeiten aufgehört.“",
     "author": "Max Planck, 1858–1947, Physiker"
    }
@@ -1012,14 +1002,6 @@
    "t2": [
     {
      "no": "1",
-     "author": "Erich Kästner"
-    },
-    {
-     "no": "2",
-     "author": "Friedrich Hölderlin"
-    },
-    {
-     "no": "3",
      "author": "Max Planck"
     }
    ]
@@ -1251,7 +1233,7 @@
   },
   "disk": {
    "name": "Diskussion",
-   "head": "Zitat 3: „Wer es einmal so weit gebracht hat, dass er nicht mehr irrt, der hat auch zu arbeiten aufgehört.“ (Ausschnitt)",
+   "head": "Zitat: „Wer es einmal so weit gebracht hat, dass er nicht mehr irrt, der hat auch zu arbeiten aufgehört.“ (Ausschnitt)",
    "turns": [
     {
      "who": "A",

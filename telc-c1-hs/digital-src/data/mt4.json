@@ -945,18 +945,8 @@
   "teil2": [
    {
     "no": "1",
-    "text": "„Wer gar zu viel bedenkt, wird wenig leisten.“",
-    "author": "Friedrich Schiller, 1759–1805, Dichter und Dramatiker"
-   },
-   {
-    "no": "2",
     "text": "„Das Wissen allein ist nicht Zweck des Menschen auf der Erde.“",
     "author": "Hermann von Helmholtz, 1821–1894, Physiker und Physiologe"
-   },
-   {
-    "no": "3",
-    "text": "„Man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können.“",
-    "author": "Friedrich Nietzsche, 1844–1900, Philosoph"
    }
   ]
  },
@@ -1005,15 +995,7 @@
    "t2": [
     {
      "no": "1",
-     "author": "Friedrich Schiller"
-    },
-    {
-     "no": "2",
      "author": "Hermann von Helmholtz"
-    },
-    {
-     "no": "3",
-     "author": "Friedrich Nietzsche"
     }
    ]
   }
@@ -1245,7 +1227,7 @@
   },
   "disk": {
    "name": "Diskussion",
-   "head": "Zitat 2: „Das Wissen allein ist nicht Zweck des Menschen auf der Erde.“ (Ausschnitt)",
+   "head": "Zitat: „Das Wissen allein ist nicht Zweck des Menschen auf der Erde.“ (Ausschnitt)",
    "turns": [
     {
      "who": "A",

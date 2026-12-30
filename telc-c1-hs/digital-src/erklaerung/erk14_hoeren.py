@@ -304,14 +304,6 @@ SPRECHEN = {
     },
     "t2": {
         "zitate": [
-            {"ko": "사람은 창조된 것 가운데 처음으로 자유를 얻은 존재입니다.",
-             "deutung": "본능에 매인 동물과 달리 사람은 스스로 선택할 수 있고, 그래서 책임도 진다는 뜻입니다. 헤르더의 Ideen zur Philosophie der Geschichte der Menschheit(1784년부터)에 나오는 문장입니다(시험지 Kommentar). 본능과 교육, 자유와 책임, 동물과 사람의 차이로 토론할 수 있습니다.",
-             "pro": [
-                 ["Ein Mensch kann hungrig sein und sein Brot trotzdem teilen.", "사람은 배가 고파도 자기 빵을 나눌 수 있습니다."],
-                 ["Wir folgen nicht nur unseren Instinkten, sondern können aus Fehlern lernen.", "우리는 본능만 따르지 않고 잘못에서 배울 수 있습니다."]],
-             "contra": [
-                 ["Auch Menschen handeln oft aus Gewohnheit und nicht aus freier Entscheidung.", "사람도 자유로운 결정이 아니라 습관에 따라 행동할 때가 많습니다."],
-                 ["Manche Tiere lösen Probleme und helfen einander, vielleicht ist der Unterschied also kleiner.", "어떤 동물은 문제를 풀고 서로 돕습니다. 그러니 차이가 더 작을지도 모릅니다."]]},
             {"ko": "현실 감각이 있다면 가능성 감각도 있어야 합니다.",
              "deutung": "있는 그대로를 보는 능력이 있다면, 달라질 수도 있는 것을 상상하는 능력도 있어야 한다는 뜻입니다. 무질의 소설 Der Mann ohne Eigenschaften(1930) 4장의 제목입니다(시험지 Kommentar). 발명과 창업, 꿈과 비용, 정답만 묻는 학교로 토론할 수 있습니다.",
              "pro": [
@@ -319,16 +311,7 @@ SPRECHEN = {
                  ["Wer sich ein anderes Leben vorstellen kann, findet eher den Mut zu einer Veränderung.", "다른 삶을 상상할 수 있는 사람은 변화할 용기를 더 쉽게 냅니다."]],
              "contra": [
                  ["Wer nur träumt, fängt vielleicht nie an.", "꿈만 꾸는 사람은 어쩌면 끝내 시작하지 못합니다."],
-                 ["In manchen Berufen zählt zuerst die Wirklichkeit, zum Beispiel bei einer Operation.", "예를 들어 수술처럼 현실이 먼저인 일도 있습니다."]]},
-            {"ko": "저는 이 시대에 영향을 미치고 싶습니다.",
-             "deutung": "자기가 하는 일로 지금 이 시대의 사람들에게 무언가를 일으키고 싶다는 뜻입니다. 콜비츠가 1922년 일기에 쓴 문장입니다(시험지 Kommentar). 전쟁과 가난을 다룬 그림, 정치를 말하는 예술, 이름 없는 사람의 작은 행동으로 토론할 수 있습니다.",
-             "pro": [
-                 ["Bilder gegen den Krieg erreichen auch Menschen, die keine Zeitung lesen.", "전쟁에 반대하는 그림은 신문을 읽지 않는 사람에게도 전해집니다."],
-                 ["Auch im Kleinen kann man etwas bewirken, zum Beispiel als Lehrerin oder Pfleger.", "작은 일로도 영향을 줄 수 있습니다. 예를 들어 교사나 간병인이 그렇습니다."]],
-             "contra": [
-                 ["Kunst darf auch einfach schön sein und muss nichts verändern.", "예술은 그저 아름답기만 해도 되고, 무언가를 바꾸지 않아도 됩니다."],
-                 ["Manche Werke wirken erst lange nach dem Tod der Künstler.", "예술가가 죽고 한참 지나서야 영향을 미치는 작품도 있습니다."]]},
-        ],
-        "muster": "모범 토론은 Zitat 2(무질)입니다. A가 현실 감각은 사물을 있는 그대로 보는 능력이고 가능성 감각은 모든 것이 달라질 수도 있다고 상상하는 능력이라고 풉니다. B는 새로운 생각을 말하면 값부터 묻는 아버지를 예로 들며, 그 질문이 너무 일찍 나오면 모든 것이 그대로 남는다고 말합니다. A는 늘 새 계획만 세우고 아무것도 시작하지 않던 동거인을 들어 반대쪽의 위험을 말하고, B는 먼저 꿈꾸고 그다음에 계산하자고 정리합니다. A는 두 능력을 두 사람이 나누어 맡을 수도 있다고 하고, B는 학교가 무엇이 맞는지만 묻고 무엇이 가능할지는 거의 묻지 않는다고 덧붙입니다. 두 사람은 현실만 보면 아무것도 바꾸지 못하고 가능성만 보면 아무것도 끝내지 못한다고 합의합니다. 두 사람은 du로 말합니다.",
+                 ["In manchen Berufen zählt zuerst die Wirklichkeit, zum Beispiel bei einer Operation.", "예를 들어 수술처럼 현실이 먼저인 일도 있습니다."]]}],
+        "muster": "A가 현실 감각은 사물을 있는 그대로 보는 능력이고 가능성 감각은 모든 것이 달라질 수도 있다고 상상하는 능력이라고 풉니다. B는 새로운 생각을 말하면 값부터 묻는 아버지를 예로 들며, 그 질문이 너무 일찍 나오면 모든 것이 그대로 남는다고 말합니다. A는 늘 새 계획만 세우고 아무것도 시작하지 않던 동거인을 들어 반대쪽의 위험을 말하고, B는 먼저 꿈꾸고 그다음에 계산하자고 정리합니다. A는 두 능력을 두 사람이 나누어 맡을 수도 있다고 하고, B는 학교가 무엇이 맞는지만 묻고 무엇이 가능할지는 거의 묻지 않는다고 덧붙입니다. 두 사람은 현실만 보면 아무것도 바꾸지 못하고 가능성만 보면 아무것도 끝내지 못한다고 합의합니다. 두 사람은 du로 말합니다.",
     },
 }

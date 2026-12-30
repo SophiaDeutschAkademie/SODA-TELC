@@ -303,22 +303,6 @@ SPRECHEN = {
     },
     "t2": {
         "zitate": [
-            {"ko": "자유는 언제나 다르게 생각하는 사람의 자유입니다.",
-             "deutung": "나와 의견이 같은 사람에게만 주는 자유는 진짜 자유가 아니라는 뜻입니다. 룩셈부르크가 1918년에 쓴 글 Zur russischen Revolution에 나옵니다(시험지 Kommentar). 듣기 싫은 의견을 참는 일, 모욕과 의견의 경계, 회사나 가족 안의 반대 의견으로 토론할 수 있습니다.",
-             "pro": [
-                 ["Wenn nur eine Meinung erlaubt ist, spricht niemand mehr über Fehler.", "한 가지 의견만 허락되면 아무도 잘못을 말하지 않게 됩니다."],
-                 ["Ich lerne am meisten von Menschen, die anders denken als ich.", "저는 저와 다르게 생각하는 사람에게서 가장 많이 배웁니다."]],
-             "contra": [
-                 ["Wer andere bedroht, kann sich nicht auf seine Freiheit berufen.", "남을 위협하는 사람은 자기의 자유를 내세울 수 없습니다."],
-                 ["Im Internet nennen manche auch Beleidigungen eine Meinung.", "인터넷에서는 모욕까지 의견이라고 부르는 사람이 있습니다."]]},
-            {"ko": "깊은 뜻은 숨겨야 합니다. 어디에 숨깁니까? 겉에 숨깁니다.",
-             "deutung": "깊은 생각은 어려운 말로 드러낼 것이 아니라, 쉽고 가벼워 보이는 겉모습에 담아야 한다는 뜻입니다. 호프만스탈의 Buch der Freunde(1922년)에 나옵니다(시험지 Kommentar). 어린이책에 담긴 큰 주제, 쉬운 말로 설명하는 학자, 겉만 화려한 광고로 토론할 수 있습니다.",
-             "pro": [
-                 ["Gute Kinderbücher sind einfach geschrieben und handeln trotzdem von großen Fragen.", "좋은 어린이책은 쉽게 쓰였는데도 큰 물음을 다룹니다."],
-                 ["Über einen guten Witz lacht man zuerst und denkt dann noch lange nach.", "좋은 농담을 들으면 먼저 웃고, 그 뒤에도 오래 생각합니다."]],
-             "contra": [
-                 ["Hinter einer schönen Oberfläche steckt manchmal gar nichts.", "아름다운 겉모습 뒤에 때로는 아무것도 없습니다."],
-                 ["Eine Gebrauchsanweisung soll nichts verstecken, sondern alles erklären.", "사용 설명서는 아무것도 숨기지 말고 모두 설명해야 합니다."]]},
             {"ko": "말벌이 갉아 먹는 것은 가장 나쁜 열매가 아닙니다.",
              "deutung": "비난이나 시기를 받는 사람은 오히려 무언가를 잘하는 사람일 때가 많다는 위로의 말입니다. 뷔르거의 시 Trost에 나옵니다(시험지 Kommentar). 시기와 올바른 비판을 구별하는 법, 인터넷의 못된 댓글, 학교에서 놀림을 받는 아이로 토론할 수 있습니다.",
              "pro": [
@@ -326,8 +310,7 @@ SPRECHEN = {
                  ["Wer nie kritisiert wird, hat vielleicht nie etwas Neues versucht.", "비판을 한 번도 받지 않은 사람은 어쩌면 새로운 일을 해 본 적이 없을 것입니다."]],
              "contra": [
                  ["Kritik kann auch einfach richtig sein.", "비판이 그냥 맞는 말일 수도 있습니다."],
-                 ["Wer jede Kritik für Neid hält, lernt nichts dazu.", "모든 비판을 시기로 여기는 사람은 아무것도 더 배우지 못합니다."]]},
-        ],
-        "muster": "모범 토론은 Zitat 3(뷔르거)입니다. A가 „schlechtsten“은 옛말이고 요즘은 „schlechtesten“이라고 한다고 짚은 뒤, 비난을 받는 까닭이 오히려 무언가를 잘하기 때문일 수 있다고 풉니다. C는 말벌도 신 자두가 아니라 단 자두에 모인다며 위로가 되는 말이라고 합니다. A는 학교에서 시를 쓴다고 놀림을 받았는데 놀리던 두 명도 몰래 시를 썼다는 경험을 들려줍니다. C는 모든 비판을 시기로 여기면 배우지 못한다고 반대하고, 좋은 비판은 무엇이 왜 마음에 들지 않는지 정확하게 말한다고 구별합니다. 두 사람은 도우려는 사람의 말은 듣고, 나머지는 칭찬으로 여기자고 합의합니다. 두 사람은 du로 말합니다.",
+                 ["Wer jede Kritik für Neid hält, lernt nichts dazu.", "모든 비판을 시기로 여기는 사람은 아무것도 더 배우지 못합니다."]]}],
+        "muster": "A가 „schlechtsten“은 옛말이고 요즘은 „schlechtesten“이라고 한다고 짚은 뒤, 비난을 받는 까닭이 오히려 무언가를 잘하기 때문일 수 있다고 풉니다. C는 말벌도 신 자두가 아니라 단 자두에 모인다며 위로가 되는 말이라고 합니다. A는 학교에서 시를 쓴다고 놀림을 받았는데 놀리던 두 명도 몰래 시를 썼다는 경험을 들려줍니다. C는 모든 비판을 시기로 여기면 배우지 못한다고 반대하고, 좋은 비판은 무엇이 왜 마음에 들지 않는지 정확하게 말한다고 구별합니다. 두 사람은 도우려는 사람의 말은 듣고, 나머지는 칭찬으로 여기자고 합의합니다. 두 사람은 du로 말합니다.",
     },
 }

@@ -305,22 +305,6 @@ SPRECHEN = {
     },
     "t2": {
         "zitate": [
-            {"ko": "익숙한 것은 익숙하다는 바로 그 이유로 제대로 인식되지 않습니다.",
-             "deutung": "늘 보는 것은 당연하게 여겨서 오히려 깊이 이해하지 못한다는 뜻입니다. 헤겔의 Phänomenologie des Geistes(1807) 서문에 나오는 문장입니다(시험지 Kommentar). 모국어의 문법, 날마다 지나는 길, 외국에 나가서야 보이는 고향으로 토론할 수 있습니다.",
-             "pro": [
-                 ["Erst in Deutschland habe ich gemerkt, wie ungewöhnlich manche koreanischen Gewohnheiten sind.", "독일에 와서야 한국의 어떤 습관이 얼마나 특별한지 깨달았습니다."],
-                 ["Viele Menschen können die Regeln ihrer eigenen Muttersprache nicht erklären.", "많은 사람이 자기 모국어의 규칙을 설명하지 못합니다."]],
-             "contra": [
-                 ["Wer seinen Beruf seit Jahren ausübt, kennt ihn oft besser als jeder andere.", "여러 해 동안 한 가지 일을 해 온 사람은 대개 누구보다 그 일을 잘 압니다."],
-                 ["Im Alltag wäre es viel zu anstrengend, ständig alles zu hinterfragen.", "일상에서 모든 것을 끊임없이 따져 보는 것은 너무 힘들 것입니다."]]},
-            {"ko": "인권에는 성별이 없습니다.",
-             "deutung": "인권은 남녀의 구분 없이 모든 사람에게 똑같이 주어진다는 뜻입니다. 도름이 여성의 권리를 다룬 글 Der Frauen Natur und Recht(1876)에 쓴 문장입니다(시험지 Kommentar). 같은 일에 대한 임금 차이, 육아와 집안일의 분담, 여성 할당제로 토론할 수 있습니다.",
-             "pro": [
-                 ["Frauen haben für das Wahlrecht lange kämpfen müssen.", "여성은 투표권을 얻으려고 오랫동안 싸워야 했습니다."],
-                 ["Für die gleiche Arbeit sollten alle das gleiche Gehalt bekommen.", "같은 일에는 모두 같은 급여를 받아야 합니다."]],
-             "contra": [
-                 ["Gleiche Rechte auf dem Papier bedeuten noch keine gleichen Chancen.", "문서상의 같은 권리가 곧 같은 기회를 뜻하지는 않습니다."],
-                 ["Manchmal braucht man besondere Regeln, zum Beispiel zum Schutz von Schwangeren am Arbeitsplatz.", "때로는 특별한 규정이 필요합니다. 예를 들어 직장에서 임신부를 보호하는 규정이 그렇습니다."]]},
             {"ko": "책은 우리 안의 얼어붙은 바다를 깨는 도끼여야 합니다.",
              "deutung": "좋은 책은 굳어 버린 감정과 습관을 흔들어 깨워야 한다는 뜻입니다. 카프카가 1904년 1월 오스카어 폴라크에게 보낸 편지에 나오는 말입니다(시험지 Kommentar). 생각을 바꾸어 놓은 책, 쉬려고 읽는 책의 가치, 학교에서 억지로 읽는 책, 영화와 음악으로 토론할 수 있습니다.",
              "pro": [
@@ -328,8 +312,7 @@ SPRECHEN = {
                  ["Ein Roman kann uns helfen, Menschen zu verstehen, die ganz anders leben.", "소설은 전혀 다르게 사는 사람을 이해하도록 도와줄 수 있습니다."]],
              "contra": [
                  ["Nach einem anstrengenden Tag darf ein Buch auch einfach nur unterhalten.", "힘든 하루를 보낸 뒤에는 책이 그저 즐거움만 주어도 됩니다."],
-                 ["Wer zum Lesen gezwungen wird, verliert oft die Freude daran.", "억지로 읽게 된 사람은 읽는 즐거움을 잃을 때가 많습니다."]]},
-        ],
-        "muster": "모범 토론은 Zitat 3(카프카)입니다. A가 우리 안에 얼어붙은 감정이나 습관이 있고 좋은 책이 그 얼음을 깨야 한다고 풀자, B는 치매를 다룬 소설을 읽고 몇 달 동안 찾지 않던 할아버지께 전화한 경험을 듭니다. A는 ‘…여야 한다’(muss)는 말이 거슬린다며 피곤한 날 읽는 추리 소설은 가치가 없느냐고 묻고, B는 가치가 없지는 않지만 최근에 읽은 추리 소설 열 권은 하나도 이야기할 수 없다고 답합니다. 두 사람은 쉬게 하는 책과 우리를 바꾸는 책을 나누고, 이 말을 영화와 음악에도 넓혀 봅니다. 학교에서 억지로 읽은 책은 아무것도 깨지 못했다는 말을 덧붙인 뒤, 책은 즐거움만 주어도 되지만 기억에 남는 책은 대개 조금 아프기도 했다고 합의합니다. 두 사람은 du로 말합니다.",
+                 ["Wer zum Lesen gezwungen wird, verliert oft die Freude daran.", "억지로 읽게 된 사람은 읽는 즐거움을 잃을 때가 많습니다."]]}],
+        "muster": "A가 우리 안에 얼어붙은 감정이나 습관이 있고 좋은 책이 그 얼음을 깨야 한다고 풀자, B는 치매를 다룬 소설을 읽고 몇 달 동안 찾지 않던 할아버지께 전화한 경험을 듭니다. A는 ‘…여야 한다’(muss)는 말이 거슬린다며 피곤한 날 읽는 추리 소설은 가치가 없느냐고 묻고, B는 가치가 없지는 않지만 최근에 읽은 추리 소설 열 권은 하나도 이야기할 수 없다고 답합니다. 두 사람은 쉬게 하는 책과 우리를 바꾸는 책을 나누고, 이 말을 영화와 음악에도 넓혀 봅니다. 학교에서 억지로 읽은 책은 아무것도 깨지 못했다는 말을 덧붙인 뒤, 책은 즐거움만 주어도 되지만 기억에 남는 책은 대개 조금 아프기도 했다고 합의합니다. 두 사람은 du로 말합니다.",
     },
 }

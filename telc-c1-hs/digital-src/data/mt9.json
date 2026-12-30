@@ -951,18 +951,8 @@
     "teil2": [
       {
         "no": "1",
-        "text": "„Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.“",
-        "author": "Ludwig Wittgenstein, 1889–1951, Philosoph"
-      },
-      {
-        "no": "2",
         "text": "„Es gehört oft mehr Mut dazu, seine Meinung zu ändern, als ihr treu zu bleiben.“",
         "author": "Friedrich Hebbel, 1813–1863, Schriftsteller"
-      },
-      {
-        "no": "3",
-        "text": "„Bücher sind nur dickere Briefe an Freunde.“",
-        "author": "Jean Paul, 1763–1825, Schriftsteller"
       }
     ]
   },
@@ -1011,15 +1001,7 @@
       "t2": [
         {
           "no": "1",
-          "author": "Ludwig Wittgenstein"
-        },
-        {
-          "no": "2",
           "author": "Friedrich Hebbel"
-        },
-        {
-          "no": "3",
-          "author": "Jean Paul"
         }
       ]
     }
@@ -1255,7 +1237,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 2: „Es gehört oft mehr Mut dazu, seine Meinung zu ändern, als ihr treu zu bleiben.“ (Ausschnitt)",
+      "head": "Zitat: „Es gehört oft mehr Mut dazu, seine Meinung zu ändern, als ihr treu zu bleiben.“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",

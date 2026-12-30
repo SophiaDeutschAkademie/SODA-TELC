@@ -513,7 +513,7 @@ for z, mine in zip(MD["teil2"], sp2["zitate"]):
     args = ('<table class="tbl pc"><thead><tr><th>동의하는 쪽</th><th>반대하거나 제한하는 쪽</th></tr></thead><tbody>'
             + "".join(f"<tr><td>{argcell(a)}</td><td>{argcell(b)}</td></tr>" for a, b in itertools.zip_longest(mine["pro"], mine["contra"]))
             + "</tbody></table>")
-    zit2 += (f'<h4 class="sub3">Zitat {z["no"]}</h4><div class="box"><p class="frage2" lang="de">{e(z["text"])}</p>'
+    zit2 += (f'<h4 class="sub3">Zitat</h4><div class="box"><p class="frage2" lang="de">{e(z["text"])}</p>'
              f'<p class="au" lang="de">{e(z["author"])}</p><p class="tr">{e(mine["ko"])}</p></div>'
              f'<p class="deut"><b>이렇게 이해할 수 있습니다</b>{e(mine["deutung"])}</p>' + args)
 md = MU["disk"]

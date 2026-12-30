@@ -955,16 +955,6 @@
         "no": "1",
         "text": "„Sieh nach den Sternen! Gib acht auf die Gassen!“",
         "author": "Wilhelm Raabe, 1831–1910, Schriftsteller"
-      },
-      {
-        "no": "2",
-        "text": "„Die Politik bedeutet ein starkes langsames Bohren von harten Brettern mit Leidenschaft und Augenmaß zugleich.“",
-        "author": "Max Weber, 1864–1920, Soziologe"
-      },
-      {
-        "no": "3",
-        "text": "„Nicht das Wissen, sondern das Lernen gewährt den größten Genuss.“",
-        "author": "nach Carl Friedrich Gauß, 1777–1855, Mathematiker"
       }
     ]
   },
@@ -1014,14 +1004,6 @@
         {
           "no": "1",
           "author": "Wilhelm Raabe"
-        },
-        {
-          "no": "2",
-          "author": "Max Weber"
-        },
-        {
-          "no": "3",
-          "author": "Carl Friedrich Gauß"
         }
       ]
     }
@@ -1254,7 +1236,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 1: „Sieh nach den Sternen! Gib acht auf die Gassen!“ (Ausschnitt)",
+      "head": "Zitat: „Sieh nach den Sternen! Gib acht auf die Gassen!“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",

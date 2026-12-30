@@ -927,16 +927,6 @@
     "teil2": [
       {
         "no": "1",
-        "text": "„Schlage die Trommel und fürchte dich nicht!“",
-        "author": "Heinrich Heine, 1797–1856, Schriftsteller"
-      },
-      {
-        "no": "2",
-        "text": "„Wir spielen immer, wer es weiß, ist klug.“",
-        "author": "Arthur Schnitzler, 1862–1931, Schriftsteller"
-      },
-      {
-        "no": "3",
         "text": "„Ich bin Ich, und hoffe, es immer mehr zu werden.“",
         "author": "Paula Modersohn-Becker, 1876–1907, Malerin"
       }
@@ -987,14 +977,6 @@
       "t2": [
         {
           "no": "1",
-          "author": "Heinrich Heine"
-        },
-        {
-          "no": "2",
-          "author": "Arthur Schnitzler"
-        },
-        {
-          "no": "3",
           "author": "Paula Modersohn-Becker"
         }
       ]
@@ -1224,7 +1206,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 3: „Ich bin Ich, und hoffe, es immer mehr zu werden.“ (Ausschnitt)",
+      "head": "Zitat: „Ich bin Ich, und hoffe, es immer mehr zu werden.“ (Ausschnitt)",
       "turns": [
         {
           "who": "B",
