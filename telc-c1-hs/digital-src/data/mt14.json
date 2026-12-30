@@ -931,18 +931,8 @@
     "teil2": [
       {
         "no": "1",
-        "text": "„Der Mensch ist der erste Freigelassene der Schöpfung.“",
-        "author": "Johann Gottfried Herder, 1744–1803, Philosoph und Schriftsteller"
-      },
-      {
-        "no": "2",
         "text": "„Wenn es Wirklichkeitssinn gibt, muss es auch Möglichkeitssinn geben.“",
         "author": "Robert Musil, 1880–1942, Schriftsteller"
-      },
-      {
-        "no": "3",
-        "text": "„Ich will wirken in dieser Zeit.“",
-        "author": "Käthe Kollwitz, 1867–1945, Künstlerin"
       }
     ]
   },
@@ -991,15 +981,7 @@
       "t2": [
         {
           "no": "1",
-          "author": "Johann Gottfried Herder"
-        },
-        {
-          "no": "2",
           "author": "Robert Musil"
-        },
-        {
-          "no": "3",
-          "author": "Käthe Kollwitz"
         }
       ]
     }
@@ -1235,7 +1217,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 2: „Wenn es Wirklichkeitssinn gibt, muss es auch Möglichkeitssinn geben.“ (Ausschnitt)",
+      "head": "Zitat: „Wenn es Wirklichkeitssinn gibt, muss es auch Möglichkeitssinn geben.“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",

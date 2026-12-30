@@ -208,8 +208,8 @@ def check_structure(d, n):
     for c in mu.get("teil1") or []:
         if len(c.get("themes") or []) != 2:
             err(f"muendlich.teil1 {c.get('who')}: zwei Themen erwartet")
-    if [q.get("no") for q in mu.get("teil2") or []] != ["1", "2", "3"]:
-        err("muendlich.teil2: Zitate 1-3 erwartet")
+    if [q.get("no") for q in mu.get("teil2") or []] != ["1"]:
+        err("muendlich.teil2: genau ein Zitat erwartet (in der Pruefung bekommt jedes Paar eins)")
     # ---- index
     ix = d.get("index") or {}
     nonempty(ix.get("short"), "index.short")
@@ -219,8 +219,8 @@ def check_structure(d, n):
     sp = ix.get("sprechen") or {}
     if [c.get("who") for c in sp.get("t1") or []] != ["A", "B", "C"] or any(len(c.get("topics") or []) != 2 for c in sp.get("t1") or []):
         err("index.sprechen.t1: A, B, C mit je zwei Themen erwartet")
-    if [q.get("no") for q in sp.get("t2") or []] != ["1", "2", "3"]:
-        err("index.sprechen.t2: Zitate 1-3 erwartet")
+    if [q.get("no") for q in sp.get("t2") or []] != ["1"]:
+        err("index.sprechen.t2: genau ein Zitat erwartet")
 
 
 def pdf_text(path, first, last):

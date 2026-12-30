@@ -8,7 +8,7 @@ Modelltest별 해설 페이지(`telc C1 HS Modelltest N 해설.html`)의 원본�
 | `erkN_hoeren.py` | Modelltest N의 Hören 47–74 해설(Teil 1 여덟 사람의 의견, Teil 2 라디오 방송, Teil 3 강연 메모), Schreiben(Thema 1·2), Sprechen(Teil 1A·1B, Teil 2) |
 | `gemeinsam.py` | 모든 회차가 함께 쓰는 글: 시험 구성과 점수, Sprachbausteine 문법 분류, 쓰기 채점 기준과 요령, 말하기 진행·요령·표현 |
 | `FORMAT.md` | 해설 데이터 형식과 쓰는 규칙 |
-| `pdf-texte.py` | 시험지 PDF의 Hörtexte(25–30쪽)와 말하기 Musterlösungen(22–24쪽)을 `../data/mtN.json`의 `hoertexte`, `muster`에 넣습니다. **1–8회만 씁니다.** 9–20회의 `mtN.json`에는 두 칸이 원고에서 바로 들어가 있습니다. PDF에서 다시 읽으면 강연의 단락 나눔이 달라져 인용 검사가 멈출 수 있습니다 |
+| `pdf-texte.py` | 시험지 PDF의 Hörtexte(25–30쪽)와 말하기 Musterlösungen(22–24쪽)을 `../data/mtN.json`의 `hoertexte`, `muster`에 넣습니다. **1–8회만 씁니다.** 9–20회의 `mtN.json`에는 두 칸이 원고에서 바로 들어가 있습니다. PDF에서 다시 읽으면 강연의 단락 나눔이 달라져 인용 검사가 멈출 수 있습니다. 6회도 2026.12.27에 고친 강연의 단락이 달라지므로, 1–8회에서 한두 줄만 바뀌었으면 `mtN.json`의 그 칸만 고칩니다 |
 | `build.py` | 위 데이터와 `../data/mtN.json`을 합쳐 HTML 한 파일을 만듭니다 |
 | `check.py` | 해설 글 속 인용, 어조, 인용 해석의 반말, 키와 개수, 쓰이지 않는 보기, 순서 설명을 살펴보는 점검 도구 |
 | `style.css` | 해설 페이지 스타일(라이트·다크). 배점, 말하기 진행, 말하기 채점 기준 표는 핸드폰(640px 이하)에서 이름 아래로 쌓입니다. 표를 더하면 320px 폭에서도 화면보다 넓어지지 않는지 봅니다 |

@@ -312,24 +312,7 @@ SPRECHEN = {
                  ["Wer zu Fuß unterwegs ist, lernt seine Stadt und seine Nachbarn besser kennen.", "걸어 다니는 사람은 자기 도시와 이웃을 더 잘 알게 됩니다."]],
              "contra": [
                  ["Auf dem Land sind die Wege oft viel zu weit.", "시골에서는 길이 너무 멀 때가 많습니다."],
-                 ["Manche Probleme löst auch ein langer Spaziergang nicht.", "오래 산책해도 풀리지 않는 문제도 있습니다."]]},
-            {"ko": "언어를 하나 더 배울 때마다 당신은 그때까지 당신 안에 묶여 있던 정신 하나를 풀어 줍니다.",
-             "deutung": "새 언어를 배우면 그때까지 몰랐던 생각과 자기 모습이 깨어난다는 뜻입니다. 뤼케르트의 Die Weisheit des Brahmanen(1836년부터)에 나오는 시구입니다(시험지 Kommentar). 외국어로 말할 때 달라지는 성격, 다른 언어로 옮길 수 없는 낱말, 번역기로 토론할 수 있습니다.",
-             "pro": [
-                 ["Auf Deutsch sage ich direkter, was ich denke, als auf Koreanisch.", "저는 한국어보다 독일어로 말할 때 생각을 더 솔직하게 말합니다."],
-                 ["Manche Wörter gibt es nur in einer Sprache, und mit ihnen lernt man eine neue Idee kennen.", "어떤 낱말은 한 언어에만 있고, 그 낱말과 함께 새로운 생각을 알게 됩니다."]],
-             "contra": [
-                 ["In einer Fremdsprache fühle ich mich manchmal eher klein als frei.", "외국어로 말할 때 저는 자유롭기보다 작아지는 느낌이 들 때도 있습니다."],
-                 ["Wer viele Sprachen spricht, ist deshalb noch kein offener Mensch.", "여러 언어를 한다고 해서 곧 마음이 열린 사람인 것은 아닙니다."]]},
-            {"ko": "문화란 문제가 풍부한 것입니다.",
-             "deutung": "문화는 완성된 작품을 모아 둔 것이 아니라, 풀리지 않은 물음을 많이 안고 그것을 두고 다투는 데서 자란다는 뜻입니다. 프리델의 Kulturgeschichte der Neuzeit(1927년부터)에 나옵니다(시험지 Kommentar). 의견이 갈리는 예술, 토론하는 사회, 문제에 지친 사람들로 토론할 수 있습니다.",
-             "pro": [
-                 ["Über gute Filme diskutiert man noch Tage später.", "좋은 영화를 두고는 며칠 뒤에도 토론합니다."],
-                 ["Eine Gesellschaft ohne offene Fragen würde sich nicht weiterentwickeln.", "열린 물음이 없는 사회는 발전하지 않을 것입니다."]],
-             "contra": [
-                 ["Kultur darf auch einfach Freude machen, zum Beispiel bei einem Fest.", "문화는 잔치처럼 그저 즐거워도 됩니다."],
-                 ["Wer Hunger hat, erlebt Probleme nicht als Reichtum.", "배고픈 사람은 문제를 풍부함으로 느끼지 않습니다."]]},
-        ],
-        "muster": "모범 토론은 Zitat 1(조이메)입니다. A가 gehen의 두 가지 뜻을 짚자, B는 조이메가 작센에서 시칠리아까지 걸어간 사람이라 자기가 하는 말을 잘 알았다고 덧붙입니다. B는 과제가 막힐 때 호수를 한 바퀴 돌면 다음 단락이 떠오른다고 하고, A는 ‘모든 것’(alles)이라는 말이 지나치다며 걸어오는 응급 의사를 예로 듭니다. 이어서 시골의 먼 거리, 빨리 도착하려고만 하면 길을 기억하지 못한다는 점, 걸어 다녀야 이웃을 만난다는 점을 이야기합니다. A가 휠체어를 타지만 누구보다 호기심이 많은 이모를 예로 들자, 두 사람은 어떤 방법이든 길을 나서서 주위를 보는 것이 중요하다고 합의합니다. 이 발췌에는 du나 Sie가 나오지 않습니다.",
+                 ["Manche Probleme löst auch ein langer Spaziergang nicht.", "오래 산책해도 풀리지 않는 문제도 있습니다."]]}],
+        "muster": "A가 gehen의 두 가지 뜻을 짚자, B는 조이메가 작센에서 시칠리아까지 걸어간 사람이라 자기가 하는 말을 잘 알았다고 덧붙입니다. B는 과제가 막힐 때 호수를 한 바퀴 돌면 다음 단락이 떠오른다고 하고, A는 ‘모든 것’(alles)이라는 말이 지나치다며 걸어오는 응급 의사를 예로 듭니다. 이어서 시골의 먼 거리, 빨리 도착하려고만 하면 길을 기억하지 못한다는 점, 걸어 다녀야 이웃을 만난다는 점을 이야기합니다. A가 휠체어를 타지만 누구보다 호기심이 많은 이모를 예로 들자, 두 사람은 어떤 방법이든 길을 나서서 주위를 보는 것이 중요하다고 합의합니다. 이 발췌에는 du나 Sie가 나오지 않습니다.",
     },
 }

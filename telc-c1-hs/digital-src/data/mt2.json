@@ -961,18 +961,8 @@
   "teil2": [
    {
     "no": "1",
-    "text": "„Habe Mut, dich deines eigenen Verstandes zu bedienen!“",
-    "author": "Immanuel Kant, 1724–1804, Philosoph"
-   },
-   {
-    "no": "2",
     "text": "„Ich kann freilich nicht sagen, ob es besser werden wird, wenn es anders wird; aber so viel kann ich sagen: Es muss anders werden, wenn es gut werden soll.“",
     "author": "Georg Christoph Lichtenberg, 1742–1799, Physiker und Schriftsteller"
-   },
-   {
-    "no": "3",
-    "text": "„Wenn es einen Glauben gibt, der Berge versetzen kann, so ist es der Glaube an die eigene Kraft.“",
-    "author": "Marie von Ebner-Eschenbach, 1830–1916, Schriftstellerin"
    }
   ]
  },
@@ -1021,15 +1011,7 @@
    "t2": [
     {
      "no": "1",
-     "author": "Immanuel Kant"
-    },
-    {
-     "no": "2",
      "author": "Georg Christoph Lichtenberg"
-    },
-    {
-     "no": "3",
-     "author": "Marie von Ebner-Eschenbach"
     }
    ]
   }
@@ -1245,7 +1227,7 @@
   },
   "disk": {
    "name": "Diskussion",
-   "head": "Zitat 2: „Ich kann freilich nicht sagen, ob es besser werden wird, wenn es anders wird; aber so viel kann ich sagen: Es muss anders werden, wenn es gut werden soll.“ (Ausschnitt, ca. 3 Minuten)",
+   "head": "Zitat: „Ich kann freilich nicht sagen, ob es besser werden wird, wenn es anders wird; aber so viel kann ich sagen: Es muss anders werden, wenn es gut werden soll.“ (Ausschnitt, ca. 3 Minuten)",
    "turns": [
     {
      "who": "A",

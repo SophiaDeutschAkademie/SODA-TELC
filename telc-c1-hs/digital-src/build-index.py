@@ -154,8 +154,7 @@ def paper_page(t):
     for i, c in enumerate(sp["t1"]):
         out.append(item(f"Teil 1 {c['who']}", f"Teilnehmer/in {c['who']}", "Präsentation und Anschlussfragen · " + " · ".join(c["topics"]),
                         link(t, PDF_PAGES["sprechen"][0] + i)))
-    quotes = " · ".join(q["author"] for q in sp["t2"])
-    out.append(item("Teil 2", "Diskussion über ein Zitat", f"Zitate: {quotes} · 6 Minuten", link(t, PDF_PAGES["sprechen"][1])))
+    out.append(item("Teil 2", "Diskussion über ein Zitat", f"Zitat: {sp['t2'][0]['author']} · 6 Minuten", link(t, PDF_PAGES["sprechen"][1])))
     out.append('</div>')
     # Materialien
     out.append('<div class="mod"><h3 lang="de">Lösungen und Materialien</h3>')

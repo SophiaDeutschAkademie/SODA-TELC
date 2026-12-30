@@ -934,16 +934,6 @@
         "no": "1",
         "text": "„Es würde alles besser gehen, wenn man mehr ginge.“",
         "author": "Johann Gottfried Seume, 1763–1810, Schriftsteller"
-      },
-      {
-        "no": "2",
-        "text": "„Mit jeder Sprache mehr, die du erlernst, befreist du einen bis daher in dir gebundnen Geist.“",
-        "author": "Friedrich Rückert, 1788–1866, Dichter und Orientalist"
-      },
-      {
-        "no": "3",
-        "text": "„Kultur ist Reichtum an Problemen.“",
-        "author": "Egon Friedell, 1878–1938, Schriftsteller"
       }
     ]
   },
@@ -993,14 +983,6 @@
         {
           "no": "1",
           "author": "Johann Gottfried Seume"
-        },
-        {
-          "no": "2",
-          "author": "Friedrich Rückert"
-        },
-        {
-          "no": "3",
-          "author": "Egon Friedell"
         }
       ]
     }
@@ -1237,7 +1219,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 1: „Es würde alles besser gehen, wenn man mehr ginge.“ (Ausschnitt)",
+      "head": "Zitat: „Es würde alles besser gehen, wenn man mehr ginge.“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",

@@ -945,18 +945,8 @@
     "teil2": [
       {
         "no": "1",
-        "text": "„Hypothesen sind Netze, nur der wird fangen, der auswirft.“",
-        "author": "Novalis, 1772–1801, Schriftsteller"
-      },
-      {
-        "no": "2",
         "text": "„Interessiere dich für andere, wenn du willst, dass andere sich für dich interessieren sollen.“",
         "author": "Adolph Freiherr Knigge, 1752–1796, Schriftsteller"
-      },
-      {
-        "no": "3",
-        "text": "„Nichts ist dauernd als der Wechsel.“",
-        "author": "Ludwig Börne, 1786–1837, Journalist und Schriftsteller"
       }
     ]
   },
@@ -1005,15 +995,7 @@
       "t2": [
         {
           "no": "1",
-          "author": "Novalis"
-        },
-        {
-          "no": "2",
           "author": "Adolph Freiherr Knigge"
-        },
-        {
-          "no": "3",
-          "author": "Ludwig Börne"
         }
       ]
     }
@@ -1249,7 +1231,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 2: „Interessiere dich für andere, wenn du willst, dass andere sich für dich interessieren sollen.“ (Ausschnitt)",
+      "head": "Zitat: „Interessiere dich für andere, wenn du willst, dass andere sich für dich interessieren sollen.“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",

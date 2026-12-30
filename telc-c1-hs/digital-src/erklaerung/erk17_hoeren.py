@@ -312,24 +312,7 @@ SPRECHEN = {
                  ["Sobald jemand meinen Namen kennt, fühle ich mich weniger fremd.", "누군가 제 이름을 알면 저는 덜 낯설다고 느낍니다."]],
              "contra": [
                  ["Nach vielen Jahren im Ausland kann man auch zu Hause fremd sein.", "외국에서 여러 해를 살고 나면 고향에서도 낯설 수 있습니다."],
-                 ["Manche Menschen fühlen sich überall fremd, egal, wo sie wohnen.", "어디에 살든 늘 낯설다고 느끼는 사람도 있습니다."]]},
-            {"ko": "화가는 눈앞에 보이는 것만이 아니라 자기 안에 보이는 것도 그려야 합니다.",
-             "deutung": "예술은 겉모습을 베끼는 데 그치지 않고 예술가의 마음과 생각도 담아야 한다는 뜻입니다. 프리드리히가 예술에 대해 남긴 기록(1830년 무렵)에 나옵니다(시험지 Kommentar). 사진과 그림의 차이, 이해하기 어려운 현대 미술, 컴퓨터가 그린 그림으로 토론할 수 있습니다.",
-             "pro": [
-                 ["Wenn zehn Maler denselben Baum malen, entstehen zehn verschiedene Bilder.", "화가 열 명이 같은 나무를 그리면 서로 다른 그림 열 점이 나옵니다."],
-                 ["Ein Computer kann ein Gesicht genau zeichnen, aber er empfindet nichts dabei.", "컴퓨터는 얼굴을 정확하게 그릴 수 있지만, 그리면서 아무것도 느끼지 않습니다."]],
-             "contra": [
-                 ["Manchmal möchte ich auf einem Bild einfach eine schöne Landschaft sehen.", "때로 저는 그림에서 그저 아름다운 풍경을 보고 싶습니다."],
-                 ["Wenn ein Künstler nur an sich selbst denkt, versteht ihn das Publikum nicht mehr.", "예술가가 자기만 생각하면 관객은 더는 그를 이해하지 못합니다."]]},
-            {"ko": "한 사람은 묻습니다. 그다음에는 무엇이 오는가? 다른 사람은 이것만 묻습니다. 그것은 옳은가?",
-             "deutung": "결과를 먼저 따지는 사람과 옳은지 그른지만 따지는 사람을 견준 말입니다. 슈토름의 Sprüche에 나오는 시구입니다(시험지 Kommentar). 회사의 잘못을 알리는 사람, 선의의 거짓말, 의도와 결과 가운데 무엇이 중요한지로 토론할 수 있습니다.",
-             "pro": [
-                 ["Wer einen Betrug in seiner Firma meldet, fragt nicht zuerst nach den Folgen für sich selbst.", "회사의 사기를 알리는 사람은 자기에게 돌아올 결과를 먼저 묻지 않습니다."],
-                 ["Wenn alle nur an ihren Vorteil denken, sagt bald niemand mehr die Wahrheit.", "모두 자기 이익만 생각하면 곧 아무도 진실을 말하지 않게 됩니다."]],
-             "contra": [
-                 ["Eine Ärztin muss immer auch an die Folgen ihrer Entscheidung denken.", "의사는 언제나 자기 결정의 결과도 생각해야 합니다."],
-                 ["Eine kleine Lüge ist manchmal freundlicher als die Wahrheit.", "작은 거짓말이 진실보다 친절할 때도 있습니다."]]},
-        ],
-        "muster": "모범 토론은 Zitat 1(발렌틴)입니다. B가 본래 낯선 사람은 없고 아무도 자기를 모르는 곳에 도착했을 때만 낯설어진다고 풀자, A는 발렌틴이 희극인답게 그 말을 이리저리 돌려 이상함을 보여 준다고 덧붙입니다. B는 이즈미르에서는 약사의 아들이지만 이곳에서는 그냥 ‘새로 온 사람’이었다고 하고, A는 빵집 주인이 자기 주문을 외운 날부터 낯설지 않았다고 합니다. 그러나 B는 2년 만에 돌아간 고향에서도 친구들의 농담을 알아듣지 못했다며 ‘…에서만’(nur)이라는 말을 의심합니다. 두 사람은 장소보다 누가 다가와 물어보느냐가 중요하고, 맞이하는 쪽과 들어가는 쪽이 모두 노력해야 한다고 합의합니다. 두 사람은 du로 말합니다.",
+                 ["Manche Menschen fühlen sich überall fremd, egal, wo sie wohnen.", "어디에 살든 늘 낯설다고 느끼는 사람도 있습니다."]]}],
+        "muster": "B가 본래 낯선 사람은 없고 아무도 자기를 모르는 곳에 도착했을 때만 낯설어진다고 풀자, A는 발렌틴이 희극인답게 그 말을 이리저리 돌려 이상함을 보여 준다고 덧붙입니다. B는 이즈미르에서는 약사의 아들이지만 이곳에서는 그냥 ‘새로 온 사람’이었다고 하고, A는 빵집 주인이 자기 주문을 외운 날부터 낯설지 않았다고 합니다. 그러나 B는 2년 만에 돌아간 고향에서도 친구들의 농담을 알아듣지 못했다며 ‘…에서만’(nur)이라는 말을 의심합니다. 두 사람은 장소보다 누가 다가와 물어보느냐가 중요하고, 맞이하는 쪽과 들어가는 쪽이 모두 노력해야 한다고 합의합니다. 두 사람은 du로 말합니다.",
     },
 }

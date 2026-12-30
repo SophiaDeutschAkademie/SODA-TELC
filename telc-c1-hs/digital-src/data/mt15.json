@@ -933,18 +933,8 @@
     "teil2": [
       {
         "no": "1",
-        "text": "„Je näher man ein Wort ansieht, desto ferner sieht es zurück.“",
-        "author": "Karl Kraus, 1874–1936, Schriftsteller"
-      },
-      {
-        "no": "2",
         "text": "„Leben Sie jetzt die Fragen.“",
         "author": "Rainer Maria Rilke, 1875–1926, Dichter"
-      },
-      {
-        "no": "3",
-        "text": "„Die Stimme des Intellekts ist leise, aber sie ruht nicht, ehe sie sich Gehör geschafft hat.“",
-        "author": "Sigmund Freud, 1856–1939, Begründer der Psychoanalyse"
       }
     ]
   },
@@ -993,15 +983,7 @@
       "t2": [
         {
           "no": "1",
-          "author": "Karl Kraus"
-        },
-        {
-          "no": "2",
           "author": "Rainer Maria Rilke"
-        },
-        {
-          "no": "3",
-          "author": "Sigmund Freud"
         }
       ]
     }
@@ -1238,7 +1220,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 2: „Leben Sie jetzt die Fragen.“ (Ausschnitt)",
+      "head": "Zitat: „Leben Sie jetzt die Fragen.“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",

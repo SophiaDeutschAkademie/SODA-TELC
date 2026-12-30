@@ -304,14 +304,6 @@ SPRECHEN = {
     },
     "t2": {
         "zitate": [
-            {"ko": "충분한 것은 충분하지 않습니다!",
-             "deutung": "충분하다는 데서 멈추지 말고 더 풍성한 것을 바라라는 뜻입니다. 마이어의 시 Fülle에 나옵니다(시험지 Kommentar). 더 배우고 싶은 마음, 만족할 줄 모르는 소비, 끝없는 성장과 환경으로 토론할 수 있습니다.",
-             "pro": [
-                 ["Wer immer neugierig bleibt, lernt sein Leben lang.", "늘 호기심을 지닌 사람은 평생 배웁니다."],
-                 ["Viele Erfindungen gibt es nur, weil jemand nicht zufrieden war.", "누군가 만족하지 않았기 때문에 생긴 발명이 많습니다."]],
-             "contra": [
-                 ["Wer nie genug hat, freut sich über nichts mehr.", "늘 모자란다고 느끼는 사람은 아무것에도 기뻐하지 못합니다."],
-                 ["Unsere Umwelt hält ein Wachstum ohne Ende nicht aus.", "우리의 환경은 끝없는 성장을 견디지 못합니다."]]},
             {"ko": "설득은 아무 열매도 맺지 못합니다.",
              "deutung": "남의 생각을 말로 바꾸려고 해도 얻는 것이 없다는 뜻입니다. 벤야민의 Einbahnstraße(1928년)에 나옵니다(시험지 Kommentar). 가족끼리 하는 정치 이야기, 말보다 효과가 큰 본보기, 과학과 법정에서의 설득으로 토론할 수 있습니다.",
              "pro": [
@@ -319,16 +311,7 @@ SPRECHEN = {
                  ["Wer sich gedrängt fühlt, hört meistens nicht mehr zu.", "떠밀린다고 느끼는 사람은 대개 더는 듣지 않습니다."]],
              "contra": [
                  ["In einer Demokratie muss man andere Menschen überzeugen.", "민주주의에서는 다른 사람을 설득해야 합니다."],
-                 ["Eine Ärztin muss Kranke manchmal von einer Behandlung überzeugen.", "의사는 때로 환자에게 치료를 받자고 설득해야 합니다."]]},
-            {"ko": "순순히 따르는 것은 거짓말하는 것입니다.",
-             "deutung": "옳지 않다고 생각하면서도 따르는 사람은 자기와 남을 속이는 것이라는 뜻입니다. 뮈잠의 시 Der Gefangene에 나옵니다(시험지 Kommentar). 회사와 학교의 규칙, 독재에 맞선 사람들, 함께 살기 위한 타협으로 토론할 수 있습니다.",
-             "pro": [
-                 ["Wer bei einem Unrecht schweigt, macht es möglich.", "부당한 일에 침묵하는 사람은 그 일이 일어나게 돕습니다."],
-                 ["Viele Rechte gibt es nur, weil Menschen Nein gesagt haben.", "사람들이 아니라고 말했기 때문에 생긴 권리가 많습니다."]],
-             "contra": [
-                 ["Wer an der roten Ampel stehen bleibt, lügt nicht.", "빨간불 앞에 멈추는 사람이 거짓말하는 것은 아닙니다."],
-                 ["Ohne Kompromisse kann keine Familie zusammenleben.", "타협이 없으면 어떤 가족도 함께 살 수 없습니다."]]},
-        ],
-        "muster": "모범 토론은 Zitat 2(벤야민)입니다. A가 짧지만 냉정한 문장이라고 하자, B는 자기 의견을 억지로 받아들이게 해 보아야 상대의 마음속은 바뀌지 않는다는 뜻으로 풉니다. A는 채식을 하라고 몇 년 동안 설득한 형제 때문에 오히려 소시지를 더 먹었지만, 형제의 여자 친구가 요리를 잘해서 이제는 거의 먹지 않는다고 합니다. 그래도 A는 과학과 법정에서는 설득이 필요하다고 반대하고, B는 근거를 내놓고 상대에게 맡기는 것과 상대가 포기할 때까지 몰아붙이는 것을 구별합니다. 두 사람은 설득하려고만 하지 말고 더 보여 주고 더 묻자고 합의합니다. 두 사람은 du로 말합니다.",
+                 ["Eine Ärztin muss Kranke manchmal von einer Behandlung überzeugen.", "의사는 때로 환자에게 치료를 받자고 설득해야 합니다."]]}],
+        "muster": "A가 짧지만 냉정한 문장이라고 하자, B는 자기 의견을 억지로 받아들이게 해 보아야 상대의 마음속은 바뀌지 않는다는 뜻으로 풉니다. A는 채식을 하라고 몇 년 동안 설득한 형제 때문에 오히려 소시지를 더 먹었지만, 형제의 여자 친구가 요리를 잘해서 이제는 거의 먹지 않는다고 합니다. 그래도 A는 과학과 법정에서는 설득이 필요하다고 반대하고, B는 근거를 내놓고 상대에게 맡기는 것과 상대가 포기할 때까지 몰아붙이는 것을 구별합니다. 두 사람은 설득하려고만 하지 말고 더 보여 주고 더 묻자고 합의합니다. 두 사람은 du로 말합니다.",
     },
 }

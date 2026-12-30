@@ -307,14 +307,6 @@ SPRECHEN = {
     },
     "t2": {
         "zitate": [
-            {"ko": "예술은 보이는 것을 되풀이하지 않고 보이게 만듭니다.",
-             "deutung": "예술은 눈에 보이는 세계를 그대로 베끼지 않고, 그냥은 보지 못하던 것을 보게 해 준다는 뜻입니다. 클레가 Schöpferische Konfession(1920)에 실은 글의 첫 문장입니다(시험지 Kommentar). 사진과 그림의 차이, 추상 미술, 사회 문제를 드러내는 예술로 토론할 수 있습니다.",
-             "pro": [
-                 ["Ein Gemälde kann Gefühle zeigen, die man auf einem Foto nicht sieht.", "그림은 사진에서는 보이지 않는 감정을 보여 줄 수 있습니다."],
-                 ["Viele Künstler machen auf Probleme aufmerksam, die andere übersehen.", "많은 예술가가 남들이 지나치는 문제에 주목하게 합니다."]],
-             "contra": [
-                 ["Auch ein ganz genaues Porträt kann große Kunst sein.", "아주 정확하게 그린 초상화도 위대한 예술이 될 수 있습니다."],
-                 ["Manche modernen Bilder verstehe ich nicht, sie machen mir nichts sichtbar.", "저는 이해하지 못하는 현대 그림도 있습니다. 그런 그림은 저에게 아무것도 보여 주지 않습니다."]]},
             {"ko": "진보는 본래 실제보다 훨씬 커 보이는 법입니다.",
              "deutung": "진보가 없다는 것이 아니라 실제보다 부풀려 보인다는 뜻입니다. 네스트로이의 희곡 Der Schützling(1847)에 나오는 말입니다(시험지 Kommentar). 광고 속의 신제품, 예방 접종처럼 당연해진 진보, 문제를 풀면서 새 문제를 만드는 기술로 토론할 수 있습니다.",
              "pro": [
@@ -322,16 +314,7 @@ SPRECHEN = {
                  ["Viele Erfindungen lösen ein Problem und schaffen gleichzeitig ein neues.", "많은 발명이 문제 하나를 풀면서 동시에 새 문제를 만듭니다."]],
              "contra": [
                  ["Medizinische Fortschritte wie Impfungen haben Millionen Menschen das Leben gerettet.", "예방 접종 같은 의학의 진보는 수백만 명의 목숨을 구했습니다."],
-                 ["An große Fortschritte gewöhnen wir uns so schnell, dass wir sie eher unterschätzen.", "우리는 큰 진보에 금방 익숙해져서 오히려 작게 봅니다."]]},
-            {"ko": "배움에는 끝이 없습니다.",
-             "deutung": "나이나 실력과 상관없이 배울 것은 늘 남아 있다는 뜻입니다. 슈만의 Musikalische Haus- und Lebensregeln(1850)에 나오는 말입니다(시험지 Kommentar). 평생 학습, 빠르게 바뀌는 직업, 배움의 즐거움과 부담으로 토론할 수 있습니다.",
-             "pro": [
-                 ["In vielen Berufen muss man sich heute ständig weiterbilden.", "오늘날 많은 직업에서는 끊임없이 더 배워야 합니다."],
-                 ["Auch sehr gute Musiker üben jeden Tag.", "아주 뛰어난 음악가도 날마다 연습합니다."]],
-             "contra": [
-                 ["Wer immer nur lernt, kommt vielleicht nie dazu, sein Wissen anzuwenden.", "늘 배우기만 하는 사람은 아는 것을 써 볼 기회를 놓칠 수 있습니다."],
-                 ["Der Satz kann auch Druck machen, weil man nie das Gefühl hat, fertig zu sein.", "이 말은 부담이 되기도 합니다. 다 배웠다는 느낌을 결코 가질 수 없기 때문입니다."]]},
-        ],
-        "muster": "모범 토론은 Zitat 2(네스트로이)입니다. A가 진보가 없다는 말이 아니라 실제보다 커 보인다는 말이라고 풀고, 광고에서는 혁명이라던 새 스마트폰으로 예전과 똑같은 메시지를 쓴다는 예를 듭니다. B는 지금은 예방 접종으로 막는 병 때문에 형제 둘을 잃은 증조할머니의 예로, 어떤 진보는 우리가 익숙해져서 오히려 작아 보인다고 반박합니다. 두 사람은 누가 진보를 말하느냐에 따라 다르다고 보고, 팔려는 사람은 크게 말하고 혜택을 누리는 사람은 알아채지 못한다고 정리합니다. B가 자동차와 교통 체증의 예를 덧붙이고 지나친 의심도 위험하다고 하자, 끝으로 진보는 있지만 감탄만 하지 말고 재어 보아야 한다고 합의합니다. 이 발췌에는 du나 Sie가 나오지 않습니다.",
+                 ["An große Fortschritte gewöhnen wir uns so schnell, dass wir sie eher unterschätzen.", "우리는 큰 진보에 금방 익숙해져서 오히려 작게 봅니다."]]}],
+        "muster": "A가 진보가 없다는 말이 아니라 실제보다 커 보인다는 말이라고 풀고, 광고에서는 혁명이라던 새 스마트폰으로 예전과 똑같은 메시지를 쓴다는 예를 듭니다. B는 지금은 예방 접종으로 막는 병 때문에 형제 둘을 잃은 증조할머니의 예로, 어떤 진보는 우리가 익숙해져서 오히려 작아 보인다고 반박합니다. 두 사람은 누가 진보를 말하느냐에 따라 다르다고 보고, 팔려는 사람은 크게 말하고 혜택을 누리는 사람은 알아채지 못한다고 정리합니다. B가 자동차와 교통 체증의 예를 덧붙이고 지나친 의심도 위험하다고 하자, 끝으로 진보는 있지만 감탄만 하지 말고 재어 보아야 한다고 합의합니다. 이 발췌에는 du나 Sie가 나오지 않습니다.",
     },
 }

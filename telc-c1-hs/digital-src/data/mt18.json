@@ -932,16 +932,6 @@
     "teil2": [
       {
         "no": "1",
-        "text": "„Freiheit ist immer Freiheit der Andersdenkenden.“",
-        "author": "Rosa Luxemburg, 1871–1919, Politikerin"
-      },
-      {
-        "no": "2",
-        "text": "„Die Tiefe muss man verstecken. Wo? An der Oberfläche.“",
-        "author": "Hugo von Hofmannsthal, 1874–1929, Schriftsteller"
-      },
-      {
-        "no": "3",
         "text": "„Die schlechtsten Früchte sind es nicht, woran die Wespen nagen.“",
         "author": "Gottfried August Bürger, 1747–1794, Dichter"
       }
@@ -992,14 +982,6 @@
       "t2": [
         {
           "no": "1",
-          "author": "Rosa Luxemburg"
-        },
-        {
-          "no": "2",
-          "author": "Hugo von Hofmannsthal"
-        },
-        {
-          "no": "3",
           "author": "Gottfried August Bürger"
         }
       ]
@@ -1229,7 +1211,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 3: „Die schlechtsten Früchte sind es nicht, woran die Wespen nagen.“ (Ausschnitt)",
+      "head": "Zitat: „Die schlechtsten Früchte sind es nicht, woran die Wespen nagen.“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",

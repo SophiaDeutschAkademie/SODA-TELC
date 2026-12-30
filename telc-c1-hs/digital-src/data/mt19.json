@@ -932,18 +932,8 @@
     "teil2": [
       {
         "no": "1",
-        "text": "„Genug ist nicht genug!“",
-        "author": "Conrad Ferdinand Meyer, 1825–1898, Schriftsteller"
-      },
-      {
-        "no": "2",
         "text": "„Überzeugen ist unfruchtbar.“",
         "author": "Walter Benjamin, 1892–1940, Philosoph"
-      },
-      {
-        "no": "3",
-        "text": "„Sich fügen heißt lügen.“",
-        "author": "Erich Mühsam, 1878–1934, Schriftsteller"
       }
     ]
   },
@@ -992,15 +982,7 @@
       "t2": [
         {
           "no": "1",
-          "author": "Conrad Ferdinand Meyer"
-        },
-        {
-          "no": "2",
           "author": "Walter Benjamin"
-        },
-        {
-          "no": "3",
-          "author": "Erich Mühsam"
         }
       ]
     }
@@ -1229,7 +1211,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 2: „Überzeugen ist unfruchtbar.“ (Ausschnitt)",
+      "head": "Zitat: „Überzeugen ist unfruchtbar.“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",

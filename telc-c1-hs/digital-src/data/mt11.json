@@ -945,18 +945,8 @@
     "teil2": [
       {
         "no": "1",
-        "text": "„Kunst gibt nicht das Sichtbare wieder, sondern macht sichtbar.“",
-        "author": "Paul Klee, 1879–1940, Maler"
-      },
-      {
-        "no": "2",
         "text": "„Überhaupt hat der Fortschritt das an sich, dass er viel größer ausschaut, als er wirklich ist.“",
         "author": "Johann Nestroy, 1801–1862, Dramatiker und Schauspieler"
-      },
-      {
-        "no": "3",
-        "text": "„Es ist des Lernens kein Ende.“",
-        "author": "Robert Schumann, 1810–1856, Komponist"
       }
     ]
   },
@@ -1005,15 +995,7 @@
       "t2": [
         {
           "no": "1",
-          "author": "Paul Klee"
-        },
-        {
-          "no": "2",
           "author": "Johann Nestroy"
-        },
-        {
-          "no": "3",
-          "author": "Robert Schumann"
         }
       ]
     }
@@ -1249,7 +1231,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 2: „Überhaupt hat der Fortschritt das an sich, dass er viel größer ausschaut, als er wirklich ist.“ (Ausschnitt)",
+      "head": "Zitat: „Überhaupt hat der Fortschritt das an sich, dass er viel größer ausschaut, als er wirklich ist.“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",

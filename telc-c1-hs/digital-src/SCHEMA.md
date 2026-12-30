@@ -173,10 +173,10 @@ Exactly two Themen (`"1"`, `"2"`), two quotes each. `model` = the sample text of
 ```json
 "muendlich": {
   "teil1": [ { "who": "A", "themes": ["Beschreiben Sie …", "…"] } ],
-  "teil2": [ { "no": "1", "text": "„Man muss das Wahre …“", "author": "Johann Wolfgang von Goethe, 1749–1832, Dichter" } ]
+  "teil2": [ { "no": "1", "text": "„Phantasie ist wichtiger …“", "author": "Albert Einstein, 1879–1955, Physiker" } ]
 }
 ```
-Teil 1: participants A, B, C with two themes each (PDF pages 16–18); Teil 2: three quotes (page 19).
+Teil 1: participants A, B, C with two themes each (PDF pages 16–18); Teil 2: exactly one quote (page 19), because each pair gets one quote in the exam; the model discussion is about this quote.
 
 ## index (topics for index.html)
 
@@ -186,7 +186,7 @@ Teil 1: participants A, B, C with two themes each (PDF pages 16–18); Teil 2: t
   "lesen":     { "t1": "…", "t2": "…", "t3": "…", "sb": "…" },
   "hoeren":    { "t1": "KI-Werkzeuge im Studium", "t2": "…", "t3": "Placebo und Nocebo" },
   "schreiben": { "t1": "Anwesenheitspflicht in Lehrveranstaltungen", "t2": "Direkt nach der Schule studieren?" },
-  "sprechen":  { "t1": [ { "who": "A", "topics": ["…", "…"] } ], "t2": [ { "no": "1", "author": "Johann Wolfgang von Goethe" } ] }
+  "sprechen":  { "t1": [ { "who": "A", "topics": ["…", "…"] } ], "t2": [ { "no": "1", "author": "Albert Einstein" } ] }
 }
 ```
 Short topic labels for the lists in `index.html` (`short` = one line for the overview, the rest per Teil).

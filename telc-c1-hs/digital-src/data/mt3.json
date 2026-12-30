@@ -959,16 +959,6 @@
     "no": "1",
     "text": "„Nicht die Wahrheit, in deren Besitz irgendein Mensch ist …, sondern die aufrichtige Mühe, die er angewandt hat, hinter die Wahrheit zu kommen, macht den Wert des Menschen.“",
     "author": "Gotthold Ephraim Lessing, 1729–1781, Dichter und Philosoph"
-   },
-   {
-    "no": "2",
-    "text": "„Das Talent gleicht dem Schützen, der ein Ziel trifft, welches die Übrigen nicht erreichen können; das Genie dem, der eines trifft, bis zu welchem sie nicht einmal zu sehen vermögen.“",
-    "author": "Arthur Schopenhauer, 1788–1860, Philosoph"
-   },
-   {
-    "no": "3",
-    "text": "„Stets findet Überraschung statt, da, wo man’s nicht erwartet hat.“",
-    "author": "Wilhelm Busch, 1832–1908, Dichter und Zeichner"
    }
   ]
  },
@@ -1018,14 +1008,6 @@
     {
      "no": "1",
      "author": "Gotthold Ephraim Lessing"
-    },
-    {
-     "no": "2",
-     "author": "Arthur Schopenhauer"
-    },
-    {
-     "no": "3",
-     "author": "Wilhelm Busch"
     }
    ]
   }
@@ -1257,7 +1239,7 @@
   },
   "disk": {
    "name": "Diskussion",
-   "head": "Zitat 1: „Nicht die Wahrheit, in deren Besitz irgendein Mensch ist …, sondern die aufrichtige Mühe, die er angewandt hat, hinter die Wahrheit zu kommen, macht den Wert des Menschen.“ (Ausschnitt, ca. 3 Minuten)",
+   "head": "Zitat: „Nicht die Wahrheit, in deren Besitz irgendein Mensch ist …, sondern die aufrichtige Mühe, die er angewandt hat, hinter die Wahrheit zu kommen, macht den Wert des Menschen.“ (Ausschnitt, ca. 3 Minuten)",
    "turns": [
     {
      "who": "A",

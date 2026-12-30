@@ -306,22 +306,6 @@ SPRECHEN = {
     },
     "t2": {
         "zitate": [
-            {"ko": "역사가는 뒤를 돌아보는 예언자입니다.",
-             "deutung": "예언자가 앞날을 풀이하듯 역사가는 지난 일을 풀이해 그 뜻을 찾아낸다는 말입니다. 슐레겔의 Athenäums-Fragment 80번(1798)입니다(시험지 Kommentar). 같은 사건을 책마다 다르게 설명하는 까닭, 과거에서 앞날을 배울 수 있는지로 토론할 수 있습니다.",
-             "pro": [
-                 ["Wer die Vergangenheit kennt, versteht die Gegenwart besser.", "과거를 아는 사람은 현재를 더 잘 이해합니다."],
-                 ["Auch Historiker müssen ihre Quellen deuten, denn Dokumente erklären sich nicht von selbst.", "역사가도 자료를 해석해야 합니다. 문서가 스스로 설명해 주지는 않기 때문입니다."]],
-             "contra": [
-                 ["Ein Historiker braucht Belege, ein Prophet nicht.", "역사가에게는 증거가 필요하지만 예언자에게는 필요 없습니다."],
-                 ["Geschichte wiederholt sich nicht genau, deshalb lässt sich die Zukunft nicht aus ihr ablesen.", "역사는 똑같이 되풀이되지 않으므로 거기서 앞날을 읽어 낼 수는 없습니다."]]},
-            {"ko": "우리는 알아야 합니다. 우리는 알게 될 것입니다.",
-             "deutung": "풀 수 없는 문제는 없고, 사람은 언젠가 답을 찾아낸다는 믿음을 담은 말입니다. 힐베르트가 1930년 쾨니히스베르크에서 한 연설을 맺은 말입니다(시험지 Kommentar). 병을 고치는 연구, 끝내 풀 수 없는 물음, 알아낸 것을 모두 써도 되는지로 토론할 수 있습니다.",
-             "pro": [
-                 ["Ohne diesen Glauben gäbe es viele Medikamente heute nicht.", "이런 믿음이 없었다면 오늘날 많은 약이 없었을 것입니다."],
-                 ["Neugier treibt die Forschung an, auch wenn der Nutzen noch nicht klar ist.", "쓸모가 아직 분명하지 않더라도 호기심은 연구를 이끕니다."]],
-             "contra": [
-                 ["Manche Fragen lassen sich wahrscheinlich nie beantworten, zum Beispiel die nach dem Sinn des Lebens.", "삶의 의미를 묻는 것처럼 아마 끝내 답할 수 없는 물음도 있습니다."],
-                 ["Nicht alles, was wir herausfinden können, sollten wir auch anwenden.", "알아낼 수 있다고 해서 모두 써도 되는 것은 아닙니다."]]},
             {"ko": "사람은 주소를 둔 곳이 아니라 이해받는 곳에서 집에 있는 것입니다.",
              "deutung": "어디에 등록되어 사느냐보다 나를 이해해 주는 사람이 있느냐가 집을 만든다는 뜻입니다. 모르겐슈테른이 1891년에 쓴 메모이고 책 Stufen(1918)에 실렸습니다(시험지 Kommentar). 외국 생활, 외국어로 하는 농담, 가족과 친구, 고향의 거리와 냄새로 토론할 수 있습니다.",
              "pro": [
@@ -329,8 +313,7 @@ SPRECHEN = {
                  ["Auch in der eigenen Familie fühlt man sich fremd, wenn niemand zuhört.", "아무도 귀 기울이지 않으면 가족 안에서도 낯설게 느껴집니다."]],
              "contra": [
                  ["Auch Straßen, Gerüche und das Essen gehören zu einem Zuhause.", "거리와 냄새와 음식도 집의 일부입니다."],
-                 ["Manchmal fühlt man sich an einem Ort sofort wohl, obwohl man dort niemanden kennt.", "아는 사람이 아무도 없는데도 금방 편안해지는 곳이 있습니다."]]},
-        ],
-        "muster": "모범 토론은 Zitat 3(모르겐슈테른)입니다. A가 주소와 집은 다르다고 풀고, 독일에 왔을 때 말은 꽤 할 수 있었지만 자기 농담에 아무도 웃지 않아서 무엇이 모자란지 알았다고 말합니다. B는 고향 역에 내리면 아직 아무와도 말하지 않았는데 벌써 집에 온 것 같다며, 모르겐슈테른이 장소를 조금 낮추어 본다고 맞섭니다. A가 가족과 친구가 모두 떠났다면 그래도 그렇겠느냐고 되묻자 B는 오래가지 않을 것이라고 인정하고, 장소와 사람이 모두 필요하며 이해받으려면 자기 이야기도 해야 한다고 보탭니다. A는 리스본에 사는 친구와 통화한 뒤에는 잠깐 집에 다녀온 것 같다며 집은 여러 곳에 있을 수 있다고 하고, 두 사람은 주소는 관청에서 얻지만 집은 다른 사람들을 통해서만 생긴다고 합의합니다. 두 사람은 du로 말합니다.",
+                 ["Manchmal fühlt man sich an einem Ort sofort wohl, obwohl man dort niemanden kennt.", "아는 사람이 아무도 없는데도 금방 편안해지는 곳이 있습니다."]]}],
+        "muster": "A가 주소와 집은 다르다고 풀고, 독일에 왔을 때 말은 꽤 할 수 있었지만 자기 농담에 아무도 웃지 않아서 무엇이 모자란지 알았다고 말합니다. B는 고향 역에 내리면 아직 아무와도 말하지 않았는데 벌써 집에 온 것 같다며, 모르겐슈테른이 장소를 조금 낮추어 본다고 맞섭니다. A가 가족과 친구가 모두 떠났다면 그래도 그렇겠느냐고 되묻자 B는 오래가지 않을 것이라고 인정하고, 장소와 사람이 모두 필요하며 이해받으려면 자기 이야기도 해야 한다고 보탭니다. A는 리스본에 사는 친구와 통화한 뒤에는 잠깐 집에 다녀온 것 같다며 집은 여러 곳에 있을 수 있다고 하고, 두 사람은 주소는 관청에서 얻지만 집은 다른 사람들을 통해서만 생긴다고 합의합니다. 두 사람은 du로 말합니다.",
     },
 }

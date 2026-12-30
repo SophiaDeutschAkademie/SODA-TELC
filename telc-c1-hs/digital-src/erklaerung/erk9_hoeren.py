@@ -304,14 +304,6 @@ SPRECHEN = {
     },
     "t2": {
         "zitate": [
-            {"ko": "내 언어의 한계는 내 세계의 한계를 뜻합니다.",
-             "deutung": "말로 나타낼 수 없는 것은 생각하기도 어렵고, 언어를 넓히면 세계도 넓어진다는 뜻으로 풀 수 있습니다. 비트겐슈타인의 Tractatus logico-philosophicus(5.6)에 나오는 문장입니다(시험지 Kommentar). 외국어 학습, 다른 언어로 옮길 수 없는 낱말, 음악이나 그림처럼 말 없이 전하는 방법으로 토론할 수 있습니다.",
-             "pro": [
-                 ["Seit ich Deutsch lerne, verstehe ich auch meine eigene Sprache besser.", "독일어를 배우면서부터 제 모국어도 더 잘 이해하게 되었습니다."],
-                 ["Wer die Sprache eines Landes nicht kennt, versteht vieles in seiner Kultur nicht.", "한 나라의 언어를 모르는 사람은 그 문화의 많은 부분을 이해하지 못합니다."]],
-             "contra": [
-                 ["Musik, Bilder und Gefühle versteht man auch ohne Worte.", "음악과 그림과 감정은 말 없이도 이해할 수 있습니다."],
-                 ["Kleine Kinder erleben ihre Welt schon, bevor sie sprechen können.", "어린아이들은 말을 할 수 있기 전에도 이미 세상을 경험합니다."]]},
             {"ko": "자기 의견을 바꾸는 데에는 그것을 지키는 데보다 더 큰 용기가 필요할 때가 많습니다.",
              "deutung": "의견을 끝까지 지키는 것이 늘 미덕은 아니며, 틀렸다고 인정하고 생각을 바꾸는 데 용기가 든다는 뜻입니다. 헤벨의 일기에 나온다고 알려진 생각입니다(시험지 Kommentar). 정치인의 입장 변화, 체면, 기회주의와의 차이로 토론할 수 있습니다. ‘항상’이 아니라 ‘자주’(oft)라고 한 점도 짚을 만합니다.",
              "pro": [
@@ -319,16 +311,7 @@ SPRECHEN = {
                  ["Wenn man neue Informationen bekommt, sollte man seine Meinung überprüfen.", "새로운 정보를 얻으면 자기 의견을 다시 살펴보아야 합니다."]],
              "contra": [
                  ["Manchmal braucht man gerade dann Mut, wenn man als Einziger bei seiner Meinung bleibt.", "때로는 혼자서 자기 의견을 지킬 때 오히려 용기가 필요합니다."],
-                 ["Wer seine Meinung ständig ändert, wirkt unzuverlässig.", "의견을 계속 바꾸는 사람은 믿음직해 보이지 않습니다."]]},
-            {"ko": "책은 친구에게 보내는 조금 더 두꺼운 편지일 뿐입니다.",
-             "deutung": "글쓴이가 모르는 독자에게도 친구에게 하듯 말을 건네고, 읽는 사람은 시간과 장소를 넘어 그 말을 받는다는 뜻입니다. 장 파울의 문장은 보통 이렇게 줄인 모습으로 전해집니다(시험지 Kommentar). 책이 주는 위로, 작가와 독자의 관계, 소설과 전문 서적의 차이, 전자책과 소셜 미디어로 토론할 수 있습니다.",
-             "pro": [
-                 ["Beim Lesen habe ich manchmal das Gefühl, dass jemand direkt zu mir spricht.", "책을 읽다 보면 누군가 바로 저에게 말을 거는 느낌이 들 때가 있습니다."],
-                 ["Bücher verbinden Menschen, die in ganz verschiedenen Jahrhunderten leben.", "책은 아주 다른 시대에 사는 사람들을 이어 줍니다."]],
-             "contra": [
-                 ["Auf einen Brief kann man antworten, auf ein Buch meistens nicht.", "편지에는 답장을 할 수 있지만 책에는 대개 그럴 수 없습니다."],
-                 ["Viele Bücher, zum Beispiel Lehrbücher, wollen vor allem informieren.", "교과서처럼 무엇보다 정보를 주려는 책도 많습니다."]]},
-        ],
-        "muster": "모범 토론은 Zitat 2(헤벨)입니다. A가 의견을 지키는 것이 저절로 미덕이 되지는 않으며 그 뒤에 체면을 잃을까 두려운 마음이 있을 수 있다고 풀고, B는 틀렸다고 공개적으로 인정하면 공격받기 쉽고 정치에서는 곧바로 약점으로 여겨진다며 동의합니다. A는 강의실에서만 제대로 배울 수 있다고 믿고 원격으로 공부하는 학생들을 놀리다가, 한 학기를 직접 집에서 공부해 보고 생각을 바꾼 경험을 듭니다. B는 상황이 바뀔 때마다 의견을 바꾸는 사람은 용감한 것이 아니라 기회주의자라고 이의를 제기하고, 헤벨이 ‘항상’이 아니라 ‘자주’라고 쓴 점을 짚습니다. 끝으로 용기는 지키느냐 바꾸느냐가 아니라 자기 자신을 다시 돌아볼 준비가 되어 있느냐에서 드러난다고 합의합니다. 이 발췌에는 du나 Sie가 나오지 않습니다.",
+                 ["Wer seine Meinung ständig ändert, wirkt unzuverlässig.", "의견을 계속 바꾸는 사람은 믿음직해 보이지 않습니다."]]}],
+        "muster": "A가 의견을 지키는 것이 저절로 미덕이 되지는 않으며 그 뒤에 체면을 잃을까 두려운 마음이 있을 수 있다고 풀고, B는 틀렸다고 공개적으로 인정하면 공격받기 쉽고 정치에서는 곧바로 약점으로 여겨진다며 동의합니다. A는 강의실에서만 제대로 배울 수 있다고 믿고 원격으로 공부하는 학생들을 놀리다가, 한 학기를 직접 집에서 공부해 보고 생각을 바꾼 경험을 듭니다. B는 상황이 바뀔 때마다 의견을 바꾸는 사람은 용감한 것이 아니라 기회주의자라고 이의를 제기하고, 헤벨이 ‘항상’이 아니라 ‘자주’라고 쓴 점을 짚습니다. 끝으로 용기는 지키느냐 바꾸느냐가 아니라 자기 자신을 다시 돌아볼 준비가 되어 있느냐에서 드러난다고 합의합니다. 이 발췌에는 du나 Sie가 나오지 않습니다.",
     },
 }

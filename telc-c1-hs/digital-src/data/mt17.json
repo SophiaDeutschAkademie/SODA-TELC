@@ -934,16 +934,6 @@
         "no": "1",
         "text": "„Fremd ist der Fremde nur in der Fremde.“",
         "author": "Karl Valentin, 1882–1948, Komiker"
-      },
-      {
-        "no": "2",
-        "text": "„Der Maler soll nicht bloß malen, was er vor sich sieht, sondern auch, was er in sich sieht.“",
-        "author": "Caspar David Friedrich, 1774–1840, Maler"
-      },
-      {
-        "no": "3",
-        "text": "„Der eine fragt: Was kommt danach? Der andre fragt nur: Ist es recht?“",
-        "author": "Theodor Storm, 1817–1888, Schriftsteller"
       }
     ]
   },
@@ -993,14 +983,6 @@
         {
           "no": "1",
           "author": "Karl Valentin"
-        },
-        {
-          "no": "2",
-          "author": "Caspar David Friedrich"
-        },
-        {
-          "no": "3",
-          "author": "Theodor Storm"
         }
       ]
     }
@@ -1237,7 +1219,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 1: „Fremd ist der Fremde nur in der Fremde.“ (Ausschnitt)",
+      "head": "Zitat: „Fremd ist der Fremde nur in der Fremde.“ (Ausschnitt)",
       "turns": [
         {
           "who": "B",

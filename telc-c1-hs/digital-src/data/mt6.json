@@ -945,18 +945,8 @@
     "teil2": [
       {
         "no": "1",
-        "text": "„Erst der Ernst macht den Mann, erst der Fleiß das Genie.“",
-        "author": "Theodor Fontane, 1819–1898, Schriftsteller"
-      },
-      {
-        "no": "2",
         "text": "„Man kann eine Sache auch zwanzig Jahre lang falsch machen.“",
         "author": "Kurt Tucholsky, 1890–1935, Schriftsteller und Journalist"
-      },
-      {
-        "no": "3",
-        "text": "„Wenn jemand eine Reise tut, so kann er was erzählen.“",
-        "author": "nach Matthias Claudius, 1740–1815, Dichter"
       }
     ]
   },
@@ -1005,15 +995,7 @@
       "t2": [
         {
           "no": "1",
-          "author": "Theodor Fontane"
-        },
-        {
-          "no": "2",
           "author": "Kurt Tucholsky"
-        },
-        {
-          "no": "3",
-          "author": "Matthias Claudius"
         }
       ]
     }
@@ -1247,7 +1229,7 @@
     },
     "disk": {
       "name": "Diskussion",
-      "head": "Zitat 2: „Man kann eine Sache auch zwanzig Jahre lang falsch machen.“ (Ausschnitt)",
+      "head": "Zitat: „Man kann eine Sache auch zwanzig Jahre lang falsch machen.“ (Ausschnitt)",
       "turns": [
         {
           "who": "A",
