@@ -10,7 +10,7 @@ telc Deutsch A2, B1, B2, C1 Hochschule 모의고사(Modelltest)입니다. 페이
 | `telc-b1/` | telc Deutsch B1, Modelltest 10개, 쓰기·말하기 시험 대비 가이드. 9회부터 듣기 음원은 `SODA-TELC-AUDIO` 저장소의 `telc-b1/`에 있습니다 |
 | `telc-b2/` | telc Deutsch B2, Modelltest 12개, 쓰기·말하기 시험 대비 가이드, Modelltest 1–5 작문 연습(`… 작문 연습.html`, B1 답안을 B2 표현으로 고쳐 쓰기). 8회부터 듣기 음원은 `SODA-TELC-AUDIO` 저장소의 `telc-b2/`에 있습니다 |
 | `telc-c1-hs/` | telc Deutsch C1 Hochschule, Modelltest 20개(Mündlich는 PDF로만, 디지털 화면 없음), 쓰기·말하기 시험 대비 가이드, 회차별 해설(`… 해설.html`). 9회부터 듣기 음원은 `SODA-TELC-AUDIO` 저장소의 `telc-c1-hs/`에 있습니다 |
-| `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py`, 검색용 태그와 `sitemap.xml`을 만드는 `seo.py` |
+| `tools/` | 다크 모드 스위치와 「목차」 버튼을 넣는 `soda-theme.py`, 검색용 태그와 `sitemap.xml`을 만드는 `seo.py`, 「이 시험 수업 보기」 링크를 넣는 `kurs-link.py` |
 | `assets/` | 시작 페이지의 로고와 한글 글꼴, 모든 화면이 부르는 독일어 글씨체(`schrift/`, 아래 「독일어 글씨체」), 학습 포탈 로그인 확인(`portal-login.js`) |
 | `index.html` | 이 저장소의 시작 페이지 (네 앱 목록, Lehrwerk 목차로 가는 링크) |
 
@@ -78,6 +78,21 @@ python3 tools/seo.py
 ## 말하기 실전 연습 링크
 
 telc A2 1~5회, telc B1 1~10회, telc B2 1~12회, telc C1 Hochschule 1~20회의 Sprechen(Mündlicher Ausdruck) 영역(페이퍼 페이지와 디지털 페이지 모두)에 「말하기 실전 연습」 줄이 있습니다. 누르면 SODA-Lehrwerk의 `sprechen/` 페이지가 새 탭으로 열리고, 그 시험이 맨 위에 놓인 로그인 화면이 보입니다. 소피아 독일어학원 자격증 대비반 수강생이 아이디와 비밀번호로 로그인해야 연습할 수 있습니다(2026-12-27부터. 여는 규칙은 말하기 서버 저장소 SODA-SPRECHEN-WORKER의 README). `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-sprechen-links.py`를 한 번 실행하십시오(이미 들어 있으면 건너뜁니다). 페이퍼 시험 페이지(`m1`, `m2` …)의 「풀이 PDF 제출하기」(PDF 업로드 → 선생님 메일, 수강생 전용 안내 포함)도 `index.html`에 들어 있습니다. `build-index.py`로 `index.html`을 다시 만든 뒤에는 `python3 tools/add-paper-submit.py`도 한 번 실행하십시오(이미 들어 있으면 건너뜁니다).
+
+## 수업 안내 링크 (2027.01.01)
+
+모의고사 화면의 「이 시험 수업 보기」를 누르면 학원 홈페이지의 telc 시험 수업 안내(https://www.sophiadeutsch.com/telc.html)가 새 창으로 열립니다. 화면마다 작은 글자 링크 하나만 둡니다.
+
+| 화면 | 자리 |
+|---|---|
+| 시작 페이지(`index.html`) | 맨 아래 「SODA Lehrwerk 목차로 돌아가기」와 같은 줄 |
+| 시험 목록(`telc-b1/index.html` 등) | 표지의 맨 아래 줄, 응시 방식의 안내 글 아래, Modelltest마다 페이퍼 · 디지털 화면의 맨 끝 |
+| 디지털 시험(`digital.html`) | 결과 화면의 맨 아래 「디지털 시험 목록」과 같은 줄. 시험을 보는 동안에는 나오지 않습니다 |
+
+- `tools/kurs-link.py`가 넣습니다. `build-index.py`, `build-digital.py`, `add-paper-submit.py`가 끝날 때 자동으로 부르므로 화면을 다시 만들어도 남습니다.
+- 주소나 글자를 바꿀 때는 그 파일을 고치고 `python3 tools/kurs-link.py`를 한 번 실행합니다. 모두 빼려면 `AN`을 `False`로 바꾸고 실행합니다.
+- 누른 횟수는 접속 집계(GoatCounter)에 시험별로 남습니다: `kurs/telc-b1`(목록), `kurs/telc-b1/ergebnis`(결과 화면), `kurs/telc`(시작 페이지).
+- 시험 가이드, 해설, 작문 연습에는 이 링크가 없습니다. TestDaF의 같은 링크는 SODA-Lehrwerk의 `testdaf/digital-src/`에 있습니다.
 
 ## 같은 주소를 쓰는 저장 공간
 

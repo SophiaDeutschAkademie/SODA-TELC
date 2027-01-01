@@ -12,7 +12,7 @@
 - 이미 들어 있으면 건너뛰므로 몇 번을 실행해도 결과가 같습니다. build-index.py 로 index.html 을 다시 만든 뒤에는 한 번 더 실행하십시오
   (add-sprechen-links.py 와 같은 이유입니다).
 """
-import os, re, sys
+import os, re, subprocess, sys
 
 SPRECHEN = 'https://sophiadeutschakademie.github.io/SODA-Lehrwerk/sprechen/'
 APPS = {  # 폴더: (시험 이름, 말하기 연습 앱의 시험 id 앞부분, 비어 있으면 말하기 연습 없음)
@@ -200,3 +200,4 @@ def patch(folder, label, base):
 if __name__ == '__main__':
     for fo in (sys.argv[1:] or list(APPS)):
         print(fo, patch(fo, *APPS[fo]))
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kurs-link.py')], check=True)   # 「이 시험 수업 보기」가 제출 상자 아래에 오게 다시 넣습니다
