@@ -37,7 +37,7 @@ COMMON = r"""  /* 제출 내용을 Apps Script 웹 앱에 보냅니다. 직접 �
       if (nm !== NO_NAME) lsSet('name', nm);
       lsSet(RESULT_KEY + '.sent', { finished: res.finished, at: at });
       onOk(at, sp);
-    }, function () { fail('서버에 연결하지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주십시오. 계속 안 되면 위의 txt 저장으로 파일을 받아 선생님께 보내 주십시오.'); });
+    }, function () { fail('서버에 연결하지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주십시오. 계속 안 되면 「txt로 저장」으로 파일을 받아 선생님께 보내 주십시오.'); });
   }
   /* 시험이 끝나면(제출하기를 눌렀거나 시간이 다 되었을 때) 결과를 자동으로 선생님께 보냅니다. 실패하면 4초 뒤 한 번 더 보냅니다. */
   function autoSubmit(res) {
