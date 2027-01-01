@@ -56,7 +56,7 @@ JS = r"""  /* ---------- SODA-SUBMIT: 선생님께 제출하기 (소피아 독�
     var sp = speakingRec(), sent = lsGet(RESULT_KEY + '.sent');
     var done = sent && sent.finished === res.finished;
     var h = '<div class="sub" id="subbox"><h3>선생님께 제출하기<em>소피아 독일어학원 수강생 전용</em></h3>' +
-      '<p>이 제출하기는 <b>소피아 독일어학원 수강생 전용</b>입니다. 수강생이 아니라면 제출하지 말고 위의 복사·txt 저장으로 결과를 보관하십시오.</p>' +
+      '<p>이 제출하기는 <b>소피아 독일어학원 수강생 전용</b>입니다. 수강생이 아니라면 제출하지 말고 아래의 복사·txt 저장으로 결과를 보관하십시오.</p>' +
       '<p>제출하면 ' + (M.writing ? '작성한 글' : '점수와 답안') + '이 선생님 메일로 전송됩니다. 제출 전에 이름을 확인하십시오.</p>';
     if (SPRECHEN_ID) {
       h += '<p class="mem">' + (sp ? '말하기 기록 포함: Teil ' + sp.teile.join(', ') + ' (' + esc(sp.user || '') + ' · ' + esc(String(sp.updated || '').slice(0, 10)) + ')' : '말하기 기록: 이 브라우저에는 이 Modelltest의 말하기 연습 기록이 없습니다.') + '</p>' +
@@ -93,7 +93,7 @@ JS = r"""  /* ---------- SODA-SUBMIT: 선생님께 제출하기 (소피아 독�
         var at = nowStr();
         lsSet('name', nm); lsSet(RESULT_KEY + '.sent', { finished: res.finished, at: at });
         st.className = 'st ok'; st.textContent = at + ' 제출했습니다.' + (sp ? ' 말하기 기록도 함께 제출되었습니다.' : '');
-      }, function () { fail('서버에 연결하지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주십시오. 계속 안 되면 위의 txt 저장으로 파일을 받아 선생님께 보내 주십시오.'); });
+      }, function () { fail('서버에 연결하지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주십시오. 계속 안 되면 「txt로 저장」으로 파일을 받아 선생님께 보내 주십시오.'); });
     });
   }
 

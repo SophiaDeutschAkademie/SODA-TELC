@@ -1504,7 +1504,7 @@ html[data-theme="dark"] .hole{outline-color:#ECEAE4}
       lsSet(RESULT_KEY + '.sent', { finished: res.finished, at: at });
       if (window.SodaSp) { window.SodaSp.sent(speakingId(), sp, MOD[R.mod].name); speakingShow(); }
       onOk(at, sp && (!sp._neu || sp._neu.length) ? sp : null);
-    }, function () { fail('서버에 연결하지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주십시오. 계속 안 되면 위의 txt 저장으로 파일을 받아 선생님께 보내 주십시오.'); });
+    }, function () { fail('서버에 연결하지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주십시오. 계속 안 되면 「txt로 저장」으로 파일을 받아 선생님께 보내 주십시오.'); });
   }
   /* 시험이 끝나면(제출하기를 눌렀거나 시간이 다 되었을 때) 결과를 자동으로 선생님께 보냅니다. 실패하면 4초 뒤 한 번 더 보냅니다. */
   function autoSubmit(res) {
@@ -1527,7 +1527,7 @@ html[data-theme="dark"] .hole{outline-color:#ECEAE4}
     var sent = lsGet(RESULT_KEY + '.sent');
     var done = sent && sent.finished === res.finished;
     var h = '<div class="sub" id="subbox"><h3>선생님께 제출하기<em>소피아 독일어학원 수강생 전용</em></h3>' +
-      '<p>이 제출하기는 <b>소피아 독일어학원 수강생 전용</b>입니다. 수강생이 아니라면 제출하지 말고 위의 복사·txt 저장으로 결과를 보관하십시오.</p>' +
+      '<p>이 제출하기는 <b>소피아 독일어학원 수강생 전용</b>입니다. 수강생이 아니라면 제출하지 말고 아래의 복사·txt 저장으로 결과를 보관하십시오.</p>' +
       '<p>제출하면 ' + (M.writing ? '작성한 글' : '점수와 답안') + '이 선생님 메일로 전송됩니다. 학습 포탈에 로그인한 상태에서 시험이 끝나면 자동으로 제출되며, ✓/✗를 바꾼 뒤에는 다시 제출하십시오. 이름은 학습 포탈 아이디로 갑니다.</p>';
     if (speakingId()) {
       h += '<p class="mem" id="spLine">' + esc(speakingLine()) + '</p>' +
