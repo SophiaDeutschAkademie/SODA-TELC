@@ -13,7 +13,8 @@ Lehrwerk의 다른 앱과 같은 부품입니다.
 
 몇 번을 실행해도 결과가 같습니다(이미 들어 있는 블록은 지우고 다시 넣습니다).
 build-digital.py와 build-index.py는 파일을 쓴 뒤 이 도구를 자동으로 부릅니다.
---kind index로 쓴 파일(목록, 시험 가이드)에는 이어서 tools/seo.py가 검색용 태그를 넣습니다.
+목록과 시험 화면에는 이어서 tools/kurs-link.py가 「이 시험 수업 보기」 링크를 넣습니다.
+--kind index로 쓴 파일(목록, 시험 가이드)에는 그다음 tools/seo.py가 검색용 태그를 넣습니다.
 """
 import argparse
 import os
@@ -200,8 +201,10 @@ def main():
     out = patch(src, a.kind, a.toc)
     open(a.file, "w", encoding="utf-8").write(out)
     print(f"다크 모드 적용: {a.file} ({a.kind})")
+    here = os.path.dirname(os.path.abspath(__file__))
+    subprocess.run([sys.executable, os.path.join(here, "kurs-link.py"), a.file], check=True)     # 목록과 시험 화면: 「이 시험 수업 보기」 링크 (tools/kurs-link.py)
     if a.kind == "index":     # 목록과 가이드: 검색용 태그와 sitemap.xml (tools/seo.py)
-        subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "seo.py"), a.file], check=True)
+        subprocess.run([sys.executable, os.path.join(here, "seo.py"), a.file], check=True)
 
 
 if __name__ == "__main__":
